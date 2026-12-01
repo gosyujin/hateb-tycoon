@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-01T12:57:34Z",
     "users": [],
     "firstSeenAt": "2026-12-02T05:30:16.722920+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +24,7 @@
     "hatenaDate": "2026-12-01T03:57:03Z",
     "users": [],
     "firstSeenAt": "2026-12-02T03:15:16.698238+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -39,21 +39,21 @@
     "hatenaDate": "2026-12-01T00:01:11Z",
     "users": [],
     "firstSeenAt": "2026-12-02T02:45:15.383059+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる",
     "url": "https://gigazine.net/news/20261201-meltype/",
     "domain": "gigazine.net",
-    "count": 16,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261201-meltype/",
     "screenshot": "https://i.gzn.jp/img/2026/12/01/meltype/00_m.png",
     "description": "PCやスマホで日本語入力と変換を助けてくれるIMEにはGoogle日本語入力やATOK、Microsoft日本語IMEなどいろいろありますが、日本語を入力している途中に英単語が出てきた場合、登録されている単語ではない場合はうまく変換できないことがあり、いったん英数入力にしなければいけないことがあります。オープンソースIMEの...",
     "hatenaDate": "2026-12-01T14:41:29Z",
     "users": [],
     "firstSeenAt": "2026-12-02T01:45:14.306368+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -68,7 +68,7 @@
     "hatenaDate": "2026-12-01T08:56:55Z",
     "users": [],
     "firstSeenAt": "2026-12-02T01:15:19.542848+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "bodyStatus": "skip",
     "bodyReason": "no-text"
   },
@@ -83,7 +83,7 @@
     "hatenaDate": "2026-12-01T12:31:04Z",
     "users": [],
     "firstSeenAt": "2026-12-02T01:00:17.485580+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,7 +111,7 @@
     "hatenaDate": "2026-12-01T06:17:45Z",
     "users": [],
     "firstSeenAt": "2026-12-02T00:30:16.178890+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -125,7 +125,7 @@
     "hatenaDate": "2026-12-01T03:38:21Z",
     "users": [],
     "firstSeenAt": "2026-12-02T00:30:16.178890+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -139,21 +139,21 @@
     "hatenaDate": "2026-11-30T17:30:41Z",
     "users": [],
     "firstSeenAt": "2026-12-02T00:15:13.874650+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "IAMに他IdPを集約。新機能「AWS IAM Credential Broker」を試してみた。 #AWSReInvent | DevelopersIO",
     "url": "https://dev.classmethod.jp/articles/aws-iam-credential-broker-saas-auth/",
     "domain": "dev.classmethod.jp",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/dev.classmethod.jp/articles/aws-iam-credential-broker-saas-auth/",
     "screenshot": "https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1796065643/eyecatch/dlg5ttmg1mm8clcwzkmp.png",
     "description": "2026年11月29日、AWS から AWS IAM Credential Broker（コンソール上の日本語名は「認証情報ブローカー」）が Public Preview として発表されました。re:Invent 前の発表ラッシュの中ではかなり地味な見た目ですが、業務システムを作っている人ほど地味に効く、というタイプのアップデートです。 どういうことかというと、AWS 上のアプリから Salesforce や Snowflake、Databricks のような AWS の外のサービス を呼ぶとき、私たちは毎回「API キーをどこに置くか」「トークンの更新処理を誰が書くか」で悩んでいますよね。…",
     "hatenaDate": "2026-11-30T22:53:31Z",
     "users": [],
     "firstSeenAt": "2026-12-02T00:15:13.874650+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -167,7 +167,7 @@
     "hatenaDate": "2026-12-01T08:13:33Z",
     "users": [],
     "firstSeenAt": "2026-12-02T00:00:18.461458+09:00",
-    "lastSeenAt": "2026-12-02T05:45:15.154328+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -182,7 +182,7 @@
     "hatenaDate": "2026-12-01T13:13:41Z",
     "users": [],
     "firstSeenAt": "2026-12-01T23:45:15.923304+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -196,7 +196,7 @@
     "hatenaDate": "2026-12-01T06:39:17Z",
     "users": [],
     "firstSeenAt": "2026-12-01T23:45:15.923304+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -205,14 +205,14 @@
     "title": "AI Slopは部屋着、寝グセ、寝起きの洗っていない顔｜yoko",
     "url": "https://sizu.me/oan/posts/94t4w74a086c",
     "domain": "sizu.me",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/sizu.me/oan/posts/94t4w74a086c",
     "screenshot": "https://sizu.me/api/og-image/9a781c5c146d?theme=user&username=oan",
     "description": "というかAIないともう何もできない身体になっています。開発もドキュメントもスライドも、最近は予定管理も自炊のレシピも資産管理もAI任せです。行動予定と胃袋とお金を握られています。 その上で、登壇スライドや技術記事におけるAI Slopを正すのは、いわば身だしなみだと思っています。 それなりにAIを使っている人ってAI Slopに多少の嫌悪感を抱く割合も多いんじゃないかと思っていまして、人間の仕事とAIの仕事をそれなりに見ていればやっぱり多少なりとも癇に障るAIの癖みたいなものが見えてきてしまうものだと思うのです。 別の文脈になりますが、AIポン出しのグロテスクなご飯の看板を出している飲食店な…",
     "hatenaDate": "2026-12-01T04:57:37Z",
     "users": [],
     "firstSeenAt": "2026-12-01T23:45:15.923304+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -226,7 +226,7 @@
     "hatenaDate": "2026-12-01T03:43:17Z",
     "users": [],
     "firstSeenAt": "2026-12-01T23:00:20.510090+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -255,7 +255,7 @@
     "hatenaDate": "2026-12-01T08:01:01Z",
     "users": [],
     "firstSeenAt": "2026-12-01T22:30:15.356211+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -269,7 +269,7 @@
     "hatenaDate": "2026-12-01T10:10:40Z",
     "users": [],
     "firstSeenAt": "2026-12-01T22:30:15.356211+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -292,14 +292,14 @@
     "title": "三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ",
     "url": "https://japan.zdnet.com/article/35255606/",
     "domain": "japan.zdnet.com",
-    "count": 82,
+    "count": 84,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.zdnet.com/article/35255606/",
     "screenshot": "https://japan.zdnet.com/storage/2026/06/01/9bd0571877ac1f80789f507515f2c07e/260601_office_as_1280_1842511410.jpg",
     "description": "デル・テクノロジーズは11月30日、三菱UFJ銀行がデジタルトランスフォーメーション（DX）とAIトランスフォーメーション（AX）推進に向けた次世代PC基盤を、デルの法人向け製品群を活用して構築したと発表した。従来の仮想デスクトップ基盤（VDI）中心の環境から、2万5000台を超える法人向けPCへ移行し、業務生産性の向上とAI活用基盤の強化を図る。 三菱UFJ銀行では、ITやデジタルを単なる業務効率化の手段ではなく、ビジネスモデルや業務プロセスそのものを変革する基盤と位置付けており、データ活用や生成AI、AIエージェントなどへの取り組みを強化している。こうしたDXやAXを支えるため、次世代端…",
     "hatenaDate": "2026-11-30T08:54:38Z",
     "users": [],
     "firstSeenAt": "2026-12-01T22:00:16.701953+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -330,21 +330,21 @@
     "hatenaDate": "2026-12-01T10:46:37Z",
     "users": [],
     "firstSeenAt": "2026-12-01T21:15:14.351643+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI時代に人間が担う「何を実現したいか」という問い - NTT docomo Business Engineers' Blog",
     "url": "https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry",
     "domain": "engineers.ntt.com",
-    "count": 96,
+    "count": 100,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202611-ai-era-human-desire/entry",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/f35681d84d8199abee71fea5cf6a7619c665218c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035346754459",
     "description": "この記事は、NTT docomo Business Advent Calendar 2026 1日目の記事です。 AIによって「どう実現するか」にかかる時間が大幅に短縮され、人間には「何を実現したいか」を見つけることがより強く求められるようになりつつあります。 この記事では、AIネイティブな開発に移行して感じた変化とコミット履歴の比較を出発点に、「何を実現したいか」がどこから生まれるのか、AI時代に人間は何を鍛えるべきかを考えます。 私はIOWN構想の実現に向け、オーケストレーション技術を中心とした研究開発と社会実装に取り組んでいます。 最近はAgentic Orchestrationをテー…",
     "hatenaDate": "2026-12-01T02:27:13Z",
     "users": [],
     "firstSeenAt": "2026-12-01T21:00:16.492858+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -389,7 +389,7 @@
     "hatenaDate": "2026-12-01T05:59:29Z",
     "users": [],
     "firstSeenAt": "2026-12-01T20:30:16.537383+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
@@ -403,7 +403,7 @@
     "hatenaDate": "2026-12-01T08:14:40Z",
     "users": [],
     "firstSeenAt": "2026-12-01T20:15:15.240251+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -532,7 +532,7 @@
     "hatenaDate": "2026-12-01T08:00:03Z",
     "users": [],
     "firstSeenAt": "2026-12-01T18:45:20.548887+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -562,7 +562,7 @@
     "hatenaDate": "2026-12-01T07:53:01Z",
     "users": [],
     "firstSeenAt": "2026-12-01T18:30:18.254679+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -613,14 +613,14 @@
     "title": "正確すぎて正しくない ― 完璧なレトロゲームエミュレーターが作れない理由 - iimon TECH BLOG",
     "url": "https://tech.iimon.co.jp/entry/2026/12/01",
     "domain": "tech.iimon.co.jp",
-    "count": 88,
+    "count": 90,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.iimon.co.jp/entry/2026/12/01",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/93cdfcc9f8c3caa1803945a17db33478eecad261/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fchandlerimoon%2F20261130%2F20261130150011.png",
     "description": "はじめまして。iimonでエンジニアをしているチャンドラーです！今年入社しました！今日は、iimon Advent Calendar 2026 1日目の記事となります！ ここ5年ほど、趣味でいろいろなレトロゲーム機のエミュレーターを一人で作っています。今取り組んでいるのはスーパーファミコン（海外での名称はSNES。以下SNES）のエミュレーターで、ハードウェアについてもっと深く学び、その知見をコミュニティに還元することを目標にしています。 レトロゲームの世界では、今でも毎年のように新しくてすごいものが生まれています。中でもスピードランナーたちが作っているのが、TAS（Tool-Assiste…",
     "hatenaDate": "2026-12-01T03:52:35Z",
     "users": [],
     "firstSeenAt": "2026-12-01T17:30:15.561973+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -671,14 +671,14 @@
     "title": "青空文庫ビューアー（Windows・Mac）｜hamp Novel Viewer",
     "url": "https://hamp.ai/about/novel-viewer",
     "domain": "hamp.ai",
-    "count": 271,
+    "count": 273,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hamp.ai/about/novel-viewer",
     "screenshot": null,
     "description": "青空文庫の作品を検索し、縦書きで読めるWindows・Mac向け無料ビューアー。ルビの表示や、ブックマークした作品のオフライン読書に対応します。",
     "hatenaDate": "2026-12-01T06:14:47Z",
     "users": [],
     "firstSeenAt": "2026-12-01T16:45:14.610265+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -779,7 +779,7 @@
     "hatenaDate": "2026-12-01T01:46:40Z",
     "users": [],
     "firstSeenAt": "2026-12-01T14:15:13.772780+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -795,7 +795,7 @@
     "hatenaDate": "2026-12-01T00:42:11Z",
     "users": [],
     "firstSeenAt": "2026-12-01T14:00:19.214782+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -884,7 +884,7 @@
     "hatenaDate": "2026-12-01T03:11:46Z",
     "users": [],
     "firstSeenAt": "2026-12-01T13:13:31.099867+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1143,14 +1143,14 @@
     "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
     "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
     "domain": "lobotomy.hatenadiary.org",
-    "count": 622,
+    "count": 623,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/lobotomy.hatenadiary.org/entry/2026/12/01/083549",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/f5f8eebabe1f5e171bd6f80d781b637df6bbc897/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FL%2FLobotomy%2F20261129%2F20261129191941.jpg",
     "description": "以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はもう滅ぶよね」なんて話をしたことがある。 この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマシュマロマンみたいな外見のロボットである。ベイマックスは知らないけどマシュマロマンがわかる人がどれぐらいいるのかは知らない。巴マミとは『魔法少女まどか☆マギカ』に登場する魔法少女の中で一番豊満な女の子である。つまり日頃の生活を丁寧にケアしてくれる美少女ロボなんてできたら、少子化も人類の衰退も待ったなしだよね、というバカ話だ。 だが、恐ろしいことに俺は最近使い始めたMuseに対…",
     "hatenaDate": "2026-11-30T23:49:04Z",
     "users": [],
     "firstSeenAt": "2026-12-01T10:00:14.216726+09:00",
-    "lastSeenAt": "2026-12-02T06:15:14.357155+09:00",
+    "lastSeenAt": "2026-12-02T06:30:15.560615+09:00",
     "descriptionSource": "body"
   },
   {
