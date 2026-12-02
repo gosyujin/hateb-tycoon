@@ -1,5 +1,19 @@
 [
   {
+    "title": "AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で",
+    "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000",
+    "domain": "ymrl-dev.hateblo.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/ymrl-dev.hateblo.jp/entry/2026/12/03/000000",
+    "screenshot": "https://ogimage.blog.st-hatena.com/17179246901342032939/14729835035344918991/1796223631",
+    "description": "これはウェブサステナビリティ Advent Calendar 2026 3日目の記事です。「サステナビリティ」というものにどう接するかの考えを書いてみます。 昨今、AIのためのデータセンターへの反対運動が起きたりしていて、AIと環境問題は相反するもの、敵対するもののように語られたり感じられたりすることも増えてきました。AIは開発にも利用にもたくさんの計算が必要で、AIのためのデータセンターはたくさんの電気を使い、熱を発することでしょう。騒音や水資源の枯渇、電気代の高騰、それらのリスクの割に地元経済への貢献がないことなどからデータセンターの建設に否定的な見方が報じられることもよくあります。 そ…",
+    "hatenaDate": "2026-12-02T15:24:39Z",
+    "users": [],
+    "firstSeenAt": "2026-12-03T05:15:13.998070+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita",
     "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
     "domain": "qiita.com",
@@ -10,7 +24,7 @@
     "hatenaDate": "2026-12-02T15:22:54Z",
     "users": [],
     "firstSeenAt": "2026-12-03T04:30:14.987414+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -19,28 +33,28 @@
     "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
     "domain": "aws.amazon.com",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
     "screenshot": null,
     "description": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the pro…",
     "hatenaDate": "2026-12-02T17:10:11Z",
     "users": [],
     "firstSeenAt": "2026-12-03T03:30:15.131894+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "iOSアプリを作るならCloudKitは外せない - Lento con forza",
     "url": "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
     "domain": "kouki.hatenadiary.com",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kouki.hatenadiary.com/entry/2026/12/03/001136",
     "screenshot": "https://ogimage.blog.st-hatena.com/12921228815717973030/14729835035347667663/1796224886",
     "description": "僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベロッパーフレンドリーなツールやライブラリが揃っているのもお気に入りです。今日紹介するのは、CloudKitです。 注目したいのは、一番上に書いてあるここです。プライベートなデータはユーザーのiCloudに保存され、パブリックデータでも、最大1PBも利用できます。 プライベートデータはユーザーのiCloudアカウントに安全に保管されるので、ユーザー数が拡大し…",
     "hatenaDate": "2026-12-02T15:18:14Z",
     "users": [],
     "firstSeenAt": "2026-12-03T02:15:15.419874+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -56,7 +70,7 @@
     "hatenaDate": "2026-12-02T11:28:11Z",
     "users": [],
     "firstSeenAt": "2026-12-03T01:30:23.758187+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -70,7 +84,7 @@
     "hatenaDate": "2026-12-02T09:13:32Z",
     "users": [],
     "firstSeenAt": "2026-12-03T00:00:09.275471+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -85,21 +99,21 @@
     "hatenaDate": "2026-12-02T09:01:27Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:15:14.597221+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "SCS評価制度の要求事項・評価基準とISMSとの対比表|日本ネットワークセキュリティ協会（JNSA）日本ISMSユーザグループ",
     "url": "https://www.jnsa.org/result/isms/2026/index.html",
     "domain": "www.jnsa.org",
-    "count": 31,
+    "count": 32,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.jnsa.org/result/isms/2026/index.html",
     "screenshot": "https://www.jnsa.org/images/obj/img_thumb_result.png",
     "description": "JNSA/日本ISMSユーザグループはISMSの健全なる普及を目指して活動しているWGです。 経産省から参考情報としてSCS評価制度の要求事項・評価基準とISMSとの対比が公表されていたことから、本WGではその内容を精査し、我々の修正案を公開します。 ISMS取得企業がSCS評価制度の評価を行うときの参考にしていただければ幸いです。 SCS評価基準の要求事項に記載されている要件に直接的に対応するISMSの管理策番号を記載しています。 加えて、SCS評価制度においては、今後も評価基準やガイド類の見直しなどが予想されますので、現在のSCS評価基準（2026年10月29日バージョン）を対象としてい…",
     "hatenaDate": "2026-12-02T10:17:10Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:00:20.818524+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -115,7 +129,7 @@
     "hatenaDate": "2026-12-02T03:33:52Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:45:13.647480+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -123,14 +137,14 @@
     "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
     "url": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
     "domain": "karino2.github.io",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
     "screenshot": null,
     "description": "例えば自分の作っているものをAIにレビューさせて、こういう問題があるかもしれない、と返す機能があったとする。 それを参考に問題がある所を直すのはなかなか良いと思う。 けど、上司がそれを生成して、これをなぜ直さなくていいのか説明してくれ、とか言われたらすげー嫌だよなぁ。 最近のLLMは割とちゃんと分かっているので、説明すれば分かってくれるとは思う。 一方LLMに丸投げして言われた事を持ってくる上司は、恐らくあまり分かっていない。 あまり分かってない人により詳しいLLMの言っている事の分かってない事を説明する、というのは凄く嫌な作業だよな。 嫌な作業と思う理由の一つは、この意見がLLMの意見であ…",
     "hatenaDate": "2026-12-02T00:34:58Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:30:18.674353+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -144,7 +158,7 @@
     "hatenaDate": "2026-12-02T03:43:53Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:15:15.200581+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -173,7 +187,7 @@
     "hatenaDate": "2026-11-29T15:13:43Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -188,7 +202,7 @@
     "hatenaDate": "2026-12-02T10:44:04Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -202,7 +216,7 @@
     "hatenaDate": "2026-12-02T06:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -230,7 +244,7 @@
     "hatenaDate": "2026-12-02T07:14:09Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:45:13.175139+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -258,7 +272,7 @@
     "hatenaDate": "2026-11-30T14:34:41Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:15:14.056481+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -272,21 +286,21 @@
     "hatenaDate": "2026-12-02T00:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-02T19:30:15.161544+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
     "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 109,
+    "count": 110,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2161046.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2161/046/laravel_and_rust.jpg",
     "description": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット Webアプリケーションフレームワーク「Laravel」の開発チームは12月2日（日本時間）、「Laravel Rust」を発表した。「PHP」言語向けフレームワーク「Laravel」の思想と機能を「Rust」言語に持ち込んだもので、ルーティング、ミドルウェア、セッション、認証、データベースモデル、キュー、メール、ワークフロー、テスト支援機能などを備える。現在、初のベータ版がダウンロード可能。 Routing, models, queues, and auth. All designed to work t…",
     "hatenaDate": "2026-12-02T08:29:15Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:45:14.151551+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -302,7 +316,7 @@
     "hatenaDate": "2026-12-02T03:20:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:30:16.283142+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -374,7 +388,7 @@
     "hatenaDate": "2026-12-02T08:02:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -390,21 +404,21 @@
     "hatenaDate": "2026-12-02T03:15:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
     "url": "https://wirelesswire.jp/2026/12/95023/",
     "domain": "wirelesswire.jp",
-    "count": 218,
+    "count": 220,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/wirelesswire.jp/2026/12/95023/",
     "screenshot": null,
     "description": "新潟県長岡市生まれ。1990年代よりプログラマーとしてゲーム業界、モバイル業界などで数社の立ち上げに関わる。現在も現役のプログラマーとして日夜AI開発に情熱を捧げている。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 https://huggingface.co/alesha-pro/I-Del…",
     "hatenaDate": "2026-12-02T07:37:22Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -462,7 +476,7 @@
     "hatenaDate": "2026-12-02T04:44:56Z",
     "users": [],
     "firstSeenAt": "2026-12-02T17:15:14.878682+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -476,7 +490,7 @@
     "hatenaDate": "2026-12-02T06:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T17:15:14.878682+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -532,7 +546,7 @@
     "hatenaDate": "2026-12-02T04:54:00Z",
     "users": [],
     "firstSeenAt": "2026-12-02T16:00:17.893138+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -605,7 +619,7 @@
     "hatenaDate": "2026-12-02T04:56:25Z",
     "users": [],
     "firstSeenAt": "2026-12-02T15:30:18.352816+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -689,7 +703,7 @@
     "hatenaDate": "2026-12-02T03:03:03Z",
     "users": [],
     "firstSeenAt": "2026-12-02T13:45:14.001923+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -768,14 +782,14 @@
     "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
     "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
     "domain": "speakerdeck.com",
-    "count": 106,
+    "count": 107,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/makoga/yapc-tokyo-2026",
     "screenshot": "https://files.speakerdeck.com/presentations/213c71e7000544d38cd90436669b43c8/slide_0.jpg?41598899",
     "description": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考え... 15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026 2026年11月29日のYAPC::Tokyo 2026(Day 2・Track C)で登壇したときの資料です。 15年前、事業会社のCTOとして「技術力評価会」を作り、技術力を評価して伸ばす仕組みを運用してきました。続けるなかで、同じ能力でも、誰と組むか、どんな役割を担うかによって成果が変わることが見えてきました。 AIが専門性の一部を補える時代に、技術…",
     "hatenaDate": "2026-12-02T02:36:30Z",
     "users": [],
     "firstSeenAt": "2026-12-02T12:45:14.850887+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1110,7 +1124,7 @@
     "hatenaDate": "2026-12-01T14:09:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T10:45:14.848904+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1362,7 +1376,7 @@
     "hatenaDate": "2026-12-01T21:14:40Z",
     "users": [],
     "firstSeenAt": "2026-12-02T08:00:16.035925+09:00",
-    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "lastSeenAt": "2026-12-03T05:15:13.998070+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4326,20 +4340,6 @@
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--TspccJai--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Apple%2520container%2520%25E3%2581%25A7%2520docker%2520compose%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%25EF%25BC%2588DNS%2520%25E5%2590%258D%25E3%2581%25A8%2520SSH%2520%25E3%2581%25A7%25E7%25B0%25A1%25E5%258D%2598%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:7kaji%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZmZTU5NjJjMmMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "Apple container で docker compose を動かす では、container 1.0.0 の container machine の中に本物の Docker と docker compose を入れて動かしました。そのときは、既定カーネルに netfilter が無くて Kata Containers のカーネルへ差し替えたり、machine の IP を追いかけて Mac の localhost へ転送するスクリプトを書いたりと、手間のかかる部分がありました。 あれから約5か月がたち、container は 1.7.1 になりました。改めて最新の構成で試したので、何…",
     "hatenaDate": "2026-11-29T02:45:09Z",
-    "users": [],
-    "firstSeenAt": "2026-11-29T22:20:37.480800+09:00",
-    "lastSeenAt": "2026-11-30T06:27:38.053696+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "JR新宿・秋葉原駅、山手線の発車メロディが「ヨドバシカメラの歌」に",
-    "url": "https://www.watch.impress.co.jp/docs/news/2160222.html",
-    "domain": "www.watch.impress.co.jp",
-    "count": 7,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2160222.html",
-    "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2160/222/yodo0.jpg",
-    "description": "11月28日の始発から、JR新宿駅とJR秋葉原駅の山手線ホームの発車メロディとして、ヨドバシカメラのCMソングが放送開始した。また、12月上旬から順次、JR新宿駅のホーム駅名標に「ヨドバシカメラ 新宿西口駅前」が追加される。 ヨドバシカメラは、新宿で創業され、1975年に新宿西口本店を開業。2005年には秋葉原にマルチメディアAkibaを開業した。いずれも、長年にわたる重要な拠点となっていることから、両駅を使う通勤・通学や、買い物客などが親しみを感じ、駅や周辺地域の活気づくりに貢献することを目的とし、発車メロディ施策を行なう。 山手線の発車メロディが、ヨドバシのCMソングとなり、内回り・外回…",
-    "hatenaDate": "2026-11-29T01:44:14Z",
     "users": [],
     "firstSeenAt": "2026-11-29T22:20:37.480800+09:00",
     "lastSeenAt": "2026-11-30T06:27:38.053696+09:00",
