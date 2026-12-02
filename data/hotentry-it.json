@@ -1,5 +1,19 @@
 [
   {
+    "title": "iOSアプリを作るならCloudKitは外せない - Lento con forza",
+    "url": "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
+    "domain": "kouki.hatenadiary.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/kouki.hatenadiary.com/entry/2026/12/03/001136",
+    "screenshot": "https://ogimage.blog.st-hatena.com/12921228815717973030/14729835035347667663/1796224886",
+    "description": "僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベロッパーフレンドリーなツールやライブラリが揃っているのもお気に入りです。今日紹介するのは、CloudKitです。 注目したいのは、一番上に書いてあるここです。プライベートなデータはユーザーのiCloudに保存され、パブリックデータでも、最大1PBも利用できます。 プライベートデータはユーザーのiCloudアカウントに安全に保管されるので、ユーザー数が拡大し…",
+    "hatenaDate": "2026-12-02T15:18:14Z",
+    "users": [],
+    "firstSeenAt": "2026-12-03T02:15:15.419874+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita",
     "url": "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&utm_medium=twitter&utm_source=twitter_share",
     "domain": "qiita.com",
@@ -10,21 +24,21 @@
     "hatenaDate": "2026-12-02T11:28:11Z",
     "users": [],
     "firstSeenAt": "2026-12-03T01:30:23.758187+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
     "url": "https://gigazine.net/news/20261202-crowdgpt/",
     "domain": "gigazine.net",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261202-crowdgpt/",
     "screenshot": "https://i.gzn.jp/img/2026/12/02/crowdgpt/00.png",
     "description": "データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワーク「CrowdGPT」が公開されました。大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています。 CrowdGPT https://www.crowdgpt.net/#home GitHub - Vxtzq/CrowdGPT: CrowdGPT is an open...",
     "hatenaDate": "2026-12-02T09:13:32Z",
     "users": [],
     "firstSeenAt": "2026-12-03T00:00:09.275471+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -39,7 +53,7 @@
     "hatenaDate": "2026-12-02T09:01:27Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:15:14.597221+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,7 +67,7 @@
     "hatenaDate": "2026-12-02T10:17:10Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:00:20.818524+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -69,7 +83,7 @@
     "hatenaDate": "2026-12-02T03:33:52Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:45:13.647480+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -84,7 +98,7 @@
     "hatenaDate": "2026-12-02T00:34:58Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:30:18.674353+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -98,7 +112,7 @@
     "hatenaDate": "2026-12-02T03:43:53Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:15:15.200581+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -127,7 +141,7 @@
     "hatenaDate": "2026-11-29T15:13:43Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -142,7 +156,7 @@
     "hatenaDate": "2026-12-02T10:44:04Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -156,7 +170,7 @@
     "hatenaDate": "2026-12-02T06:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -170,7 +184,7 @@
     "hatenaDate": "2026-12-02T02:09:41Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:00:17.895151+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -184,7 +198,7 @@
     "hatenaDate": "2026-12-02T07:14:09Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:45:13.175139+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -212,7 +226,7 @@
     "hatenaDate": "2026-11-30T14:34:41Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:15:14.056481+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -226,21 +240,21 @@
     "hatenaDate": "2026-12-02T00:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-02T19:30:15.161544+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
     "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 101,
+    "count": 104,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2161046.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2161/046/laravel_and_rust.jpg",
     "description": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット Webアプリケーションフレームワーク「Laravel」の開発チームは12月2日（日本時間）、「Laravel Rust」を発表した。「PHP」言語向けフレームワーク「Laravel」の思想と機能を「Rust」言語に持ち込んだもので、ルーティング、ミドルウェア、セッション、認証、データベースモデル、キュー、メール、ワークフロー、テスト支援機能などを備える。現在、初のベータ版がダウンロード可能。 Routing, models, queues, and auth. All designed to work t…",
     "hatenaDate": "2026-12-02T08:29:15Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:45:14.151551+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -256,7 +270,7 @@
     "hatenaDate": "2026-12-02T03:20:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:30:16.283142+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -328,7 +342,7 @@
     "hatenaDate": "2026-12-02T08:02:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -344,21 +358,21 @@
     "hatenaDate": "2026-12-02T03:15:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
     "url": "https://wirelesswire.jp/2026/12/95023/",
     "domain": "wirelesswire.jp",
-    "count": 190,
+    "count": 193,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/wirelesswire.jp/2026/12/95023/",
     "screenshot": null,
     "description": "新潟県長岡市生まれ。1990年代よりプログラマーとしてゲーム業界、モバイル業界などで数社の立ち上げに関わる。現在も現役のプログラマーとして日夜AI開発に情熱を捧げている。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 https://huggingface.co/alesha-pro/I-Del…",
     "hatenaDate": "2026-12-02T07:37:22Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -430,7 +444,7 @@
     "hatenaDate": "2026-12-02T06:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T17:15:14.878682+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -486,7 +500,7 @@
     "hatenaDate": "2026-12-02T04:54:00Z",
     "users": [],
     "firstSeenAt": "2026-12-02T16:00:17.893138+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -559,7 +573,7 @@
     "hatenaDate": "2026-12-02T04:56:25Z",
     "users": [],
     "firstSeenAt": "2026-12-02T15:30:18.352816+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -643,7 +657,7 @@
     "hatenaDate": "2026-12-02T03:03:03Z",
     "users": [],
     "firstSeenAt": "2026-12-02T13:45:14.001923+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -729,7 +743,7 @@
     "hatenaDate": "2026-12-02T02:36:30Z",
     "users": [],
     "firstSeenAt": "2026-12-02T12:45:14.850887+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -848,7 +862,7 @@
     "hatenaDate": "2026-12-02T00:54:24Z",
     "users": [],
     "firstSeenAt": "2026-12-02T12:00:22.601272+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1034,7 +1048,7 @@
     "hatenaDate": "2026-12-02T01:28:19Z",
     "users": [],
     "firstSeenAt": "2026-12-02T11:00:15.294598+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1064,7 +1078,7 @@
     "hatenaDate": "2026-12-01T14:09:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T10:45:14.848904+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1239,7 +1253,7 @@
     "hatenaDate": "2026-12-01T22:35:25Z",
     "users": [],
     "firstSeenAt": "2026-12-02T09:00:16.606076+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -1316,7 +1330,7 @@
     "hatenaDate": "2026-12-01T21:14:40Z",
     "users": [],
     "firstSeenAt": "2026-12-02T08:00:16.035925+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:15:15.419874+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4327,20 +4341,5 @@
     "firstSeenAt": "2026-11-29T22:20:37.480800+09:00",
     "lastSeenAt": "2026-11-30T06:27:38.053696+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "rustyfiles: a file manager for Windows and macOS that never freezes",
-    "url": "https://rustyfiles.com/",
-    "domain": "rustyfiles.com",
-    "count": 16,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/rustyfiles.com/",
-    "screenshot": "https://rustyfiles.com/opengraph-image.png?opengraph-image.2cfm2sk6btfqn.png",
-    "description": "A file manager for Windows and macOS that never freezes. Written from scratch in Rust and drawn on the GPU. A folder with 100,000 files opens in under a fifth of a second. READMErustyfiles is a file manager for Windows and now macOS, meant to replace File Explorer for everyday work. The window ne...",
-    "hatenaDate": "2026-11-29T05:29:36Z",
-    "users": [],
-    "firstSeenAt": "2026-11-29T22:20:37.480800+09:00",
-    "lastSeenAt": "2026-11-30T06:27:38.053696+09:00",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
   }
 ]
