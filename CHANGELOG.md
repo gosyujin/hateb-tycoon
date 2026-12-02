@@ -10,6 +10,7 @@
 
 ## 2026-11-14
 
+- Changed: CLAUDE.md の「ドキュメント運用ルール」を gyazo-tycoon と同じ文言にした(CLAUDE.md に残すのは、操作・運用・会話の場面で要る注意)。
 - Changed: CLAUDE.md の「触る前に読む」「変更前に必ず確認すること」を、ファイル別の `.claude/rules/*.md`(`paths` 付き。該当ファイルを開いたときだけ読み込まれる)に移した。CLAUDE.md には特定のファイルに結びつかない注意だけ残す(約5,600字→約2,300字)。
 - Changed: rules は Bash(`cat` / `sed`)で読んだファイルには自動で届かないため、その場合は先に `.claude/rules/*.md` を読むよう CLAUDE.md に書いた。
 
