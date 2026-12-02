@@ -3,15 +3,17 @@
     "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita",
     "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
     "domain": "qiita.com",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yuyanz/items/157311f02ee40910fc22",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjQ4MzI3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzc1MDQxMzg1P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iZjUzNjEyOTJmNWM1ODdlZjAwZWFmZDQ4OTcxNTIxMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D60649111dd89f0463437686305867948?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TWljcm9zb2Z0JTIwQ29waWxvdCVFMyU4MSVCOCVFMyU4MSVBRSVFMyU4MyU4MCVFMyU4MyVBMSVFNSU4NyVCQSVFMyU4MSU5NyVFMyU4MiU5MiVFMyU4MCU4MSVFNiVBQyVBMSVFMyU4MSVBRSVFNCVCQiU5NSVFNCVCQSU4QiVFMyU4MSVBQiVFNiVCNCVCQiVFMyU4MSU4QiVFMyU4MSU5OSVFNCVCQiU5NSVFNyVCNSU4NCVFMyU4MSVCRiVFMyU4MSU4QyVFMyU4MSVBOCVFMyU4MSVBNiVFMyU4MiU4MiVFMyU4MiU4OCVFMyU4MSU4QiVFMyU4MSVBMyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWUzODIyNGJjMTRiMTI1MzgyMDhhNTUzNzdjMzIwNWZm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dXlhbnomdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0wNzRiMzUzNzI5YmJjM2EzMjFkNWNlN2Y0NWQ2MzY0MA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5511003fd5f077fb1ce951a0aa896080",
     "description": "これを解決する方法の１つとして、「いいなぁ」と思った記事を検証したので紹介します。 その場のダメ出しをListsに貯めて、それを活用しSkillに落とし込むというやり方です。 Copilot ChatからListsに直接書き込めるので、会話の途中で「今の指摘、残しておいて」と頼むところから始めることができます。 「Copilotへの毎日の文句をMicrosoft Listsに貯めて、スキルとLinterを育てる」 まず、こちらの記事では、Microsoft Listsに2つのリストを作っています。 AI改善ログ：Copilotへの「ここを直してほしい」を貯めるリスト。依頼文と回答の該当箇所も…",
     "hatenaDate": "2026-12-02T15:22:54Z",
     "users": [],
     "firstSeenAt": "2026-12-03T04:30:14.987414+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS",
@@ -24,21 +26,21 @@
     "hatenaDate": "2026-12-02T17:10:11Z",
     "users": [],
     "firstSeenAt": "2026-12-03T03:30:15.131894+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "iOSアプリを作るならCloudKitは外せない - Lento con forza",
     "url": "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
     "domain": "kouki.hatenadiary.com",
-    "count": 11,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kouki.hatenadiary.com/entry/2026/12/03/001136",
     "screenshot": "https://ogimage.blog.st-hatena.com/12921228815717973030/14729835035347667663/1796224886",
     "description": "僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベロッパーフレンドリーなツールやライブラリが揃っているのもお気に入りです。今日紹介するのは、CloudKitです。 注目したいのは、一番上に書いてあるここです。プライベートなデータはユーザーのiCloudに保存され、パブリックデータでも、最大1PBも利用できます。 プライベートデータはユーザーのiCloudアカウントに安全に保管されるので、ユーザー数が拡大し…",
     "hatenaDate": "2026-12-02T15:18:14Z",
     "users": [],
     "firstSeenAt": "2026-12-03T02:15:15.419874+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -54,21 +56,21 @@
     "hatenaDate": "2026-12-02T11:28:11Z",
     "users": [],
     "firstSeenAt": "2026-12-03T01:30:23.758187+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
     "url": "https://gigazine.net/news/20261202-crowdgpt/",
     "domain": "gigazine.net",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261202-crowdgpt/",
     "screenshot": "https://i.gzn.jp/img/2026/12/02/crowdgpt/00.png",
     "description": "データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワーク「CrowdGPT」が公開されました。大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています。 CrowdGPT https://www.crowdgpt.net/#home GitHub - Vxtzq/CrowdGPT: CrowdGPT is an open...",
     "hatenaDate": "2026-12-02T09:13:32Z",
     "users": [],
     "firstSeenAt": "2026-12-03T00:00:09.275471+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -76,28 +78,28 @@
     "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的に停止されている」という警告と国際電話の番号…Amazonに確認するも一時停止ではなかった",
     "url": "https://togetter.com/li/2777654",
     "domain": "togetter.com",
-    "count": 17,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2777654",
     "screenshot": "https://s.tgstc.com/ogp3/21dabf0168dd0529dd13c7f3226bb682-1200x630.jpeg",
     "description": "注意喚起 #アマゾン #amazon アマゾンの公式ホームページを操作していたら 写真の画面が出てきました。 正式なカスタマーセンターに確認したら アカウントの一時停止はされておらず 電話番号もデタラメだそうです。 絶対にこの画面が出ても、この電話番号に電話をかけないで下さい pic.x.com/yvz9W85yow #スーキャス 注意喚起 アマゾンのカスタマーセンターでも まだ把握してないみたいです。 ご注意下さいm(_ _)m x.com/naga46460790/s… @naga46460790 だから、Xとかで魅力的な商品があってもアフェリエイトからAmazonに飛んじゃいけないのよ…",
     "hatenaDate": "2026-12-02T09:01:27Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:15:14.597221+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "SCS評価制度の要求事項・評価基準とISMSとの対比表|日本ネットワークセキュリティ協会（JNSA）日本ISMSユーザグループ",
     "url": "https://www.jnsa.org/result/isms/2026/index.html",
     "domain": "www.jnsa.org",
-    "count": 30,
+    "count": 31,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.jnsa.org/result/isms/2026/index.html",
     "screenshot": "https://www.jnsa.org/images/obj/img_thumb_result.png",
     "description": "JNSA/日本ISMSユーザグループはISMSの健全なる普及を目指して活動しているWGです。 経産省から参考情報としてSCS評価制度の要求事項・評価基準とISMSとの対比が公表されていたことから、本WGではその内容を精査し、我々の修正案を公開します。 ISMS取得企業がSCS評価制度の評価を行うときの参考にしていただければ幸いです。 SCS評価基準の要求事項に記載されている要件に直接的に対応するISMSの管理策番号を記載しています。 加えて、SCS評価制度においては、今後も評価基準やガイド類の見直しなどが予想されますので、現在のSCS評価基準（2026年10月29日バージョン）を対象としてい…",
     "hatenaDate": "2026-12-02T10:17:10Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:00:20.818524+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -113,7 +115,7 @@
     "hatenaDate": "2026-12-02T03:33:52Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:45:13.647480+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -128,21 +130,21 @@
     "hatenaDate": "2026-12-02T00:34:58Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:30:18.674353+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【ミニレビュー】視界に情報がある生活　スマートグラス「Even G2」を7カ月使ってみた",
     "url": "https://www.watch.impress.co.jp/docs/review/minireview/2159130.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 13,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/review/minireview/2159130.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2159/130/00.jpg",
     "description": "一口にスマートグラスと言っても、大画面で動画や作業に没頭できる画面投影型ARグラスや、通話と音楽に特化したオーディオグラスなど、用途に応じた多様な製品が登場しています。そうした中で、筆者が7カ月前の購入以来、日常的に身につけているのがEven Realitiesの「Even G2」です。 スマートグラス。HUAWEI Eyewear 2(左)、Even G2(中央)、ARグラスのXREAL One Pro(右) 本機はいわゆる「日常利用型」と呼ばれるスマートグラスで、外観は一般的なメガネに極めて近いデザインに仕上げられています。レンズ越しに緑色の単色テキストやアイコンを表示できるのが特徴で、…",
     "hatenaDate": "2026-12-02T03:43:53Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:15:15.200581+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -171,7 +173,7 @@
     "hatenaDate": "2026-11-29T15:13:43Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T04:15:16.400515+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -186,7 +188,7 @@
     "hatenaDate": "2026-12-02T10:44:04Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -200,7 +202,7 @@
     "hatenaDate": "2026-12-02T06:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -228,7 +230,7 @@
     "hatenaDate": "2026-12-02T07:14:09Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:45:13.175139+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -256,7 +258,7 @@
     "hatenaDate": "2026-11-30T14:34:41Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:15:14.056481+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -270,7 +272,7 @@
     "hatenaDate": "2026-12-02T00:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-02T19:30:15.161544+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -284,7 +286,7 @@
     "hatenaDate": "2026-12-02T08:29:15Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:45:14.151551+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -300,7 +302,7 @@
     "hatenaDate": "2026-12-02T03:20:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:30:16.283142+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -365,14 +367,14 @@
     "title": "馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた - 電脳塵芥",
     "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
     "domain": "nou-yunyun.hatenablog.com",
-    "count": 76,
+    "count": 77,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/8f54cc565ce0500c0a4373bd40b5b647a81914bd/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnou_yunyun%2F20261202%2F20261202133451.png",
     "description": "11月29日に馬喰町駅において、女性が駅から突き落とされて命を落とすという痛ましい事件が発生した。この事件の容疑者の国籍が中国人であったり、身勝手と言える動機である事から大きな波紋を呼んでいるのだが、こういった波紋を呼ぶ事件の時には偽情報が当然の如く湧いてくる。今回の典型的な偽情報としては次の画像の拡散だろう。 https://x.com/migikatakawai/status/2127687658327671205 以上の様にAIによって作成された画像だが、報道において容疑者の画像はすでに出ているが、服装などとは矛盾している。当然これらの場面は報道では見当たらない。注目を集めるために作成…",
     "hatenaDate": "2026-12-02T08:02:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -388,21 +390,21 @@
     "hatenaDate": "2026-12-02T03:15:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
     "url": "https://wirelesswire.jp/2026/12/95023/",
     "domain": "wirelesswire.jp",
-    "count": 217,
+    "count": 218,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/wirelesswire.jp/2026/12/95023/",
     "screenshot": null,
     "description": "新潟県長岡市生まれ。1990年代よりプログラマーとしてゲーム業界、モバイル業界などで数社の立ち上げに関わる。現在も現役のプログラマーとして日夜AI開発に情熱を捧げている。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 https://huggingface.co/alesha-pro/I-Del…",
     "hatenaDate": "2026-12-02T07:37:22Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -460,7 +462,7 @@
     "hatenaDate": "2026-12-02T04:44:56Z",
     "users": [],
     "firstSeenAt": "2026-12-02T17:15:14.878682+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -474,7 +476,7 @@
     "hatenaDate": "2026-12-02T06:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T17:15:14.878682+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -530,7 +532,7 @@
     "hatenaDate": "2026-12-02T04:54:00Z",
     "users": [],
     "firstSeenAt": "2026-12-02T16:00:17.893138+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -603,7 +605,7 @@
     "hatenaDate": "2026-12-02T04:56:25Z",
     "users": [],
     "firstSeenAt": "2026-12-02T15:30:18.352816+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
@@ -687,7 +689,7 @@
     "hatenaDate": "2026-12-02T03:03:03Z",
     "users": [],
     "firstSeenAt": "2026-12-02T13:45:14.001923+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -773,7 +775,7 @@
     "hatenaDate": "2026-12-02T02:36:30Z",
     "users": [],
     "firstSeenAt": "2026-12-02T12:45:14.850887+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1078,7 +1080,7 @@
     "hatenaDate": "2026-12-02T01:28:19Z",
     "users": [],
     "firstSeenAt": "2026-12-02T11:00:15.294598+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1108,7 +1110,7 @@
     "hatenaDate": "2026-12-01T14:09:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T10:45:14.848904+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1360,7 +1362,7 @@
     "hatenaDate": "2026-12-01T21:14:40Z",
     "users": [],
     "firstSeenAt": "2026-12-02T08:00:16.035925+09:00",
-    "lastSeenAt": "2026-12-03T04:45:14.794157+09:00",
+    "lastSeenAt": "2026-12-03T05:00:19.458105+09:00",
     "descriptionSource": "body"
   },
   {
