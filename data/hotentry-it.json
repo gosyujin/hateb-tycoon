@@ -3,28 +3,28 @@
     "title": "iOSアプリを作るならCloudKitは外せない - Lento con forza",
     "url": "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
     "domain": "kouki.hatenadiary.com",
-    "count": 4,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kouki.hatenadiary.com/entry/2026/12/03/001136",
     "screenshot": "https://ogimage.blog.st-hatena.com/12921228815717973030/14729835035347667663/1796224886",
     "description": "僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベロッパーフレンドリーなツールやライブラリが揃っているのもお気に入りです。今日紹介するのは、CloudKitです。 注目したいのは、一番上に書いてあるここです。プライベートなデータはユーザーのiCloudに保存され、パブリックデータでも、最大1PBも利用できます。 プライベートデータはユーザーのiCloudアカウントに安全に保管されるので、ユーザー数が拡大し…",
     "hatenaDate": "2026-12-02T15:18:14Z",
     "users": [],
     "firstSeenAt": "2026-12-03T02:15:15.419874+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita",
     "url": "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&utm_medium=twitter&utm_source=twitter_share",
     "domain": "qiita.com",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&utm_medium=twitter&utm_source=twitter_share",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzU0MzQxJTJGMGVkYjcyNWE5NjdkYzE2NjVhMDlmYmJiMTAwYzc4ZmVhMjBmYmRkMSUyRnhfbGFyZ2UucG5nJTNGMTc4MDQ3MDQ1Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZTQ0ODFiMjc3ZTRjY2E5ODU0NGQ4OTE4NWI4MzgwNGI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De86930569e447e330d4c6d07fa5abfbe?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9U0FBJUUzJTgxJUFCJUU1JTkwJTg4JUU2JUEwJUJDJUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJThCJUUzJTgyJTg5QVdTJTIwU2ltdUxlYXJuJUUzJTgyJTkyJUUzJTgyJTg0JUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgyJTg5JUUzJTgwJTgxJUU4JUIzJTg3JUU2JUEwJUJDJUU1JThCJTg5JUU1JUJDJUI3JUUzJTgxJUFFJUU1JTg5JThEJUUzJTgxJUFCJUUzJTgyJTg0JUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJThBJUUzJTgxJTkxJUUzJTgxJUIwJUUzJTgyJTg4JUUzJTgxJThCJUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgxJUE4JUU1JUJFJThDJUU2JTgyJTk0JUUzJTgxJTk3JUUzJTgxJTlGJUU4JUE5JUIxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9Y2NjMjgyNjViYWFkOGE5MzExYzI3YzJmNjZkZjNiOGM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrZWlrZWlnbyZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTI2MThmMmI3YjhlZWFkZWVjYjlhNmE0OGQ1OWM4Mjkw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=96ebcbc863ab2ce0c56245d5c643a23b",
     "description": "先日、AWS Certified Solutions Architect - Associate（SAA）に合格しました。 その後、AWSの学習教材である「AWS SimuLearn」に取り組み始め、クラウドプラクティショナー向けのコースを一通り修了しました。 一通り取り組んでみて、最も強く感じたのは、資格勉強の前にこれをやっておけばよかったということです。 AWS SimuLearnは、顧客が抱える課題に対して、AWSのサービスを利用して解決するという、実践的なシナリオベースの学習教材です。 単にサービスの説明を読むだけでなく、実際にAWSのマネジメントコンソールを操作しながらインフラを構…",
     "hatenaDate": "2026-12-02T11:28:11Z",
     "users": [],
     "firstSeenAt": "2026-12-03T01:30:23.758187+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +38,7 @@
     "hatenaDate": "2026-12-02T09:13:32Z",
     "users": [],
     "firstSeenAt": "2026-12-03T00:00:09.275471+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -53,7 +53,7 @@
     "hatenaDate": "2026-12-02T09:01:27Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:15:14.597221+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -67,7 +67,7 @@
     "hatenaDate": "2026-12-02T10:17:10Z",
     "users": [],
     "firstSeenAt": "2026-12-02T23:00:20.818524+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -83,7 +83,7 @@
     "hatenaDate": "2026-12-02T03:33:52Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:45:13.647480+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -91,14 +91,14 @@
     "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
     "url": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
     "domain": "karino2.github.io",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
     "screenshot": null,
     "description": "例えば自分の作っているものをAIにレビューさせて、こういう問題があるかもしれない、と返す機能があったとする。 それを参考に問題がある所を直すのはなかなか良いと思う。 けど、上司がそれを生成して、これをなぜ直さなくていいのか説明してくれ、とか言われたらすげー嫌だよなぁ。 最近のLLMは割とちゃんと分かっているので、説明すれば分かってくれるとは思う。 一方LLMに丸投げして言われた事を持ってくる上司は、恐らくあまり分かっていない。 あまり分かってない人により詳しいLLMの言っている事の分かってない事を説明する、というのは凄く嫌な作業だよな。 嫌な作業と思う理由の一つは、この意見がLLMの意見であ…",
     "hatenaDate": "2026-12-02T00:34:58Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:30:18.674353+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -112,7 +112,7 @@
     "hatenaDate": "2026-12-02T03:43:53Z",
     "users": [],
     "firstSeenAt": "2026-12-02T22:15:15.200581+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -141,7 +141,7 @@
     "hatenaDate": "2026-11-29T15:13:43Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -149,28 +149,28 @@
     "title": "新開発のイメージセンサーを採用した「FUJIFILM X-T6」　AFに「距離マップ」を搭載　新フィルムシミュレーションも",
     "url": "https://dc.watch.impress.co.jp/docs/news/2161362.html",
     "domain": "dc.watch.impress.co.jp",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/dc.watch.impress.co.jp/docs/news/2161362.html",
     "screenshot": "https://dc.watch.impress.co.jp/img/dcw/list/2161/362/01.jpg",
     "description": "富士フイルムは、ミラーレスカメラ「FUJIFILM X-T6」を12月下旬に発売する。店頭予想価格は、ボディ単体が31万9,000円前後、標準ズームレンズ「フジノンレンズ XF16-50mmF2.8-4.8 R LM WR」が付属するレンズキットが38万3,000円前後。カラーはブラックとシルバーの2色。 ボディ上面に操作ダイヤルを並べた、センターファインダースタイルの「X-Tシリーズ」の新モデル。新開発のイメージセンサー「X-Trans CMOS 6 HR」（裏面照射型・約4,020万画素）と、画像処理エンジン「X-Processor 6」を搭載した。先代「FUJIFILM X-T5」の解…",
     "hatenaDate": "2026-12-02T10:44:04Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
     "domain": "www.itmedia.co.jp",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/02/2000003635/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003635/10013485/2048",
     "description": "米Googleは12月1日（現地時間）、Webサイト運営者やコンテンツ制作者に向け、検索経由の読者獲得を支援する新機能と、検索での表示状況や流入を分析するための無料ツール「Google Search Console」の機能拡充を発表した。 Search Consoleでは6月から、検索の生成AI機能「AIモード」や「AI Overviews」などで、登録したWebサイトへのリンクが表示された回数を確認できるようになっていた。今回、クリック数とクリック率（CTR）も把握できるようにした。同日から世界各国で利用できる。ユーザーの関心に応じて記事などを推薦する「Discover」の生成AI機能も対…",
     "hatenaDate": "2026-12-02T06:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T21:15:13.354820+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -198,7 +198,7 @@
     "hatenaDate": "2026-12-02T07:14:09Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:45:13.175139+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -226,7 +226,7 @@
     "hatenaDate": "2026-11-30T14:34:41Z",
     "users": [],
     "firstSeenAt": "2026-12-02T20:15:14.056481+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -240,7 +240,7 @@
     "hatenaDate": "2026-12-02T00:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-02T19:30:15.161544+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -254,7 +254,7 @@
     "hatenaDate": "2026-12-02T08:29:15Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:45:14.151551+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -270,7 +270,7 @@
     "hatenaDate": "2026-12-02T03:20:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:30:16.283142+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -342,7 +342,7 @@
     "hatenaDate": "2026-12-02T08:02:26Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -358,21 +358,21 @@
     "hatenaDate": "2026-12-02T03:15:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
     "url": "https://wirelesswire.jp/2026/12/95023/",
     "domain": "wirelesswire.jp",
-    "count": 195,
+    "count": 199,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/wirelesswire.jp/2026/12/95023/",
     "screenshot": null,
     "description": "新潟県長岡市生まれ。1990年代よりプログラマーとしてゲーム業界、モバイル業界などで数社の立ち上げに関わる。現在も現役のプログラマーとして日夜AI開発に情熱を捧げている。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 https://huggingface.co/alesha-pro/I-Del…",
     "hatenaDate": "2026-12-02T07:37:22Z",
     "users": [],
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -423,14 +423,14 @@
     "title": "「愛人に〈バカ〉〈死ね〉と罵詈雑言を…」　GMO・熊谷代表と美人モデルの不倫　「家賃200万円のマンションを用意」（デイリー新潮） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e",
     "domain": "news.yahoo.co.jp",
-    "count": 30,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-01528812-shincho-000-8-view.jpg?exp=10800",
     "description": "不倫はプライバシーの範疇（はんちゅう）だ、との主張が通用しない立場がある、というのはエヌビディアの例で明らかだろう。GMO、熊谷正寿代表（63）の涙の会見から1カ月。そんな折に判明した「美人モデル」との不倫疑惑について、本人はいかなる弁明をしたのか。 【写真を見る】熊谷氏が「モデルの愛人」に送っていた「メンヘラLINE」 〈死ね〉〈男性と番号交換してるお前はおかしい〉 GMOに対する不正アクセス事案を受け、11月2日に謝罪会見を開いた熊谷氏。その場では涙さえ見せたばかりである。毎日、情報漏洩（ろうえい）のニュースが流れているのは「AIの発展が原因」などと恨み節を口にしたことを思えば、書名にも…",
     "hatenaDate": "2026-12-02T04:44:56Z",
     "users": [],
     "firstSeenAt": "2026-12-02T17:15:14.878682+09:00",
-    "lastSeenAt": "2026-12-03T02:00:21.747593+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -444,7 +444,7 @@
     "hatenaDate": "2026-12-02T06:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-02T17:15:14.878682+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -493,14 +493,14 @@
     "title": "「AIが大学を壊している」という話に、大学教員として答える｜koach",
     "url": "https://note.com/profkoichirito/n/n9a424deffb7e",
     "domain": "note.com",
-    "count": 183,
+    "count": 185,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/profkoichirito/n/n9a424deffb7e",
     "screenshot": "https://assets.st-note.com/production/uploads/images/272785572/rectangle_large_type_2_a9f0202e3144f929d129c078a0b3b74c.jpeg?fit=bounds&quality=85&width=1280",
     "description": "Hacker Newsというサイトがあります。シリコンバレーのスタートアップ・インキュベーターY Combinatorが運営する掲示板で、テクノロジー・科学・教育などの記事が投稿され、エンジニアや研究者が議論する場所です。英語圏のIT・アカデミア界隈では最も影響力のあるフォーラムの一つ。 そのHacker Newsで、「AI Is Destroying the University and Learning Itself」という記事が話題になっていました。サンフランシスコ州立大学のRonald Purser教授がCurrent Affairs誌に寄稿したもので、AIが大学教育を壊している、学…",
     "hatenaDate": "2026-12-02T04:54:00Z",
     "users": [],
     "firstSeenAt": "2026-12-02T16:00:17.893138+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -573,7 +573,7 @@
     "hatenaDate": "2026-12-02T04:56:25Z",
     "users": [],
     "firstSeenAt": "2026-12-02T15:30:18.352816+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -650,14 +650,14 @@
     "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
     "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 242,
+    "count": 243,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2161/098/yajiuma-watch_3.png",
     "description": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？ AmazonがインドでのKindleストアの提供を終了するという衝撃的な発表を行い、波紋が広がっている。 今回の件は少々複雑だ。1つは、サブスクリプションサービスであるKindle UnlimitedおよびPrime Readingの提供終了で、2027年1月27日まではこれまで通り利用できるものの、それ以降は自動更新が無効になり、さらに2月26日以降は過去に借りた電子書籍を含む全てのコンテンツにアクセスできなくなる。 もう1つは、インドのKindleストアそのものの閉鎖で、2027年2月26日をもってインド…",
     "hatenaDate": "2026-12-02T03:03:03Z",
     "users": [],
     "firstSeenAt": "2026-12-02T13:45:14.001923+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -736,14 +736,14 @@
     "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
     "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
     "domain": "speakerdeck.com",
-    "count": 103,
+    "count": 104,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/makoga/yapc-tokyo-2026",
     "screenshot": "https://files.speakerdeck.com/presentations/213c71e7000544d38cd90436669b43c8/slide_0.jpg?41598899",
     "description": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考え... 15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026 2026年11月29日のYAPC::Tokyo 2026(Day 2・Track C)で登壇したときの資料です。 15年前、事業会社のCTOとして「技術力評価会」を作り、技術力を評価して伸ばす仕組みを運用してきました。続けるなかで、同じ能力でも、誰と組むか、どんな役割を担うかによって成果が変わることが見えてきました。 AIが専門性の一部を補える時代に、技術…",
     "hatenaDate": "2026-12-02T02:36:30Z",
     "users": [],
     "firstSeenAt": "2026-12-02T12:45:14.850887+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -862,7 +862,7 @@
     "hatenaDate": "2026-12-02T00:54:24Z",
     "users": [],
     "firstSeenAt": "2026-12-02T12:00:22.601272+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1048,7 +1048,7 @@
     "hatenaDate": "2026-12-02T01:28:19Z",
     "users": [],
     "firstSeenAt": "2026-12-02T11:00:15.294598+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1078,7 +1078,7 @@
     "hatenaDate": "2026-12-01T14:09:44Z",
     "users": [],
     "firstSeenAt": "2026-12-02T10:45:14.848904+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1253,7 +1253,7 @@
     "hatenaDate": "2026-12-01T22:35:25Z",
     "users": [],
     "firstSeenAt": "2026-12-02T09:00:16.606076+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
@@ -1330,7 +1330,7 @@
     "hatenaDate": "2026-12-01T21:14:40Z",
     "users": [],
     "firstSeenAt": "2026-12-02T08:00:16.035925+09:00",
-    "lastSeenAt": "2026-12-03T02:30:14.804622+09:00",
+    "lastSeenAt": "2026-12-03T02:45:13.883578+09:00",
     "descriptionSource": "body"
   },
   {
