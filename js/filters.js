@@ -46,7 +46,42 @@
   function saveRules(kind, rules) {
     assertKind(kind);
     localStorage.setItem(STORAGE_KEYS[kind], JSON.stringify(rules));
+    compiledCache[kind] = null;
   }
+
+  // isHidden用に、ルールを種類(type)ごとの小文字化済みの語にまとめたもの。
+  // isHiddenは一覧の全件(「全て」で約2000件)に対して呼ばれるため、1件ごとにlocalStorageを
+  // 読んでJSON.parseすると、それだけで数百ミリ秒〜秒単位で画面が固まる。保存時
+  // (saveRules)・他タブでの変更(storage)・前面復帰の時だけ作り直す。
+  const compiledCache = { mute: null, unmute: null, forceMute: null };
+
+  function compileRules(kind) {
+    const c = { title: [], domain: [], user: [], comment: [], url: new Set(), urlprefix: [], empty: true };
+    for (const rule of loadRules(kind)) {
+      const needle = ((rule && rule.value) || '').trim().toLowerCase();
+      if (!needle || !rule || !TYPES.includes(rule.type)) continue;
+      if (rule.type === 'url') c.url.add(needle);
+      else c[rule.type].push(needle);
+      c.empty = false;
+    }
+    return c;
+  }
+
+  function compiledRules(kind) {
+    if (!compiledCache[kind]) compiledCache[kind] = compileRules(kind);
+    return compiledCache[kind];
+  }
+
+  function invalidateCompiledRules() {
+    for (const kind of KINDS) compiledCache[kind] = null;
+  }
+
+  global.addEventListener('storage', (e) => {
+    if (e.key === null || Object.values(STORAGE_KEYS).includes(e.key)) invalidateCompiledRules();
+  });
+  // 裏に回っていた間のstorageイベントは届かないことがあるため、前面復帰でも作り直す。
+  global.addEventListener('pageshow', invalidateCompiledRules);
+  global.document.addEventListener('visibilitychange', invalidateCompiledRules);
 
   function makeId() {
     if (global.crypto && typeof global.crypto.randomUUID === 'function') {
@@ -126,35 +161,6 @@
     return added;
   }
 
-  function matchRule(rule, item) {
-    const needle = (rule.value || '').trim().toLowerCase();
-    if (!needle) return false;
-    switch (rule.type) {
-      case 'title':
-        return !!item.title && item.title.toLowerCase().includes(needle);
-      case 'domain':
-        return !!item.domain && item.domain.toLowerCase().includes(needle);
-      case 'user': {
-        if (item.user && item.user.toLowerCase().includes(needle)) return true;
-        if (Array.isArray(item.users)) {
-          return item.users.some((u) => (u || '').toLowerCase().includes(needle));
-        }
-        return false;
-      }
-      case 'comment':
-        // 一覧のRSS由来の記事概要(description)も対象にする。ブックマークコメントと違い
-        // 記事単位の文字列なので、一致すれば記事ごと非表示になる。
-        if (item.comment && item.comment.toLowerCase().includes(needle)) return true;
-        return !!item.description && item.description.toLowerCase().includes(needle);
-      case 'url':
-        return !!item.url && item.url.toLowerCase() === needle;
-      case 'urlprefix':
-        return !!item.url && item.url.toLowerCase().startsWith(needle);
-      default:
-        return false;
-    }
-  }
-
   // 「コメント一覧は非表示」設定はブログ/ユーザー単位でかかるため、同じ範囲をまとめて
   // 登録できるよう、URLから登録すべきルールを決める。ホスト全体を巻き込むと別ユーザーまで
   // 消えてしまうため、ユーザー単位だと分かっているホストだけ範囲を広げ、それ以外は
@@ -226,17 +232,47 @@
     return { type: 'url', value: url };
   }
 
+  // 1種類(kind)のルールのどれかに一致するか。判定の中身はファイル冒頭の説明のとおり
+  // (urlのみ完全一致、urlprefixは前方一致、他は部分一致)。
+  // lowerは項目の小文字化を1件につき1回で済ませるためのもの(ルールの数だけ繰り返さない)。
+  function matchCompiled(c, item, lower) {
+    if (c.empty) return false;
+    const includesAny = (needles, text) => !!text && needles.some((n) => text.includes(n));
+    if (c.title.length && includesAny(c.title, lower('title'))) return true;
+    if (c.domain.length && includesAny(c.domain, lower('domain'))) return true;
+    if (c.user.length) {
+      if (includesAny(c.user, lower('user'))) return true;
+      if (Array.isArray(item.users)) {
+        if (item.users.some((u) => includesAny(c.user, (u || '').toLowerCase()))) return true;
+      }
+    }
+    if (c.comment.length) {
+      // 一覧のRSS由来の記事概要(description)も対象にする。ブックマークコメントと違い
+      // 記事単位の文字列なので、一致すれば記事ごと非表示になる。
+      if (includesAny(c.comment, lower('comment'))) return true;
+      if (includesAny(c.comment, lower('description'))) return true;
+    }
+    const url = c.url.size || c.urlprefix.length ? lower('url') : '';
+    if (url) {
+      if (c.url.has(url)) return true;
+      if (c.urlprefix.some((n) => url.startsWith(n))) return true;
+    }
+    return false;
+  }
+
+  function lowerFields(item) {
+    const memo = {};
+    return (field) => {
+      if (!(field in memo)) memo[field] = item[field] ? item[field].toLowerCase() : '';
+      return memo[field];
+    };
+  }
+
   function isHidden(item) {
-    const forceMute = loadRules('forceMute');
-    if (forceMute.some((r) => matchRule(r, item))) return true;
-
-    const mute = loadRules('mute');
-    const hitMute = mute.some((r) => matchRule(r, item));
-    if (!hitMute) return false;
-
-    const unmute = loadRules('unmute');
-    const hitUnmute = unmute.some((r) => matchRule(r, item));
-    return !hitUnmute;
+    const lower = lowerFields(item);
+    if (matchCompiled(compiledRules('forceMute'), item, lower)) return true;
+    if (!matchCompiled(compiledRules('mute'), item, lower)) return false;
+    return !matchCompiled(compiledRules('unmute'), item, lower);
   }
 
   global.Filters = {

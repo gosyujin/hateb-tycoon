@@ -613,14 +613,29 @@
     }
   }
 
-  // スクロール位置復元用: ページ単位ではなく残り全件を一度に描画する。
-  // (無限スクロール任せだと、復元先の高さまでDOMが育っておらずscrollToが効かないため)
-  function renderAllRemaining() {
-    const remaining = currentVisibleEntries.slice(renderedCount);
-    if (remaining.length === 0) return;
-    const html = remaining.map((item) => renderEntryCard(item)).join('');
-    listRoot.insertAdjacentHTML('beforeend', html);
-    renderedCount = currentVisibleEntries.length;
+  // スクロール位置復元用: 復元先の高さまでDOMが育っていないとscrollToが効かないため、
+  // 直前に描画していた件数(minCount)までまとめて描画し、それでも高さが足りなければ
+  // 足りるまで継ぎ足す(並び順・表示方法の違いや件数の減少で、同じ件数でも低くなり得る)。
+  // 残りは通常どおり無限スクロールに任せる。以前は残り全件を一度に描画していたが、
+  // 「全て」(約2000件)では戻るたびに1秒近く固まるため、必要な分だけにした。
+  const RESTORE_CHUNK = PAGE_SIZE * 5;
+
+  function renderUpTo(count) {
+    const items = currentVisibleEntries.slice(renderedCount, count);
+    if (items.length === 0) return;
+    listRoot.insertAdjacentHTML('beforeend', items.map((item) => renderEntryCard(item)).join(''));
+    renderedCount += items.length;
+  }
+
+  function renderForRestore(restoreScrollY, minCount) {
+    renderUpTo(Math.max(minCount, PAGE_SIZE));
+    const neededHeight = restoreScrollY + window.innerHeight;
+    while (
+      renderedCount < currentVisibleEntries.length &&
+      document.documentElement.scrollHeight < neededHeight
+    ) {
+      renderUpTo(renderedCount + RESTORE_CHUNK);
+    }
   }
 
   // plain表示は<ul>の子として<li>を並べる必要があるため、entryGrid直下に
@@ -663,22 +678,52 @@
     scrollObserver.observe(sentinel);
   }
 
+  // 一覧データを待つ間、空白の代わりに出す仮の枠(スケルトン)。先出しできるキャッシュが
+  // ある時はすぐ本物に置き換わるので、ちらつかないようCSS側で少し遅れて現れる。
+  // 本物の描画(updateListView→setupEntryGridLayout)が中身を丸ごと置き換えるので、
+  // 消す処理は取得に失敗した時だけ要る。
+  const SKELETON_RICH =
+    '<div class="card skeleton" aria-hidden="true"><div class="card-thumb"></div><div class="card-body">' +
+    '<span class="skeleton-line skeleton-line--short"></span><span class="skeleton-line"></span>' +
+    '<span class="skeleton-line"></span></div></div>';
+  const SKELETON_PLAIN =
+    '<li class="entry-row skeleton" aria-hidden="true"><span class="skeleton-line"></span></li>';
+
+  function showListSkeleton() {
+    setupEntryGridLayout();
+    listRoot.innerHTML = listLayout === 'plain' ? SKELETON_PLAIN.repeat(12) : SKELETON_RICH.repeat(8);
+  }
+
+  // 先出しした一覧を見せたまま裏で最新を取りに行っている間の目印(件数表示の後ろに出る)。
+  // 取得後に一覧が入れ替わることがあるので、その前触れになる。
+  let listCheckingNetwork = false;
+
+  function syncCheckingIndicator() {
+    listStatus.classList.toggle('status--checking', hasLoadedList && (listCheckingNetwork || refreshing));
+  }
+
   // カテゴリー切替・再描画で古い取得結果が新しい一覧を上書きしないための世代番号。
   let listRenderSeq = 0;
+  let restoreRenderCount = 0;
 
   // 前回取得分(Cache Storage)があれば先に描画し、裏でネットワーク取得して内容が変わった
   // 時だけ差し替える。キャッシュが無い時だけ従来どおり「読み込み中…」で待つ。
   async function renderListView(restoreScrollY) {
     const seq = ++listRenderSeq;
     disconnectScrollObserver();
-    entryGrid.innerHTML = '';
+    // スクロール位置を復元する時(記事ページから同じカテゴリーへ戻った時)は、離れる前に
+    // 描画していた件数まで描き直す。下で0に戻す前に控えておく。
+    restoreRenderCount = restoreScrollY != null ? renderedCount : 0;
     baseEntries = [];
     hiddenByFilterCount = 0;
     hasLoadedList = false;
     currentVisibleEntries = [];
     renderedCount = 0;
+    showListSkeleton();
     listStatus.textContent = '読み込み中…';
     listLoading = true;
+    listCheckingNetwork = false;
+    syncCheckingIndicator();
     const category = currentCategory;
     try {
       const cached = await HatenaAPI.getCachedHotEntries(category).catch(() => null);
@@ -688,6 +733,8 @@
         applyLoadedEntries(cached);
         updateListView(restoreScrollY);
         shownFromCache = true;
+        listCheckingNetwork = true;
+        syncCheckingIndicator();
       }
       const entries = await HatenaAPI.getHotEntries(category);
       if (seq !== listRenderSeq) return;
@@ -703,10 +750,15 @@
       console.error(err);
       // 先出しした一覧が見えている間は消さない(オフライン等)
       if (!hasLoadedList) {
+        entryGrid.innerHTML = '';
         listStatus.textContent = `取得に失敗しました: ${err.message}(アプリに戻る/オンラインになると再取得します)`;
       }
     } finally {
-      if (seq === listRenderSeq) listLoading = false;
+      if (seq === listRenderSeq) {
+        listLoading = false;
+        listCheckingNetwork = false;
+        syncCheckingIndicator();
+      }
     }
   }
 
@@ -743,6 +795,7 @@
     if (refreshing || listView.hidden || !hasLoadedList) return;
     if (Date.now() - listLoadedAt <= REFRESH_AFTER_MS) return;
     refreshing = true;
+    syncCheckingIndicator();
     const category = currentCategory;
     try {
       const entries = await HatenaAPI.getHotEntries(category);
@@ -759,6 +812,7 @@
       console.warn('[auto-refresh] failed', err);
     } finally {
       refreshing = false;
+      syncCheckingIndicator();
     }
   }
 
@@ -808,11 +862,13 @@
   });
 
   // 並び順・既読フィルタの切り替え時、再取得はせずbaseEntriesから再構築する。
-  // restoreScrollYを渡した場合は全件を一度に描画してから指定位置へスクロールする。
+  // restoreScrollYを渡した場合は、その位置まで届く件数を描画してから指定位置へスクロールする。
   function updateListView(restoreScrollY) {
     if (!hasLoadedList) return;
     disconnectScrollObserver();
     setupEntryGridLayout();
+    const prevRenderedCount = Math.max(renderedCount, restoreRenderCount);
+    restoreRenderCount = 0;
     renderedCount = 0;
 
     let working = baseEntries;
@@ -853,12 +909,12 @@
         : `${currentVisibleEntries.length} 件を表示中`;
 
     if (restoreScrollY != null) {
-      renderAllRemaining();
+      renderForRestore(restoreScrollY, prevRenderedCount);
       window.scrollTo(0, restoreScrollY);
     } else {
       renderNextPage();
-      setupScrollObserver();
     }
+    setupScrollObserver();
   }
 
   sortSelect.addEventListener('change', () => {

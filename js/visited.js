@@ -25,12 +25,36 @@
   }
 
   function save(map) {
+    readCache = null;
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
     } catch (e) {
       // localStorageが使えない環境では既読管理をあきらめる
     }
   }
+
+  // 読み取り専用の判定(getReadState / hasNoComments / getLastVisitTime)用の控え。
+  // これらは一覧のカード1枚ごと・「既読なら非表示」では全件に対して呼ばれるため、毎回
+  // load()で既読全体(最大2000件)をJSON.parseすると、秒単位で画面が固まる。
+  // 保存時(save)・他タブでの変更(storage)・前面復帰の時だけ読み直す。
+  // 書き換える側(markVisited等)は控えを使わず、これまでどおりload()で読み直す。
+  let readCache = null;
+
+  function readMap() {
+    if (!readCache) readCache = load();
+    return readCache;
+  }
+
+  function invalidateReadCache() {
+    readCache = null;
+  }
+
+  global.addEventListener('storage', (e) => {
+    if (e.key === null || e.key === STORAGE_KEY) invalidateReadCache();
+  });
+  // 裏に回っていた間のstorageイベントは届かないことがあるため、前面復帰でも読み直す。
+  global.addEventListener('pageshow', invalidateReadCache);
+  global.document.addEventListener('visibilitychange', invalidateReadCache);
 
   function markVisited(url, count, hasComments) {
     if (!url) return;
@@ -148,7 +172,7 @@
   //   グレーアウトを外して目立たせつつ、既読済みだったことは別途示す。
   function getReadState(item) {
     if (!item || !item.url) return 'unread';
-    const rec = load()[item.url];
+    const rec = readMap()[item.url];
     if (!rec) return 'unread';
 
     const prevCount = typeof rec.count === 'number' ? rec.count : 0;
@@ -174,7 +198,7 @@
   // まだ訪問していないURLは判断材料が無いため false(グレーアウトしない)。
   function hasNoComments(url) {
     if (!url) return false;
-    const rec = load()[url];
+    const rec = readMap()[url];
     return !!rec && rec.hasComments === false;
   }
 
@@ -182,7 +206,7 @@
   // markVisitedで上書きされるため、新着コメント判定には上書き前に取得しておくこと。
   function getLastVisitTime(url) {
     if (!url) return null;
-    const rec = load()[url];
+    const rec = readMap()[url];
     return rec && typeof rec.time === 'number' ? rec.time : null;
   }
 
