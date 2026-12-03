@@ -1,16 +1,30 @@
 [
   {
+    "title": "アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持（ビジネス＋IT） - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966",
+    "domain": "news.yahoo.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966",
+    "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00188994-biz_plus-000-2-view.jpg?exp=10800",
+    "description": "アマゾンやグーグル、マイクロソフト、OpenAIなど8社は12月2日（米国時間）、耐量子暗号（PQC）への移行加速を促す米政府の指針を支持する共同声明を発表した。米国立標準技術研究所（NIST）の標準アルゴリズムへの早期移行を後押しするもので、インターネット全体での実施に向け、組織や政府を支援しているという。 アマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、OpenAI、オラクルの8社は12月2日（米国時間）、耐量子暗号（PQC）への移行を急ぐよう促す米政府の指針を支持する共同声明を発表した。 PQCは、将来の高性能な量子コンピューターでも解読が難しいとされる新…",
+    "hatenaDate": "2026-12-03T08:27:45Z",
+    "users": [],
+    "firstSeenAt": "2026-12-04T07:00:17.718348+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
     "url": "https://togetter.com/li/2778225",
     "domain": "togetter.com",
-    "count": 38,
+    "count": 42,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778225",
     "screenshot": "https://s.tgstc.com/ogp3/a7069326854d3f1212c9b07e67da07f5-1200x630.jpeg",
     "description": "OpenAI @OpenAI Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of St...",
     "hatenaDate": "2026-12-03T14:53:45Z",
     "users": [],
     "firstSeenAt": "2026-12-04T01:00:16.831064+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -25,7 +39,7 @@
     "hatenaDate": "2026-12-03T08:43:04Z",
     "users": [],
     "firstSeenAt": "2026-12-04T01:00:16.831064+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -39,7 +53,7 @@
     "hatenaDate": "2026-12-03T03:24:35Z",
     "users": [],
     "firstSeenAt": "2026-12-04T00:30:17.860856+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,7 +67,7 @@
     "hatenaDate": "2026-12-03T13:24:29Z",
     "users": [],
     "firstSeenAt": "2026-12-04T00:15:15.771736+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -68,7 +82,7 @@
     "hatenaDate": "2026-12-03T10:10:32Z",
     "users": [],
     "firstSeenAt": "2026-12-03T23:45:16.003560+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -89,14 +103,14 @@
     "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル",
     "url": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
     "domain": "gigazine.net",
-    "count": 19,
+    "count": 20,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
     "screenshot": "https://i.gzn.jp/img/2026/12/03/unkernel-browser-linux-webassembly/00.png",
     "description": "「unkernel」はLinuxカーネルをWebAssemblyにコンパイルしてブラウザ上で実行可能にしたものです。面白そうだったので実際に触ってみました。 ▶︎ unkernel https://unkernel.dev/ unkernelを使うには複雑な操作は不要で、ウェブブラウザで上記のリンク先にアクセスするだけでOK。対応ブラウザは「Chrome 137以降」「Edge ...",
     "hatenaDate": "2026-12-03T10:03:12Z",
     "users": [],
     "firstSeenAt": "2026-12-03T23:15:20.348294+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -104,14 +118,14 @@
     "title": "放置サイトはMuseにまかせよう - ぼくはまちちゃん！",
     "url": "https://blog.hamachiya.jp/entry/muse",
     "domain": "blog.hamachiya.jp",
-    "count": 94,
+    "count": 96,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7ad7d3eef4edcf0e7f15759bcced56b1901fd035/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FH%2FHamachiya2%2F20261202%2F20261202163141.jpg",
     "description": "Xとかで見かけるMuseの活用例だと、サイト巡回や、ニュースや市況のチェックみたいな定期実行に使っている人が多いみたいなんですが、 たぶんMuseが真価を発揮する分野の1つは、サーバー的なものの管理だと思うんですよね。 WordPress入れたままだったりプラグインも全然更新していなかったり総理大臣がPHP更新しろって言ってたり、 AIがAI用のターミナルでコマンドを打って、ファイルを調べて、自分で作業をしてくれます。 SSHが使えないサーバーだとできることは減りますが、FTPだけでもファイルの確認くらいはできます。 あともしWordPressを入れてるサイトなら、MuseにWP-CLIを入…",
     "hatenaDate": "2026-12-02T08:55:58Z",
     "users": [],
     "firstSeenAt": "2026-12-03T22:45:16.970221+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -120,14 +134,14 @@
     "title": "Androidマルウェアによる不正送金や不正決済が起きる仕組みを理解する - NTT docomo Business Engineers' Blog",
     "url": "https://engineers.ntt.com/entry/202612-adventcalender-day3/entry",
     "domain": "engineers.ntt.com",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202612-adventcalender-day3/entry",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/2cca0156d5f6eb2500e65ae16b305b00cbfe705e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035346754461",
     "description": "この記事は、NTT docomo Business Advent Calendar 2026 3日目の記事です。 みなさんこんにちは、イノベーションセンターの益本(@masaomi346)です。 Network Analytics for Security (以下、NA4Sec) プロジェクトのメンバーとして活動しています。 この記事では、ここ最近流行っているAndroidマルウェアによる不正送金や不正決済の裏側について、注意喚起を兼ねて紹介します。 今年の8月の終わりごろから、Androidマルウェアの配布を目的としたフィッシングキャンペーンが観測されています。 各所で注意喚起を出していま…",
     "hatenaDate": "2026-12-03T00:14:03Z",
     "users": [],
     "firstSeenAt": "2026-12-03T22:30:18.127914+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -141,7 +155,7 @@
     "hatenaDate": "2026-12-02T13:17:51Z",
     "users": [],
     "firstSeenAt": "2026-12-03T22:30:18.127914+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -162,14 +176,14 @@
     "title": "CI ガードレールによるセキュリティシフトレフトを改めて考える | CyberAgent Developers Blog",
     "url": "https://developers.cyberagent.co.jp/blog/archives/67804/",
     "domain": "developers.cyberagent.co.jp",
-    "count": 21,
+    "count": 22,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.cyberagent.co.jp/blog/archives/67804/",
     "screenshot": "https://developers.cyberagent.co.jp/blog/wp-content/uploads/2026/12/attack-path.png",
     "description": "こんにちは。クラウドセキュリティチームの花塚です。現在は、ABEMA 全体のセキュリティ強化に取り組んでいます。 前回ブログを公開してから約 3 年半が経過しました。この期間にテクノロジーを取り巻く環境は大きく変化しました。その代表例の 1 つが生成 AI の台頭であり、もう 1 つがパブリッククラウドのセキュリティ機能やセキュリティ SaaS の進化です。 本記事では、こうした環境の変化を踏まえ、改めて CI ガードレールによるセキュリティシフトレフトの重要性と、私たちの取り組みを紹介します。ここでいう CI ガードレール（以降、ガードレール）とは、CI で脆弱性や設定不備などを検出し、問…",
     "hatenaDate": "2026-12-03T05:13:20Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:45:16.243442+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -183,7 +197,7 @@
     "hatenaDate": "2026-12-01T22:13:44Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -197,7 +211,7 @@
     "hatenaDate": "2026-12-03T08:47:57Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -234,14 +248,14 @@
     "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
     "url": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
     "domain": "gigazine.net",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261203-ai2-dr-tulu-2/",
     "screenshot": "https://i.gzn.jp/img/2026/12/03/ai2-dr-tulu-2/00.png",
     "description": "アメリカの非営利AI研究機関であるアレン人工知能研究所(Ai2)が2026年12月1日にディープリサーチ向けのオープンなAIモデル「DR Tulu 2」を発表しました。わずか40億パラメーターながら約100倍のパラメーターを備えた大型AIモデルに匹敵する調査能力を有しており、学習時の検索コストも大幅に削減されています。 Introduc...",
     "hatenaDate": "2026-12-03T05:31:50Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -256,7 +270,7 @@
     "hatenaDate": "2026-12-03T05:49:27Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -271,7 +285,7 @@
     "hatenaDate": "2026-12-03T08:48:14Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:00:19.633558+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -279,14 +293,14 @@
     "title": "NSAによる耐量子暗号への移行勧告は一体何を意味するのか？",
     "url": "https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/",
     "domain": "gigazine.net",
-    "count": 19,
+    "count": 20,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/",
     "screenshot": "https://i.gzn.jp/img/2026/12/03/nsa-post-quantum-cryptography-summary/00.jpg",
     "description": "2026年12月2日、アメリカ国家安全保障局(NSA)が、量子コンピューターによる暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。この呼びかけはどう解釈すべきなのか、そもそもNSAが言う「耐量子暗号」とは一体何を指すのかについて、暗号工学エンジニアが解説しています。 What to Make ...",
     "hatenaDate": "2026-12-03T10:24:50Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:00:19.633558+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -329,21 +343,21 @@
     "hatenaDate": "2026-12-03T00:45:47Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:30:16.313088+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Netflixが低品質な映像を映画制作レベルの4K・16bit HDR映像に変換するAI「GlowNet」を開発",
     "url": "https://gigazine.net/news/20261203-netflix-glownet/",
     "domain": "gigazine.net",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261203-netflix-glownet/",
     "screenshot": "https://i.gzn.jp/img/2026/12/03/netflix-glownet/00.jpg",
     "description": "Netflixが、低品質な画像や映像を映画制作に利用できる高品質なHDR素材に変換するAIモデル「GlowNet」を開発しました。GlowNetは圧縮によって生じたノイズの除去や4Kへのアップスケーリング、8bitから16bitへの変換、ダイナミックレンジと色域の拡張を一括で実行できるもので、すでに一部の映像制作現場で試験導入が進め...",
     "hatenaDate": "2026-12-03T04:42:24Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:30:16.313088+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -358,7 +372,7 @@
     "hatenaDate": "2026-12-03T10:23:30Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:30:16.313088+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -374,7 +388,7 @@
     "hatenaDate": "2026-12-03T05:19:49Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:15:22.152083+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -404,7 +418,7 @@
     "hatenaDate": "2026-12-03T10:24:58Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:15:22.152083+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
@@ -426,14 +440,14 @@
     "title": "「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している",
     "url": "https://anond.hatelabo.jp/20261203141652",
     "domain": "anond.hatelabo.jp",
-    "count": 117,
+    "count": 119,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261203141652",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "< anond:20261203141713 | anond:20261203141145 > 板を開いてももうあの頃のなんJはないし、あの頃の住民もいない。みんな別の掲示板に消えていった なのにネットには「ンゴ」「草」「ワイ将」みたいな語録だけが化石のように残っていて、 ネットのどこに行っても「ワイ」「ンゴ」「草」と言っている人間がいる。なんJ発祥の語録を使い、なんJの文化を語り、自分をなんJ民だと思っている人間が大量にいる。 なんJという生息地が消滅した結果、住民が絶滅するどころかネット全土に自称なんJ民が繁殖している。 しかも面白いのが、本人たちは自分たちが真のなんJ民だと思っているこ…",
     "hatenaDate": "2026-12-03T05:26:35Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:30:14.673128+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -464,21 +478,21 @@
     "hatenaDate": "2026-12-02T23:01:12Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:30:14.673128+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
     "domain": "www.itmedia.co.jp",
-    "count": 179,
+    "count": 182,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/03/2000003702/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003702/10013721/2048",
     "description": "米Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日（現地時間）、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。耐量子暗号への移行をインターネット全体で実装できるよう、組織や政府の支援に取り組んでいるという。 8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同声明として出したもの。 米企業が開発した最先端AIモデルにより、未解決だった高度…",
     "hatenaDate": "2026-12-03T08:37:10Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:15:14.070314+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -508,7 +522,7 @@
     "hatenaDate": "2026-12-03T03:34:46Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:15:14.070314+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -587,14 +601,14 @@
     "title": "生産性を100倍にするために足りないのは狂気である - だいくしー(@daiksy)のはてなブログ",
     "url": "https://daiksy.hatenablog.jp/entry/2026/12/03/151916",
     "domain": "daiksy.hatenablog.jp",
-    "count": 144,
+    "count": 145,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/daiksy.hatenablog.jp/entry/2026/12/03/151916",
     "screenshot": "https://ogimage.blog.st-hatena.com/12921228815719086702/14729835035347914947/1796289078",
     "description": "社内のエンジニアリングマネージャ(以下EM)同士でこんな会話をしておもしろかったのでまとめておく。 ソフトウェア開発の現場ではAIによって「生産性10倍！！*1」のような非連続な飛躍が比較的容易に到達可能なものになったと感じる。これはまぁ、AIという手札を使ったらやれる、ということであって現実にそれをやるアイデアをひねり出すのは当然難しいのではあるが。 ただ、これをやるためには、自分たちの常識を疑うとか、既存の敷設されたレールをぶち壊すなどの足元から根こそぎ作り変えるような発想の転換が必要である。しかし我々EMには、自分の仕事としてのマネージメントの基盤でもある常識とかバランスを取るといった…",
     "hatenaDate": "2026-12-03T06:34:17Z",
     "users": [],
     "firstSeenAt": "2026-12-03T17:30:21.796270+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -681,7 +695,7 @@
     "hatenaDate": "2026-12-03T05:52:14Z",
     "users": [],
     "firstSeenAt": "2026-12-03T16:30:15.894788+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -712,7 +726,7 @@
     "hatenaDate": "2026-12-03T04:22:49Z",
     "users": [],
     "firstSeenAt": "2026-12-03T16:15:13.534063+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -772,7 +786,7 @@
     "hatenaDate": "2026-12-03T02:14:08Z",
     "users": [],
     "firstSeenAt": "2026-12-03T14:45:14.204491+09:00",
-    "lastSeenAt": "2026-12-04T06:45:21.295298+09:00",
+    "lastSeenAt": "2026-12-04T07:00:17.718348+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4357,20 +4371,6 @@
     "users": [],
     "firstSeenAt": "2026-12-01T08:45:18.775925+09:00",
     "lastSeenAt": "2026-12-01T10:45:13.271334+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "「目的」って、そんなに重要ですか？",
-    "url": "https://blog.tinect.jp/?p=91634",
-    "domain": "blog.tinect.jp",
-    "count": 286,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.tinect.jp/?p=91634",
-    "screenshot": "https://blog.tinect.jp/wp-content/uploads/2026/11/jeshoots-com-eCktzGjC-iU-unsplash.jpg",
-    "description": "純粋にその目的を確認したい場合にも使われるが、ぼくの肌感では、どちらかというと今やっていることに対する批判や問題点を追及するための質問として使われることが多い気がする。 目的が形骸化してしまって、ただそのことを「やる」ことが目的化してしまっているような仕事に対して、社外の人や、途中から参加した人が言いがちな感じ。 ただ、これもただの肌感だが、最近は「なんのためにやっているのかよくわからない仕事」というのも、かなり減ってきたように思う。 それぐらい、多くの人が、自分のやっていることの「目的は何か」を強く意識するようになってきている気がする。 それと同時に、自分が今やっている仕事は「なんらかの目…",
-    "hatenaDate": "2026-11-30T01:16:00Z",
-    "users": [],
-    "firstSeenAt": "2026-12-01T08:30:14.169297+09:00",
-    "lastSeenAt": "2026-12-02T00:15:13.874650+09:00",
     "descriptionSource": "body"
   }
 ]
