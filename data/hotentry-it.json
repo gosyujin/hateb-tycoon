@@ -3,14 +3,14 @@
     "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
     "url": "https://togetter.com/li/2778225",
     "domain": "togetter.com",
-    "count": 35,
+    "count": 37,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778225",
     "screenshot": "https://s.tgstc.com/ogp3/a7069326854d3f1212c9b07e67da07f5-1200x630.jpeg",
     "description": "OpenAI @OpenAI Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of St...",
     "hatenaDate": "2026-12-03T14:53:45Z",
     "users": [],
     "firstSeenAt": "2026-12-04T01:00:16.831064+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -25,7 +25,7 @@
     "hatenaDate": "2026-12-03T08:43:04Z",
     "users": [],
     "firstSeenAt": "2026-12-04T01:00:16.831064+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -39,7 +39,7 @@
     "hatenaDate": "2026-12-03T03:24:35Z",
     "users": [],
     "firstSeenAt": "2026-12-04T00:30:17.860856+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,7 +53,7 @@
     "hatenaDate": "2026-12-03T13:24:29Z",
     "users": [],
     "firstSeenAt": "2026-12-04T00:15:15.771736+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -68,7 +68,7 @@
     "hatenaDate": "2026-12-03T10:10:32Z",
     "users": [],
     "firstSeenAt": "2026-12-03T23:45:16.003560+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -89,14 +89,14 @@
     "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル",
     "url": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
     "domain": "gigazine.net",
-    "count": 18,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
     "screenshot": "https://i.gzn.jp/img/2026/12/03/unkernel-browser-linux-webassembly/00.png",
     "description": "「unkernel」はLinuxカーネルをWebAssemblyにコンパイルしてブラウザ上で実行可能にしたものです。面白そうだったので実際に触ってみました。 ▶︎ unkernel https://unkernel.dev/ unkernelを使うには複雑な操作は不要で、ウェブブラウザで上記のリンク先にアクセスするだけでOK。対応ブラウザは「Chrome 137以降」「Edge ...",
     "hatenaDate": "2026-12-03T10:03:12Z",
     "users": [],
     "firstSeenAt": "2026-12-03T23:15:20.348294+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -104,14 +104,14 @@
     "title": "放置サイトはMuseにまかせよう - ぼくはまちちゃん！",
     "url": "https://blog.hamachiya.jp/entry/muse",
     "domain": "blog.hamachiya.jp",
-    "count": 89,
+    "count": 91,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7ad7d3eef4edcf0e7f15759bcced56b1901fd035/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FH%2FHamachiya2%2F20261202%2F20261202163141.jpg",
     "description": "Xとかで見かけるMuseの活用例だと、サイト巡回や、ニュースや市況のチェックみたいな定期実行に使っている人が多いみたいなんですが、 たぶんMuseが真価を発揮する分野の1つは、サーバー的なものの管理だと思うんですよね。 WordPress入れたままだったりプラグインも全然更新していなかったり総理大臣がPHP更新しろって言ってたり、 AIがAI用のターミナルでコマンドを打って、ファイルを調べて、自分で作業をしてくれます。 SSHが使えないサーバーだとできることは減りますが、FTPだけでもファイルの確認くらいはできます。 あともしWordPressを入れてるサイトなら、MuseにWP-CLIを入…",
     "hatenaDate": "2026-12-02T08:55:58Z",
     "users": [],
     "firstSeenAt": "2026-12-03T22:45:16.970221+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -127,7 +127,7 @@
     "hatenaDate": "2026-12-03T00:14:03Z",
     "users": [],
     "firstSeenAt": "2026-12-03T22:30:18.127914+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -141,7 +141,7 @@
     "hatenaDate": "2026-12-02T13:17:51Z",
     "users": [],
     "firstSeenAt": "2026-12-03T22:30:18.127914+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -169,7 +169,7 @@
     "hatenaDate": "2026-12-03T05:13:20Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:45:16.243442+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -183,7 +183,7 @@
     "hatenaDate": "2026-12-01T22:13:44Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -197,7 +197,7 @@
     "hatenaDate": "2026-12-03T08:47:57Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -212,7 +212,7 @@
     "hatenaDate": "2026-12-03T08:01:06Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -241,7 +241,7 @@
     "hatenaDate": "2026-12-03T05:31:50Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -256,7 +256,7 @@
     "hatenaDate": "2026-12-03T05:49:27Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:15:16.481525+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -271,7 +271,7 @@
     "hatenaDate": "2026-12-03T08:48:14Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:00:19.633558+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -279,14 +279,14 @@
     "title": "NSAによる耐量子暗号への移行勧告は一体何を意味するのか？",
     "url": "https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/",
     "domain": "gigazine.net",
-    "count": 17,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/",
     "screenshot": "https://i.gzn.jp/img/2026/12/03/nsa-post-quantum-cryptography-summary/00.jpg",
     "description": "2026年12月2日、アメリカ国家安全保障局(NSA)が、量子コンピューターによる暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。この呼びかけはどう解釈すべきなのか、そもそもNSAが言う「耐量子暗号」とは一体何を指すのかについて、暗号工学エンジニアが解説しています。 What to Make ...",
     "hatenaDate": "2026-12-03T10:24:50Z",
     "users": [],
     "firstSeenAt": "2026-12-03T21:00:19.633558+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -329,7 +329,7 @@
     "hatenaDate": "2026-12-03T00:45:47Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:30:16.313088+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -343,7 +343,7 @@
     "hatenaDate": "2026-12-03T04:42:24Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:30:16.313088+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -351,14 +351,14 @@
     "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧 | NHKニュース",
     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
     "domain": "news.web.nhk",
-    "count": 98,
+    "count": 101,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261203de85590",
     "screenshot": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85590/20261203de85590_E0000237274_1_l.jpg",
     "description": "【NHK】企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。 【対策】個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策 【対策】",
     "hatenaDate": "2026-12-03T10:23:30Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:30:16.313088+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -374,7 +374,7 @@
     "hatenaDate": "2026-12-03T05:19:49Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:15:22.152083+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -397,14 +397,14 @@
     "title": "個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策 | NHKニュース",
     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85593",
     "domain": "news.web.nhk",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261203de85593",
     "screenshot": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85593/20261203de85593_E0000237255_1_l.jpg",
     "description": "【NHK】企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。自分の情報が漏えいしたと連絡が来たら、何に気をつければいいのでしょうか。 独立行政法人のIPA＝情報処理推進機構やセキュリティーに詳し",
     "hatenaDate": "2026-12-03T10:24:58Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:15:22.152083+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
@@ -433,7 +433,7 @@
     "hatenaDate": "2026-12-03T05:26:35Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:30:14.673128+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -464,21 +464,21 @@
     "hatenaDate": "2026-12-02T23:01:12Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:30:14.673128+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
     "domain": "www.itmedia.co.jp",
-    "count": 176,
+    "count": 177,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/03/2000003702/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003702/10013721/2048",
     "description": "米Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日（現地時間）、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。耐量子暗号への移行をインターネット全体で実装できるよう、組織や政府の支援に取り組んでいるという。 8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同声明として出したもの。 米企業が開発した最先端AIモデルにより、未解決だった高度…",
     "hatenaDate": "2026-12-03T08:37:10Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:15:14.070314+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -508,7 +508,7 @@
     "hatenaDate": "2026-12-03T03:34:46Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:15:14.070314+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -587,14 +587,14 @@
     "title": "生産性を100倍にするために足りないのは狂気である - だいくしー(@daiksy)のはてなブログ",
     "url": "https://daiksy.hatenablog.jp/entry/2026/12/03/151916",
     "domain": "daiksy.hatenablog.jp",
-    "count": 141,
+    "count": 142,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/daiksy.hatenablog.jp/entry/2026/12/03/151916",
     "screenshot": "https://ogimage.blog.st-hatena.com/12921228815719086702/14729835035347914947/1796289078",
     "description": "社内のエンジニアリングマネージャ(以下EM)同士でこんな会話をしておもしろかったのでまとめておく。 ソフトウェア開発の現場ではAIによって「生産性10倍！！*1」のような非連続な飛躍が比較的容易に到達可能なものになったと感じる。これはまぁ、AIという手札を使ったらやれる、ということであって現実にそれをやるアイデアをひねり出すのは当然難しいのではあるが。 ただ、これをやるためには、自分たちの常識を疑うとか、既存の敷設されたレールをぶち壊すなどの足元から根こそぎ作り変えるような発想の転換が必要である。しかし我々EMには、自分の仕事としてのマネージメントの基盤でもある常識とかバランスを取るといった…",
     "hatenaDate": "2026-12-03T06:34:17Z",
     "users": [],
     "firstSeenAt": "2026-12-03T17:30:21.796270+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -674,14 +674,14 @@
     "title": "AIが暗号の安全性を揺るがす発見、米政府が認める　耐量子暗号への移行急ぐ　テック8社も支持",
     "url": "https://japan.cnet.com/article/35255768/",
     "domain": "japan.cnet.com",
-    "count": 87,
+    "count": 88,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255768/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/03/88d5b162a9530e09ed9c40cc0e8c8a09/large.jpg",
     "description": "米政府の3機関は米国時間12月2日、先端AIを開発する米企業から、現在使われている一部の暗号の安全性に影響する発見について報告を受けたとする共同声明を発表した。現時点では「差し迫った広範な脅威」はないと評価する一方、産業界と連携し、耐量子暗号への移行を急ぐ方針を示した。 声明を出したのは、米国家サイバー長官室（ONCD）、国家安全保障局（NSA）、サイバーセキュリティ・インフラ安全保障庁（CISA）。最新のAIモデルが、これまで未解決だった難解な数学問題を解く能力を示しており、通信などのデジタルインフラを守る暗号技術にも影響が及んでいると説明した。報告を寄せた企業名や、影響を受ける暗号方式は…",
     "hatenaDate": "2026-12-03T05:52:14Z",
     "users": [],
     "firstSeenAt": "2026-12-03T16:30:15.894788+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -712,7 +712,7 @@
     "hatenaDate": "2026-12-03T04:22:49Z",
     "users": [],
     "firstSeenAt": "2026-12-03T16:15:13.534063+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -772,7 +772,7 @@
     "hatenaDate": "2026-12-03T02:14:08Z",
     "users": [],
     "firstSeenAt": "2026-12-03T14:45:14.204491+09:00",
-    "lastSeenAt": "2026-12-04T06:15:17.190473+09:00",
+    "lastSeenAt": "2026-12-04T06:30:16.700486+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
