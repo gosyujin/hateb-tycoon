@@ -1,5 +1,19 @@
 [
   {
+    "title": "【西川和久の不定期コラム】 メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた",
+    "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html",
+    "domain": "pc.watch.impress.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html",
+    "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2161/659/H00.jpg",
+    "description": "メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた 今回はRyzen AI Max+ 395にメモリ128GBを搭載したGEEKOMの「A9 Mega」を試用する機会を得たので、レポートをお届けしたい。この高性能なミニPCで、ベンチマークテストはもちろん、Strataで話題のローカルLLM「Inkling 2 Mini」も試してみた。 Ryzen AI Max+ 395にメモリ128GB搭載。デュアル10GbEまで付いたミニPC！ 今回ご紹介するのはA9 Mega。Ryzen AI Max+ 395にメモリ128GB、ストレージ…",
+    "hatenaDate": "2026-12-03T23:31:19Z",
+    "users": [],
+    "firstSeenAt": "2026-12-04T12:00:16.941755+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Rex. The magical, modern terminal.",
     "url": "https://www.superlogical.com/rex",
     "domain": "www.superlogical.com",
@@ -10,7 +24,7 @@
     "hatenaDate": "2026-12-03T22:14:49Z",
     "users": [],
     "firstSeenAt": "2026-12-04T11:45:15.037280+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -18,15 +32,17 @@
     "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
     "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
     "domain": "tech.speee.jp",
-    "count": 9,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
     "screenshot": "https://ogimage.blog.st-hatena.com/6653586347153657344/14729835035347048046/1796351401",
     "description": "※この記事は、2026 Speee Advent Calendar4日目の記事です。 昨日の記事はこちら Speeeには2023年に新卒入社し、今年で4年目になります。この4年間はAIの登場によってソフトウェア開発が大きく進歩した期間でもありますし、エンジニアの仕事のあり方が変化して混乱した期間でもありました。 AIの登場によってエンジニアの業務は変化しましたが、AIとどう向き合っていくかのプラクティスはまだ十分に定まっていない段階だと感じています。 この記事では、私たちのチームがぶつかった3つの失敗を題材に、AIで開発が速くなったときに何を変えるべきだったのかについて、私なりの考えを共有し…",
     "hatenaDate": "2026-12-04T02:31:56Z",
     "users": [],
     "firstSeenAt": "2026-12-04T11:45:15.037280+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality",
@@ -39,35 +55,35 @@
     "hatenaDate": "2026-12-03T10:57:50Z",
     "users": [],
     "firstSeenAt": "2026-12-04T11:00:14.503629+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "非エンジニアがPRを出し合う「事業部の開発基盤」のつくりかた - Nealle Developer's Blog",
     "url": "https://nealle-dev.hatenablog.com/entry/2026/12/04/070000",
     "domain": "nealle-dev.hatenablog.com",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nealle-dev.hatenablog.com/entry/2026/12/04/070000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/1fa88ceb6fb5a863aca7149721ffbc1dbb838a63/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fo%2Fomasumasumasu%2F20261203%2F20261203082841.png",
     "description": "ニーリーでサクセスエンジニアリングチーム(SE)のリードをしています。SEは事業KPIを上げるための開発を、プロダクト本体以外の領域から行うチームです。 プロダクト本体の開発が追いつかないもの、対応できないもの、とりあえず試したいもの、といった隙間を主戦場にしていて、事業に深く入り込んで業務のプロセスから変えていきます。 GASで素早く解くこともあれば、基幹システムを一から作ることもあり、社内では「技術の総合格闘技」と呼ばれています。 どんなチームかはこちらの記事にも書かれているので、興味があればぜひ読んでみてください。 ただ生成AIが広まってからは、現場の人が自分で作れるものが一気に増えて…",
     "hatenaDate": "2026-12-03T23:57:14Z",
     "users": [],
     "firstSeenAt": "2026-12-04T10:45:13.894276+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "社内の1,183件のPRと不具合チケットから、どんな時にバグが起きやすいのか調べてみた - iimon TECH BLOG",
     "url": "https://tech.iimon.co.jp/entry/2026/12/04",
     "domain": "tech.iimon.co.jp",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.iimon.co.jp/entry/2026/12/04",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/a2e0cd334b9e0456ca129ceb184ed00d6258cec4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fiimon-dev%2F20261130%2F20261130203231.png",
     "description": "本記事はiimon Advent Calendar 2026４日目の記事となります！ PRは小さくした方がバグが少なくなるのか、レビューは複数人で見たほうがバグが減るのかとか、普段なんとなく正しいと思っていることが、実際に自社の開発でも当てはまるのか気になったので、約１年半の開発データを使って、1,183件のPRで分析してみました。 なお、今回の分析は弊社の開発データに限ったものであり、バグの原因も推定に基づいています。すべての開発現場に当てはまるわけではないという点をご理解した上で読んで頂けると嬉しいです。 まず、分析をするためにはどのPRがバグの原因になったのかを調べる必要があります。…",
     "hatenaDate": "2026-12-04T01:32:03Z",
     "users": [],
     "firstSeenAt": "2026-12-04T10:45:13.894276+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -83,7 +99,7 @@
     "hatenaDate": "2026-12-03T16:06:27Z",
     "users": [],
     "firstSeenAt": "2026-12-04T10:45:13.894276+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
@@ -97,7 +113,7 @@
     "hatenaDate": "2026-12-03T14:20:27Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:45:21.247978+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -112,7 +128,7 @@
     "hatenaDate": "2026-12-03T08:42:16Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:45:21.247978+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -127,7 +143,7 @@
     "hatenaDate": "2026-12-03T22:36:17Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:15:12.921846+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-html"
   },
@@ -142,7 +158,7 @@
     "hatenaDate": "2026-12-03T23:00:56Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:15:12.921846+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -157,7 +173,7 @@
     "hatenaDate": "2026-12-02T22:39:19Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:15:12.921846+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
@@ -171,7 +187,7 @@
     "hatenaDate": "2026-12-03T13:09:42Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:15:12.921846+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -186,7 +202,7 @@
     "hatenaDate": "2026-12-03T03:12:19Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:15:12.921846+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
@@ -200,7 +216,7 @@
     "hatenaDate": "2026-12-03T22:30:55Z",
     "users": [],
     "firstSeenAt": "2026-12-04T09:00:17.979666+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
@@ -214,7 +230,7 @@
     "hatenaDate": "2026-12-03T23:06:36Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:45:17.059757+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
@@ -228,7 +244,7 @@
     "hatenaDate": "2026-12-03T02:26:23Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:45:17.059757+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -244,7 +260,7 @@
     "hatenaDate": "2026-12-03T02:58:29Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:45:17.059757+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -259,7 +275,7 @@
     "hatenaDate": "2026-12-03T00:23:51Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:45:17.059757+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -267,14 +283,14 @@
     "title": "遺族が最も困る「スマホが開かない」問題を解決へ――死後発動型終活アプリ「SouSou」が実装したパスワード伝達機能「キーバンク」の実力",
     "url": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news044.html",
     "domain": "www.itmedia.co.jp",
-    "count": 7,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/03/news044.html",
     "screenshot": "https://image.itmedia.co.jp/pcuser/articles/2612/03/cover_news044.jpg",
     "description": "古田雄介のデステック探訪（1/2 ページ） 2026年11月1日、デジタル終活アプリ「SouSou」が、死後に重要パスワードを指定した相手に届ける新機能「キーバンク」を実装した。 SouSouのトップ画面に「キーバンク」が追加された（左）。キーバンク専用の鍵（リカバリーキー）を生成した上で設定する（右） 5件までは無料で登録でき、6件以上登録したい場合は4980円を支払ってプレミアムプランに移行すればいい。買い切り型で、以後は無制限に登録できるようになる。利用にはSouSouアプリのインストールと、マイナンバーカードの電子証明書による本人認証が必要だが、いずれも無料で利用可能だ。 なお、受け…",
     "hatenaDate": "2026-12-03T03:03:24Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:45:17.059757+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
@@ -288,35 +304,35 @@
     "hatenaDate": "2026-12-03T00:59:58Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:45:17.059757+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
     "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 61,
+    "count": 64,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2161/822/PC00007.jpg",
     "description": "DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃 2025年後半からPC業界で衝撃が走っている“メモリとストレージの高騰”。2026年1月後半にはメモリの値動きが横ばいとなり、「値上がりの頂点は超えた」かに見えた。 しかし、その後にいったん落ち着いた価格は秋口から再び急騰している。 ここでは、2025年6月から2026年11月までの価格推移をまとめている。 AI向けのデータセンター需要の高まりにより、大手メモリメーカーがそちらへの生産を優先し、PC向けの供給が減っている構図は変わっていない。2026年2月にはMicronが個人向けブランドのCrucialを終了…",
     "hatenaDate": "2026-12-03T21:36:18Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:00:14.890891+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「警察庁推奨アプリ」はなぜ登場した？ 意外と知られていない“国際電話による詐欺”の対策が難しい理由",
     "url": "https://internet.watch.impress.co.jp/docs/special/2159615.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 97,
+    "count": 102,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/special/2159615.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2159/615/rss.jpg",
     "description": "警察庁推奨アプリのひとつ「詐欺対策 by NTTタウンページ」（NTTタウンページ・トビラシステムズ） 特殊詐欺による被害が拡大するなか、2026年3月に「警察庁推奨アプリ」として、「詐欺対策 by NTTタウンページ」（NTTタウンページ・トビラシステムズ）と、「トレンドマイクロ 詐欺バスター Lite」（トレンドマイクロ）の2つのスマートフォンアプリが登場しました。 電話による詐欺は昔から存在していましたが、なぜ、このタイミングで「警察庁推奨アプリ」という認定制度が生まれたのでしょう？ そう聞かれると、これまで同様のものがなかったのに、今どうして「警察庁推奨アプリ」が登場したのか、きちん…",
     "hatenaDate": "2026-12-03T21:42:41Z",
     "users": [],
     "firstSeenAt": "2026-12-04T07:15:15.573379+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
@@ -330,21 +346,21 @@
     "hatenaDate": "2026-12-03T15:50:13Z",
     "users": [],
     "firstSeenAt": "2026-12-04T07:15:15.573379+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持（ビジネス＋IT） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966",
     "domain": "news.yahoo.co.jp",
-    "count": 52,
+    "count": 53,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00188994-biz_plus-000-2-view.jpg?exp=10800",
     "description": "アマゾンやグーグル、マイクロソフト、OpenAIなど8社は12月2日（米国時間）、耐量子暗号（PQC）への移行加速を促す米政府の指針を支持する共同声明を発表した。米国立標準技術研究所（NIST）の標準アルゴリズムへの早期移行を後押しするもので、インターネット全体での実施に向け、組織や政府を支援しているという。 アマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、OpenAI、オラクルの8社は12月2日（米国時間）、耐量子暗号（PQC）への移行を急ぐよう促す米政府の指針を支持する共同声明を発表した。 PQCは、将来の高性能な量子コンピューターでも解読が難しいとされる新…",
     "hatenaDate": "2026-12-03T08:27:45Z",
     "users": [],
     "firstSeenAt": "2026-12-04T07:00:17.718348+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -353,14 +369,14 @@
     "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
     "url": "https://togetter.com/li/2778225",
     "domain": "togetter.com",
-    "count": 134,
+    "count": 135,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778225",
     "screenshot": "https://s.tgstc.com/ogp3/a7069326854d3f1212c9b07e67da07f5-1200x630.jpeg",
     "description": "OpenAI @OpenAI Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of St...",
     "hatenaDate": "2026-12-03T14:53:45Z",
     "users": [],
     "firstSeenAt": "2026-12-04T01:00:16.831064+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -403,7 +419,7 @@
     "hatenaDate": "2026-12-03T13:24:29Z",
     "users": [],
     "firstSeenAt": "2026-12-04T00:15:15.771736+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -454,14 +470,14 @@
     "title": "放置サイトはMuseにまかせよう - ぼくはまちちゃん！",
     "url": "https://blog.hamachiya.jp/entry/muse",
     "domain": "blog.hamachiya.jp",
-    "count": 168,
+    "count": 171,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7ad7d3eef4edcf0e7f15759bcced56b1901fd035/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FH%2FHamachiya2%2F20261202%2F20261202163141.jpg",
     "description": "Xとかで見かけるMuseの活用例だと、サイト巡回や、ニュースや市況のチェックみたいな定期実行に使っている人が多いみたいなんですが、 たぶんMuseが真価を発揮する分野の1つは、サーバー的なものの管理だと思うんですよね。 WordPress入れたままだったりプラグインも全然更新していなかったり総理大臣がPHP更新しろって言ってたり、 AIがAI用のターミナルでコマンドを打って、ファイルを調べて、自分で作業をしてくれます。 SSHが使えないサーバーだとできることは減りますが、FTPだけでもファイルの確認くらいはできます。 あともしWordPressを入れてるサイトなら、MuseにWP-CLIを入…",
     "hatenaDate": "2026-12-02T08:55:58Z",
     "users": [],
     "firstSeenAt": "2026-12-03T22:45:16.970221+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -708,7 +724,7 @@
     "hatenaDate": "2026-12-03T10:23:30Z",
     "users": [],
     "firstSeenAt": "2026-12-03T20:30:16.313088+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -821,14 +837,14 @@
     "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
     "domain": "www.itmedia.co.jp",
-    "count": 224,
+    "count": 226,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/03/2000003702/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003702/10013721/2048",
     "description": "米Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日（現地時間）、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。耐量子暗号への移行をインターネット全体で実装できるよう、組織や政府の支援に取り組んでいるという。 8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同声明として出したもの。 米企業が開発した最先端AIモデルにより、未解決だった高度…",
     "hatenaDate": "2026-12-03T08:37:10Z",
     "users": [],
     "firstSeenAt": "2026-12-03T19:15:14.070314+09:00",
-    "lastSeenAt": "2026-12-04T11:45:15.037280+09:00",
+    "lastSeenAt": "2026-12-04T12:00:16.941755+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4356,21 +4372,6 @@
     "firstSeenAt": "2026-12-01T12:00:15.745911+09:00",
     "lastSeenAt": "2026-12-01T22:15:14.960308+09:00",
     "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
-  },
-  {
-    "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
-    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "domain": "darioamodei.com",
-    "count": 6,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "screenshot": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
-    "description": "I started my career as a biologist, hoping to find better treatments for major diseases, including those which had affected my family and me. I joined the field of AI in 2014 because progress I had seen at the time convinced me that AI would eventually be the most effective way to accelerate thes...",
-    "hatenaDate": "2026-11-30T21:59:12Z",
-    "users": [],
-    "firstSeenAt": "2026-12-01T11:45:13.511193+09:00",
-    "lastSeenAt": "2026-12-01T13:00:15.231418+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   }
