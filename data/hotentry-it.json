@@ -1,18 +1,33 @@
 [
   {
+    "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
+    "url": "https://gigazine.net/news/20261204-minimax-m4/",
+    "domain": "gigazine.net",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261204-minimax-m4/",
+    "screenshot": "https://i.gzn.jp/img/2026/12/04/minimax-m4/00.png",
+    "description": "中国の上海に拠点を置くAI開発企業のMiniMaxが2026年12月4日に新型AIモデル「MiniMax-M4」を発表しました。MiniMax-M4は総パラメーター数が2兆7400億に達する巨大なAIモデルで、プログラミングやAIエージェントとしての性能を高めつつ、高価なメモリへの依存を減らすための新たな仕組みが導入されています。 MiniMax M4:...",
+    "hatenaDate": "2026-12-04T03:04:09Z",
+    "users": [],
+    "firstSeenAt": "2026-12-04T19:30:14.268576+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
+    "bodyTries": 1,
+    "bodyReason": "crawl-delay-too-long"
+  },
+  {
     "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
     "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
     "domain": "gigazine.net",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261204-haru-122b-a10b-preview/",
     "screenshot": "https://i.gzn.jp/img/2026/12/04/haru-122b-a10b-preview/00.png",
     "description": "日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。 Haru-122B-A10B-Preview | higurashi株式会社 https://www.higurashi.ai/ja/haru122b/ higurashiは音声言語基盤モデルや全二重音声対話(Full-duplex Spoken Dialogue)モデルを開発している企業で、2026年11月には日本語対...",
     "hatenaDate": "2026-12-04T03:04:41Z",
     "users": [],
     "firstSeenAt": "2026-12-04T19:15:03.139669+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
@@ -25,37 +40,39 @@
     "hatenaDate": "2026-12-04T00:42:52Z",
     "users": [],
     "firstSeenAt": "2026-12-04T19:00:18.533494+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "人間の脳活動データを大規模言語モデルに直接入力して思考を文章化する技術が登場",
     "url": "https://gigazine.net/news/20261204-thought-transfer-into-qwen/",
     "domain": "gigazine.net",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261204-thought-transfer-into-qwen/",
     "screenshot": "https://i.gzn.jp/img/2026/12/04/thought-transfer-into-qwen/00.png",
     "description": "AIの内部構造や安全性を研究するRuxyTraceが、人間の脳活動データを大規模言語モデル「Qwen2.5-7B」の内部に直接入力し、被験者が頭の中で唱えた文章を復元する実験に成功したと2026年12月3日に発表しました。大規模言語モデル自体に追加学習を施すことなく、小規模なニューラルネットワークを介して人間の脳からAIへ情...",
     "hatenaDate": "2026-12-04T01:59:49Z",
     "users": [],
     "firstSeenAt": "2026-12-04T19:00:18.533494+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 2
+    "bodyTries": 3
   },
   {
     "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/04/5908.html",
     "domain": "www.techno-edge.net",
-    "count": 11,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/04/5908.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/36401.png",
     "description": "楽天証券は12月4日、11月17日に公表した顧客情報の漏えいについて、経緯と原因をまとめた第3報を公表しました。公開前の最終確認に使うステージング環境に外部から不正アクセスがあり、基幹データベースの更新試験のために保存していた本番データの一部を攻撃者が持ち出したと説明しています。 漏えいした情報は11月24日の第2報で公表したものと同じです。氏名、生年月日、住所、電話番号などの個人情報が約441万件で、このうち約322万口座が口座を保有する顧客、約119万件が口座未開設の人の情報です。部店・お客様コードとログインIDに限った漏えいは約1198万口座です。同社は、ログインパスワードと取引暗証番…",
     "hatenaDate": "2026-12-04T08:12:27Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:45:11.339652+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "JR6社の「長距離QRコード切符」はどう実現されるのか　不正利用も対策【鈴木淳也のPay Attention】",
@@ -68,21 +85,21 @@
     "hatenaDate": "2026-12-03T23:52:34Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:45:11.339652+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話",
     "url": "https://togetter.com/li/2778552",
     "domain": "togetter.com",
-    "count": 31,
+    "count": 32,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778552",
     "screenshot": "https://s.tgstc.com/ogp3/415fe3cceb4b151876dc644f336b3f2a-1200x630.jpeg",
     "description": "新しい炊飯器を買ったら子どもたちは喜んでいたのもつかの間、長男が、捨てられるのがかわいそうだといって古い炊飯器の前で手を合わせてさめざめと泣いている。 教えてもいないアニミズムの根幹を垣間見て感動した。 これから魂抜き／魂入れの儀式を行います 魂抜き／魂入れの儀式ええな。家族にモノに未練あり過ぎて全然捨てられん人おるから。今度うちでもやろ。 x.com/washoking/stat… @washoking 炊飯器の神様✨ 今まで美味しくご飯を炊いていただけました。ありがとうございました❗️ ですね😊 @AEzy8IcIDwt4XRr 食べるのが大好きなこともあり、まだ動く炊飯器（釜がボロボロ…",
     "hatenaDate": "2026-12-04T08:12:27Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:15:12.379712+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -96,21 +113,21 @@
     "hatenaDate": "2026-12-04T08:52:15Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:15:12.379712+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券",
     "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
     "domain": "www.rakuten-sec.co.jp",
-    "count": 60,
+    "count": 70,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.rakuten-sec.co.jp/web/info/info20261204-02.html",
     "screenshot": "https://www.rakuten-sec.co.jp/web/shared/images/og-image.gif",
     "description": "2026年11月17日（火）にお知らせした楽天証券株式会社（本社：東京都港区、代表取締役社長：楠 雄治、以下「当社」）で発生したお客様情報の漏えい事案について、引き続き、お客様ならびに関係者の皆様に多大なるご心配とご迷惑をおかけしておりますことを、心より深くお詫び申し上げます。 お客様の大切な情報をお預かりする金融機関として、この事態を重く受け止め、当社では、楽天グループと楽天銀行を中心に、楽天グループ以外からも、専門知見を有するみずほフィナンシャルグループおよび外部専門家なども参加する「調査チーム」を設置し、専門的・公正な観点から事案を分析し、全容解明を進めております。 また、今回の情報漏…",
     "hatenaDate": "2026-12-04T08:16:36Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:15:12.379712+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -126,7 +143,7 @@
     "hatenaDate": "2026-12-04T03:55:37Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:00:14.257308+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -141,7 +158,7 @@
     "hatenaDate": "2026-12-04T00:35:18Z",
     "users": [],
     "firstSeenAt": "2026-12-04T17:45:13.633835+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -156,7 +173,7 @@
     "hatenaDate": "2026-12-04T02:42:56Z",
     "users": [],
     "firstSeenAt": "2026-12-04T17:15:12.507283+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -185,7 +202,7 @@
     "hatenaDate": "2026-12-04T07:27:04Z",
     "users": [],
     "firstSeenAt": "2026-12-04T17:00:17.644299+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -209,14 +226,14 @@
     "title": "Keeping HTTPS Connections Safe in Chrome",
     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
     "domain": "blog.google",
-    "count": 23,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.google/security/keeping-https-connections-safe-in-chrome/",
     "screenshot": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024",
     "description": "Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency. As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA...",
     "hatenaDate": "2026-12-04T06:00:53Z",
     "users": [],
     "firstSeenAt": "2026-12-04T16:45:09.727915+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -224,14 +241,14 @@
     "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
     "url": "https://togetter.com/li/2778513",
     "domain": "togetter.com",
-    "count": 100,
+    "count": 107,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778513",
     "screenshot": "https://s.tgstc.com/ogp3/50f9c02bd8c6ce797ee57b481da3979e-1200x630.jpeg",
     "description": "世の中の理系学部生は、どれだけ頑張っても月1000円のAIに何もかも負けているという事実にどう折り合いをつけているのか気になる 俺は化学系だからまだ研究の道に行けば人である理由が出来るけど学部卒なら文字通りの属人性が全くないし、情報系とか数学系の人はもう院にすら意味なさそう 意味の大きさは理系院＞文系院≫文系学部≧理系学部だと思う 研究と学習には致命的な程の差があるし、学習するにしても文系の方が実生活に活かせると思える 文系なら知識がある一発で生活に価値出せるけど、理系は知識があってかつ計算しないといけなくて、その上で価値が出ない これからは全員高卒で働かせて、並列して自力で勝手に学んだ人だ…",
     "hatenaDate": "2026-12-04T06:57:40Z",
     "users": [],
     "firstSeenAt": "2026-12-04T16:45:09.727915+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -290,7 +307,7 @@
     "hatenaDate": "2026-12-04T03:11:04Z",
     "users": [],
     "firstSeenAt": "2026-12-04T14:15:13.097819+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -304,7 +321,7 @@
     "hatenaDate": "2026-12-04T03:38:37Z",
     "users": [],
     "firstSeenAt": "2026-12-04T14:00:13.539372+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -318,7 +335,7 @@
     "hatenaDate": "2026-12-04T02:18:19Z",
     "users": [],
     "firstSeenAt": "2026-12-04T14:00:13.539372+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -346,7 +363,7 @@
     "hatenaDate": "2026-12-03T14:17:06Z",
     "users": [],
     "firstSeenAt": "2026-12-04T13:45:12.812367+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -369,14 +386,14 @@
     "title": "「今までのやり方」を手放して、AIの工場を建てはじめた1年 - Tabelog Tech Blog",
     "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261204",
     "domain": "tech-blog.tabelog.com",
-    "count": 34,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech-blog.tabelog.com/entry/advent-calendar-20261204",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/8c52f15fee8493210a63b4923d28d234462fc011/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261130%2F20261130172750.png",
     "description": "こんにちは。食べログアドベントカレンダー2026の4日目の記事です。食べログオーダーチームでマネージャーをしている福田です。今日はAIエージェントと一緒に開発のやり方を組み替えた1年の話をします。 食べログオーダーは飲食店向けのモバイルオーダーシステムです。お客様の端末とスタッフのハンディから注文を受け、入店から会計までの店舗オペレーションの中心で動いています。開発チームのミッションは「店舗オペレーションを絶対に止めない」です（以前の記事で詳しく書きました）。 店舗のオペレーションを止めないために、私たちのチームは実績のあるやり方を大事にしてきました。うまくいった手順を変えなければ新しいリス…",
     "hatenaDate": "2026-12-04T00:45:02Z",
     "users": [],
     "firstSeenAt": "2026-12-04T13:30:13.777052+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -412,14 +429,14 @@
     "title": "Web通信技術の枠を超えて ―QUIC、Linux 7.5でカーネルに実装へ | gihyo.jp",
     "url": "https://gihyo.jp/article/2026/12/daily-linux-261204",
     "domain": "gihyo.jp",
-    "count": 29,
+    "count": 30,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gihyo.jp/article/2026/12/daily-linux-261204",
     "screenshot": "https://gihyo.jp/assets/images/ICON/2022/1897_linux_daily_new.png",
     "description": "現在、2026年最後のLinuxカーネルとなる「Linux 7.4」のリリースに向けて順調にRC（リリース候補版）が展開されているが、その次のバージョンであり、2027年最初のリリースとなる予定の「Linux 7.5」に関しても新しい機能の追加が進められている。そのなかでも注目したいアップデートのひとつがUDPベースのトランスポートプロトコル「QUIC（Quick UDP Internet Connections⁠）⁠」のカーネル内部への実装だ。 11月30日、カーネル開発者のXing Long（Red Hat所属）が提出したQUICをメインラインカーネルでサポートするパッチがネットワークサ…",
     "hatenaDate": "2026-12-04T01:42:36Z",
     "users": [],
     "firstSeenAt": "2026-12-04T13:00:17.025297+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -433,7 +450,7 @@
     "hatenaDate": "2026-12-04T00:14:09Z",
     "users": [],
     "firstSeenAt": "2026-12-04T13:00:17.025297+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -489,21 +506,21 @@
     "hatenaDate": "2026-12-03T14:25:34Z",
     "users": [],
     "firstSeenAt": "2026-12-04T12:30:14.527108+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
     "domain": "www.techno-edge.net",
-    "count": 171,
+    "count": 178,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/04/5897.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/36338.png",
     "description": "AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent's Bottleneck」（あなたの野心がエージェントのボトルネックだ）と題した長文の論考をXで公開しました。投稿は日本時間2026年12月2日16時19分。12月4日8時半時点で表示回数は約334万回に達しています。 論考の主張は2つあります。AIエージェントに任せる仕事の大きさは、人間の側が小さく見積もりすぎている。そして目標を大きくしたときに制約となるのは、作る工程ではなく、確かめる・決める・やめる工程だというものです。 Osmani氏が冒頭に置…",
     "hatenaDate": "2026-12-04T00:54:52Z",
     "users": [],
     "firstSeenAt": "2026-12-04T12:15:18.561767+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -548,7 +565,7 @@
     "hatenaDate": "2026-12-03T22:14:49Z",
     "users": [],
     "firstSeenAt": "2026-12-04T11:45:15.037280+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -563,7 +580,7 @@
     "hatenaDate": "2026-12-04T02:31:56Z",
     "users": [],
     "firstSeenAt": "2026-12-04T11:45:15.037280+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -607,7 +624,7 @@
     "hatenaDate": "2026-12-04T01:32:03Z",
     "users": [],
     "firstSeenAt": "2026-12-04T10:45:13.894276+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -835,28 +852,28 @@
     "title": "【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
     "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 113,
+    "count": 115,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2161/822/PC00007.jpg",
     "description": "DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃 2025年後半からPC業界で衝撃が走っている“メモリとストレージの高騰”。2026年1月後半にはメモリの値動きが横ばいとなり、「値上がりの頂点は超えた」かに見えた。 しかし、その後にいったん落ち着いた価格は秋口から再び急騰している。 ここでは、2025年6月から2026年11月までの価格推移をまとめている。 AI向けのデータセンター需要の高まりにより、大手メモリメーカーがそちらへの生産を優先し、PC向けの供給が減っている構図は変わっていない。2026年2月にはMicronが個人向けブランドのCrucialを終了…",
     "hatenaDate": "2026-12-03T21:36:18Z",
     "users": [],
     "firstSeenAt": "2026-12-04T08:00:14.890891+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「警察庁推奨アプリ」はなぜ登場した？ 意外と知られていない“国際電話による詐欺”の対策が難しい理由",
     "url": "https://internet.watch.impress.co.jp/docs/special/2159615.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 165,
+    "count": 167,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/special/2159615.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2159/615/rss.jpg",
     "description": "警察庁推奨アプリのひとつ「詐欺対策 by NTTタウンページ」（NTTタウンページ・トビラシステムズ） 特殊詐欺による被害が拡大するなか、2026年3月に「警察庁推奨アプリ」として、「詐欺対策 by NTTタウンページ」（NTTタウンページ・トビラシステムズ）と、「トレンドマイクロ 詐欺バスター Lite」（トレンドマイクロ）の2つのスマートフォンアプリが登場しました。 電話による詐欺は昔から存在していましたが、なぜ、このタイミングで「警察庁推奨アプリ」という認定制度が生まれたのでしょう？ そう聞かれると、これまで同様のものがなかったのに、今どうして「警察庁推奨アプリ」が登場したのか、きちん…",
     "hatenaDate": "2026-12-03T21:42:41Z",
     "users": [],
     "firstSeenAt": "2026-12-04T07:15:15.573379+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -884,7 +901,7 @@
     "hatenaDate": "2026-12-03T08:27:45Z",
     "users": [],
     "firstSeenAt": "2026-12-04T07:00:17.718348+09:00",
-    "lastSeenAt": "2026-12-04T19:15:03.139669+09:00",
+    "lastSeenAt": "2026-12-04T19:30:14.268576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4355,20 +4372,6 @@
     "users": [],
     "firstSeenAt": "2026-12-01T20:00:19.501006+09:00",
     "lastSeenAt": "2026-12-01T22:15:14.960308+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "最近のWebサイトやスマホアプリで使用されているレイアウト、コンポーネント、インタラクションのまとめ -UI Terms",
-    "url": "https://coliss.com/articles/build-websites/operation/work/dictionary-of-ui-patterns-and-components.html",
-    "domain": "coliss.com",
-    "count": 8,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/coliss.com/articles/build-websites/operation/work/dictionary-of-ui-patterns-and-components.html",
-    "screenshot": "https://coliss.com/wp-content/uploads-202604/2026110801@2x.png",
-    "description": "Webサイトやスマホアプリで使用されているレイアウト、コンポーネント、インタラクション、アニメーションなど、91種類の名称や役割をまとめたオンラインの辞典を紹介します。 ヒーローや固定ヘッダをはじめ、弁当グリッド、コンテナクエリレイアウト、非対称グリッド、ボトムシート、スクリム、フォーカストラップ、シマー、スクラバー、スタッガーなど、聞いたことがあるものやないものもあるかもしれません。 UI Terms -Visual Dictionary of UI Patterns & Components UI Termsは、Webサイトやスマホアプリで使用されるUIのパターンやコンポーネントの名称や…",
-    "hatenaDate": "2026-12-01T00:54:11Z",
-    "users": [],
-    "firstSeenAt": "2026-12-01T19:30:13.887890+09:00",
-    "lastSeenAt": "2026-12-01T21:30:19.726505+09:00",
     "descriptionSource": "body"
   }
 ]
