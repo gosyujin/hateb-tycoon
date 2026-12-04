@@ -1,5 +1,33 @@
 [
   {
+    "title": "aws-vaultからAWS Credential Daemonへ移行してみた | DevelopersIO",
+    "url": "https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/",
+    "domain": "dev.classmethod.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/",
+    "screenshot": "https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790875157/eyecatch/zettwdjcftbeaqfmbezn.png",
+    "description": "これまでローカル開発の AWS 認証には aws-vault を愛用していましたが、re:Invent 2026 で AWS Credential Daemon が登場したので、これを機に移行してみました。 今回は、aws-vault からの移行前後の設定比較や、aws-iam-user プロバイダーではなく aws-login プロバイダーに統一した理由、運用上気になっていた「再認証時の誤アカウントログイン対策」の検証結果についてまとめていきます。 macOS 環境で AWS Credential Daemonがインストール済みである前提で進めます macOS へのインストール手順や基本動…",
+    "hatenaDate": "2026-12-04T13:47:07Z",
+    "users": [],
+    "firstSeenAt": "2026-12-05T03:00:16.200100+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+    "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+    "domain": "www.josys.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.josys.com/jp/news/notice-unauthorized-access-20261204",
+    "screenshot": null,
+    "description": "このたび、当社が提供する「Josys」において第三者による不正アクセスが発生し、お客様にご登録いただいていた外部アプリケーション連携用のアクセスキーが窃取された可能性があることが判明いたしました。 ご利用企業の皆様、ならびに関係する皆様に多大なるご迷惑とご心配をおかけしておりますことを、深くお詫び申し上げます。 当社が提供するサービスの一部に、不正アクセスがありました。不正アクセスが確認された期間は2026年11月30日未明から12月3日11時で、現在影響範囲は調査中です。 対象は、「Josys」のご利用企業が当社サービスと外部アプリケーションをAPIで連携させるために、Josysの連携画面…",
+    "hatenaDate": "2026-12-04T11:10:58Z",
+    "users": [],
+    "firstSeenAt": "2026-12-05T03:00:16.200100+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
     "url": "https://azukiazusa.dev/blog/tanstack-oracles/",
     "domain": "azukiazusa.dev",
@@ -10,7 +38,7 @@
     "hatenaDate": "2026-12-04T13:29:28Z",
     "users": [],
     "firstSeenAt": "2026-12-05T01:45:14.326836+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -26,7 +54,7 @@
     "hatenaDate": "2026-12-04T09:05:50Z",
     "users": [],
     "firstSeenAt": "2026-12-05T01:30:23.150948+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
@@ -40,7 +68,7 @@
     "hatenaDate": "2026-12-04T14:22:56Z",
     "users": [],
     "firstSeenAt": "2026-12-05T01:00:15.364266+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -56,35 +84,35 @@
     "hatenaDate": "2026-12-04T10:27:26Z",
     "users": [],
     "firstSeenAt": "2026-12-05T00:30:14.595990+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが3000円以下で高コスパ」",
     "url": "https://togetter.com/li/2777776",
     "domain": "togetter.com",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2777776",
     "screenshot": "https://s.tgstc.com/ogp3/ab8cb0f9397470d382998bb04103e850-1200x630.jpeg",
     "description": "Amazonブラックフライデーで2個目購入。 Xiaomiのこのイヤホンすごいよ、この値段で低音ちゃんと響いて最高のコスパ。 前にブラックを飛行機内用に買ったけど、ホワイトは家用で。 pic.x.com/Gj3LsvCsJU ブラックフライデーでXiaomi REDMI Buds 8 Liteを2780円で買ったけど、音質に満足。数年前に8000円くらいで買ったAnkerのやつと同程度のクオリティに感じる。 Xiaomi シャオミ REDMI Buds 8 Lite ワイヤレスイヤホン Bluetooth 5.4 ノイズキャンセリング ANC 36時間再生 | iPhone/Android対…",
     "hatenaDate": "2026-12-04T11:00:21Z",
     "users": [],
     "firstSeenAt": "2026-12-05T00:15:15.181237+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話 - Sansan Tech Blog",
     "url": "https://buildersbox.corp-sansan.com/entry/2026/12/04/150000",
     "domain": "buildersbox.corp-sansan.com",
-    "count": 23,
+    "count": 25,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/buildersbox.corp-sansan.com/entry/2026/12/04/150000",
     "screenshot": "https://ogimage.blog.st-hatena.com/10257846132608666252/14729835035344156357/1796364007",
     "description": "こんにちは、技術本部 Bill One EX プロダクト開発部 Mobile Applicationグループに所属しているヤズジュ夢佐です。 私の所属しているチームは、Flutter製のモバイルアプリ「Bill One経費」の開発に携わっています。 このアプリのUnit Test実行やアプリ配布などのCI/CD workflowには、GitHub Actionsを使っています。 長らくGitHub Actionsのrunnerを使っていましたが、2026年8月ごろからBlacksmithのrunnerに乗り換え、CI/CDが安く速くなったので、本記事ではそれについて詳しく話します。 Blac…",
     "hatenaDate": "2026-12-04T12:31:36Z",
     "users": [],
     "firstSeenAt": "2026-12-05T00:00:09.118615+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -128,7 +156,7 @@
     "hatenaDate": "2026-12-04T07:06:51Z",
     "users": [],
     "firstSeenAt": "2026-12-04T22:30:13.124804+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
@@ -156,7 +184,7 @@
     "hatenaDate": "2026-12-04T06:27:01Z",
     "users": [],
     "firstSeenAt": "2026-12-04T21:45:13.978224+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
@@ -184,7 +212,7 @@
     "hatenaDate": "2026-12-04T09:48:14Z",
     "users": [],
     "firstSeenAt": "2026-12-04T21:45:13.978224+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
@@ -220,14 +248,14 @@
     "title": "ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」",
     "url": "https://togetter.com/li/2778630",
     "domain": "togetter.com",
-    "count": 61,
+    "count": 63,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778630",
     "screenshot": "https://s.tgstc.com/ogp3/5cca7e2b0a6c573be8d621688e63f179-1200x630.jpeg",
     "description": "去年くらいまでは確定申告のためにヒイヒイ言っていましたが。ふと思い立って領収書の処理をAIに任せたらあっという間に終わって最高。ついでにお金の管理は全て任せます。もう私はそういうの無理です。ありがとうありがとう @nomizooone 自分がやりたくないことを、やってくれるようになるといきなりギュられてる感じ出てくるよね Auth屋 OAuthとOpenID Connectの本を書いてます @authyasan @nomizooone 領収書の処理ってどうやってるんです？写真撮ってAIにわたしているのですか？ @authyasan 私は会計処理をFreeeでやっているので、MCP経由でエージ…",
     "hatenaDate": "2026-12-04T11:39:27Z",
     "users": [],
     "firstSeenAt": "2026-12-04T21:15:16.723523+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -243,7 +271,7 @@
     "hatenaDate": "2026-12-04T10:37:18Z",
     "users": [],
     "firstSeenAt": "2026-12-04T21:00:22.728062+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
@@ -257,7 +285,7 @@
     "hatenaDate": "2026-12-04T09:05:03Z",
     "users": [],
     "firstSeenAt": "2026-12-04T21:00:22.728062+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
@@ -271,7 +299,7 @@
     "hatenaDate": "2026-12-04T08:33:09Z",
     "users": [],
     "firstSeenAt": "2026-12-04T20:45:14.130115+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -316,7 +344,7 @@
     "hatenaDate": "2026-12-04T08:39:59Z",
     "users": [],
     "firstSeenAt": "2026-12-04T20:45:14.130115+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
@@ -330,7 +358,7 @@
     "hatenaDate": "2026-12-04T09:31:15Z",
     "users": [],
     "firstSeenAt": "2026-12-04T20:30:13.572714+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "bodyStatus": "skip",
     "bodyReason": "no-text"
   },
@@ -402,7 +430,7 @@
     "hatenaDate": "2026-12-04T06:15:20Z",
     "users": [],
     "firstSeenAt": "2026-12-04T20:00:16.262825+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -453,14 +481,14 @@
     "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
     "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
     "domain": "gigazine.net",
-    "count": 18,
+    "count": 20,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261204-haru-122b-a10b-preview/",
     "screenshot": "https://i.gzn.jp/img/2026/12/04/haru-122b-a10b-preview/00.png",
     "description": "日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。 Haru-122B-A10B-Preview | higurashi株式会社 https://www.higurashi.ai/ja/haru122b/ higurashiは音声言語基盤モデルや全二重音声対話(Full-duplex Spoken Dialogue)モデルを開発している企業で、2026年11月には日本語対...",
     "hatenaDate": "2026-12-04T03:04:41Z",
     "users": [],
     "firstSeenAt": "2026-12-04T19:15:03.139669+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -475,7 +503,7 @@
     "hatenaDate": "2026-12-04T00:42:52Z",
     "users": [],
     "firstSeenAt": "2026-12-04T19:00:18.533494+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -499,14 +527,14 @@
     "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/04/5908.html",
     "domain": "www.techno-edge.net",
-    "count": 92,
+    "count": 95,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/04/5908.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/36401.png",
     "description": "楽天証券は12月4日、11月17日に公表した顧客情報の漏えいについて、経緯と原因をまとめた第3報を公表しました。公開前の最終確認に使うステージング環境に外部から不正アクセスがあり、基幹データベースの更新試験のために保存していた本番データの一部を攻撃者が持ち出したと説明しています。 漏えいした情報は11月24日の第2報で公表したものと同じです。氏名、生年月日、住所、電話番号などの個人情報が約441万件で、このうち約322万口座が口座を保有する顧客、約119万件が口座未開設の人の情報です。部店・お客様コードとログインIDに限った漏えいは約1198万口座です。同社は、ログインパスワードと取引暗証番…",
     "hatenaDate": "2026-12-04T08:12:27Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:45:11.339652+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -529,14 +557,14 @@
     "title": "新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話",
     "url": "https://togetter.com/li/2778552",
     "domain": "togetter.com",
-    "count": 90,
+    "count": 91,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778552",
     "screenshot": "https://s.tgstc.com/ogp3/415fe3cceb4b151876dc644f336b3f2a-1200x630.jpeg",
     "description": "新しい炊飯器を買ったら子どもたちは喜んでいたのもつかの間、長男が、捨てられるのがかわいそうだといって古い炊飯器の前で手を合わせてさめざめと泣いている。 教えてもいないアニミズムの根幹を垣間見て感動した。 これから魂抜き／魂入れの儀式を行います 魂抜き／魂入れの儀式ええな。家族にモノに未練あり過ぎて全然捨てられん人おるから。今度うちでもやろ。 x.com/washoking/stat… @washoking 炊飯器の神様✨ 今まで美味しくご飯を炊いていただけました。ありがとうございました❗️ ですね😊 @AEzy8IcIDwt4XRr 食べるのが大好きなこともあり、まだ動く炊飯器（釜がボロボロ…",
     "hatenaDate": "2026-12-04T08:12:27Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:15:12.379712+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -552,21 +580,21 @@
     "hatenaDate": "2026-12-04T08:52:15Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:15:12.379712+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券",
     "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
     "domain": "www.rakuten-sec.co.jp",
-    "count": 284,
+    "count": 287,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.rakuten-sec.co.jp/web/info/info20261204-02.html",
     "screenshot": "https://www.rakuten-sec.co.jp/web/shared/images/og-image.gif",
     "description": "2026年11月17日（火）にお知らせした楽天証券株式会社（本社：東京都港区、代表取締役社長：楠 雄治、以下「当社」）で発生したお客様情報の漏えい事案について、引き続き、お客様ならびに関係者の皆様に多大なるご心配とご迷惑をおかけしておりますことを、心より深くお詫び申し上げます。 お客様の大切な情報をお預かりする金融機関として、この事態を重く受け止め、当社では、楽天グループと楽天銀行を中心に、楽天グループ以外からも、専門知見を有するみずほフィナンシャルグループおよび外部専門家なども参加する「調査チーム」を設置し、専門的・公正な観点から事案を分析し、全容解明を進めております。 また、今回の情報漏…",
     "hatenaDate": "2026-12-04T08:16:36Z",
     "users": [],
     "firstSeenAt": "2026-12-04T18:15:12.379712+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -634,14 +662,14 @@
     "title": "AIとか関係なく、楽しく仕事をするために心がけていること - freee Developers Hub",
     "url": "https://developers.freee.co.jp/entry/enjoying-work-beyond-ai",
     "domain": "developers.freee.co.jp",
-    "count": 80,
+    "count": 81,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.freee.co.jp/entry/enjoying-work-beyond-ai",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/d15e7ebbb4cfdec38e3bad9323f4c78890c8286e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F4298643%2F1645418964512170",
     "description": "こんにちは、債権請求書領域のエンジニアの hachi です。freee Developers Advent Calendar 2026 の12月4日(金)の記事です。 さて、先日会社の同僚と飲んでいたら、「hachi san はいつも仕事を楽しそうにしているのがいいですよね」と言われました。 確かになぁということで、自分が楽しく仕事するために心がけていることを今回は書きます。プログラムは基本的に AI Agent が書くようになったり、企業の情報漏洩が増えたりと、エンジニアにとってはストレスのかかることが増えてきた昨今ですが、できるならみんな楽しく仕事をしたいですよね。何か参考になると嬉しい…",
     "hatenaDate": "2026-12-04T07:27:04Z",
     "users": [],
     "firstSeenAt": "2026-12-04T17:00:17.644299+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -672,7 +700,7 @@
     "hatenaDate": "2026-12-04T06:00:53Z",
     "users": [],
     "firstSeenAt": "2026-12-04T16:45:09.727915+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -687,7 +715,7 @@
     "hatenaDate": "2026-12-04T06:57:40Z",
     "users": [],
     "firstSeenAt": "2026-12-04T16:45:09.727915+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -802,7 +830,7 @@
     "hatenaDate": "2026-12-03T14:17:06Z",
     "users": [],
     "firstSeenAt": "2026-12-04T13:45:12.812367+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -959,7 +987,7 @@
     "hatenaDate": "2026-12-04T00:54:52Z",
     "users": [],
     "firstSeenAt": "2026-12-04T12:15:18.561767+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1019,7 +1047,7 @@
     "hatenaDate": "2026-12-04T02:31:56Z",
     "users": [],
     "firstSeenAt": "2026-12-04T11:45:15.037280+09:00",
-    "lastSeenAt": "2026-12-05T02:45:14.697108+09:00",
+    "lastSeenAt": "2026-12-05T03:00:16.200100+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4346,34 +4374,6 @@
     "users": [],
     "firstSeenAt": "2026-12-02T07:15:14.825742+09:00",
     "lastSeenAt": "2026-12-03T00:30:15.749672+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "Amazon EBS now supports multi-Availability Zone volumes - AWS",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/",
-    "domain": "aws.amazon.com",
-    "count": 15,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/",
-    "screenshot": null,
-    "description": "for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays a…",
-    "hatenaDate": "2026-12-01T05:54:41Z",
-    "users": [],
-    "firstSeenAt": "2026-12-02T06:45:14.839478+09:00",
-    "lastSeenAt": "2026-12-02T11:30:16.937085+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "YAPC::Tokyo 2026で作ったものの話と当日あたりの話 #yapcjapan - にゃんこめも",
-    "url": "https://nyanco15.hatenablog.jp/entry/2026/12/01/213555",
-    "domain": "nyanco15.hatenablog.jp",
-    "count": 10,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/nyanco15.hatenablog.jp/entry/2026/12/01/213555",
-    "screenshot": "https://cdn.image.st-hatena.com/image/scale/f7675cad2e068781cd1363e68335f34bffe7e73f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Fimages%2Ftheme%2Fog-image-1500.png",
-    "description": "YAPC::Tokyo 2026でコアスタッフをやりまして、いろいろ書くことがあるのでまとめて書くこととします。 会場の6階・7階へはエレベーターではなくエスカレーターを利用して欲しい、とアナウンスをしていた。他の利用者にご迷惑になる可能性が高いからというところではあったのだけど、じゃあそのエスカレーターに乗るぞとなった時にアガるものが欲しいので設置。当然ここからだな？というのもわかりやすくなるし。 作ったものとは関係ないけど2階から6階へのエスカレーター長すぎてびっくりするよね。 置く位置も結構こだわりがあり、先述のエスカレーターを利用すると、受付に行くために必ず通る場所。7階に到着してさ…",
-    "hatenaDate": "2026-12-01T12:57:34Z",
-    "users": [],
-    "firstSeenAt": "2026-12-02T05:30:16.722920+09:00",
-    "lastSeenAt": "2026-12-02T10:45:14.848904+09:00",
     "descriptionSource": "body"
   }
 ]
