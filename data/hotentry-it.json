@@ -1,5 +1,33 @@
 [
   {
+    "title": "「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG",
+    "url": "https://tech.speee.jp/entry/collaborative-requirements-definition",
+    "domain": "tech.speee.jp",
+    "count": 9,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/collaborative-requirements-definition",
+    "screenshot": "https://cdn.image.st-hatena.com/image/scale/ae348846b3a140d4dda63500476ab6e1d211255a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnyamadori%2F20261201%2F20261201212257.png",
+    "description": "※この記事は、2026 Speee Advent Calendar5日目の記事です。 昨日の記事はこちら こんにちは、デジタルトランスフォーメーション事業本部のエンジニアの中嶋 学です。 開発の要件定義で、「要件が決まらない」「システムとしてのあるべき姿を議論しているのに、なかなか前に進まない」と足踏みした経験はないでしょうか。 特に社内システムの開発では、業務オペレーションについて現場担当者が一番よく知っていることもあり、仕様の決定を任せようとエンジニアが一歩引いてしまい、仕様が固まるのを待つ形になりがちです。 ただ、複雑な業務ルールや例外パターンを網羅して言語化するのは、普段その業務を行…",
+    "hatenaDate": "2026-12-05T02:46:35Z",
+    "users": [],
+    "firstSeenAt": "2026-12-05T21:00:17.072694+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に【やじうまWatch】",
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161893.html",
+    "domain": "internet.watch.impress.co.jp",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/yajiuma/2161893.html",
+    "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2161/893/yajiuma-watch_4.png",
+    "description": "Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に Windowsに搭載されているIEEE 1394ドライバーが非推奨となったことが明らかになった。 IEEE 1394は、Appleでは「FireWire」、ソニーでは「i.LINK」という名称で呼ばれたかつての高速データ転送規格で、1990年代後半に登場し、USB 2.0と当時は覇権争いを繰り広げた。WindowsではWindows 98から正式サポートされたが、今回、Microsoftが12月1日に発表したWindowsの非推奨機能リストにIEEE 1394のドライバースタックが追加された。Micro…",
+    "hatenaDate": "2026-12-04T03:38:27Z",
+    "users": [],
+    "firstSeenAt": "2026-12-05T21:00:17.072694+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "L・トーバルズ氏、締め切り間際のプルリクエストに激怒--最終的に承諾",
     "url": "https://japan.zdnet.com/article/35255699/",
     "domain": "japan.zdnet.com",
@@ -10,7 +38,7 @@
     "hatenaDate": "2026-12-04T01:16:08Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,49 +52,49 @@
     "hatenaDate": "2026-12-04T12:55:23Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
     "url": "https://pc.watch.impress.co.jp/docs/news/2162097.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2162097.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2162/097/1.jpg",
     "description": "昔のCD/DVD書き込みソフトを入れたままにしているPCは要注意だ。Microsoftは12月2日(米国時間)、10月28日以降に配信されたWindows 11の更新プログラムを適用すると、一部の環境でWindowsが起動しなくなる問題が起きているとして、Windows release healthで告知した。 影響を受けるのはWindows 11 26H2/26H1/25H2/24H2で、10月28日に配信されたKB5127936以降の更新プログラムを適用した環境。更新後に再起動すると、再起動を繰り返したり、Windowsロゴのまま応答しなくなったり、自動修復やWindows回復環境(Wi…",
     "hatenaDate": "2026-12-04T07:55:41Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
     "url": "https://note.com/110416/n/n4bd75dd7586b",
     "domain": "note.com",
-    "count": 7,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/110416/n/n4bd75dd7586b",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/25546c5731116c2beea7cdfc83fa3839d5e93b63.png",
     "description": "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ。そして今回はセキュリティが新たな外圧となっている。 ここで問題になるのは、今回の議論の対象がアプリやフロントエンドにとどまらず、データやドメインといったシステムの中核領域に及ぶことだ。 結論から言えば、非IT系の伝統的企業の内製化の多くは小粒に終わり、中核領域の置き換えには至らない…",
     "hatenaDate": "2026-12-05T05:38:50Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:15:14.186651+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
     "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
     "domain": "news.tv-asahi.co.jp",
-    "count": 41,
+    "count": 48,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.tv-asahi.co.jp/news_politics/articles/900205974.html",
     "screenshot": "https://news.tv-asahi.co.jp/articles_img/900205974_1200.jpg",
     "description": "政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。 政府がおととし3月にスタートさせた「Govbot」。国や自治体の制度について、住民がチャットで相談できるサービスです。 サイトを開くと、17項目のボタンから知りたい内容を選べるほか、キーワードを入力して質問することができます。 「現時点の『Govbot』が、方針は私も大賛成ですけど、あまりAIの実力を使っていなかったり、間違った情報がたくさん出たりする課題…",
     "hatenaDate": "2026-12-05T07:05:21Z",
     "users": [],
     "firstSeenAt": "2026-12-05T19:30:12.712077+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -75,14 +103,14 @@
     "title": "AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -",
     "url": "https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
     "domain": "speakerdeck.com",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
     "screenshot": "https://files.speakerdeck.com/presentations/0bf5cf92f24e43ffad6a7ff8f55678f9/slide_0.jpg?41645700",
     "description": "re:Invent 2026での発表を添えて - Share with private links, password protection, and more control over your work. ENGINEERING COMMUNITY / 15 MIN AIが運用する時代の SaaS DB構成考察 ― re:Invent 2026での発表を添えて ― 人間中心の DB Branching AI中心の運用 開発者が操作・管理 安全な試行錯誤 制約の中で自律実行 AIに運用を任せられる DBは、どんな構成か？ AI-NATIVE SAAS DATABASE / re:Inven…",
     "hatenaDate": "2026-12-05T08:10:43Z",
     "users": [],
     "firstSeenAt": "2026-12-05T19:30:12.712077+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -96,7 +124,7 @@
     "hatenaDate": "2026-12-05T03:09:38Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:45:12.968902+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -104,14 +132,14 @@
     "title": "GitHub - openai/mcpfs: MCP Filesystem Tools",
     "url": "https://github.com/openai/mcpfs",
     "domain": "github.com",
-    "count": 19,
+    "count": 21,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/openai/mcpfs",
     "screenshot": "https://opengraph.githubassets.com/dc1f5c46b55e0d1eb939ed14765fb0a60b61b79da44e5ac92aca0975ead5c939/openai/mcpfs",
     "description": "Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input. mcpfs is a developer ...",
     "hatenaDate": "2026-12-05T00:31:39Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:30:13.796681+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -119,14 +147,14 @@
     "title": "Claude Code のサブスクリプションで e2e を動かす",
     "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
     "domain": "zenn.dev",
-    "count": 20,
+    "count": 22,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/ubie_dev/articles/ec5badae9082af",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--bkkAnf8p--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%2597%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%25A7%2520e2e%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:tsuemura%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VlOWMzMWRhODMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Ubie%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBmODE5ZWI4YjguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ◆ Which model for agent steps? No API key needed during setup. │ ● Vercel AI Gateway (uses AI_GATEWAY_API_KEY from your env) │ ○ OpenRouter │ ○ OpenAI-compatible / local endpoint │ ○ ChatGPT Plus/Pro subs…",
     "hatenaDate": "2026-12-05T01:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:30:13.796681+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -135,14 +163,14 @@
     "title": "M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 - Qiita",
     "url": "https://qiita.com/naunari/items/654b8456e41fae0727c7",
     "domain": "qiita.com",
-    "count": 41,
+    "count": 44,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/naunari/items/654b8456e41fae0727c7",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTI0NDE1JTJGNDdiNTY1MjRjMTljYmVhN2ZiNGNhMTE1YzE0NzEyNDg3YjVlOGYwNiUyRnhfbGFyZ2UucG5nJTNGMTc5MzY3NDczOT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Yjc3MzI2MmNhZDA5NGEyZTI4YWU4NmY1NDk3ZTg3Y2I%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8f6277df9b142a279f563fb35f545c58?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TTM2NSVFNyU5NSU4QyVFOSU5QSU4OCVFNSU4NyVCQSVFOCVCQSVBQiVFMyU4MSVBRSVFMyU4MiVBOCVFMyU4MyVCMyVFMyU4MiVCOCVFMyU4MyU4QiVFMyU4MiVBMiVFMyU4MSU4QyVFMyU4MCU4QyVFNCVCOCU4MCVFNCVCQSVCQSVFNiU4MyU4NSVFMyU4MiVCNyVFMyU4MiVCOSVFMyU4MCU4RCVFMyU4MiU5MiVFNCVCQiVCQiVFMyU4MSU5NSVFMyU4MiU4QyVFMyU4MSU5RiVFMyU4MiU4OSVFMyU4MSVBOSVFMyU4MSU4NiVFNSU4QiU5RCVFMyU4MSVBNCVFMyU4MSU4QiUyMCVFMyU4MCU5QzI1JUU2JThCJUEwJUU3JTgyJUI5JUUzJTgzJUJCNTAwJUU0JUJBJUJBJUU4JUE2JThGJUU2JUE4JUExJUUzJTgxJUFFJUUzJTgzJUFDJUUzJTgyJUFDJUUzJTgyJUI3JUUzJTgzJUJDJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MWU0MGM3MGNkYzQ3NjdiNmNjZjQ5YTk5Yzc4YjA0NDE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBuYXVuYXJpJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZTI3ZjZiMDE3OTE1ZDkyZjZmMWI1NzZkZTRiZTE2ZjU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=80317121d716834a4d7f1a4071af0493",
     "description": "Active Directory Security Advent Calendar 2026 M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 最近見た動画で、一人情シスの天国と地獄を知ったのですが、地獄はともかく天国の世界は色々と考えるのが面白いです。 一人情シスの天国、それはつまりNWからアプリケーションまで、すべてのレイヤーを自分の思い通りのまま決定できる世界、エンジニアとしては絶望の表情を浮かべながら、内心どこかワクワクしてそうな気がします。 「一人情シスとして着任したら、全国に数十拠点を抱えるレ…",
     "hatenaDate": "2026-12-04T23:39:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:15:10.342067+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -158,7 +186,7 @@
     "hatenaDate": "2026-12-04T03:16:10Z",
     "users": [],
     "firstSeenAt": "2026-12-05T17:30:12.565944+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -172,7 +200,7 @@
     "hatenaDate": "2026-12-04T18:18:51Z",
     "users": [],
     "firstSeenAt": "2026-12-05T17:30:12.565944+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -186,7 +214,7 @@
     "hatenaDate": "2026-12-05T03:23:54Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:45:12.103579+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -200,21 +228,21 @@
     "hatenaDate": "2026-12-04T00:13:41Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:15:12.523652+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "秋田の実家は売れなかった。最後は250万円払って引き取ってもらった - どかれふのExcel画廊",
     "url": "https://www.dokarefu.com/entry/jikkajimai_shobun",
     "domain": "www.dokarefu.com",
-    "count": 122,
+    "count": 131,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.dokarefu.com/entry/jikkajimai_shobun",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/9fe67c3872468dcfdc68bd44a82dcd67a0a605b0/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fd%2Fdokarefu%2F20261203%2F20261203152603.jpg",
     "description": "2026年3月で長年勤めた会社を退職し、4月から始めた片付けで、家の中はおおかためどがついた。 「この市は空き家が多く、土地付きでも10万円で売れるかどうかわからない家が多いです。 家を解体して更地にするにも、今は人件費や廃材処理代が高騰していて、300〜400万円はかかります。 でも、これから秋田にも力を入れていきたいので、特別に稟議を通して250万円で引き受けます」とのことだった。 感覚としては、「廃品回収業者に家ごと250万円で引き取ってもらった」のと同じだ。 地元の不動産会社との専任媒介契約は8月末で終わっていたので、電話で解除を伝えた。 ※家の状態や地域によって金額は大きく変わりま…",
     "hatenaDate": "2026-12-03T07:45:02Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:00:15.462692+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -244,7 +272,7 @@
     "hatenaDate": "2026-12-04T11:20:53Z",
     "users": [],
     "firstSeenAt": "2026-12-05T14:45:13.075660+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -252,14 +280,14 @@
     "title": "キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？",
     "url": "https://togetter.com/li/2778857",
     "domain": "togetter.com",
-    "count": 171,
+    "count": 173,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778857",
     "screenshot": "https://s.tgstc.com/ogp3/30688157009c98e0e775bf6ba55d5555-1200x630.jpeg",
     "description": "フォトコンテスト キヤノン 写真 カメラ 画像生成AI 撮影技術 RAWデータ 生成AI AI生成画像 写真家 やっぱり第60回 #キヤノンフォトコンテスト のこれAIじゃないかな ・座卓の下にみちみちに詰められた敷布団とも座布団とも言えない何か ・夏服なのにホットカーペットのような厚手の敷物 ・食器棚の上部に雑貨を飾る…？ これ以外にも不自然な点がいっぱいあるんだけど？？ pic.x.com/Gp0fIMezQG 2026年12月5日現在、編集部では当該作品がAIによって生成されたことを裏付ける決定的な証拠や、今回の疑惑に対する主催者の公式見解を確認できていません。 本まとめは作品の真偽を…",
     "hatenaDate": "2026-12-05T03:01:22Z",
     "users": [],
     "firstSeenAt": "2026-12-05T13:00:08.605465+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -275,7 +303,7 @@
     "hatenaDate": "2026-12-04T22:07:14Z",
     "users": [],
     "firstSeenAt": "2026-12-05T12:30:17.734246+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -289,7 +317,7 @@
     "hatenaDate": "2026-12-04T22:19:15Z",
     "users": [],
     "firstSeenAt": "2026-12-05T11:45:17.057264+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -319,7 +347,7 @@
     "hatenaDate": "2026-12-05T00:50:36Z",
     "users": [],
     "firstSeenAt": "2026-12-05T11:30:12.820312+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -333,7 +361,7 @@
     "hatenaDate": "2026-12-04T23:53:29Z",
     "users": [],
     "firstSeenAt": "2026-12-05T11:15:16.796524+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -348,7 +376,7 @@
     "hatenaDate": "2026-12-04T16:17:28Z",
     "users": [],
     "firstSeenAt": "2026-12-05T11:15:16.796524+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -357,14 +385,14 @@
     "title": "そろそろ Active Directory は終わりにしようか - Qiita",
     "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
     "domain": "qiita.com",
-    "count": 202,
+    "count": 207,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/murasamelabo/items/df5879377310054004a7",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMxLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkYzNTM4ODA3OCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hYmNkODM1OTQ4ZmM0YzdmZGNlNDEwODFjNTg0Y2QwYg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5482d45acab938949836a5159e1fb65f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJTlEJUUzJTgyJThEJUUzJTgxJTlEJUUzJTgyJThEJTIwQWN0aXZlJTIwRGlyZWN0b3J5JTIwJUUzJTgxJUFGJUU3JUI1JTgyJUUzJTgyJThGJUUzJTgyJThBJUUzJTgxJUFCJUUzJTgxJTk3JUUzJTgyJTg4JUUzJTgxJTg2JUUzJTgxJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9Y2E0YzE3YjNlNzM0Yzc1NmY3OTEzMzI3NTkwYzgxYjg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtdXJhc2FtZWxhYm8mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01NWU2OGQ0OTUxODRjYzRiYTIyNTNkMWNjYTg3ZTM5Zg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3b6758fc0ab23b9051421416d88b8860",
     "description": "Active Directory Security Advent Calendar 2026 ※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。 Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「How the Active Directory works 2026」を、GitHub で公開しました。 リポジトリ：https://github.com/murasamelabo/how-ad-works 対象：Windows Server 2…",
     "hatenaDate": "2026-12-04T23:29:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T10:30:12.109323+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -378,7 +406,7 @@
     "hatenaDate": "2026-12-04T13:28:14Z",
     "users": [],
     "firstSeenAt": "2026-12-05T10:00:15.603440+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -387,14 +415,14 @@
     "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
     "domain": "www.nikkei.com",
-    "count": 141,
+    "count": 144,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3974849003122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=f1854d78d187cad98f4be48c90b43d75",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストドクター（博士研究員）を対象に実施したアンケート結果をまとめた。回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したりしていると回答した。 同大数学科博士課程に在籍するアナ・ブランデンベルガー氏らがまとめた。AIを理由に将来の進路や研究計画の変更を決めた人は8%いた。検討を... 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。…",
     "hatenaDate": "2026-12-04T23:26:59Z",
     "users": [],
     "firstSeenAt": "2026-12-05T09:45:21.379367+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -410,7 +438,7 @@
     "hatenaDate": "2026-12-04T22:33:54Z",
     "users": [],
     "firstSeenAt": "2026-12-05T09:30:15.533915+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body"
   },
   {
@@ -466,7 +494,7 @@
     "hatenaDate": "2026-12-04T17:13:48Z",
     "users": [],
     "firstSeenAt": "2026-12-05T07:15:12.938763+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -525,7 +553,7 @@
     "hatenaDate": "2026-12-04T08:05:21Z",
     "users": [],
     "firstSeenAt": "2026-12-05T06:30:10.004093+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
+    "lastSeenAt": "2026-12-05T21:00:17.072694+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4354,33 +4382,5 @@
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など",
-    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
-    "domain": "www.itmedia.co.jp",
-    "count": 11,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/02/2000003619/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003619/10013445/2048",
-    "description": "医療機関向けソリューションなどを提供するメディカルノート（東京都港区）は12月1日、同社サービスが不正アクセスを受け、医療機関向け予約システム「Hospital Manager」で予約した人の氏名・連絡先・予約内容など1万2428件が漏えいしたか、漏えいのおそれがあると発表した。 10月から導入していた富山赤十字病院は、患者48人分の氏名、生年月日、住所、電話番号、メールアドレス、問診内容や健康状態に関する入力情報などが漏えいしたおそれがあると公表した。 厚木市立病院も、最大のべ2800件の患者の氏名、生年月日、性別、住所、電話番号、メールアドレス、予約希望日時、問診や追加質問への回答、健康…",
-    "hatenaDate": "2026-12-02T01:40:41Z",
-    "users": [],
-    "firstSeenAt": "2026-12-02T12:15:15.817013+09:00",
-    "lastSeenAt": "2026-12-02T14:00:17.325243+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "【やじうまミニレビュー】 ソニーの伝説的ヘッドフォンが7,700円で衝撃の復活!! その驚きの実力とは？",
-    "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161036.html",
-    "domain": "pc.watch.impress.co.jp",
-    "count": 15,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161036.html",
-    "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2161/036/01.jpg",
-    "description": "やじうまミニレビューは、1つ持っておくと便利なPC周りのグッズや、ちょっとしたガジェットなど幅広いジャンルの製品を試して紹介するコーナーです。 最近はレトロデザインの有線ヘッドフォンが若い世代を中心に流行している。そんな中、1979年に登場したソニーの初代ウォークマン(TPS-L2)に付属していた伝説のヘッドフォン「MDR-3」のデザインを踏襲したモデルが登場した。それが今回紹介する「MDR-3R」だ。 オリジナルのMDR-3はステレオミニプラグ仕様だったが、 MDR-3RはスマホやPCで音楽を聴く現代のスタイルに合わせてUSB Type-C端子を採用している。 レトロカルチャーと現代のライ…",
-    "hatenaDate": "2026-12-02T00:06:19Z",
-    "users": [],
-    "firstSeenAt": "2026-12-02T12:15:15.817013+09:00",
-    "lastSeenAt": "2026-12-02T15:15:13.445046+09:00",
-    "descriptionSource": "body"
   }
 ]
