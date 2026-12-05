@@ -3,14 +3,14 @@
     "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
     "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
     "domain": "zenn.dev",
-    "count": 8,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/gamella/articles/4b5cdb7db100fc",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--K0Jo4HMS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%2589%25B9%25E5%25BE%25B4%25E9%2587%258F%25E3%2582%2584%25E5%2588%2586%25E6%259E%2590%25E3%2583%25AD%25E3%2582%25B0%25E3%2581%258C%25E9%25A3%25BD%25E5%2592%258C%25E3%2581%2599%25E3%2582%258B%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AB%2520DuckDB%2520%25C3%2597%2520S3%2520%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25E4%25BD%258E%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E6%2599%2582%25E7%25B3%25BB%25E5%2588%2597%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25AF%25E3%2581%25A8%25E3%2581%259D%25E3%2581%25AE%25E6%25B4%25BB%25E7%2594%25A8%25E6%2596%25B9%25E6%25B3%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Tomoya%2520Kitayama%2520%257C%2520...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ0MTFiOWQ1NzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon Redshift にも組み込み、分散処理版の DuckDB Scales とあわせて、DuckDB が AWS 分析基盤のユニバーサルエンジン（標準エンジン）になることが確定しました。 エンタープライズ案件では Snowflake を利用する…",
     "hatenaDate": "2026-12-05T13:14:41Z",
     "users": [],
     "firstSeenAt": "2026-12-06T05:15:14.097350+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +24,7 @@
     "hatenaDate": "2026-12-05T18:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-06T04:45:13.358533+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -39,7 +39,7 @@
     "hatenaDate": "2026-12-03T04:21:43Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:15:12.985436+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,21 +53,21 @@
     "hatenaDate": "2026-12-05T12:26:15Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:15:12.985436+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話 - Qiita",
     "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
     "domain": "qiita.com",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDM4NjklMkZwcm9maWxlLWltYWdlcyUyRjE1NzEyOTgwNTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTE5NDUwMzQyZGU5ZGZlNTEwOTcwOTUwOTMxZjk5N2Vl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df503a6b213ea904bbf859ecaad575b95?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg0JTg2JUU1JUJDJUIxJUU2JTgwJUE3JUUzJTgxJUEwJUUzJTgyJTg5JUUzJTgxJTkxJUUzJTgxJUFFV2ViJUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUUzJTgyJTkyJUUzJTgxJUE0JUUzJTgxJThGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgwJTgxMzUlRTclQTglQUUlRTklQTElOUUlRTMlODElQUUlRTYlOTQlQkIlRTYlOTIlODMlRTYlODklOEIlRTYlQjMlOTUlRTMlODElQUUlRTglQTclQTMlRTglQUElQUMlRTYlOUMlQUMlRTMlODIlOTIlRTYlOUIlQjglRTMlODElODQlRTMlODElOUYlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1iZWY1ZjQzNDIxODE1NmU4YjU0N2IyYzY5ZDdhMzliZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0YW11cmFfXzI0NiZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWJjNDRlNDY1ZDYwNmYzZDUxNTg3MDhkODQ4MWFlOWMx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=03ef63496ea5abd46314e8c64aa63b28",
     "description": "生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？ 「脆弱性について記事や書籍を読んでなんとなくわかった（...ような気がする...）」 そんな人に向けて、この記事では手軽に各種脆弱性を攻撃できる教育用Spring Bootアプリ「EasyBuggy Boot」（OSS）とその解説書「脆弱性を攻撃してみよう！」について紹介します。 脆弱性に関する学習は、どうしても座学中心になりがちです。しかし、実際に攻…",
     "hatenaDate": "2026-12-03T12:05:38Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:00:13.684203+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -81,7 +81,7 @@
     "hatenaDate": "2026-12-05T13:17:34Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:45:13.428514+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -90,28 +90,28 @@
     "title": "『Yahoo!メールで名前や件名等を無断で7年以上外部送信していた』とLINEヤフーが発表「ガバガバすぎて」ただ流出事件は過去に何回もあって法律に抵触する可能性",
     "url": "https://togetter.com/li/2778955",
     "domain": "togetter.com",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778955",
     "screenshot": "https://s.tgstc.com/ogp3/6582d34b63256ab02a1329de736fac3a-1200x630.jpeg",
     "description": "LINEヤフー Yahoo!メール アプリ 外部送信 不祥事 通信の秘密 個人情報漏洩 電気通信事業法 LINEヤフー、Yahoo!メールなどの個人情報を無断で外部送信 最長7年 nikkei.com/article/DGXZQO… 日経「データ・調査報道センター」公式アカウント。NIKKEI Investigation/消えゆく沃野/売られる位置情報/マンション不都合な真実/テック社会の罠/フェンタニル密輸問題/知の未来図/エビデンス不全/ニッポン華僑100万人時代/記事の写真・映像・テキストの転載、改変、AIを用いた加工処理は固くお断りします。 LINEヤフー、Yahoo!メールで名前や…",
     "hatenaDate": "2026-12-05T08:28:02Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:30:14.842162+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？",
     "url": "https://miyakawataku.hatenablog.com/entry/20261205/1796479829",
     "domain": "miyakawataku.hatenablog.com",
-    "count": 24,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/miyakawataku.hatenablog.com/entry/20261205/1796479829",
     "screenshot": "https://ogimage.blog.st-hatena.com/6435988827676299513/14729835035349234292/1796479829",
     "description": "サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に残業を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞2026年12月5日） 記事によると政府は、「攻撃の調査・分析や脆弱性対策といった業務」を、労働基準法33条が言う「臨時の必要がある場合」に含めようとしている。これが実現すると、該当する業務について、36条にもとづく労使協定（サブロク協定）の範囲を超えて、あるいは協定が存在しなくても、会社が労働者に残業を命じられるよう…",
     "hatenaDate": "2026-12-05T14:11:36Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:30:14.842162+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -120,14 +120,14 @@
     "title": "PRレビューのダブルミートプロキシ問題",
     "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
     "domain": "zenn.dev",
-    "count": 30,
+    "count": 32,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/9448158b5e898f",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--JxQGEBm_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:PR%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%25AE%25E3%2583%2580%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259F%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25AD%25E3%2582%25B7%25E5%2595%258F%25E9%25A1%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubのPRのコメント欄に貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaude Codeへコピペして修正してプッシュ 16時、レビュワーが再びAIに「指摘した点は直っているかチェックして」と聞き、AIの問題なさそうな返事を見てにっこり満足気味のLGTM 「ミート・プロキシ」はエンジニアであるグルーン氏がブログ記事『Don't be a mea…",
     "hatenaDate": "2026-12-05T09:21:32Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:15:12.677207+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -143,7 +143,7 @@
     "hatenaDate": "2026-12-04T19:53:17Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:00:13.903753+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -158,7 +158,7 @@
     "hatenaDate": "2026-12-04T15:36:34Z",
     "users": [],
     "firstSeenAt": "2026-12-05T22:45:13.474550+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -186,7 +186,7 @@
     "hatenaDate": "2026-12-04T04:30:48Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:45:12.939288+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -200,7 +200,7 @@
     "hatenaDate": "2026-12-05T09:02:07Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:30:09.766329+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -208,28 +208,28 @@
     "title": "身の回りをすべてMuseに丸投げしてみた | ドクセル",
     "url": "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
     "domain": "www.docswell.com",
-    "count": 32,
+    "count": 34,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.docswell.com/s/rimulab9/5GN3J4-20261204",
     "screenshot": "https://bcdn.docswell.com/page/GEW1X28672.jpg?width=480",
     "description": "<script async class=\"docswell-embed\" src=\"https://www.docswell.com/assets/libs/docswell-embed/docswell-embed.min.js\" data-src=\"https://www.docswell.com/slide/5GN3J4/embed\" data-aspect=\"0.5635\"></script><div class=\"docswell-link\"><a href=\"https://www.docswell.com/s/rimulab9/5GN3J4-20261204\">身の回りをすべて…",
     "hatenaDate": "2026-12-05T03:15:11Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:30:09.766329+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG",
     "url": "https://tech.speee.jp/entry/collaborative-requirements-definition",
     "domain": "tech.speee.jp",
-    "count": 85,
+    "count": 87,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/collaborative-requirements-definition",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/ae348846b3a140d4dda63500476ab6e1d211255a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnyamadori%2F20261201%2F20261201212257.png",
     "description": "※この記事は、2026 Speee Advent Calendar5日目の記事です。 昨日の記事はこちら こんにちは、デジタルトランスフォーメーション事業本部のエンジニアの中嶋 学です。 開発の要件定義で、「要件が決まらない」「システムとしてのあるべき姿を議論しているのに、なかなか前に進まない」と足踏みした経験はないでしょうか。 特に社内システムの開発では、業務オペレーションについて現場担当者が一番よく知っていることもあり、仕様の決定を任せようとエンジニアが一歩引いてしまい、仕様が固まるのを待つ形になりがちです。 ただ、複雑な業務ルールや例外パターンを網羅して言語化するのは、普段その業務を行…",
     "hatenaDate": "2026-12-05T02:46:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:00:17.072694+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -259,7 +259,7 @@
     "hatenaDate": "2026-12-04T01:16:08Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -287,21 +287,21 @@
     "hatenaDate": "2026-12-04T07:55:41Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
     "url": "https://note.com/110416/n/n4bd75dd7586b",
     "domain": "note.com",
-    "count": 87,
+    "count": 88,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/110416/n/n4bd75dd7586b",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/8624e2dea471c8d17a67023e2bbdd192c8aec043.png",
     "description": "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ。そして今回はセキュリティが新たな外圧となっている。 ここで問題になるのは、今回の議論の対象がアプリやフロントエンドにとどまらず、データやドメインといったシステムの中核領域に及ぶことだ。 結論から言えば、非IT系の伝統的企業の内製化の多くは小粒に終わり、中核領域の置き換えには至らない…",
     "hatenaDate": "2026-12-05T05:38:50Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:15:14.186651+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -310,14 +310,14 @@
     "title": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
     "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
     "domain": "news.tv-asahi.co.jp",
-    "count": 243,
+    "count": 245,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.tv-asahi.co.jp/news_politics/articles/900205974.html",
     "screenshot": "https://news.tv-asahi.co.jp/articles_img/900205974_1200.jpg",
     "description": "政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。 政府がおととし3月にスタートさせた「Govbot」。国や自治体の制度について、住民がチャットで相談できるサービスです。 サイトを開くと、17項目のボタンから知りたい内容を選べるほか、キーワードを入力して質問することができます。 「現時点の『Govbot』が、方針は私も大賛成ですけど、あまりAIの実力を使っていなかったり、間違った情報がたくさん出たりする課題…",
     "hatenaDate": "2026-12-05T07:05:21Z",
     "users": [],
     "firstSeenAt": "2026-12-05T19:30:12.712077+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -333,7 +333,7 @@
     "hatenaDate": "2026-12-05T08:10:43Z",
     "users": [],
     "firstSeenAt": "2026-12-05T19:30:12.712077+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -347,7 +347,7 @@
     "hatenaDate": "2026-12-05T03:09:38Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:45:12.968902+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -362,7 +362,7 @@
     "hatenaDate": "2026-12-05T00:31:39Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:30:13.796681+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -370,14 +370,14 @@
     "title": "Claude Code のサブスクリプションで e2e を動かす",
     "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
     "domain": "zenn.dev",
-    "count": 52,
+    "count": 53,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/ubie_dev/articles/ec5badae9082af",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--bkkAnf8p--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%2597%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2581%25A7%2520e2e%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:tsuemura%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VlOWMzMWRhODMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Ubie%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBmODE5ZWI4YjguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ◆ Which model for agent steps? No API key needed during setup. │ ● Vercel AI Gateway (uses AI_GATEWAY_API_KEY from your env) │ ○ OpenRouter │ ○ OpenAI-compatible / local endpoint │ ○ ChatGPT Plus/Pro subs…",
     "hatenaDate": "2026-12-05T01:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:30:13.796681+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -393,7 +393,7 @@
     "hatenaDate": "2026-12-04T23:39:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:15:10.342067+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -430,14 +430,14 @@
     "title": "形式手法特論：Lean における帰納法と Knaster-Tarski の不動点定理 #kernelvm / Kernel VM Study Hokuriku Part 9",
     "url": "https://speakerdeck.com/ytaka23/kernelvm-hokuriku-09-001",
     "domain": "speakerdeck.com",
-    "count": 58,
+    "count": 59,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/ytaka23/kernelvm-hokuriku-09-001",
     "screenshot": "https://files.speakerdeck.com/presentations/6540776aa706416e9ffde4574e901b99/slide_0.jpg?41637161",
     "description": "形式手法特論：Lean における帰納法と Knaster-Tarski の不動点定理 #ker... Sponsored · Your Podcast. Everywhere. Effortlessly. Share. Educate. Inspire. Entertain. You do you. We'll handle the rest. → 形式手法特論：Lean における帰納法と Knaster-Tarski の不動点定理 #kernelvm / Kernel VM Study Hokuriku Part 9 近頃、Riemann 予想のニュースにも登場した Lean が注目を集め…",
     "hatenaDate": "2026-12-05T03:23:54Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:45:12.103579+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -465,7 +465,7 @@
     "hatenaDate": "2026-12-03T07:45:02Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:00:15.462692+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -510,7 +510,7 @@
     "hatenaDate": "2026-12-05T03:01:22Z",
     "users": [],
     "firstSeenAt": "2026-12-05T13:00:08.605465+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -570,7 +570,7 @@
     "hatenaDate": "2026-12-05T00:50:36Z",
     "users": [],
     "firstSeenAt": "2026-12-05T11:30:12.820312+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -615,7 +615,7 @@
     "hatenaDate": "2026-12-04T23:29:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T10:30:12.109323+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -629,7 +629,7 @@
     "hatenaDate": "2026-12-04T13:28:14Z",
     "users": [],
     "firstSeenAt": "2026-12-05T10:00:15.603440+09:00",
-    "lastSeenAt": "2026-12-06T06:00:09.192665+09:00",
+    "lastSeenAt": "2026-12-06T06:15:12.770684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
