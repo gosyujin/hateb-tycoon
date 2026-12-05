@@ -3,14 +3,14 @@
     "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
     "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
     "domain": "zenn.dev",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/gamella/articles/4b5cdb7db100fc",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--K0Jo4HMS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%2589%25B9%25E5%25BE%25B4%25E9%2587%258F%25E3%2582%2584%25E5%2588%2586%25E6%259E%2590%25E3%2583%25AD%25E3%2582%25B0%25E3%2581%258C%25E9%25A3%25BD%25E5%2592%258C%25E3%2581%2599%25E3%2582%258B%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AB%2520DuckDB%2520%25C3%2597%2520S3%2520%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25E4%25BD%258E%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E6%2599%2582%25E7%25B3%25BB%25E5%2588%2597%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25AF%25E3%2581%25A8%25E3%2581%259D%25E3%2581%25AE%25E6%25B4%25BB%25E7%2594%25A8%25E6%2596%25B9%25E6%25B3%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Tomoya%2520Kitayama%2520%257C%2520...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ0MTFiOWQ1NzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon Redshift にも組み込み、分散処理版の DuckDB Scales とあわせて、DuckDB が AWS 分析基盤のユニバーサルエンジン（標準エンジン）になることが確定しました。 エンタープライズ案件では Snowflake を利用する…",
     "hatenaDate": "2026-12-05T13:14:41Z",
     "users": [],
     "firstSeenAt": "2026-12-06T05:15:14.097350+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +24,7 @@
     "hatenaDate": "2026-12-05T18:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-06T04:45:13.358533+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -39,22 +39,24 @@
     "hatenaDate": "2026-12-03T04:21:43Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:15:12.985436+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "#28 Rex",
     "url": "https://blog.lai.so/2026-12-05/",
     "domain": "blog.lai.so",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.lai.so/2026-12-05/",
     "screenshot": "https://storage.ghost.io/c/56/fe/56fe3d7d-496d-4589-b45d-1a480143aeda/content/images/size/w1200/2026/12/rex-og.jpg",
     "description": "前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Windows や Linux、Android のクライアントアプリはまだアルファ版でDiscordから申し込みが必要です。 ただ、筆者は Rex の本質的な価値はクライアントアプリではなくてサーバーサイド含めたエージェントが実行される基盤側だと認識しています。そのことについて書いてゆきます。 A termi…",
     "hatenaDate": "2026-12-05T12:26:15Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:15:12.985436+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話 - Qiita",
@@ -67,21 +69,21 @@
     "hatenaDate": "2026-12-03T12:05:38Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:00:13.684203+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIで失敗しがちなHTMLコーディング",
     "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
     "domain": "speakerdeck.com",
-    "count": 29,
+    "count": 30,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/clockmaker/261205-ai-slop",
     "screenshot": "https://files.speakerdeck.com/presentations/0e594e13a76d47d19268e21646de810e/slide_0.jpg?41646807",
     "description": "AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによる困った書き方を紹介します。 2026年12月5日の「MTDDC Meetup Tokyo 2026」にて発表。 https://mtddc2026.mt-tokyo.net/session/RoomA-04.html Share with private links, password pr…",
     "hatenaDate": "2026-12-05T13:17:34Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:45:13.428514+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -90,14 +92,14 @@
     "title": "『Yahoo!メールで名前や件名等を無断で7年以上外部送信していた』とLINEヤフーが発表「ガバガバすぎて」ただ流出事件は過去に何回もあって法律に抵触する可能性",
     "url": "https://togetter.com/li/2778955",
     "domain": "togetter.com",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2778955",
     "screenshot": "https://s.tgstc.com/ogp3/6582d34b63256ab02a1329de736fac3a-1200x630.jpeg",
     "description": "LINEヤフー Yahoo!メール アプリ 外部送信 不祥事 通信の秘密 個人情報漏洩 電気通信事業法 LINEヤフー、Yahoo!メールなどの個人情報を無断で外部送信 最長7年 nikkei.com/article/DGXZQO… 日経「データ・調査報道センター」公式アカウント。NIKKEI Investigation/消えゆく沃野/売られる位置情報/マンション不都合な真実/テック社会の罠/フェンタニル密輸問題/知の未来図/エビデンス不全/ニッポン華僑100万人時代/記事の写真・映像・テキストの転載、改変、AIを用いた加工処理は固くお断りします。 LINEヤフー、Yahoo!メールで名前や…",
     "hatenaDate": "2026-12-05T08:28:02Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:30:14.842162+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,7 +113,7 @@
     "hatenaDate": "2026-12-05T14:11:36Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:30:14.842162+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -120,14 +122,14 @@
     "title": "PRレビューのダブルミートプロキシ問題",
     "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
     "domain": "zenn.dev",
-    "count": 32,
+    "count": 33,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/9448158b5e898f",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--JxQGEBm_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:PR%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%25AE%25E3%2583%2580%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259F%25E3%2583%25BC%25E3%2583%2588%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25AD%25E3%2582%25B7%25E5%2595%258F%25E9%25A1%258C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubのPRのコメント欄に貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaude Codeへコピペして修正してプッシュ 16時、レビュワーが再びAIに「指摘した点は直っているかチェックして」と聞き、AIの問題なさそうな返事を見てにっこり満足気味のLGTM 「ミート・プロキシ」はエンジニアであるグルーン氏がブログ記事『Don't be a mea…",
     "hatenaDate": "2026-12-05T09:21:32Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:15:12.677207+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -143,7 +145,7 @@
     "hatenaDate": "2026-12-04T19:53:17Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:00:13.903753+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -158,7 +160,7 @@
     "hatenaDate": "2026-12-04T15:36:34Z",
     "users": [],
     "firstSeenAt": "2026-12-05T22:45:13.474550+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -186,7 +188,7 @@
     "hatenaDate": "2026-12-04T04:30:48Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:45:12.939288+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -200,7 +202,7 @@
     "hatenaDate": "2026-12-05T09:02:07Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:30:09.766329+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -215,21 +217,23 @@
     "hatenaDate": "2026-12-05T03:15:11Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:30:09.766329+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG",
     "url": "https://tech.speee.jp/entry/collaborative-requirements-definition",
     "domain": "tech.speee.jp",
-    "count": 91,
+    "count": 95,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/collaborative-requirements-definition",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/ae348846b3a140d4dda63500476ab6e1d211255a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnyamadori%2F20261201%2F20261201212257.png",
     "description": "※この記事は、2026 Speee Advent Calendar5日目の記事です。 昨日の記事はこちら こんにちは、デジタルトランスフォーメーション事業本部のエンジニアの中嶋 学です。 開発の要件定義で、「要件が決まらない」「システムとしてのあるべき姿を議論しているのに、なかなか前に進まない」と足踏みした経験はないでしょうか。 特に社内システムの開発では、業務オペレーションについて現場担当者が一番よく知っていることもあり、仕様の決定を任せようとエンジニアが一歩引いてしまい、仕様が固まるのを待つ形になりがちです。 ただ、複雑な業務ルールや例外パターンを網羅して言語化するのは、普段その業務を行…",
     "hatenaDate": "2026-12-05T02:46:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:00:17.072694+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -252,14 +256,14 @@
     "title": "L・トーバルズ氏、締め切り間際のプルリクエストに激怒--最終的に承諾",
     "url": "https://japan.zdnet.com/article/35255699/",
     "domain": "japan.zdnet.com",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.zdnet.com/article/35255699/",
     "screenshot": "https://japan.zdnet.com/storage/2026/12/02/6ac2d4fafa7c9b71a314381fb9c0fc48/large-image-2-1.jpg",
     "description": "感謝祭の直前、「Linux」の生みの親であるLinus Torvalds氏が久々に怒りを爆発させた。「Linux 7.4-rc5」に関して、68個のファイルに4万1204行のコードを追加する94コミットのプルリクエスト（PR）が出されたことを受けて、Torvalds氏は以下のように不満をぶちまけた。 何かを修正するとき、自分自身やAIがバグを混入させることは決してないと考えるのをやめろ。 われわれがリリース候補版を提供し、数週間かけて状況を落ち着かせていることには、それなりの理由がある。 「4万1197行の追加」があっても、その大部分はコンパイルされないから、あるいは、他の箇所の修正だから、…",
     "hatenaDate": "2026-12-04T01:16:08Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -287,21 +291,21 @@
     "hatenaDate": "2026-12-04T07:55:41Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
     "url": "https://note.com/110416/n/n4bd75dd7586b",
     "domain": "note.com",
-    "count": 88,
+    "count": 89,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/110416/n/n4bd75dd7586b",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/8624e2dea471c8d17a67023e2bbdd192c8aec043.png",
     "description": "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ。そして今回はセキュリティが新たな外圧となっている。 ここで問題になるのは、今回の議論の対象がアプリやフロントエンドにとどまらず、データやドメインといったシステムの中核領域に及ぶことだ。 結論から言えば、非IT系の伝統的企業の内製化の多くは小粒に終わり、中核領域の置き換えには至らない…",
     "hatenaDate": "2026-12-05T05:38:50Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:15:14.186651+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -310,14 +314,14 @@
     "title": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
     "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
     "domain": "news.tv-asahi.co.jp",
-    "count": 249,
+    "count": 250,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.tv-asahi.co.jp/news_politics/articles/900205974.html",
     "screenshot": "https://news.tv-asahi.co.jp/articles_img/900205974_1200.jpg",
     "description": "政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。 政府がおととし3月にスタートさせた「Govbot」。国や自治体の制度について、住民がチャットで相談できるサービスです。 サイトを開くと、17項目のボタンから知りたい内容を選べるほか、キーワードを入力して質問することができます。 「現時点の『Govbot』が、方針は私も大賛成ですけど、あまりAIの実力を使っていなかったり、間違った情報がたくさん出たりする課題…",
     "hatenaDate": "2026-12-05T07:05:21Z",
     "users": [],
     "firstSeenAt": "2026-12-05T19:30:12.712077+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -333,7 +337,7 @@
     "hatenaDate": "2026-12-05T08:10:43Z",
     "users": [],
     "firstSeenAt": "2026-12-05T19:30:12.712077+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -347,7 +351,7 @@
     "hatenaDate": "2026-12-05T03:09:38Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:45:12.968902+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -362,7 +366,7 @@
     "hatenaDate": "2026-12-05T00:31:39Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:30:13.796681+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -377,7 +381,7 @@
     "hatenaDate": "2026-12-05T01:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:30:13.796681+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -386,14 +390,14 @@
     "title": "M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 - Qiita",
     "url": "https://qiita.com/naunari/items/654b8456e41fae0727c7",
     "domain": "qiita.com",
-    "count": 94,
+    "count": 95,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/naunari/items/654b8456e41fae0727c7",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTI0NDE1JTJGNDdiNTY1MjRjMTljYmVhN2ZiNGNhMTE1YzE0NzEyNDg3YjVlOGYwNiUyRnhfbGFyZ2UucG5nJTNGMTc5MzY3NDczOT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9Yjc3MzI2MmNhZDA5NGEyZTI4YWU4NmY1NDk3ZTg3Y2I%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8f6277df9b142a279f563fb35f545c58?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TTM2NSVFNyU5NSU4QyVFOSU5QSU4OCVFNSU4NyVCQSVFOCVCQSVBQiVFMyU4MSVBRSVFMyU4MiVBOCVFMyU4MyVCMyVFMyU4MiVCOCVFMyU4MyU4QiVFMyU4MiVBMiVFMyU4MSU4QyVFMyU4MCU4QyVFNCVCOCU4MCVFNCVCQSVCQSVFNiU4MyU4NSVFMyU4MiVCNyVFMyU4MiVCOSVFMyU4MCU4RCVFMyU4MiU5MiVFNCVCQiVCQiVFMyU4MSU5NSVFMyU4MiU4QyVFMyU4MSU5RiVFMyU4MiU4OSVFMyU4MSVBOSVFMyU4MSU4NiVFNSU4QiU5RCVFMyU4MSVBNCVFMyU4MSU4QiUyMCVFMyU4MCU5QzI1JUU2JThCJUEwJUU3JTgyJUI5JUUzJTgzJUJCNTAwJUU0JUJBJUJBJUU4JUE2JThGJUU2JUE4JUExJUUzJTgxJUFFJUUzJTgzJUFDJUUzJTgyJUFDJUUzJTgyJUI3JUUzJTgzJUJDJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MWU0MGM3MGNkYzQ3NjdiNmNjZjQ5YTk5Yzc4YjA0NDE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBuYXVuYXJpJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZTI3ZjZiMDE3OTE1ZDkyZjZmMWI1NzZkZTRiZTE2ZjU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=80317121d716834a4d7f1a4071af0493",
     "description": "Active Directory Security Advent Calendar 2026 M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 最近見た動画で、一人情シスの天国と地獄を知ったのですが、地獄はともかく天国の世界は色々と考えるのが面白いです。 一人情シスの天国、それはつまりNWからアプリケーションまで、すべてのレイヤーを自分の思い通りのまま決定できる世界、エンジニアとしては絶望の表情を浮かべながら、内心どこかワクワクしてそうな気がします。 「一人情シスとして着任したら、全国に数十拠点を抱えるレ…",
     "hatenaDate": "2026-12-04T23:39:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:15:10.342067+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -437,7 +441,7 @@
     "hatenaDate": "2026-12-05T03:23:54Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:45:12.103579+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -465,7 +469,7 @@
     "hatenaDate": "2026-12-03T07:45:02Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:00:15.462692+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -510,7 +514,7 @@
     "hatenaDate": "2026-12-05T03:01:22Z",
     "users": [],
     "firstSeenAt": "2026-12-05T13:00:08.605465+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -570,7 +574,7 @@
     "hatenaDate": "2026-12-05T00:50:36Z",
     "users": [],
     "firstSeenAt": "2026-12-05T11:30:12.820312+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -615,7 +619,7 @@
     "hatenaDate": "2026-12-04T23:29:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T10:30:12.109323+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body"
   },
   {
@@ -629,7 +633,7 @@
     "hatenaDate": "2026-12-04T13:28:14Z",
     "users": [],
     "firstSeenAt": "2026-12-05T10:00:15.603440+09:00",
-    "lastSeenAt": "2026-12-06T06:30:15.374717+09:00",
+    "lastSeenAt": "2026-12-06T06:45:13.728148+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
