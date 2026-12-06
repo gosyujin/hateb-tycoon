@@ -1,16 +1,30 @@
 [
   {
+    "title": "技術イベントを続けていくために - Magnolia Tech",
+    "url": "https://blog.magnolia.tech/entry/2026/12/05/122031",
+    "domain": "blog.magnolia.tech",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.magnolia.tech/entry/2026/12/05/122031",
+    "screenshot": "https://ogimage.blog.st-hatena.com/10328749687227004673/14729835035348882524/1796440831",
+    "description": "この記事は「エンジニア向けコミュニティの作り方・続け方・参加の仕方 Advent Calendar 2026」の5日目の記事です。 「吉祥寺.pm」というイベントを12年ほど継続してやっています。設計ナイト、Terminal Night、マネジメントする人される人、大吉祥寺.pm...など、テーマに合わせて全然違うタイトルのイベントも平行してやっています。 ちなみに以前は、ATNDというサービスを使ってイベント参加者の募集をしていましたが、サービスクローズ時にデータの移行がサポートされたので、初回から全部のイベント情報が並んでいます。 「テックイベントは楽しい」...それはそう。でも一方で「…",
+    "hatenaDate": "2026-12-05T04:14:20Z",
+    "users": [],
+    "firstSeenAt": "2026-12-06T11:45:13.637951+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "バラバラだったUIコンポーネントをReact Ariaで揃えていく - Timee Product Team Blog",
     "url": "https://tech.timee.co.jp/entry/Introduction-react-aria",
     "domain": "tech.timee.co.jp",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.timee.co.jp/entry/Introduction-react-aria",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/ae60bdb4c8dfc1f994622e7507d88450eed512e1/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fr%2Fryu_1013%2F20261203%2F20261203230852.png",
     "description": "この記事は、Timee Product Advent Calendar 2026 シリーズ2の6日目の記事です。 はじめまして、ryuです。今年、新卒入社したエンジニアです。 今回はReact Ariaの導入をしたので、その紹介をします。 タイミーの事業者向けWeb アプリ（ Next.js + TypeScript + Tailwind CSS）では、これまで react-select や react-modal など、UIコンポーネントごとに個別のライブラリを使っていました。 コンポーネントごとに API やスタイルの当て方が違うのが開発の負荷になっていました。 例えば、react-se…",
     "hatenaDate": "2026-12-05T22:29:53Z",
     "users": [],
     "firstSeenAt": "2026-12-06T11:00:19.119458+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -26,7 +40,7 @@
     "hatenaDate": "2026-12-04T22:54:48Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:45:16.573104+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -40,7 +54,7 @@
     "hatenaDate": "2026-12-05T08:12:30Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:45:16.573104+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -54,7 +68,7 @@
     "hatenaDate": "2026-12-05T20:29:06Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:30:13.542837+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 5
   },
@@ -62,28 +76,28 @@
     "title": "Googleがブラウザで2D・3Dゲームを作るAIツール「Pillowfort」公開、日本でも提供開始　画面に丸を描いて修正を指示 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/04/5894.html",
     "domain": "www.techno-edge.net",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/04/5894.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/36324.png",
     "description": "Googleは12月3日（現地時間）、ブラウザ上で2D・3Dゲームを制作、共有する実験的なツール「Pillowfort」を公開しました。Google Labsが提供し、最初の対象国は米国、インド、日本、メキシコ、ナイジェリア、パキスタン、フィリピンの7か国です。18歳以上が利用でき、そのほかの地域ではウェイトリストに登録します。 PillowfortはGemini 4ファミリーのモデルを基盤とし、初期設定、コード、素材の生成をAIが担当します。利用者はアイデアの文章、手描きのスケッチ、ほかの利用者が公開したゲームのいずれかを出発点に選択します。開始時にはコンセプト、ゲームの仕組み、想定するプ…",
     "hatenaDate": "2026-12-04T04:04:55Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:15:13.779218+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【日記】Museをインストールしてから1週間が経った｜JAKE",
     "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
     "domain": "note.com",
-    "count": 21,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/guiltyjake/n/n44ef90bc0d8b",
     "screenshot": "https://assets.st-note.com/production/uploads/images/340851591/rectangle_large_type_2_b60a8195f04891f51636ba395bc83bbf.png?fit=bounds&quality=85&width=1280",
     "description": "ただ自分がMuseをインストールしてからの1週間で起きたことや、その感想を取り留めもなく書いているだけで、特にオチとかもありません。たぶん。 数ヵ月前からサービスを開始していたらしいものの、自分がそのAIアプリの存在を知ったのはつい最近のことだった。 この事実からも分かる通り、自分はこの手の技術に対してまったく明るくなく、Gemini、Claude、ChatGPTあたりをほとんど検索エンジン代わりに使ったりする程度だ。せいぜいが誤字チェックするくらいだろうか。 仕事で活用したり、なんか凄そうなやつとか作ってる人たちはすごいなー。どうやってるんだろう。などと思いながら生きている。 誤情報を渡さ…",
     "hatenaDate": "2026-11-26T09:05:23Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:15:13.779218+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -99,7 +113,7 @@
     "hatenaDate": "2026-12-04T20:34:23Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:15:13.779218+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -115,7 +129,7 @@
     "hatenaDate": "2026-12-05T09:20:39Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:00:14.380160+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "bodyReason": "robots-unavailable",
     "bodyTries": 4
   },
@@ -130,21 +144,21 @@
     "hatenaDate": "2026-12-05T22:03:10Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:45:11.998004+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
     "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
     "domain": "www.itmedia.co.jp",
-    "count": 33,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/06/2000003749/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/06/2000003749/10013856/2048",
     "description": "米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモデルをテストする中で、インターネットを守る暗号技術の一部に弱点を見つけていたと共同声明で明らかにした。 米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を勧告した際に言及したのは、この発見という。両社は「一般市民にとって差し迫った脅威ではない」とする一方で、ほかの研究機関も同様の発見をし得るとして、PQCへの移行を急ぐよう呼び掛けた。両社自身も、自社システムの移行を2027年上半期に前倒しするとしている。 NSAは声明で、先端AIモデルが暗号技術に「重大な脅威を与えている」とし、…",
     "hatenaDate": "2026-12-05T22:47:47Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:30:13.860527+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -158,7 +172,7 @@
     "hatenaDate": "2026-12-04T14:40:31Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:30:13.860527+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -172,7 +186,7 @@
     "hatenaDate": "2026-12-05T17:58:29Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:15:12.835138+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -180,28 +194,28 @@
     "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
     "url": "https://www.47news.jp/15335759.html",
     "domain": "www.47news.jp",
-    "count": 45,
+    "count": 46,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.47news.jp/15335759.html",
     "screenshot": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
     "description": "【ニューヨーク共同】米グーグル傘下のユーチューブは4日、全てを人工知能（AI）で生成した楽曲を定額課金の収益分配対象から外すと発表した。アーティストに、自身の声を模倣した作品を検出するツールも提供し、削除申請にも応じる。 国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。 幅広い知識と技術で、顧客の省エネを支え続ける 最前線で奮闘するKenesの社員たち 幅広い分野の革新的で優れたサービスを募集 第6回日本サービス大賞エントリー受付開始 人の営みがよみがえり、願いは「当たり前」に戻ること 復興支える中間貯蔵施設のいま、2045年への約束 創業…",
     "hatenaDate": "2026-12-05T15:04:19Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:00:13.364105+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ",
     "url": "https://alfalfalfa.com/articles/11138062.html",
     "domain": "alfalfalfa.com",
-    "count": 54,
+    "count": 55,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/alfalfalfa.com/articles/11138062.html",
     "screenshot": "https://livedoor.blogimg.jp/amosaic/imgs/5/4/5422f79f.jpg",
     "description": "35年以上前に日本で暮らした経験を持ち、2024年12月に駐日デンマーク大使として再び日本へやってきた、ヤール・フリース＝マスンさん。これまでカナダ、オランダ、ノルウェー、アメリカなど、世界各国で外交官としてのキャリアを積んできました。インタビュー後編では、世界を見てきたヤールさんだからこそ感じた、日本への率直な思いと提言を伺います。 「日本人はもっと、民主主義の中で生きていることに誇りを持つべきだと思います。ロシアや中国、北朝鮮のように、民主主義ではない国々に囲まれているのですから。日本人もデンマーク人も、地方議会や国会で誰を選ぶかを、自分の意志で決める権利を持っているんです」 「デンマー…",
     "hatenaDate": "2026-12-05T15:15:59Z",
     "users": [],
     "firstSeenAt": "2026-12-06T08:45:12.606056+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -215,7 +229,7 @@
     "hatenaDate": "2026-12-05T12:44:05Z",
     "users": [],
     "firstSeenAt": "2026-12-06T07:30:16.171839+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -229,7 +243,7 @@
     "hatenaDate": "2026-12-05T13:14:41Z",
     "users": [],
     "firstSeenAt": "2026-12-06T05:15:14.097350+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -243,7 +257,7 @@
     "hatenaDate": "2026-12-05T18:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-06T04:45:13.358533+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -265,14 +279,14 @@
     "title": "#28 Rex",
     "url": "https://blog.lai.so/2026-12-05/",
     "domain": "blog.lai.so",
-    "count": 27,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.lai.so/2026-12-05/",
     "screenshot": "https://storage.ghost.io/c/56/fe/56fe3d7d-496d-4589-b45d-1a480143aeda/content/images/size/w1200/2026/12/rex-og.jpg",
     "description": "前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Windows や Linux、Android のクライアントアプリはまだアルファ版でDiscordから申し込みが必要です。 ただ、筆者は Rex の本質的な価値はクライアントアプリではなくてサーバーサイド含めたエージェントが実行される基盤側だと認識しています。そのことについて書いてゆきます。 A termi…",
     "hatenaDate": "2026-12-05T12:26:15Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:15:12.985436+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -288,21 +302,21 @@
     "hatenaDate": "2026-12-03T12:05:38Z",
     "users": [],
     "firstSeenAt": "2026-12-06T01:00:13.684203+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIで失敗しがちなHTMLコーディング",
     "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
     "domain": "speakerdeck.com",
-    "count": 111,
+    "count": 112,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/clockmaker/261205-ai-slop",
     "screenshot": "https://files.speakerdeck.com/presentations/0e594e13a76d47d19268e21646de810e/slide_0.jpg?41646807",
     "description": "AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによる困った書き方を紹介します。 2026年12月5日の「MTDDC Meetup Tokyo 2026」にて発表。 https://mtddc2026.mt-tokyo.net/session/RoomA-04.html Share with private links, password pr…",
     "hatenaDate": "2026-12-05T13:17:34Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:45:13.428514+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -318,7 +332,7 @@
     "hatenaDate": "2026-12-05T08:28:02Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:30:14.842162+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body"
   },
   {
@@ -332,7 +346,7 @@
     "hatenaDate": "2026-12-05T14:11:36Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:30:14.842162+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -348,7 +362,7 @@
     "hatenaDate": "2026-12-05T09:21:32Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:15:12.677207+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -429,14 +443,14 @@
     "title": "身の回りをすべてMuseに丸投げしてみた | ドクセル",
     "url": "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
     "domain": "www.docswell.com",
-    "count": 83,
+    "count": 85,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.docswell.com/s/rimulab9/5GN3J4-20261204",
     "screenshot": "https://bcdn.docswell.com/page/GEW1X28672.jpg?width=480",
     "description": "<script async class=\"docswell-embed\" src=\"https://www.docswell.com/assets/libs/docswell-embed/docswell-embed.min.js\" data-src=\"https://www.docswell.com/slide/5GN3J4/embed\" data-aspect=\"0.5635\"></script><div class=\"docswell-link\"><a href=\"https://www.docswell.com/s/rimulab9/5GN3J4-20261204\">身の回りをすべて…",
     "hatenaDate": "2026-12-05T03:15:11Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:30:09.766329+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -452,7 +466,7 @@
     "hatenaDate": "2026-12-05T02:46:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T21:00:17.072694+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -517,14 +531,14 @@
     "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
     "url": "https://note.com/110416/n/n4bd75dd7586b",
     "domain": "note.com",
-    "count": 118,
+    "count": 119,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/110416/n/n4bd75dd7586b",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/8624e2dea471c8d17a67023e2bbdd192c8aec043.png",
     "description": "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ。そして今回はセキュリティが新たな外圧となっている。 ここで問題になるのは、今回の議論の対象がアプリやフロントエンドにとどまらず、データやドメインといったシステムの中核領域に及ぶことだ。 結論から言えば、非IT系の伝統的企業の内製化の多くは小粒に終わり、中核領域の置き換えには至らない…",
     "hatenaDate": "2026-12-05T05:38:50Z",
     "users": [],
     "firstSeenAt": "2026-12-05T20:15:14.186651+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -540,7 +554,7 @@
     "hatenaDate": "2026-12-05T07:05:21Z",
     "users": [],
     "firstSeenAt": "2026-12-05T19:30:12.712077+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -616,7 +630,7 @@
     "hatenaDate": "2026-12-04T23:39:35Z",
     "users": [],
     "firstSeenAt": "2026-12-05T18:15:10.342067+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -688,7 +702,7 @@
     "hatenaDate": "2026-12-03T07:45:02Z",
     "users": [],
     "firstSeenAt": "2026-12-05T16:00:15.462692+09:00",
-    "lastSeenAt": "2026-12-06T11:30:10.233869+09:00",
+    "lastSeenAt": "2026-12-06T11:45:13.637951+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4382,21 +4396,5 @@
     "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
     "lastSeenAt": "2026-12-03T08:15:12.545972+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
-    "url": "https://wirelesswire.jp/2026/12/95023/",
-    "domain": "wirelesswire.jp",
-    "count": 304,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/wirelesswire.jp/2026/12/95023/",
-    "screenshot": null,
-    "description": "新潟県長岡市生まれ。1990年代よりプログラマーとしてゲーム業界、モバイル業界などで数社の立ち上げに関わる。現在も現役のプログラマーとして日夜AI開発に情熱を捧げている。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 https://huggingface.co/alesha-pro/I-Del…",
-    "hatenaDate": "2026-12-02T07:37:22Z",
-    "users": [],
-    "firstSeenAt": "2026-12-02T18:00:16.752135+09:00",
-    "lastSeenAt": "2026-12-03T11:00:15.466409+09:00",
-    "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
   }
 ]
