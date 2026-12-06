@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-04T12:47:52Z",
     "users": [],
     "firstSeenAt": "2026-12-06T16:00:14.883184+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +24,7 @@
     "hatenaDate": "2026-12-06T01:48:55Z",
     "users": [],
     "firstSeenAt": "2026-12-06T16:00:14.883184+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,21 +38,21 @@
     "hatenaDate": "2026-12-06T00:43:08Z",
     "users": [],
     "firstSeenAt": "2026-12-06T15:30:13.317243+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG",
     "url": "https://tech.speee.jp/entry/solve-once-never-again",
     "domain": "tech.speee.jp",
-    "count": 54,
+    "count": 58,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/solve-once-never-again",
     "screenshot": "https://ogimage.blog.st-hatena.com/6653586347153657344/14729835035346725765/1796524200",
     "description": "※この記事は、2026 Speee Advent Calendar6日目の記事です。 昨日の記事はこちら 開発基盤グループは、各事業部からの依頼を受けながら、各サービスの基盤を横断的に支えるチームです。2025年の後半にかけて、その依頼は月あたりの件数で倍に増えました。私たちはそれに対応しつつも、仕事全体のうち、基盤として提供できる価値を増やす開発投資に充てる割合を約4割から6割近くまで引き上げました。この記事では、その過程で特に大事だった、一つひとつの問題を理解し、考え抜いて型にしていく取り組みについてお話しします。 DX事業本部には、イエウールやヌリカエ、ケアスルなど複数のサービスがあり…",
     "hatenaDate": "2026-12-06T02:31:23Z",
     "users": [],
     "firstSeenAt": "2026-12-06T14:45:13.450832+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -61,14 +61,14 @@
     "title": "富士通の新技術「PHOTON」を論文から自力で再現したら、LLMが6.4倍速くなった件！！！｜Kiyoyuki Shingu",
     "url": "https://note.com/kiyo_shin/n/n65182286adea",
     "domain": "note.com",
-    "count": 51,
+    "count": 54,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/kiyo_shin/n/n65182286adea",
     "screenshot": "https://assets.st-note.com/production/uploads/images/345327187/rectangle_large_type_2_bb85eedc4c8226d8d296c441f7ff7b55.png?fit=bounds&quality=85&width=1280",
     "description": "簡単に説明すると、従来のTransformerがトークン単位でコンテキストを扱うのに対し、PHOTONはコンテキストを階層的に圧縮し、必要な情報を復元しながら生成するアーキテクチャです。 これによって、長いコンテキストを処理する際のKVキャッシュへのアクセス負荷を抑え、メモリ効率と推論速度の向上を図っています。 今回は、この論文で提案されている技術を参考に、既存のLLMに適用する形で独自に実装してみました。 https://huggingface.co/isichan-ai/Inkling-2-Mini-Unlock-GGUF PHOTON版では、元モデルのGGUFに加え、圧縮・復元用の追加…",
     "hatenaDate": "2026-12-05T22:35:12Z",
     "users": [],
     "firstSeenAt": "2026-12-06T14:30:13.532931+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -84,7 +84,7 @@
     "hatenaDate": "2026-12-05T19:02:48Z",
     "users": [],
     "firstSeenAt": "2026-12-06T13:15:12.508027+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -99,7 +99,7 @@
     "hatenaDate": "2026-12-06T02:01:03Z",
     "users": [],
     "firstSeenAt": "2026-12-06T13:15:12.508027+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -114,21 +114,21 @@
     "hatenaDate": "2026-12-04T14:52:02Z",
     "users": [],
     "firstSeenAt": "2026-12-06T13:00:18.980656+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "米AI、ネットの脆弱性発見　大手2社が声明、将来的に影響も（共同通信） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e",
     "domain": "news.yahoo.co.jp",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000014-kyodonews-000-3-view.jpg?exp=10800",
     "description": "【ニューヨーク共同】米人工知能（AI）開発企業のアンソロピックとオープンAIは5日、インターネットの安全性に関わる暗号技術に脆弱性をそれぞれ発見したとの共同声明を発表した。両社はすぐに脅威にならないと説明しているが、ネット空間を通じた通信の秘密やビジネス取引の安全性に将来的に影響する可能性がある。 両社は未発表の先端AIモデルのテスト中、この問題を発見、既に米政府に報告したという。これを受け、米国家安全保障局（NSA）は2日、政府機関やシステム開発企業に対し、既存の暗号技術から次世代の技術に移行するよう要請した。 両社はこの最先端の耐量子計算機暗号が、今回脆弱性が発見された暗号技術とは「異な…",
     "hatenaDate": "2026-12-06T02:19:20Z",
     "users": [],
     "firstSeenAt": "2026-12-06T12:30:13.766220+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -142,7 +142,7 @@
     "hatenaDate": "2026-12-06T03:11:49Z",
     "users": [],
     "firstSeenAt": "2026-12-06T12:30:13.766220+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 6
   },
@@ -157,7 +157,7 @@
     "hatenaDate": "2026-12-05T04:14:20Z",
     "users": [],
     "firstSeenAt": "2026-12-06T11:45:13.637951+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -171,7 +171,7 @@
     "hatenaDate": "2026-12-05T22:29:53Z",
     "users": [],
     "firstSeenAt": "2026-12-06T11:00:19.119458+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -180,14 +180,14 @@
     "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？ - Qiita",
     "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464",
     "domain": "qiita.com",
-    "count": 104,
+    "count": 106,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/TooMe/items/d7a8c1821456a5db8464",
     "screenshot": null,
     "description": "「個人情報流出のお知らせとお詫び」というメールが届いたり、どこかの会社から情報が漏洩したというニュースが流れてきたり。 「パスキーはパスワードより安全」とよく言われますが、なぜ安全なのかを自分の言葉で説明できますか？（私はできなかった） 昨今、情報漏洩だけにとどまらず、QRコード決済を狙ったマルウェアなど、攻撃の手段が多様化してきました。 その被害に遭わないためにも、そしてそれ以上に、自分のサービスでそういった事象を引き起こさせないためにも、認証と認可について理解を深めることは大切です。 パスキーの話に入る前に、まずは土台となる「認証」と「認可」の違いをおさらいしておきます。 英語も Aut…",
     "hatenaDate": "2026-12-04T22:54:48Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:45:16.573104+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -203,7 +203,7 @@
     "hatenaDate": "2026-12-05T08:12:30Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:45:16.573104+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -217,7 +217,7 @@
     "hatenaDate": "2026-12-05T20:29:06Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:30:13.542837+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 5
   },
@@ -232,21 +232,21 @@
     "hatenaDate": "2026-12-04T04:04:55Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:15:13.779218+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【日記】Museをインストールしてから1週間が経った｜JAKE",
     "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
     "domain": "note.com",
-    "count": 143,
+    "count": 146,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/guiltyjake/n/n44ef90bc0d8b",
     "screenshot": "https://assets.st-note.com/production/uploads/images/340851591/rectangle_large_type_2_b60a8195f04891f51636ba395bc83bbf.png?fit=bounds&quality=85&width=1280",
     "description": "ただ自分がMuseをインストールしてからの1週間で起きたことや、その感想を取り留めもなく書いているだけで、特にオチとかもありません。たぶん。 数ヵ月前からサービスを開始していたらしいものの、自分がそのAIアプリの存在を知ったのはつい最近のことだった。 この事実からも分かる通り、自分はこの手の技術に対してまったく明るくなく、Gemini、Claude、ChatGPTあたりをほとんど検索エンジン代わりに使ったりする程度だ。せいぜいが誤字チェックするくらいだろうか。 仕事で活用したり、なんか凄そうなやつとか作ってる人たちはすごいなー。どうやってるんだろう。などと思いながら生きている。 誤情報を渡さ…",
     "hatenaDate": "2026-11-26T09:05:23Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:15:13.779218+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -262,7 +262,7 @@
     "hatenaDate": "2026-12-04T20:34:23Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:15:13.779218+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -278,7 +278,7 @@
     "hatenaDate": "2026-12-05T09:20:39Z",
     "users": [],
     "firstSeenAt": "2026-12-06T10:00:14.380160+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "bodyReason": "robots-unavailable",
     "bodyTries": 4
   },
@@ -293,7 +293,7 @@
     "hatenaDate": "2026-12-05T22:03:10Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:45:11.998004+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -307,7 +307,7 @@
     "hatenaDate": "2026-12-05T22:47:47Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:30:13.860527+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -321,7 +321,7 @@
     "hatenaDate": "2026-12-04T14:40:31Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:30:13.860527+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -335,7 +335,7 @@
     "hatenaDate": "2026-12-05T17:58:29Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:15:12.835138+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -343,14 +343,14 @@
     "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
     "url": "https://www.47news.jp/15335759.html",
     "domain": "www.47news.jp",
-    "count": 101,
+    "count": 102,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.47news.jp/15335759.html",
     "screenshot": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
     "description": "【ニューヨーク共同】米グーグル傘下のユーチューブは4日、全てを人工知能（AI）で生成した楽曲を定額課金の収益分配対象から外すと発表した。アーティストに、自身の声を模倣した作品を検出するツールも提供し、削除申請にも応じる。 国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。 幅広い知識と技術で、顧客の省エネを支え続ける 最前線で奮闘するKenesの社員たち 幅広い分野の革新的で優れたサービスを募集 第6回日本サービス大賞エントリー受付開始 人の営みがよみがえり、願いは「当たり前」に戻ること 復興支える中間貯蔵施設のいま、2045年への約束 創業…",
     "hatenaDate": "2026-12-05T15:04:19Z",
     "users": [],
     "firstSeenAt": "2026-12-06T09:00:13.364105+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -364,7 +364,7 @@
     "hatenaDate": "2026-12-05T15:15:59Z",
     "users": [],
     "firstSeenAt": "2026-12-06T08:45:12.606056+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -378,7 +378,7 @@
     "hatenaDate": "2026-12-05T12:44:05Z",
     "users": [],
     "firstSeenAt": "2026-12-06T07:30:16.171839+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -392,7 +392,7 @@
     "hatenaDate": "2026-12-05T13:14:41Z",
     "users": [],
     "firstSeenAt": "2026-12-06T05:15:14.097350+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body"
   },
   {
@@ -406,7 +406,7 @@
     "hatenaDate": "2026-12-05T18:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-06T04:45:13.358533+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -465,7 +465,7 @@
     "hatenaDate": "2026-12-05T13:17:34Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:45:13.428514+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -495,7 +495,7 @@
     "hatenaDate": "2026-12-05T14:11:36Z",
     "users": [],
     "firstSeenAt": "2026-12-06T00:30:14.842162+09:00",
-    "lastSeenAt": "2026-12-06T17:50:24.350605+09:00",
+    "lastSeenAt": "2026-12-06T18:00:16.006612+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
