@@ -1,16 +1,30 @@
 [
   {
+    "title": "フィッシング耐性のあるアカウントリカバリー手段の現状",
+    "url": "https://zenn.dev/kinmemodoki/articles/0dcd4ac8188ed9",
+    "domain": "zenn.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kinmemodoki/articles/0dcd4ac8188ed9",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--WSPubIlY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2595%25E3%2582%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25B0%25E8%2580%2590%25E6%2580%25A7%25E3%2581%25AE%25E3%2581%2582%25E3%2582%258B%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25AA%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25AA%25E3%2583%25BC%25E6%2589%258B%25E6%25AE%25B5%25E3%2581%25AE%25E7%258F%25BE%25E7%258A%25B6%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kinmemodoki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2g3akI0Zlg3VktZZ2luRmVFUTk4djc1aTViTHhibjFMbzJRbWxPPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "https://qiita.com/advent-calendar/2026/iddance パスキーにはフィッシング耐性がある。一方でパスキーロストした際のフォールバックでフィッシングに弱い認証手段で本人確認ができてしまうと、サービスとしてはフィッシング耐性がないことになる。 この記事では2026年におけるパスキーリカバリーとして有力視されている認証手段の現状を整理する。 まず１つはDigital Credentials API（DC API）経由でDigital Credentialの情報を取得し、本人確認を行う方法。そのなかでも、「スマートフォンのマイナンバーカード」の属性情報を用いて…",
+    "hatenaDate": "2026-12-06T18:01:59Z",
+    "users": [],
+    "firstSeenAt": "2026-12-07T17:22:52.714787+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "skills/skills/frontend-design/SKILL.md at main · anthropics/skills",
     "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
     "domain": "github.com",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
     "screenshot": "https://opengraph.githubassets.com/b1c1dbd4469d5fd2d4f82ec76d0ccba09f97baa29cf6b065a6358cce800cbe48/anthropics/skills",
     "description": "Approach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's. This client has already rejected proposals that felt cliché or templated, and is paying for a distinctive point of view: make deliberate, opinionate...",
     "hatenaDate": "2026-06-16T14:46:32Z",
     "users": [],
     "firstSeenAt": "2026-12-07T17:15:21.042804+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -25,7 +39,7 @@
     "hatenaDate": "2026-12-06T22:54:12Z",
     "users": [],
     "firstSeenAt": "2026-12-07T17:15:21.042804+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -39,35 +53,35 @@
     "hatenaDate": "2026-12-07T00:14:45Z",
     "users": [],
     "firstSeenAt": "2026-12-07T17:15:21.042804+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った - Qiita",
     "url": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
     "domain": "qiita.com",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzNTExNTY4JTJGYjhjM2ExMDU4ZGM5NmQ5NDA2NTc0NTQzZGMwYjdlOWViZDllY2I2MSUyRnhfbGFyZ2UucG5nJTNGMTc5NjI1OTMxMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTZjYWIyMWUyYWYyZTYzNzliMDgyYzRhNDRhZTgyZDc%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D20835962cff26c4a85a8ccb84161380c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JUFGJTlEJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgyJThCJUU5JTk2JTkzJUUzJTgxJUFCJTIwTExNJTIwJUUzJTgxJThDJUU2JTlDJTg5JUU2JTlDJTlCJUUzJTgxJUFBJUU1JUEzJUIyJUU4JUIyJUI3JUUzJTgzJUFCJUUzJTgzJUJDJUUzJTgzJUFCJUUzJTgyJTkyJUU2JThFJUEyJUUzJTgxJTk3JUU3JUI2JTlBJUUzJTgxJTkxJUUzJTgyJThCJUUzJTgzJUFCJUUzJTgzJUJDJUUzJTgzJTk3JUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9N2EyM2FlNTJlODhkNzBhMDllNDJkYzg5NTBmNDYyNzc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBLb2JhX0FuZmllbGQmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03NjcwZjViZGFhMjkxOGZhYWY5NjBlNzY2MjViYjE3Zg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=af03341e8263b5a42de9973d90417fee",
     "description": "この記事は「botter／AI投資 Advent Calendar 2026」の7日目の記事です。 個人で米国株のデイトレードの「勝てる戦略」を探す研究をしていて、その探索を AI に回させ続ける仕組みの紹介になります。 売買の戦略づくりは、「いつ買って、いつ売るか」のルール（以下、売買ルール）を考え、過去の値動きで試し（バックテスト）、結果を見て次のルールを考える、という繰り返しです。 この繰り返しを、ルールを考える AI、ルールを採点するプログラム、結果を振り返る AI の3つに分けて任せ、人が寝ている間も、考える・試す・振り返るを回し続けるループを作りました。 人に残る仕事は、調べたい…",
     "hatenaDate": "2026-12-06T23:14:56Z",
     "users": [],
     "firstSeenAt": "2026-12-07T17:00:09.682275+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIがコードを書くなら、もう勉強しなくていい？AI時代に基礎を学ぶ理由 | ドクセル",
     "url": "https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day?utm_source=twitter&utm_medium=social&utm_campaign=singlepage",
     "domain": "www.docswell.com",
-    "count": 23,
+    "count": 24,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day?utm_source=twitter&utm_medium=social&utm_campaign=singlepage",
     "screenshot": "https://bcdn.docswell.com/page/9E29LXD17R.jpg?width=480",
     "description": "#AI #ソフトウェア開発 #プログラミング基礎 #システム設計 #エンジニアリング 2026/08/16 3日間でアプリ・サービスをローンチせよ！AIAU Craft Day Working at Deno Land, Studying at Georgia Tech <script async class=\"docswell-embed\" src=\"https://www.docswell.com/assets/libs/docswell-embed/docswell-embed.min.js\" data-src=\"https://www.docswell.com/slide/53J4Y…",
     "hatenaDate": "2026-12-07T05:16:49Z",
     "users": [],
     "firstSeenAt": "2026-12-07T15:45:12.910292+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -83,7 +97,7 @@
     "hatenaDate": "2026-12-07T04:38:58Z",
     "users": [],
     "firstSeenAt": "2026-12-07T15:30:18.172286+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -97,21 +111,21 @@
     "hatenaDate": "2026-12-07T03:05:20Z",
     "users": [],
     "firstSeenAt": "2026-12-07T15:30:18.172286+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "電子書籍読み放題サービス「J:COMブックス」、サービス終了を発表も大きな混乱はなし【やじうまWatch】",
     "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2162389.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/yajiuma/2162389.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2162/389/yajiuma-watch_4.png",
     "description": "電子書籍読み放題サービス「J:COMブックス」、サービス終了を発表も大きな混乱はなし 「J:COMブックス」はJ:COMが提供する電子雑誌の読み放題サービス。週刊誌やビジネス・ファッション・趣味など1000誌以上の雑誌が読めるコースや、NHKテキストを楽しめるコースを用意した月額制のサービスだが、2027年3月31日を最後にサービスを終了することをこのたび発表した。理由は「近年のご利用者数の減少」とされており、期日を迎えると自動的に解約されるほか、期日前の解約も可能となっている。 電子書籍サービスは終了にあたって過去に購入したコンテンツの扱いなどを巡ってネットで炎上することも少なくないが、こ…",
     "hatenaDate": "2026-12-07T03:03:36Z",
     "users": [],
     "firstSeenAt": "2026-12-07T15:30:18.172286+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -125,7 +139,7 @@
     "hatenaDate": "2026-12-07T02:48:32Z",
     "users": [],
     "firstSeenAt": "2026-12-07T14:45:17.672170+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -139,7 +153,7 @@
     "hatenaDate": "2026-12-07T02:23:14Z",
     "users": [],
     "firstSeenAt": "2026-12-07T14:15:12.998798+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -153,7 +167,7 @@
     "hatenaDate": "2026-12-07T04:08:15Z",
     "users": [],
     "firstSeenAt": "2026-12-07T13:45:13.257025+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -195,7 +209,7 @@
     "hatenaDate": "2026-12-07T02:24:38Z",
     "users": [],
     "firstSeenAt": "2026-12-07T13:00:18.046632+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -218,14 +232,14 @@
     "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中",
     "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
     "domain": "www.itmedia.co.jp",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/07/2000003763/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003763/10013899/2048",
     "description": "松井証券は12月4日、楽天証券からの11月の国内株移管額が、1～11月の単月平均の6倍弱に上っていると、ITmedia NEWSの取材に対し明らかにした。 このうち、11月の移管額の8割弱は、楽天証券が不正アクセス被害を発表した11月17日以降に集中しているといい、セキュリティに関するユーザーの懸念が高まっているとみられる。具体的な数値は伏せたが「12月も流入増は継続している」（松井証券）という。 楽天証券は11月17日に情報漏えいの可能性を公表。本番の顧客データをマスキングせずにテスト環境へ保存していたことが一因といい、最大約1125万口座分のIDや、約447万口座分の口座情報などが漏えい…",
     "hatenaDate": "2026-12-07T02:10:43Z",
     "users": [],
     "firstSeenAt": "2026-12-07T12:30:18.601473+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -295,7 +309,7 @@
     "hatenaDate": "2026-12-07T01:46:03Z",
     "users": [],
     "firstSeenAt": "2026-12-07T12:00:15.216018+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -323,7 +337,7 @@
     "hatenaDate": "2026-12-07T00:45:40Z",
     "users": [],
     "firstSeenAt": "2026-12-07T12:00:15.216018+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -337,7 +351,7 @@
     "hatenaDate": "2026-12-07T02:31:33Z",
     "users": [],
     "firstSeenAt": "2026-12-07T11:45:12.521277+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -402,14 +416,14 @@
     "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
     "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 121,
+    "count": 123,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2162/300/image_top.png",
     "description": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開 「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム 「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。 GitHubで公開されている「How the Active Directory works 2026」 「Windows Server 2025」の「Active Directory Domain Services」（AD DS）の仕組みを解説する日本語の技術ドキュメント「How the Active Direc…",
     "hatenaDate": "2026-12-07T00:49:35Z",
     "users": [],
     "firstSeenAt": "2026-12-07T11:15:13.725112+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -453,7 +467,7 @@
     "hatenaDate": "2026-12-07T01:35:28Z",
     "users": [],
     "firstSeenAt": "2026-12-07T11:00:17.515160+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -497,7 +511,7 @@
     "hatenaDate": "2026-12-07T01:09:48Z",
     "users": [],
     "firstSeenAt": "2026-12-07T10:45:12.994628+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -513,7 +527,7 @@
     "hatenaDate": "2026-12-06T12:13:38Z",
     "users": [],
     "firstSeenAt": "2026-12-07T10:45:12.994628+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -543,7 +557,7 @@
     "hatenaDate": "2026-12-07T00:23:35Z",
     "users": [],
     "firstSeenAt": "2026-12-07T10:00:20.703750+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -618,7 +632,7 @@
     "hatenaDate": "2026-12-06T13:18:55Z",
     "users": [],
     "firstSeenAt": "2026-12-07T09:00:14.784743+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -641,14 +655,14 @@
     "title": "Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた | ギズモード・ジャパン",
     "url": "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
     "domain": "www.gizmodo.jp",
-    "count": 207,
+    "count": 208,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.gizmodo.jp/article/2612-muse-spaces-guide/",
     "screenshot": "https://media.loom-app.com/loom/2026/12/04/5fa37b70-cc1d-42a9-bc07-0f3c479dbbe1/original.png?w=1200&h=630",
     "description": "引っ越し先の物件探し、ガジェットの新製品チェック、休日のお出かけ先選び。最近、この3つに使う「自分専用のミニアプリ」を作ってみました。やったことといえば、AIにチャットで「こんなのが欲しい」と伝えただけ。 使ったのは、Metaの「Muse」。メッセージを送る感覚で、調べものや繰り返しの作業を頼めるAIアプリです。あらゆる作業を自分の代わりに行ってくれることから、「AIエージェント」なんて呼ばれたりもしていますよね。 仕事でもいろいろとタスクを頼んでいますが、使ってみていちばん面白かったのは「スペース（Muse Spaces）」という機能。Museを使うなら、まずスペースを作ってみてほしい。…",
     "hatenaDate": "2026-12-06T02:17:46Z",
     "users": [],
     "firstSeenAt": "2026-12-07T08:15:14.065110+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -707,7 +721,7 @@
     "hatenaDate": "2026-12-06T20:20:55Z",
     "users": [],
     "firstSeenAt": "2026-12-07T08:00:13.780447+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -721,7 +735,7 @@
     "hatenaDate": "2026-12-06T20:52:27Z",
     "users": [],
     "firstSeenAt": "2026-12-07T07:45:13.034441+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -735,7 +749,7 @@
     "hatenaDate": "2026-11-23T09:55:06Z",
     "users": [],
     "firstSeenAt": "2026-12-07T07:45:13.034441+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -749,7 +763,7 @@
     "hatenaDate": "2026-12-05T10:55:57Z",
     "users": [],
     "firstSeenAt": "2026-12-07T07:45:13.034441+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body"
   },
   {
@@ -934,14 +948,14 @@
     "title": "ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵",
     "url": "https://note.com/seasonedegg/n/n9e159a56c1df",
     "domain": "note.com",
-    "count": 609,
+    "count": 610,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/seasonedegg/n/n9e159a56c1df",
     "screenshot": "https://assets.st-note.com/production/uploads/images/345253478/rectangle_large_type_2_19f01f997e9a98d9b21ddaf393b4b59d.png?fit=bounds&quality=85&width=1280",
     "description": "筆者はもう、生活のほぼ全てをMuseに任せています。「ほぼ」というのは謙遜で、実際わりとガチで全てです。 毎朝、Muse自身のアバターがその日の天気に合わせて着替えてきます。これはアプリに入ってる機能だから、使ってる人はみんな知ってると思います。筆者はそのタイミングを流用して、気温と予定を参照した上で自分の服まで決めてもらっています。アバターの着替えを見ながらAIに指示された服を着る。字面だけならちょっとしたディストピアです。 平日の出勤前には、通勤で使う2路線の運行情報を先にチェックして、遅延がある日だけ声をかけてもらいます。乗り換えで迂回できるならそれも。 健康まわりは、サプリのリマイン…",
     "hatenaDate": "2026-12-06T04:34:05Z",
     "users": [],
     "firstSeenAt": "2026-12-06T23:15:12.899759+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1056,14 +1070,14 @@
     "title": "あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita",
     "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
     "domain": "qiita.com",
-    "count": 723,
+    "count": 724,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
     "screenshot": null,
     "description": "今回は、AIに調べものをさせるスキルを公開したら反応を多くいただいたので、なぜわざわざ調べものをスキルにしたのかを解説します。 必要な環境：Claude Code、Node.js、Python 3.10以上（入れ方は7章にまとめています） この記事で学べること：AIの成果が物足りないときに手順を見直す考え方と、情報探索の研究をもとに組んだClaude Codeのスキル「imozuru」の仕組み すぐに試したい方は、Claude CodeとNode.js、Python 3.10以上が入っている環境のターミナルで次のコマンドを流すと、Claude Codeにimozuruが入ります。 そのあとは…",
     "hatenaDate": "2026-11-17T04:38:48Z",
     "users": [],
     "firstSeenAt": "2026-12-06T21:30:13.521249+09:00",
-    "lastSeenAt": "2026-12-07T17:15:21.042804+09:00",
+    "lastSeenAt": "2026-12-07T17:22:52.714787+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4388,20 +4402,6 @@
     "users": [],
     "firstSeenAt": "2026-12-03T18:00:16.299813+09:00",
     "lastSeenAt": "2026-12-03T20:45:14.520351+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-    "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-    "domain": "www.itmedia.co.jp",
-    "count": 16,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/03/2000003592/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003592/10013353/2048",
-    "description": "2019年の開始以来、多様な最新論文を取り上げている連載「Innovative Tech」。ここではその番外編として“ちょっと昔”に発表された世界中の個性的な研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2 ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Res…",
-    "hatenaDate": "2026-12-03T03:05:52Z",
-    "users": [],
-    "firstSeenAt": "2026-12-03T18:00:16.299813+09:00",
-    "lastSeenAt": "2026-12-03T22:00:16.284181+09:00",
     "descriptionSource": "body"
   }
 ]
