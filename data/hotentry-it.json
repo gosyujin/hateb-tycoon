@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-07T00:01:43Z",
     "users": [],
     "firstSeenAt": "2026-12-08T02:45:10.004413+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -25,7 +25,7 @@
     "hatenaDate": "2026-12-06T23:20:47Z",
     "users": [],
     "firstSeenAt": "2026-12-08T02:15:10.358133+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,7 +53,7 @@
     "hatenaDate": "2026-12-07T07:38:29Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:30:16.500008+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -81,7 +81,7 @@
     "hatenaDate": "2026-12-07T12:29:36Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:15:15.063535+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -89,28 +89,28 @@
     "title": "MySQL 8.4でINSERTが25倍遅くなった話 - every Tech Blog",
     "url": "https://tech.every.tv/entry/2026/12/05/120000",
     "domain": "tech.every.tv",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.every.tv/entry/2026/12/05/120000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/4168c1af0dc7863a474a21043fd11cc2d05bfa0a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyutonomu%2F20261204%2F20261204124016.png",
     "description": "この記事は every Tech Blog Advent Calendar 2026 の 8 日目の記事です。 こんにちは。開発1部でデリッシュキッチンのプレミアム機能を開発している新卒エンジニアの野村です。 デリッシュキッチンの API で、登録したばかりのユーザーのリクエストがエラーになる問題が、週に 1 回ほど起きていました。原因は、Amazon RDS for MySQL を 8.0 から 8.4 へアップグレードしたときに、InnoDB（MySQL の標準のストレージエンジン）の innodb_change_buffering の既定値が all から none に変わったことです…",
     "hatenaDate": "2026-12-07T09:34:12Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:15:15.063535+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI動画は「ガチャ」から演出へ　2人のクリエイターに学ぶ最新制作術 (1/4)",
     "url": "https://ascii.jp/elem/000/004/458/4458325/",
     "domain": "ascii.jp",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/458/4458325/",
     "screenshot": "https://ascii.jp/img/2026/12/07/4561603/xl/612fdf92d7c8694a.png?20200122",
     "description": "NOBUさんの「日本の夜明け」と松丸彗吾さんの「Lullaby（ララバイ）」より 今年、動画AIの性能向上が進み、かなり本格的な映像作品が登場するようになってきました。作り手にとって重要なのが、どうすれば制作意図をAIに適切に理解させ、1本の映像を作り上げられるのかということです。7月末にリリースされたByteDanceの動画生成AI「Seedance 2.5」は画期的な能力を持っています。「プリビズ」と呼ばれる簡易的な3Dモデルで作成した映像を使って、その構図や動きを保ったまま完成度の高い映像へと変換していく機能です。二人のAI映像クリエイターが自分らしい作品を作り上げるためにどのように活…",
     "hatenaDate": "2026-12-07T01:52:08Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:00:18.525868+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,7 +124,7 @@
     "hatenaDate": "2026-12-07T12:34:53Z",
     "users": [],
     "firstSeenAt": "2026-12-08T00:30:13.853654+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -139,7 +139,7 @@
     "hatenaDate": "2026-12-06T22:34:55Z",
     "users": [],
     "firstSeenAt": "2026-12-08T00:15:21.036822+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -154,7 +154,7 @@
     "hatenaDate": "2026-12-06T02:12:29Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:45:08.180522+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -168,7 +168,7 @@
     "hatenaDate": "2026-12-07T12:07:04Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:30:16.460775+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -182,7 +182,7 @@
     "hatenaDate": "2026-12-07T11:21:07Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:30:16.460775+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -211,7 +211,7 @@
     "hatenaDate": "2026-12-07T09:22:44Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:00:18.719898+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -225,7 +225,7 @@
     "hatenaDate": "2026-12-07T08:01:32Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:00:18.719898+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -269,7 +269,7 @@
     "hatenaDate": "2026-12-07T07:48:06Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:45:14.745090+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -283,7 +283,7 @@
     "hatenaDate": "2026-12-07T11:30:27Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:45:14.745090+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -305,14 +305,14 @@
     "title": "ソフトウェアファクトリーをつくってわかった14の教訓(14 Lessons from Software Factory Building) - Qiita",
     "url": "https://qiita.com/uehaj/items/8fec0c0f5488007fffea",
     "domain": "qiita.com",
-    "count": 30,
+    "count": 31,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/uehaj/items/8fec0c0f5488007fffea",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGOTk3OSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTUyNjQ0OTc3OD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OGQ3MjMyNjA0NzQ5ZjA2MTU5ZjliNGY4OWUyNDc0NmY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D389762ace0b009370d01c69b0e572b9d?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUJEJUUzJTgzJTk1JUUzJTgzJTg4JUUzJTgyJUE2JUUzJTgyJUE3JUUzJTgyJUEyJUUzJTgzJTk1JUUzJTgyJUExJUUzJTgyJUFGJUUzJTgzJTg4JUUzJTgzJUFBJUUzJTgzJUJDJUUzJTgyJTkyJUUzJTgxJUE0JUUzJTgxJThGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgyJThGJUUzJTgxJThCJUUzJTgxJUEzJUUzJTgxJTlGMTQlRTMlODElQUUlRTYlOTUlOTklRTglQTglOTMlMjgxNCUyMExlc3NvbnMlMjBmcm9tJTIwU29mdHdhcmUlMjBGYWN0b3J5JTIwQnVpbGRpbmclMjkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hYzQzZDZhMzY2ZTQwOWQ1M2EwZDA3ZmFkNjk0ZWIxZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB1ZWhhaiZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTM2NDRlMDdlMjcyMDlkYThiM2U2M2MxZWZjZDQzZmJi&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1b8bf4e5f4f930531e569a6b7460f9f5",
     "description": "この記事はNTTテクノクロス Advent Calendar 2026（シリーズ2）、7日目の記事です。 当社では社内向けのソフトウェアファクトリー「CollabFactory Forge」を開発し、評価を開始しました。開発したのは、GitLabなどにイシューを登録すると、自動的にサーバ側で実装し、MR（マージリクエスト。GitHubのPRにあたる、変更の取り込み依頼）を出し、レビューを経て取り込みまで面倒を見る仕組みです。 この開発を通じて、作る前には見えなかったことを多く経験することができたので、本記事で知見を共有させていただきたいと思います。 まずは、ソフトウェアファクトリーのありうる…",
     "hatenaDate": "2026-12-07T04:07:21Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:30:16.423668+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -321,14 +321,14 @@
     "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
     "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
     "domain": "www.aikido.dev",
-    "count": 36,
+    "count": 37,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
     "screenshot": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b1674fb2106ffa935e780d0_Node-JS_OG.jpg",
     "description": "Stolen HashiCorp release keys put Terraform and Vault users at risk Two HashiCorp bot accounts pushed secret-stealing workflows to 12 repos, including Vault, Packer and the major Terraform providers. TL;DRWhat happened: On 5 December, two HashiCorp bot accounts pushed malicious branches to 12 has...",
     "hatenaDate": "2026-12-07T12:21:23Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:15:14.418806+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -372,7 +372,7 @@
     "hatenaDate": "2026-12-07T10:04:07Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -432,7 +432,7 @@
     "hatenaDate": "2026-12-07T09:18:29Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -446,7 +446,7 @@
     "hatenaDate": "2026-12-07T07:44:12Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -460,7 +460,7 @@
     "hatenaDate": "2026-12-07T10:02:10Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -474,7 +474,7 @@
     "hatenaDate": "2026-12-07T12:01:35Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:30:13.637169+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -504,7 +504,7 @@
     "hatenaDate": "2026-12-07T09:20:18Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:15:16.079725+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -562,7 +562,7 @@
     "hatenaDate": "2026-12-07T11:14:33Z",
     "users": [],
     "firstSeenAt": "2026-12-07T20:30:11.642042+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -592,7 +592,7 @@
     "hatenaDate": "2026-12-07T06:33:00Z",
     "users": [],
     "firstSeenAt": "2026-12-07T20:15:13.002696+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body"
   },
   {
@@ -663,7 +663,7 @@
     "hatenaDate": "2026-12-07T06:42:49Z",
     "users": [],
     "firstSeenAt": "2026-12-07T19:15:14.833527+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -707,7 +707,7 @@
     "hatenaDate": "2026-12-07T08:32:06Z",
     "users": [],
     "firstSeenAt": "2026-12-07T18:45:15.295336+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -744,14 +744,14 @@
     "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
     "domain": "www.itmedia.co.jp",
-    "count": 144,
+    "count": 145,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
     "screenshot": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/07/2000003769/10013917/2048",
     "description": "富士通が12月4日に発表したフルスクラッチ国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」について、「蒸留は一切行っていない」と、開発に携わった同社人工知能研究所の研究ディレクター・市川佑馬氏がXに投稿した。一部で蒸留を疑う声があったが、直接否定した形だ。 PHOTON 35B A3Bは、Transformerベースのオープンウェイトモデルを変換し処理効率を向上させる独自のアーキテクチャ「Fujitsu Kozuchi PHOTON」を使ってフルスクラッチで学習したモデル。10月から約2カ月で開発したという。 米Googleの「Gemma 4 26B A4B」と比べ…",
     "hatenaDate": "2026-12-07T06:59:21Z",
     "users": [],
     "firstSeenAt": "2026-12-07T18:00:17.046669+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -838,7 +838,7 @@
     "hatenaDate": "2026-12-06T23:14:56Z",
     "users": [],
     "firstSeenAt": "2026-12-07T17:00:09.682275+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -854,7 +854,7 @@
     "hatenaDate": "2026-12-07T05:16:49Z",
     "users": [],
     "firstSeenAt": "2026-12-07T15:45:12.910292+09:00",
-    "lastSeenAt": "2026-12-08T03:15:14.162074+09:00",
+    "lastSeenAt": "2026-12-08T03:30:15.159964+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
