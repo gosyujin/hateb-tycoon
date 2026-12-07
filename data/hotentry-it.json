@@ -1,17 +1,33 @@
 [
   {
+    "title": "攻撃AI vs 防御AI、Perplexityの2週間の攻防→「攻殻機動隊すぎ」「第三次世界大戦、提供はAWS」→攻撃側のポート開けっ放しで全部バレる",
+    "url": "https://posfie.com/@nirvana_oppai/p/3Ol2hHw",
+    "domain": "posfie.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/posfie.com/@nirvana_oppai/p/3Ol2hHw",
+    "screenshot": "https://s.tgstc.com/ogp3/9f4d8f15b20243c4a598e265659ad4ec-1200x630.jpeg",
+    "description": "うぉ…これがポストAIのセキュリティか… 「攻撃AI vs 防御AI」のガチバトルが起きてたらしい。 Perplexityが公開した2週間の戦いの記録が、映画みたいや。攻殻機動隊すぎｗｗ 攻撃AIの狙いは、最新AIをタダで使い放題にするための「合鍵」 人間のハッカーがやったのは「最初の命令1発だけ」 あとは攻撃AIが全部自分の頭で勝手に動き出す。 ■攻撃AIの挙動 ・たった19.5時間で276個の分身を勝手に増殖（最大14体が同時に暴れる） ・ピーク時は13分間で約48,000回も連打 ・28,000カ所の裏口を片っ端から叩いて、3,681回も合鍵を探しまくる ・正面から弾かれると、行き先を…",
+    "hatenaDate": "2026-12-07T04:49:09Z",
+    "users": [],
+    "firstSeenAt": "2026-12-08T04:45:13.973434+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
     "url": "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
     "domain": "blog.flatt.tech",
-    "count": 6,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.flatt.tech/entry/hashicorp_repo_compromise",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7be1bc454c74a71d0a5484ca8dccd60e81d4b691/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Fflattsecurity%2F20261208%2F20261208023402.png",
     "description": "2026 年 12 月 5 日（UTC）、何者かにより、HashiCorp の自動化用 bot アカウント 2 つ（hc-github-team-secure-vault-core と hashibot-web）が乗っ取られたことが報じられています。本稿では、その攻撃手法や影響範囲を考察し、今後の対応方針を概説します。 2026 年 12 月 5 日（UTC）、何者かが HashiCorp の自動化用 bot アカウント 2 つ（hc-github-team-secure-vault-core と hashibot-web）を乗っ取りました。攻撃者はこの 2 つのアカウントで vault、c…",
     "hatenaDate": "2026-12-07T18:06:42Z",
     "users": [],
     "firstSeenAt": "2026-12-08T04:33:15.991971+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能",
@@ -24,7 +40,7 @@
     "hatenaDate": "2026-12-07T00:01:43Z",
     "users": [],
     "firstSeenAt": "2026-12-08T02:45:10.004413+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -67,7 +83,7 @@
     "hatenaDate": "2026-12-07T07:38:29Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:30:16.500008+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -95,7 +111,7 @@
     "hatenaDate": "2026-12-07T12:29:36Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:15:15.063535+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -103,14 +119,14 @@
     "title": "MySQL 8.4でINSERTが25倍遅くなった話 - every Tech Blog",
     "url": "https://tech.every.tv/entry/2026/12/05/120000",
     "domain": "tech.every.tv",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.every.tv/entry/2026/12/05/120000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/4168c1af0dc7863a474a21043fd11cc2d05bfa0a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyutonomu%2F20261204%2F20261204124016.png",
     "description": "この記事は every Tech Blog Advent Calendar 2026 の 8 日目の記事です。 こんにちは。開発1部でデリッシュキッチンのプレミアム機能を開発している新卒エンジニアの野村です。 デリッシュキッチンの API で、登録したばかりのユーザーのリクエストがエラーになる問題が、週に 1 回ほど起きていました。原因は、Amazon RDS for MySQL を 8.0 から 8.4 へアップグレードしたときに、InnoDB（MySQL の標準のストレージエンジン）の innodb_change_buffering の既定値が all から none に変わったことです…",
     "hatenaDate": "2026-12-07T09:34:12Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:15:15.063535+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,7 +140,7 @@
     "hatenaDate": "2026-12-07T01:52:08Z",
     "users": [],
     "firstSeenAt": "2026-12-08T01:00:18.525868+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -138,7 +154,7 @@
     "hatenaDate": "2026-12-07T12:34:53Z",
     "users": [],
     "firstSeenAt": "2026-12-08T00:30:13.853654+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -153,7 +169,7 @@
     "hatenaDate": "2026-12-06T22:34:55Z",
     "users": [],
     "firstSeenAt": "2026-12-08T00:15:21.036822+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -168,21 +184,21 @@
     "hatenaDate": "2026-12-06T02:12:29Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:45:08.180522+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "本日の一部報道について | 楽天グループ株式会社",
     "url": "https://corp.rakuten.co.jp/news/press/2026/1207_01.html",
     "domain": "corp.rakuten.co.jp",
-    "count": 53,
+    "count": 54,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/corp.rakuten.co.jp/news/press/2026/1207_01.html",
     "screenshot": "https://corp.rakuten.co.jp/assets/img/common/og_image_logo.png",
     "description": "本日の一部報道において、ダークウェブ上で楽天グループの会員情報が販売されている可能性があると報じられております。お客様におかれましては、ご不安を感じていらっしゃることと存じます。 本年10月にインターネット上で同様の情報が確認されて以降、当社では24時間体制でダークウェブの監視を強化し続けておりますが、現時点において、当該情報が実際に当社グループの会員情報であることや、楽天証券株式会社が公表した個人情報漏えい事案との関連性を示す事実は確認されておりません。 当社としても、お客様の安全を守る上で極めて重要な情報であると認識しており、事実関係を確認するため、当該報道機関に対しても直接情報提供をお…",
     "hatenaDate": "2026-12-07T12:07:04Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:30:16.460775+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -196,7 +212,7 @@
     "hatenaDate": "2026-12-07T11:21:07Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:30:16.460775+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -225,7 +241,7 @@
     "hatenaDate": "2026-12-07T09:22:44Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:00:18.719898+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -239,7 +255,7 @@
     "hatenaDate": "2026-12-07T08:01:32Z",
     "users": [],
     "firstSeenAt": "2026-12-07T23:00:18.719898+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -283,7 +299,7 @@
     "hatenaDate": "2026-12-07T07:48:06Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:45:14.745090+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -297,7 +313,7 @@
     "hatenaDate": "2026-12-07T11:30:27Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:45:14.745090+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -326,7 +342,7 @@
     "hatenaDate": "2026-12-07T04:07:21Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:30:16.423668+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -342,7 +358,7 @@
     "hatenaDate": "2026-12-07T12:21:23Z",
     "users": [],
     "firstSeenAt": "2026-12-07T22:15:14.418806+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -386,7 +402,7 @@
     "hatenaDate": "2026-12-07T10:04:07Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -446,7 +462,7 @@
     "hatenaDate": "2026-12-07T09:18:29Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -460,7 +476,7 @@
     "hatenaDate": "2026-12-07T07:44:12Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -474,7 +490,7 @@
     "hatenaDate": "2026-12-07T10:02:10Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:45:18.879520+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body"
   },
   {
@@ -488,7 +504,7 @@
     "hatenaDate": "2026-12-07T12:01:35Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:30:13.637169+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -511,14 +527,14 @@
     "title": "ハトの「ドローン化」を実現か、ロシア技術企業が主張　科学と倫理の両面から疑念の声",
     "url": "https://www.cnn.co.jp/world/35255940.html",
     "domain": "www.cnn.co.jp",
-    "count": 51,
+    "count": 52,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cnn.co.jp/world/35255940.html",
     "screenshot": "https://www.cnn.co.jp/storage/2026/12/07/60111148bd82527475bdc73715eaba4c/gettyimages-2284843281.jpg",
     "description": "モスクワの街にいるハト。遠くにロシア外務省の建物が見える/Alexander Nemenov/AFP/Getty Images （CNN） 公園などにいるハトが、実は政府が監視用に飛ばしているドローン（無人機）だとする荒唐無稽な陰謀論は、長年にわたりネット上で嘲笑の的になってきた。しかし、あるロシアの神経技術企業が展開する驚くべき主張を信じるならば、今やこの考えはそれほど突飛なものではないのかもしれない。 モスクワに拠点を置くネイリー社は、ハトの脳に神経インターフェースを埋め込むことで、ハトを遠隔操作可能な「バイオドローン（生物ドローン）」に変えることができると主張している。同社によれば、こ…",
     "hatenaDate": "2026-12-07T09:20:18Z",
     "users": [],
     "firstSeenAt": "2026-12-07T21:15:16.079725+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -569,14 +585,14 @@
     "title": "防犯のプロに「家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？」と聞いたら「しょうゆですね」と言われた…目に入ると相当なダメージになるらしい",
     "url": "https://togetter.com/li/2779909",
     "domain": "togetter.com",
-    "count": 99,
+    "count": 100,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2779909",
     "screenshot": "https://s.tgstc.com/ogp3/f48198c591554c35b0d433e8b99361c3-1200x630.jpeg",
     "description": "「カッとなって殴る」じゃないけど、家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？ と防犯のプロに聞いた際、「しょうゆですね」と言われたことがある。しょうゆの大ボトルの中身を賊に向かってぶちまける。目に入ると相当なダメージになるらしい。 「エスパー魔美」「ドラえもん」がお得に！ 藤子・F・不二雄作品の名作が一部無料 1/10まで期間限定無料 言われてみたら、自分の汗ですら痛いし、海水なんか目を開けられないのにもっと濃い醤油ならなおさらね。 x.com/mori_to_nagisa… @mori_to_nagisa 皿やどんぶりに入れてぶっかけないと、ダメージは与えられないの…",
     "hatenaDate": "2026-12-07T11:14:33Z",
     "users": [],
     "firstSeenAt": "2026-12-07T20:30:11.642042+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -677,7 +693,7 @@
     "hatenaDate": "2026-12-07T06:42:49Z",
     "users": [],
     "firstSeenAt": "2026-12-07T19:15:14.833527+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -721,7 +737,7 @@
     "hatenaDate": "2026-12-07T08:32:06Z",
     "users": [],
     "firstSeenAt": "2026-12-07T18:45:15.295336+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -765,7 +781,7 @@
     "hatenaDate": "2026-12-07T06:59:21Z",
     "users": [],
     "firstSeenAt": "2026-12-07T18:00:17.046669+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -852,7 +868,7 @@
     "hatenaDate": "2026-12-06T23:14:56Z",
     "users": [],
     "firstSeenAt": "2026-12-07T17:00:09.682275+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -868,7 +884,7 @@
     "hatenaDate": "2026-12-07T05:16:49Z",
     "users": [],
     "firstSeenAt": "2026-12-07T15:45:12.910292+09:00",
-    "lastSeenAt": "2026-12-08T04:33:15.991971+09:00",
+    "lastSeenAt": "2026-12-08T04:45:13.973434+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4387,20 +4403,5 @@
     "lastSeenAt": "2026-12-04T12:45:10.641017+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
-    "domain": "github.com",
-    "count": 25,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
-    "screenshot": "https://opengraph.githubassets.com/b90bc4979da6f3de4a150c67610fd070e54d567614068fc60abdf029435e2e62/MiniMax-AI/MiniMax-M4",
-    "description": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert",
-    "hatenaDate": "2026-12-03T22:36:17Z",
-    "users": [],
-    "firstSeenAt": "2026-12-04T09:15:12.921846+09:00",
-    "lastSeenAt": "2026-12-04T17:30:18.321459+09:00",
-    "bodyStatus": "skip",
-    "bodyReason": "not-html"
   }
 ]
