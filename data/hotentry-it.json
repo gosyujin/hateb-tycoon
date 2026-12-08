@@ -10,21 +10,21 @@
     "hatenaDate": "2026-12-07T11:55:41Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと - サーバーワークスエンジニアブログ",
     "url": "https://blog.serverworks.co.jp/2026/12/08/115412",
     "domain": "blog.serverworks.co.jp",
-    "count": 7,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.serverworks.co.jp/2026/12/08/115412",
     "screenshot": "https://ogimage.blog.st-hatena.com/26006613399864541/14729835035351867611/1796717214",
     "description": "2026年12月5日、HashiCorp が自社の CI システムで不正の可能性がある活動を検知しました。私はこの件を Aikido Community Japan の X への投稿 で知り、社内向けに注意喚起を出しました。その内容を外部向けに整理し直して共有します。 注意が必要なのは Terraform だけではありません。公式掲示は Terraform・プロバイダー・その他の HashiCorp 製品を挙げており、Vault・Consul・Packer などの利用者も対象です。本記事では、CI でプロバイダーのダウンロードと実行が自動で起きやすい Terraform を中心に書いています…",
     "hatenaDate": "2026-12-08T07:53:53Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +38,7 @@
     "hatenaDate": "2026-12-08T11:15:45Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-08-03T01:23:54Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:30:16.003135+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +66,7 @@
     "hatenaDate": "2026-12-08T03:35:58Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:15:14.599002+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,7 +80,7 @@
     "hatenaDate": "2026-12-08T07:31:25Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:00:10.043943+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -94,7 +94,7 @@
     "hatenaDate": "2026-12-07T21:17:29Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:45:14.352841+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,35 +108,35 @@
     "hatenaDate": "2026-12-08T10:48:43Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:15:21.352332+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "マルチテナント SaaS を守る PostgreSQL RLS の落とし穴と対策 - stmn tech blog",
     "url": "https://tech.stmn.co.jp/entry/2026/12/08/134158",
     "domain": "tech.stmn.co.jp",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.stmn.co.jp/entry/2026/12/08/134158",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/497f425a59c4adc92e6081fc03118eda611d298e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FO%2FOShin%2F20261030%2F20261030000623.png",
     "description": "こんにちは、スタメンでプロダクトエンジニアをしている おしん (@38Punkd) です。 TUNAG は、マルチテナント型の SaaS です。その TUNAG に、Google ドライブのように社内でファイルやフォルダを共有でき、フォルダごとに閲覧できる部署やメンバーを絞れる新しい機能を追加しました。 この機能は、既存のサービスとは DB やインフラも含めて切り離したマイクロサービスとして開発しました。バックエンドは Hono（TypeScript）です。DB を新しく持つため、「ログインしたユーザーが、見てよいデータだけを見られるか」は、新しいサービス自身で一から守らなければなりません。…",
     "hatenaDate": "2026-12-08T04:42:21Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:00:16.180143+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "源内AI（全国950自治体版）｜自治体AI 標準データベースと連携した派生バージョン",
     "url": "https://digital-supporter.net/genai2/",
     "domain": "digital-supporter.net",
-    "count": 19,
+    "count": 20,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/digital-supporter.net/genai2/",
     "screenshot": null,
     "description": "この自治体版の源内の正確性が高い理由は、「自治体AI標準データバンク」のMCPと連結しているAIだからです。全国約950自治体の行政ナレッジを束ねたMCPが、源内AIの回答の根拠を支えています。 源内AIは、役割の違う2つのAIを並列で提供しています。日々の行政実務を速くするのが源内OSS-AI、地域の政策や構想を多角的に検討するのが源内チームAIです。どちらも会員自治体・会員企業の職員は無料でご利用いただけます。源内チームAIは、元はデジタル庁のOSSですが、すでに「７倍拡張」などの魔改造的な改良を実施しています。そのため、「デジタル庁の仕様通りのAI」というご希望の場合は、源内OSSは対…",
     "hatenaDate": "2026-12-08T08:53:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:45:12.400188+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -178,7 +178,7 @@
     "hatenaDate": "2026-11-10T04:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:15:11.624998+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -192,7 +192,7 @@
     "hatenaDate": "2026-12-08T08:45:51Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:00:13.824718+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -206,7 +206,7 @@
     "hatenaDate": "2026-12-08T07:26:17Z",
     "users": [],
     "firstSeenAt": "2026-12-08T21:45:12.614120+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -241,14 +241,14 @@
     "title": "AIが提案したデッキ改造案を、家のPCで3000回対戦させて検証したら棄却された",
     "url": "https://zenn.dev/daimo0120/articles/ea7292045ddd0b",
     "domain": "zenn.dev",
-    "count": 37,
+    "count": 39,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/daimo0120/articles/ea7292045ddd0b",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--dl2LASEt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E6%258F%2590%25E6%25A1%2588%25E3%2581%2597%25E3%2581%259F%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AD%25E6%2594%25B9%25E9%2580%25A0%25E6%25A1%2588%25E3%2582%2592%25E3%2580%2581%25E5%25AE%25B6%25E3%2581%25AEPC%25E3%2581%25A73000%25E5%259B%259E%25E5%25AF%25BE%25E6%2588%25A6%25E3%2581%2595%25E3%2581%259B%25E3%2581%25A6%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E6%25A3%2584%25E5%258D%25B4%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:DAIMOX%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNlMzIzZDM3MDguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "マジックザギャザリング(MtG)で自作デッキを組んでいると、必ずこの疑問にぶつかる。このデッキ、環境のトップメタ相手に何割勝てるのか。改造したら勝率は上がるのか。 これ、普通に確かめようとすると地獄だ。友人と100戦して統計を取る人はいない。大会に100回出場することもできない。じゃあどうするか。家のパソコンに9000回対戦させればいい。 そして先に結果を書いてしまうと、この検証で一番割を食ったのはAIだった。Claudeにデッキデータをすべて渡して出させた改造案が、1000戦の実測で勝率マイナス6.6ポイントの改悪として棄却されたのだ。この顛末を書く。 ※ MtGを知らなくても読めるように…",
     "hatenaDate": "2026-12-08T11:33:16Z",
     "users": [],
     "firstSeenAt": "2026-12-08T21:00:14.811428+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -347,7 +347,7 @@
     "hatenaDate": "2026-12-08T04:16:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:45:11.861809+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -375,7 +375,7 @@
     "hatenaDate": "2026-12-08T09:20:24Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:15:12.452563+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -404,7 +404,7 @@
     "hatenaDate": "2026-12-08T07:50:09Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:15:12.452563+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -446,7 +446,7 @@
     "hatenaDate": "2026-12-08T07:28:21Z",
     "users": [],
     "firstSeenAt": "2026-12-08T18:15:13.568952+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -462,7 +462,7 @@
     "hatenaDate": "2026-12-08T08:02:46Z",
     "users": [],
     "firstSeenAt": "2026-12-08T18:15:13.568952+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -504,7 +504,7 @@
     "hatenaDate": "2026-12-07T11:27:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T17:45:12.177206+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -518,21 +518,21 @@
     "hatenaDate": "2026-12-08T07:34:20Z",
     "users": [],
     "firstSeenAt": "2026-12-08T17:30:12.626921+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし",
     "url": "https://pc.watch.impress.co.jp/docs/news/2162908.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 24,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2162908.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2162/908/01.jpg",
     "description": "第12～14世代Intel Coreなどの一部Intel CPUにおいて、ハイパースレッディングに関する問題があることが分かった。Intelが11月に報告したもので、これにより一部のソフトウェアで予期しない動作が発生する可能性があるという。なお同社では、BIOSで問題を緩和できる場合はあるものの、修正する予定はないとしている。 今回の問題は、1つの物理コアを2つの論理コアのように動作させる「Intel Hyper-Threading Technology」(Intel HT)に起因するもの。同社の説明では、一方の論理コアで生成される高レイテンシな命令や特定のマイクロアーキテクチャ上の状況によ…",
     "hatenaDate": "2026-12-08T08:04:08Z",
     "users": [],
     "firstSeenAt": "2026-12-08T17:30:12.626921+09:00",
-    "lastSeenAt": "2026-12-09T00:00:10.043943+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -567,14 +567,14 @@
     "title": "GitHub Pages で性的な Web サイトを公開する手順まとめ",
     "url": "https://newnet.jp/blog/github-pages-adult-site/",
     "domain": "newnet.jp",
-    "count": 107,
+    "count": 108,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/newnet.jp/blog/github-pages-adult-site/",
     "screenshot": "https://newnet.jp/blog/github-pages-adult-site/ogp.png",
     "description": "手順書を書くには、仕様書を読む必要があります。GitHub Pages の仕様書とは、規約です。5種類読みました。 GitHub Acceptable Use Policies（禁止事項。以下 AUP） GitHub Sexually Obscene Content（AUP の個別ページ） GitHub Terms for Additional Products and Features（Pages の節） You agree that you will not under any circumstances violate our Acceptable Use Policies or Co…",
     "hatenaDate": "2026-12-08T07:18:46Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:40:43.067564+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -597,14 +597,14 @@
     "title": "皆どうやってはてなブックマークに来たか覚えてる？",
     "url": "https://anond.hatelabo.jp/20261208122651",
     "domain": "anond.hatelabo.jp",
-    "count": 213,
+    "count": 217,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261208122651",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "ただその頃は震災の影響やらニコニコ動画やらTwitterやらでSNS全体が盛り上がって話題も豊富だったから面白く見てた たぶんその頃がギリギリ最後だったが、当時のコメントは\"はてな村\"的な奴ばかりで構成されてて、ホットエントリーもはてなダイアリーやはてな関連の書き手が多かった 特に真性引き篭もりははてなの内輪ネタを度々投稿して話題になってたし、ゲームに関する文章もめちゃくちゃ面白く読み応えがあった 今じゃそんなことやる奴いないだろうが、このあたりの書き手の文章はブログの過去エントリも読んでて面白いのでちゃんと遡って読んだ 俺は増田から入って今でもブックマークの方はよくわかってないし見ない こ…",
     "hatenaDate": "2026-12-08T03:48:50Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:15:14.624007+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -634,7 +634,7 @@
     "hatenaDate": "2026-12-08T04:52:17Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:00:18.467605+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -727,14 +727,14 @@
     "title": "アテにならないWindowsのファイルコピーの「残り時間」、元開発者が「X」で裏話／「文句があるなら私に言ってください。このダイアログを書いたのは私です」【やじうまの杜】",
     "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 99,
+    "count": 100,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2162/658/image_top.jpg",
     "description": "アテにならないWindowsのファイルコピーの「残り時間」、元開発者が「X」で裏話 「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。 元Microsoftの開発者で、1993年から2003年まで同社でシェルの開発に携わり、「タスク マネージャー」や「ZIP フォルダー」を手掛けたことで知られるDave W Plummer氏のポスト Windowsでファイルをコピーするとき、ダイアログに表示される“残り時間”。これに苛立ちを感じた人は少なくないでしょう。数秒で終わるといいながら延々と待たされたり、逆に何時間もかかる表示が急に縮んだり……まったくアテになりません。…",
     "hatenaDate": "2026-12-08T04:20:20Z",
     "users": [],
     "firstSeenAt": "2026-12-08T15:00:26.380875+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body"
   },
   {
@@ -776,7 +776,7 @@
     "hatenaDate": "2026-12-08T03:21:30Z",
     "users": [],
     "firstSeenAt": "2026-12-08T14:00:13.948695+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -799,14 +799,14 @@
     "title": "ABC予想もAIで証明か　リーマン予想を解いた米数学者がXに投稿：朝日新聞",
     "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
     "domain": "www.asahi.com",
-    "count": 156,
+    "count": 157,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
     "screenshot": "https://imgopt.asahi.com/ogp/AS20261208001614_comm.jpg",
     "description": "数学の難問「リーマン予想」を人工知能（AI）を使って証明したと発表した米数学者レベント・アルポゲ氏（34）が8日（日本時間）、今度は「ABC予想」など数論の難問を一挙に証明したと主張した。成果は10件近くになるという。証明が正しければ、リーマン予想に続く数学界の大きな成果となる。 アルポゲ氏が自身のX（旧ツイッター）で発表した（https://x.com/__alpoge__/status/2130080183470411888）。 ただ、証明そのものはまだ公開されていない。第三者が証明の正しさを検証できる段階になく、アルポゲ氏は近く公開する意向を示している。 アルポゲ氏は米AI企業アンソロ…",
     "hatenaDate": "2026-12-08T04:14:55Z",
     "users": [],
     "firstSeenAt": "2026-12-08T13:45:11.453083+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1119,14 +1119,14 @@
     "title": "作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog",
     "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
     "domain": "tech-blog.tabelog.com",
-    "count": 185,
+    "count": 188,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech-blog.tabelog.com/entry/advent-calendar-20261208",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/66c83cbe0545bf41ceaeee902281ecd5c5f820ea/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261202%2F20261202140708.jpg",
     "description": "この記事は 食べログ Advent Calendar 2026 の8日目の記事です🎅🎄 上司にそう言われ、参考にと渡されたのは、上司がプライベートで作って使っている「SV モード」という仕組みでした。 こんにちは、食べログカンパニー飲食店プロダクト開発部予約業務基盤チームの @redpine です。以前は実装を担当していましたが、いまはリーダーとして要件定義や計画、基本設計を担当し、そのあとの開発をメンバーにお願いしています。 食べログでも、普段の仕事で AI を使うことが当たり前になりました。私も AI を使うことで、開発は以前よりスムーズになり、設計の考慮漏れも減らせていました。それでも…",
     "hatenaDate": "2026-12-08T00:43:47Z",
     "users": [],
     "firstSeenAt": "2026-12-08T10:30:13.742444+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1245,7 +1245,7 @@
     "hatenaDate": "2026-12-07T22:12:00Z",
     "users": [],
     "firstSeenAt": "2026-12-08T08:45:12.940473+09:00",
-    "lastSeenAt": "2026-12-09T01:30:20.512397+09:00",
+    "lastSeenAt": "2026-12-09T01:45:13.791411+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
