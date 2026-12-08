@@ -1,16 +1,30 @@
 [
   {
+    "title": "e2eでテストを書くと何が楽になる？UIを変えてPlaywright・Maestroと比べてみた",
+    "url": "https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro",
+    "domain": "zenn.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--Mo1uR8sH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:e2e%25E3%2581%25A7%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E6%259B%25B8%25E3%2581%258F%25E3%2581%25A8%25E4%25BD%2595%25E3%2581%258C%25E6%25A5%25BD%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25EF%25BC%259FUI%25E3%2582%2592%25E5%25A4%2589%25E3%2581%2588%25E3%2581%25A6Playwright%25E3%2583%25BBMaestro%25E3%2581%25A8%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kazutoyo%2540TellerNovel%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2ZDBjOWE0YTEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2586%25E3%2583%25A9%25E3%2583%25BC%25E3%2583%258E%25E3%2583%2599%25E3%2583%25AB%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ0OTFkZTE3MjUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "こんにちは！テラーノベルでiOS/Android/Webとフロントエンド周りを担当している@kazutoyoです！ 前回の記事で、エージェントがアプリを操作するE2Eテストフレームワーク「e2e」を紹介しました。 https://zenn.dev/tellernovel_inc/articles/testerarmy-e2e-react-native 紹介のあと「PlaywrightやMaestroと何が違うの？」と聞かれることが増えました。 いちばん大きな違いは、機能を変えたときのテストのメンテナンスが減り、テスト自体もシンプルになることだと考えています。 PlaywrightやMaest…",
+    "hatenaDate": "2026-12-08T11:12:42Z",
+    "users": [],
+    "firstSeenAt": "2026-12-09T03:45:13.695205+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "AlpögeとClaudeが見つけたものは、整数の上の微分とフロベニウスを与える定義か？｜破乱波",
     "url": "https://note.com/harapper/n/n715635a5fc73",
     "domain": "note.com",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/harapper/n/n715635a5fc73",
     "screenshot": "https://assets.st-note.com/production/uploads/images/346671930/rectangle_large_type_2_b28c7d7d5378a2a91261841459176e13.png?fit=bounds&quality=85&width=1280",
     "description": "2026年12月7日（日本時間では8日の朝）、Levent Alpöge 氏が X に短い投稿をしました。11月20日に Claude とともにリーマン予想の Lean による証明を公表した、あの Alpöge 氏です。今回の投稿は、abc 予想やヴォイタ予想を含む8項目の結果を「得た」と告げるものでした。 ただし、公開されたのは定理の文面だけです。証明も、鍵になったという「定義」も、まだ出ていません。 この記事では、まず投稿の中身を整理します。そのうえで、公開されている手がかりだけを頼りに、見つかったものは何なのかを推理してみます。先に推理の結論を書いておきます。見つかったのは、「整数の上…",
     "hatenaDate": "2026-12-08T13:07:55Z",
     "users": [],
     "firstSeenAt": "2026-12-09T03:00:17.410780+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,21 +38,21 @@
     "hatenaDate": "2026-12-08T06:44:53Z",
     "users": [],
     "firstSeenAt": "2026-12-09T02:30:21.525915+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub - tnayuki/dockless: Linux arm64 containers on macOS behind the Docker Engine API, one Hypervisor.framework VM each",
     "url": "https://github.com/tnayuki/dockless",
     "domain": "github.com",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/tnayuki/dockless",
     "screenshot": "https://opengraph.githubassets.com/bff104c032b9639bfa5e04cb92c9636baef52feae96785dad1ab62f7e3f2c037/tnayuki/dockless",
     "description": "Docker on your Mac without a Linux VM. No Linux kernel to boot, no memory to set aside for it, no disk image to grow, no file sharing layer. The docker CLI, docker compose, devcontainers and Testcontainers talk to dkl as they would to Docker; Linux arm64 programs run natively on Apple Silicon, and…",
     "hatenaDate": "2026-12-08T10:32:36Z",
     "users": [],
     "firstSeenAt": "2026-12-09T02:15:13.187186+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +66,7 @@
     "hatenaDate": "2026-12-08T08:57:27Z",
     "users": [],
     "firstSeenAt": "2026-12-09T02:00:16.279211+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,21 +80,21 @@
     "hatenaDate": "2026-12-07T11:55:41Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと - サーバーワークスエンジニアブログ",
     "url": "https://blog.serverworks.co.jp/2026/12/08/115412",
     "domain": "blog.serverworks.co.jp",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.serverworks.co.jp/2026/12/08/115412",
     "screenshot": "https://ogimage.blog.st-hatena.com/26006613399864541/14729835035351867611/1796717214",
     "description": "2026年12月5日、HashiCorp が自社の CI システムで不正の可能性がある活動を検知しました。私はこの件を Aikido Community Japan の X への投稿 で知り、社内向けに注意喚起を出しました。その内容を外部向けに整理し直して共有します。 注意が必要なのは Terraform だけではありません。公式掲示は Terraform・プロバイダー・その他の HashiCorp 製品を挙げており、Vault・Consul・Packer などの利用者も対象です。本記事では、CI でプロバイダーのダウンロードと実行が自動で起きやすい Terraform を中心に書いています…",
     "hatenaDate": "2026-12-08T07:53:53Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -94,7 +108,7 @@
     "hatenaDate": "2026-12-08T11:15:45Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -136,7 +150,7 @@
     "hatenaDate": "2026-12-08T07:31:25Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:00:10.043943+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -150,7 +164,7 @@
     "hatenaDate": "2026-12-07T21:17:29Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:45:14.352841+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -164,7 +178,7 @@
     "hatenaDate": "2026-12-08T10:48:43Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:15:21.352332+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -178,7 +192,7 @@
     "hatenaDate": "2026-12-08T04:42:21Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:00:16.180143+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -192,7 +206,7 @@
     "hatenaDate": "2026-12-08T08:53:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:45:12.400188+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -234,7 +248,7 @@
     "hatenaDate": "2026-11-10T04:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:15:11.624998+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -248,7 +262,7 @@
     "hatenaDate": "2026-12-08T08:45:51Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:00:13.824718+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -262,7 +276,7 @@
     "hatenaDate": "2026-12-08T07:26:17Z",
     "users": [],
     "firstSeenAt": "2026-12-08T21:45:12.614120+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -297,14 +311,14 @@
     "title": "AIが提案したデッキ改造案を、家のPCで3000回対戦させて検証したら棄却された",
     "url": "https://zenn.dev/daimo0120/articles/ea7292045ddd0b",
     "domain": "zenn.dev",
-    "count": 45,
+    "count": 48,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/daimo0120/articles/ea7292045ddd0b",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--dl2LASEt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E6%258F%2590%25E6%25A1%2588%25E3%2581%2597%25E3%2581%259F%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AD%25E6%2594%25B9%25E9%2580%25A0%25E6%25A1%2588%25E3%2582%2592%25E3%2580%2581%25E5%25AE%25B6%25E3%2581%25AEPC%25E3%2581%25A73000%25E5%259B%259E%25E5%25AF%25BE%25E6%2588%25A6%25E3%2581%2595%25E3%2581%259B%25E3%2581%25A6%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E6%25A3%2584%25E5%258D%25B4%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:DAIMOX%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNlMzIzZDM3MDguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "マジックザギャザリング(MtG)で自作デッキを組んでいると、必ずこの疑問にぶつかる。このデッキ、環境のトップメタ相手に何割勝てるのか。改造したら勝率は上がるのか。 これ、普通に確かめようとすると地獄だ。友人と100戦して統計を取る人はいない。大会に100回出場することもできない。じゃあどうするか。家のパソコンに9000回対戦させればいい。 そして先に結果を書いてしまうと、この検証で一番割を食ったのはAIだった。Claudeにデッキデータをすべて渡して出させた改造案が、1000戦の実測で勝率マイナス6.6ポイントの改悪として棄却されたのだ。この顛末を書く。 ※ MtGを知らなくても読めるように…",
     "hatenaDate": "2026-12-08T11:33:16Z",
     "users": [],
     "firstSeenAt": "2026-12-08T21:00:14.811428+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -405,7 +419,7 @@
     "hatenaDate": "2026-12-08T04:16:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:45:11.861809+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -433,7 +447,7 @@
     "hatenaDate": "2026-12-08T09:20:24Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:15:12.452563+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -462,7 +476,7 @@
     "hatenaDate": "2026-12-08T07:50:09Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:15:12.452563+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -497,14 +511,14 @@
     "title": "徳丸本第3版発刊のお知らせ - Qiita",
     "url": "https://qiita.com/ockeghem/items/4299d694903a32296018",
     "domain": "qiita.com",
-    "count": 88,
+    "count": 90,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/ockeghem/items/4299d694903a32296018",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjI3MTglMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2ODM2MzQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWU3NGZjMTBkNjczNGMyMTYxMzkyYTZiYmRiNTE5NGEz%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0b9ef42812fe71dc6ce4fa5e041200a0?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JUJFJUIzJUU0JUI4JUI4JUU2JTlDJUFDJUU3JUFDJUFDMyVFNyU4OSU4OCVFNyU5OSVCQSVFNSU4OCU4QSVFMyU4MSVBRSVFMyU4MSU4QSVFNyU5RiVBNSVFMyU4MiU4OSVFMyU4MSU5QiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWEwNzAxOWNjZjkyZmJkMDI4Zjk0NTkwMDkzMTNkZjJh&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBvY2tlZ2hlbSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTk0OGFjYzJiZTkxNDA5MTRiYWNhN2JjZmRhMmQxYzIz&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=95e72d5aa9954c04efe9d612ffa33321",
     "description": "このエントリーは、PHP Advent Calendar 2026 の8日目のエントリーです。7日目は @takaram さんの「【2026年最新版】UbuntuにPHPをインストールする方法」でした。 既にご案内のとおり、徳丸本こと「体系的に学ぶ 安全なWebアプリケーションの作り方」が8年半ぶりに改版して、第3版が12月23日（水）に発刊されます。Amazonのリンクはこちら。 このエントリーでは、徳丸本3版の改版の狙いと構成について、FAQの体裁で紹介します。 実は徳丸本執筆の依頼を受けた時にいただいた条件はたった一つ「プログラムのサンプルはPHPにしてください」でした。元々の版元の依…",
     "hatenaDate": "2026-12-08T07:28:21Z",
     "users": [],
     "firstSeenAt": "2026-12-08T18:15:13.568952+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -520,7 +534,7 @@
     "hatenaDate": "2026-12-08T08:02:46Z",
     "users": [],
     "firstSeenAt": "2026-12-08T18:15:13.568952+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -632,7 +646,7 @@
     "hatenaDate": "2026-12-08T07:18:46Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:40:43.067564+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -655,14 +669,14 @@
     "title": "皆どうやってはてなブックマークに来たか覚えてる？",
     "url": "https://anond.hatelabo.jp/20261208122651",
     "domain": "anond.hatelabo.jp",
-    "count": 222,
+    "count": 224,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261208122651",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "ただその頃は震災の影響やらニコニコ動画やらTwitterやらでSNS全体が盛り上がって話題も豊富だったから面白く見てた たぶんその頃がギリギリ最後だったが、当時のコメントは\"はてな村\"的な奴ばかりで構成されてて、ホットエントリーもはてなダイアリーやはてな関連の書き手が多かった 特に真性引き篭もりははてなの内輪ネタを度々投稿して話題になってたし、ゲームに関する文章もめちゃくちゃ面白く読み応えがあった 今じゃそんなことやる奴いないだろうが、このあたりの書き手の文章はブログの過去エントリも読んでて面白いのでちゃんと遡って読んだ 俺は増田から入って今でもブックマークの方はよくわかってないし見ない こ…",
     "hatenaDate": "2026-12-08T03:48:50Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:15:14.624007+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -692,7 +706,7 @@
     "hatenaDate": "2026-12-08T04:52:17Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:00:18.467605+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -785,14 +799,14 @@
     "title": "アテにならないWindowsのファイルコピーの「残り時間」、元開発者が「X」で裏話／「文句があるなら私に言ってください。このダイアログを書いたのは私です」【やじうまの杜】",
     "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 101,
+    "count": 102,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2162/658/image_top.jpg",
     "description": "アテにならないWindowsのファイルコピーの「残り時間」、元開発者が「X」で裏話 「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。 元Microsoftの開発者で、1993年から2003年まで同社でシェルの開発に携わり、「タスク マネージャー」や「ZIP フォルダー」を手掛けたことで知られるDave W Plummer氏のポスト Windowsでファイルをコピーするとき、ダイアログに表示される“残り時間”。これに苛立ちを感じた人は少なくないでしょう。数秒で終わるといいながら延々と待たされたり、逆に何時間もかかる表示が急に縮んだり……まったくアテになりません。…",
     "hatenaDate": "2026-12-08T04:20:20Z",
     "users": [],
     "firstSeenAt": "2026-12-08T15:00:26.380875+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body"
   },
   {
@@ -834,7 +848,7 @@
     "hatenaDate": "2026-12-08T03:21:30Z",
     "users": [],
     "firstSeenAt": "2026-12-08T14:00:13.948695+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -864,7 +878,7 @@
     "hatenaDate": "2026-12-08T04:14:55Z",
     "users": [],
     "firstSeenAt": "2026-12-08T13:45:11.453083+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1184,7 +1198,7 @@
     "hatenaDate": "2026-12-08T00:43:47Z",
     "users": [],
     "firstSeenAt": "2026-12-08T10:30:13.742444+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1303,7 +1317,7 @@
     "hatenaDate": "2026-12-07T22:12:00Z",
     "users": [],
     "firstSeenAt": "2026-12-08T08:45:12.940473+09:00",
-    "lastSeenAt": "2026-12-09T03:30:13.916717+09:00",
+    "lastSeenAt": "2026-12-09T03:45:13.695205+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4361,20 +4375,6 @@
     "users": [],
     "firstSeenAt": "2026-12-05T16:45:12.103579+09:00",
     "lastSeenAt": "2026-12-06T10:15:13.779218+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた - NTT docomo Business Engineers' Blog",
-    "url": "https://engineers.ntt.com/entry/202611-advent-calendar-2026-day4/entry",
-    "domain": "engineers.ntt.com",
-    "count": 35,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202611-advent-calendar-2026-day4/entry",
-    "screenshot": "https://cdn.image.st-hatena.com/image/scale/426a14c578857a91c9f691ad6dabb3b8cb96d209/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035346754460",
-    "description": "この記事は、NTT docomo Business Advent Calendar 2026 4日目の記事です。 この記事では、小ネタですが、日本語の文章を整えるAgent Skill「yomiyasu」をMicrosoft 365 Copilotのエージェントにして、社内に紹介した取り組みについてご紹介したいと思います。 こんにちは、イノベーションセンターの杉本（GitHub: kaisugi）です。普段はノーコードデータ分析プラットフォームNode-AIの開発および販売推進に従事しています。また、プライベートでは、日本語LLMの情報を集めたWebサイト「日本語LLMまとめ（awesome…",
-    "hatenaDate": "2026-12-04T00:13:41Z",
-    "users": [],
-    "firstSeenAt": "2026-12-05T16:15:12.523652+09:00",
-    "lastSeenAt": "2026-12-06T04:15:14.213671+09:00",
     "descriptionSource": "body"
   }
 ]
