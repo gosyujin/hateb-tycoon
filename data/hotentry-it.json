@@ -1,16 +1,30 @@
 [
   {
+    "title": "Gmailの外部メール取り込み機能、既存ユーザーも2027年1月までに終了へ",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2162818.html",
+    "domain": "k-tai.watch.impress.co.jp",
+    "count": 19,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2162818.html",
+    "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/818/google.png",
+    "description": "グーグル（Google）は、メールサービス「Gmail」で、外部のメールアカウントからメールの受信方式の一つであるPOPを使ってメールを取得する機能と「Gmailify」の提供を2027年1月に終了する。外部のメールアドレスを差出人に設定する機能も終了する。 外部メールの取得機能とGmailifyについては、2026年第1四半期以降、新規ユーザーへのサポートが終了しており、既存ユーザーも2027年1月に利用できなくなる。 パソコン版Gmailでは、設定画面の「他のアカウントのメールを確認」から、他社のメールサービスに届いたメールをPOPで取得できる。複数のメールアドレスに届いたメールをGma…",
+    "hatenaDate": "2026-12-08T06:44:53Z",
+    "users": [],
+    "firstSeenAt": "2026-12-09T02:30:21.525915+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "GitHub - tnayuki/dockless: Linux arm64 containers on macOS behind the Docker Engine API, one Hypervisor.framework VM each",
     "url": "https://github.com/tnayuki/dockless",
     "domain": "github.com",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/tnayuki/dockless",
     "screenshot": "https://opengraph.githubassets.com/bff104c032b9639bfa5e04cb92c9636baef52feae96785dad1ab62f7e3f2c037/tnayuki/dockless",
     "description": "Docker on your Mac without a Linux VM. No Linux kernel to boot, no memory to set aside for it, no disk image to grow, no file sharing layer. The docker CLI, docker compose, devcontainers and Testcontainers talk to dkl as they would to Docker; Linux arm64 programs run natively on Apple Silicon, and…",
     "hatenaDate": "2026-12-08T10:32:36Z",
     "users": [],
     "firstSeenAt": "2026-12-09T02:15:13.187186+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +38,7 @@
     "hatenaDate": "2026-12-08T08:57:27Z",
     "users": [],
     "firstSeenAt": "2026-12-09T02:00:16.279211+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,35 +52,35 @@
     "hatenaDate": "2026-12-07T11:55:41Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと - サーバーワークスエンジニアブログ",
     "url": "https://blog.serverworks.co.jp/2026/12/08/115412",
     "domain": "blog.serverworks.co.jp",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.serverworks.co.jp/2026/12/08/115412",
     "screenshot": "https://ogimage.blog.st-hatena.com/26006613399864541/14729835035351867611/1796717214",
     "description": "2026年12月5日、HashiCorp が自社の CI システムで不正の可能性がある活動を検知しました。私はこの件を Aikido Community Japan の X への投稿 で知り、社内向けに注意喚起を出しました。その内容を外部向けに整理し直して共有します。 注意が必要なのは Terraform だけではありません。公式掲示は Terraform・プロバイダー・その他の HashiCorp 製品を挙げており、Vault・Consul・Packer などの利用者も対象です。本記事では、CI でプロバイダーのダウンロードと実行が自動で起きやすい Terraform を中心に書いています…",
     "hatenaDate": "2026-12-08T07:53:53Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "中国、AIの安全性確保へ国際的な枠組み構築を支持 アンソロピックCEOの発言受け",
     "url": "https://www.afpbb.com/articles/-/3666367",
     "domain": "www.afpbb.com",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.afpbb.com/articles/-/3666367",
     "screenshot": "https://afpbb.ismcdn.jp/mwimgs/e/9/1620wm/img_e9572240c639338013770f8a330624bf1759488.jpg",
     "description": "【12月8日 AFP】中国政府は8日、人工知能（AI）の安全な利用を確保するため、AI分野における国際的な規制の必要性を訴えた。米AI新興企業アンソロピックの最高経営責任者（CEO）が、中国の参加を条件に、世界規模でのAI開発の一時停止を支持したことを受けたものだ。 世界で最も高度なAIシステムの能力が急速に向上するなか、自律型AIがインターネット上で暴走する事態や、AI技術が生物兵器の製造に悪用される可能性など、さまざまな懸念が生じている。 アンソロピックのダリオ・アモデイCEOは6日、中国も参加するのであれば、AI開発の「真に世界規模で、履行状況を検証できる一時停止」を目指すべきだと述べ…",
     "hatenaDate": "2026-12-08T11:15:45Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:45:15.973236+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -94,7 +108,7 @@
     "hatenaDate": "2026-12-08T03:35:58Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:15:14.599002+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,7 +122,7 @@
     "hatenaDate": "2026-12-08T07:31:25Z",
     "users": [],
     "firstSeenAt": "2026-12-09T00:00:10.043943+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -122,7 +136,7 @@
     "hatenaDate": "2026-12-07T21:17:29Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:45:14.352841+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -136,7 +150,7 @@
     "hatenaDate": "2026-12-08T10:48:43Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:15:21.352332+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -150,7 +164,7 @@
     "hatenaDate": "2026-12-08T04:42:21Z",
     "users": [],
     "firstSeenAt": "2026-12-08T23:00:16.180143+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -164,7 +178,7 @@
     "hatenaDate": "2026-12-08T08:53:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:45:12.400188+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -206,7 +220,7 @@
     "hatenaDate": "2026-11-10T04:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:15:11.624998+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -220,7 +234,7 @@
     "hatenaDate": "2026-12-08T08:45:51Z",
     "users": [],
     "firstSeenAt": "2026-12-08T22:00:13.824718+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -234,7 +248,7 @@
     "hatenaDate": "2026-12-08T07:26:17Z",
     "users": [],
     "firstSeenAt": "2026-12-08T21:45:12.614120+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -269,14 +283,14 @@
     "title": "AIが提案したデッキ改造案を、家のPCで3000回対戦させて検証したら棄却された",
     "url": "https://zenn.dev/daimo0120/articles/ea7292045ddd0b",
     "domain": "zenn.dev",
-    "count": 42,
+    "count": 43,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/daimo0120/articles/ea7292045ddd0b",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--dl2LASEt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E6%258F%2590%25E6%25A1%2588%25E3%2581%2597%25E3%2581%259F%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AD%25E6%2594%25B9%25E9%2580%25A0%25E6%25A1%2588%25E3%2582%2592%25E3%2580%2581%25E5%25AE%25B6%25E3%2581%25AEPC%25E3%2581%25A73000%25E5%259B%259E%25E5%25AF%25BE%25E6%2588%25A6%25E3%2581%2595%25E3%2581%259B%25E3%2581%25A6%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E6%25A3%2584%25E5%258D%25B4%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:DAIMOX%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNlMzIzZDM3MDguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "マジックザギャザリング(MtG)で自作デッキを組んでいると、必ずこの疑問にぶつかる。このデッキ、環境のトップメタ相手に何割勝てるのか。改造したら勝率は上がるのか。 これ、普通に確かめようとすると地獄だ。友人と100戦して統計を取る人はいない。大会に100回出場することもできない。じゃあどうするか。家のパソコンに9000回対戦させればいい。 そして先に結果を書いてしまうと、この検証で一番割を食ったのはAIだった。Claudeにデッキデータをすべて渡して出させた改造案が、1000戦の実測で勝率マイナス6.6ポイントの改悪として棄却されたのだ。この顛末を書く。 ※ MtGを知らなくても読めるように…",
     "hatenaDate": "2026-12-08T11:33:16Z",
     "users": [],
     "firstSeenAt": "2026-12-08T21:00:14.811428+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -377,7 +391,7 @@
     "hatenaDate": "2026-12-08T04:16:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:45:11.861809+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -405,7 +419,7 @@
     "hatenaDate": "2026-12-08T09:20:24Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:15:12.452563+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -434,7 +448,7 @@
     "hatenaDate": "2026-12-08T07:50:09Z",
     "users": [],
     "firstSeenAt": "2026-12-08T19:15:12.452563+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -476,7 +490,7 @@
     "hatenaDate": "2026-12-08T07:28:21Z",
     "users": [],
     "firstSeenAt": "2026-12-08T18:15:13.568952+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -492,7 +506,7 @@
     "hatenaDate": "2026-12-08T08:02:46Z",
     "users": [],
     "firstSeenAt": "2026-12-08T18:15:13.568952+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -527,14 +541,14 @@
     "title": "撤退します｜kokoperi",
     "url": "https://note.com/komoriya/n/n3e3994ca9cc6",
     "domain": "note.com",
-    "count": 29,
+    "count": 30,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/komoriya/n/n3e3994ca9cc6",
     "screenshot": "https://assets.st-note.com/production/uploads/images/346115615/rectangle_large_type_2_4cd6e022b18a022592e25f3e64155cae.png?fit=bounds&quality=85&width=1280",
     "description": "2022年、richman先生の本からbotづくりを始めた世代ですが、総合的にみて成績がこの先上向く可能性が低いこと、これまでの損失をbotで取り返す見込みがないことから撤退することにしました。 調子が悪ければ、なにも言わず去るのが世の常かとも思いますが、あえてそこは逆張りで未練と後悔のポエムを詠み、生成AIの餌にでもなれば幸いです。簡潔にこの５年間の後悔と私のbotの構成等々を列記し、墓標といたします。 わたしのbotにはとにかく間違いが多すぎました。決済、約定に関する問題に始まり、細かい計算間違いや調整途中でいじってしまったまま戻し忘れた部分など、数えきれない間違いを生み続けてきました。…",
     "hatenaDate": "2026-12-07T11:27:59Z",
     "users": [],
     "firstSeenAt": "2026-12-08T17:45:12.177206+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -597,14 +611,14 @@
     "title": "GitHub Pages で性的な Web サイトを公開する手順まとめ",
     "url": "https://newnet.jp/blog/github-pages-adult-site/",
     "domain": "newnet.jp",
-    "count": 108,
+    "count": 109,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/newnet.jp/blog/github-pages-adult-site/",
     "screenshot": "https://newnet.jp/blog/github-pages-adult-site/ogp.png",
     "description": "手順書を書くには、仕様書を読む必要があります。GitHub Pages の仕様書とは、規約です。5種類読みました。 GitHub Acceptable Use Policies（禁止事項。以下 AUP） GitHub Sexually Obscene Content（AUP の個別ページ） GitHub Terms for Additional Products and Features（Pages の節） You agree that you will not under any circumstances violate our Acceptable Use Policies or Co…",
     "hatenaDate": "2026-12-08T07:18:46Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:40:43.067564+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -634,7 +648,7 @@
     "hatenaDate": "2026-12-08T03:48:50Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:15:14.624007+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -664,7 +678,7 @@
     "hatenaDate": "2026-12-08T04:52:17Z",
     "users": [],
     "firstSeenAt": "2026-12-08T16:00:18.467605+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -764,7 +778,7 @@
     "hatenaDate": "2026-12-08T04:20:20Z",
     "users": [],
     "firstSeenAt": "2026-12-08T15:00:26.380875+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body"
   },
   {
@@ -806,7 +820,7 @@
     "hatenaDate": "2026-12-08T03:21:30Z",
     "users": [],
     "firstSeenAt": "2026-12-08T14:00:13.948695+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -836,7 +850,7 @@
     "hatenaDate": "2026-12-08T04:14:55Z",
     "users": [],
     "firstSeenAt": "2026-12-08T13:45:11.453083+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1156,7 +1170,7 @@
     "hatenaDate": "2026-12-08T00:43:47Z",
     "users": [],
     "firstSeenAt": "2026-12-08T10:30:13.742444+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1275,7 +1289,7 @@
     "hatenaDate": "2026-12-07T22:12:00Z",
     "users": [],
     "firstSeenAt": "2026-12-08T08:45:12.940473+09:00",
-    "lastSeenAt": "2026-12-09T02:15:13.187186+09:00",
+    "lastSeenAt": "2026-12-09T02:30:21.525915+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4364,19 +4378,5 @@
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 | テクノエッジ TechnoEdge",
-    "url": "https://www.techno-edge.net/article/2026/12/04/5902.html",
-    "domain": "www.techno-edge.net",
-    "count": 8,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/04/5902.html",
-    "screenshot": "https://www.techno-edge.net/imgs/ogp_f/36238.jpg",
-    "description": "1970年生まれ。ライター歴35年。PC/IT系からSTEM教育、TCG関連など幅広い分野で執筆を行っており、Web媒体や雑誌など数多くの媒体に寄稿している。インタビュー経験も豊富で、トップインタビューやソリューション導入事例など多くの実績がある。最近はAIや量子コンピュータ、SDGs関連などの記事執筆も増えている。 2026年11月21日、NARU未来創造部が日本橋にあるオープンスペース「+NARU NIHONBASHI」で、「未来の先取り展2026｜生成AIでだれでもつくれる時代へ。」（以下、未来の先取り展）を開催しました。 この展示会は、2026年6月から11月までの半年間にわたって行…",
-    "hatenaDate": "2026-12-04T02:31:37Z",
-    "users": [],
-    "firstSeenAt": "2026-12-05T14:45:13.075660+09:00",
-    "lastSeenAt": "2026-12-05T20:45:17.171746+09:00",
-    "descriptionSource": "body"
   }
 ]
