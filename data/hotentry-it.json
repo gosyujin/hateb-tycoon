@@ -1,5 +1,20 @@
 [
   {
+    "title": "当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+    "url": "https://corporate.kakaku.com/news/20261210",
+    "domain": "corporate.kakaku.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/corporate.kakaku.com/news/20261210",
+    "screenshot": "https://storage.googleapis.com/studio-design-asset-files/projects/XKOkd744q4/s-1200x630_v-fms_webp_0f4500a3-b8ee-4409-9f51-af22b022ef41.png",
+    "description": "当社サービスの開発・検証環境への不正アクセスによる 情報漏えいに関するお詫びとお知らせ",
+    "hatenaDate": "2026-12-10T08:40:51Z",
+    "users": [],
+    "firstSeenAt": "2026-12-11T01:30:17.563019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
     "title": "Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
     "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
     "domain": "www.ipa.go.jp",
@@ -10,21 +25,21 @@
     "hatenaDate": "2026-12-10T13:35:57Z",
     "users": [],
     "firstSeenAt": "2026-12-11T01:15:14.091019+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
     "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
     "domain": "zenn.dev",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/microcms/articles/b46c5028f73452",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--4yMqQNWZ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BA%25BA%25E9%25A1%259E%25E3%2581%25A8AI%25E3%2581%25ABuseEffect%25E3%2581%25AF%25E6%2597%25A9%25E3%2581%2599%25E3%2581%258E%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25A7Lint%25E3%2581%25A7%25E7%25A6%2581%25E6%25AD%25A2%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25A7%25E3%2581%2583%25E3%2583%25BC%25E3%2581%2599%25E3%2581%2591%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg3NWY4MDNiMWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BEmicroCMS%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0MjMwYTYxMDguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 元々rulesファイルであったりエージェントSKILLで、useEffectの誤った使い方ができないように、React公式「You Might…",
     "hatenaDate": "2026-12-10T07:56:32Z",
     "users": [],
     "firstSeenAt": "2026-12-11T01:15:14.091019+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +53,7 @@
     "hatenaDate": "2026-12-10T14:21:15Z",
     "users": [],
     "firstSeenAt": "2026-12-11T01:00:17.180417+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +67,7 @@
     "hatenaDate": "2008-08-01T05:47:22Z",
     "users": [],
     "firstSeenAt": "2026-12-11T01:00:17.180417+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -67,7 +82,7 @@
     "hatenaDate": "2026-12-10T03:42:09Z",
     "users": [],
     "firstSeenAt": "2026-12-11T00:00:10.948959+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -82,7 +97,7 @@
     "hatenaDate": "2026-12-10T02:44:48Z",
     "users": [],
     "firstSeenAt": "2026-12-11T00:00:10.948959+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -97,7 +112,7 @@
     "hatenaDate": "2026-12-10T01:57:39Z",
     "users": [],
     "firstSeenAt": "2026-12-10T23:45:14.756899+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,7 +126,7 @@
     "hatenaDate": "2026-12-10T12:02:03Z",
     "users": [],
     "firstSeenAt": "2026-12-10T23:00:12.493818+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -125,7 +140,7 @@
     "hatenaDate": "2026-12-10T11:00:35Z",
     "users": [],
     "firstSeenAt": "2026-12-10T23:00:12.493818+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -139,7 +154,7 @@
     "hatenaDate": "2026-12-10T03:50:41Z",
     "users": [],
     "firstSeenAt": "2026-12-10T22:30:15.228295+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -160,14 +175,14 @@
     "title": "急増する bot に、AWS WAF でどう向き合ったか - Uzabase for Engineers",
     "url": "https://tech.uzabase.com/entry/2026/12/10/134619",
     "domain": "tech.uzabase.com",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.uzabase.com/entry/2026/12/10/134619",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/1f40f895f28edd4946df2cb921a025e62af4a87d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fe%2Feeeb%2F20261209%2F20261209121216.jpg",
     "description": "この記事は NewsPicks Advent Calendar 2026 の 8 日目の記事です。 こんにちは。 ソーシャル経済メディア「NewsPicks」の SRE/QA チームで開発をしている海老澤です。 この記事では、ここ数か月で急に増えた bot のアクセスと、AWS WAF で向き合ってきた記録を書きます。 ※ WAF は多層防御の一部として扱うべきものです。パッチの適用やセキュアな実装、bot が来ても重くならないサーバー側の作りなどと組み合わせて使います。この記事で扱うのは、そのうち「身元を偽って来る bot を、入口の WAF で見分けて止める」部分です。 NewsPick…",
     "hatenaDate": "2026-12-10T10:02:33Z",
     "users": [],
     "firstSeenAt": "2026-12-10T22:30:15.228295+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -188,28 +203,28 @@
     "title": "老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し",
     "url": "https://forest.watch.impress.co.jp/docs/news/2163478.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2163478.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2163/478/rnsf.jpg",
     "description": "老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応 Windowsカスタマイズソフト「いじくるつくーる」の正式版v7.90.10が、12月7日に公開された。約10年ぶりの正式版となる。現在、作者のWebサイトから新しい正式版v7.90.10がダウンロード可能。 「いじくるつくーる」は、Windowsのさまざまな設定を簡単に変更できるカスタマイズソフト。2016年4月、Windows 8.1/10への対応ができなくなったことなどを理由に開発が休止されていたが今回、AIによる自動テストで動作確認ができたことから更新を再開したという。 v7.9xでは、おもに…",
     "hatenaDate": "2026-12-10T09:26:09Z",
     "users": [],
     "firstSeenAt": "2026-12-10T22:00:15.481515+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Windowsのサーバー向けソフト「IIS」などに脆弱性　日米の政府機関、悪用を確認 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/",
     "domain": "www.nikkei.com",
-    "count": 32,
+    "count": 33,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4012229010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=2a23c3fd5195441a0ce07087e6148da7",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 米マイクロソフトは10日までに、基本ソフト（OS）「ウィンドウズ」を搭載した業務用サーバーのソフトウエアに脆弱性があったと発表した。企業が放置して攻撃を受ければ、ウェブサイトの情報漏洩や業務停止の恐れがある。 日米の政府機関によると、この脆弱性によって攻撃を受けたケースが見つかっているという。被害の中身については明らかになっていない。 セキュリティー企業マクニカのセキュリティ研究センター長補佐、瀬治山豊氏によると、攻撃を受ければウェブサイト内のデータが盗まれたり、ランサムウエア（身代金要求型ウイル…",
     "hatenaDate": "2026-12-10T10:42:52Z",
     "users": [],
     "firstSeenAt": "2026-12-10T21:45:13.945467+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -239,35 +254,35 @@
     "hatenaDate": "2026-12-10T01:08:28Z",
     "users": [],
     "firstSeenAt": "2026-12-10T21:30:15.011568+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【速報】マイクロソフト製品に深刻な脆弱性",
     "url": "https://www.47news.jp/15360739.html",
     "domain": "www.47news.jp",
-    "count": 96,
+    "count": 98,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.47news.jp/15360739.html",
     "screenshot": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
     "description": "経済産業省の所管する独立行政法人の情報処理推進機構（IPA）は10日、米マイクロソフトのソフトウエアに深刻な脆弱性が見つかり「被害が拡大する恐れがある」として、製品の更新プログラムを適用するよう、緊急対応を呼びかけた。 国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。 ガソリン全47都道府県で値上がり、各都道府県別の最新価格一覧 12月9日経産省発表 幅広い知識と技術で、顧客の省エネを支え続ける 最前線で奮闘するKenesの社員たち 幅広い分野の革新的で優れたサービスを募集 第6回日本サービス大賞エントリー受付開始 人の営みがよみがえり、願…",
     "hatenaDate": "2026-12-10T11:14:44Z",
     "users": [],
     "firstSeenAt": "2026-12-10T21:15:13.887867+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる - Qiita",
     "url": "https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23",
     "domain": "qiita.com",
-    "count": 8,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yuji-arakawa/items/f3e36061a023408c2d23",
     "screenshot": null,
     "description": "NL2SQLに業務ルールを守らせる 1,700 万行のコードを機械的に検証した Lean は SQL の検証にも使えるのか？ 先日、リーマン予想がアンソロピック社の数学者のレベント・アルポゲ氏と Claude との協力で証明された件について記事を書きました。証明は全体で約 1,700 万行もあって、人が1行ずつ読んで確かめたわけではなく Lean 4 という定理証明支援系（兼関数型プログラミング言語）で機械的に検証されたそうです。 2026/12/8（日本時間）にレベント・アルポゲが数学界のラスボスと言っても過言ではない（個人の見解です^^;）ABC予想を証明したと発表しました。本記事執筆時…",
     "hatenaDate": "2026-12-09T11:44:30Z",
     "users": [],
     "firstSeenAt": "2026-12-10T21:15:13.887867+09:00",
-    "lastSeenAt": "2026-12-11T01:00:17.180417+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -281,7 +296,7 @@
     "hatenaDate": "2026-12-10T08:43:40Z",
     "users": [],
     "firstSeenAt": "2026-12-10T21:15:13.887867+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -295,7 +310,7 @@
     "hatenaDate": "2026-12-10T09:18:26Z",
     "users": [],
     "firstSeenAt": "2026-12-10T21:00:22.390085+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -324,21 +339,21 @@
     "hatenaDate": "2026-12-09T04:50:51Z",
     "users": [],
     "firstSeenAt": "2026-12-10T20:45:12.703726+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "[石野純也の「スマホとお金」] 楽天モバイル海外ローミング10GB無料「ボーダレスプログラム」の仕組み、1078円維持の条件とiPhoneでの注意点",
     "url": "https://k-tai.watch.impress.co.jp/docs/column/value/2162979.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/column/value/2162979.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/979/1.jpg",
     "description": "楽天モバイル海外ローミング10GB無料「ボーダレスプログラム」の仕組み、1078円維持の条件とiPhoneでの注意点 12月1日に、楽天モバイルが海外ローミングの新たなプログラムを導入しました。「Rakuten Mobileボーダレスプログラム」がそれです。と言っても、仕組みはほぼ従来と同じ。 データローミングをオンにするだけで事前の申し込みや設定などの必要なく使える海外ローミングのデータ容量が、11月30日までの2GBから5倍に相当する10GBへと拡大されました。 また、終了期間未定のキャンペーンとして、増量された10GBのうち8GBぶんは、国内でのデータ使用量にカウントされない仕様になっ…",
     "hatenaDate": "2026-12-10T03:25:44Z",
     "users": [],
     "firstSeenAt": "2026-12-10T20:45:12.703726+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -366,7 +381,7 @@
     "hatenaDate": "2026-12-10T08:59:35Z",
     "users": [],
     "firstSeenAt": "2026-12-10T20:30:21.541845+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -380,7 +395,7 @@
     "hatenaDate": "2026-12-10T09:18:52Z",
     "users": [],
     "firstSeenAt": "2026-12-10T20:15:17.385355+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -395,7 +410,7 @@
     "hatenaDate": "2026-12-10T02:03:34Z",
     "users": [],
     "firstSeenAt": "2026-12-10T19:30:18.175076+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -633,14 +648,14 @@
     "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
     "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
     "domain": "teleport.jp",
-    "count": 177,
+    "count": 178,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/teleport.jp/dataiscity/feature-meta-muse-2/",
     "screenshot": "https://teleport.jp/dataiscity/feature-meta-muse-2/og.jpg",
     "description": "前編では、MetaのAI「Muse（ミューズ）」と、それを作るMetaが人の心をどう扱ってきたかを書いた（11月30日「Metaに、あなたの人生を預けていいのか。」）。Museは、メールやメッセージを読み、予定を組み、買い物を代わりに済ませ、あなたの家族や友人のことを覚える相棒だ。日本でも10月23日から使える。 それでも、こう思う人もいるだろう。「嫌なら、使わなければいい。使う人は、自分の責任で使えばいい」。 これまでのサービスなら、そのとおりだった。Facebookは、嫌ならやめればよかった。使うなら、何を載せるかは自分で決められた。困ったことが起きても、たいていは自分のアカウントの中で…",
     "hatenaDate": "2026-12-10T03:03:20Z",
     "users": [],
     "firstSeenAt": "2026-12-10T17:00:16.235155+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -670,7 +685,7 @@
     "hatenaDate": "2026-12-10T06:26:25Z",
     "users": [],
     "firstSeenAt": "2026-12-10T16:00:15.032258+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -812,7 +827,7 @@
     "hatenaDate": "2026-12-09T16:47:17Z",
     "users": [],
     "firstSeenAt": "2026-12-10T13:00:12.004979+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -856,7 +871,7 @@
     "hatenaDate": "2026-12-10T02:47:46Z",
     "users": [],
     "firstSeenAt": "2026-12-10T12:30:11.162662+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -893,14 +908,14 @@
     "title": "避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊",
     "url": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
     "domain": "bookplus.nikkei.com",
-    "count": 176,
+    "count": 177,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/bookplus.nikkei.com/atcl/column/100100571/100800006/",
     "screenshot": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/top_m.jpg",
     "description": "「頻発する数百万人規模の情報漏洩の裏にAI（人工知能）がいる」「開発中のAIが勝手に他社のシステムに不正アクセスした」「AIが人類の存亡にかかわる脅威となる」――。そんな見出しのニュースを目にする機会が増えました。AIの能力が急激に進化しており、今後は人間が予想しない振る舞いをし、制御不能になるのではないかと心配されています。仕事の効率化などで大活躍するAIですが、それが私たちの社会、そして将来にどのような影響をもたらすのか、より高い視点から俯瞰（ふかん）しておくことも大切です。そこで、技術系の書籍を編集している部長2人が、全力でおすすめできる「AI教養」が身につく日経の本を9冊、紹介します…",
     "hatenaDate": "2026-12-04T07:34:59Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:45:12.986001+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1252,7 +1267,7 @@
     "hatenaDate": "2026-12-09T13:54:47Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:30:14.381831+09:00",
-    "lastSeenAt": "2026-12-11T01:15:14.091019+09:00",
+    "lastSeenAt": "2026-12-11T01:30:17.563019+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4336,20 +4351,5 @@
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "AIが作るUIの「AI臭さ」を回避する方法",
-    "url": "https://gigazine.net/news/20261208-llm-ui-smells/",
-    "domain": "gigazine.net",
-    "count": 42,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261208-llm-ui-smells/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/08/llm-ui-smells/00.jpg",
-    "description": "大規模言語モデル(LLM)に代表されるAIが生成するユーザーインターフェース(UI)にはしばしば「不必要で過剰な装飾」や「文脈にそぐわない構造」といった不自然な要素が見られることがあり、AIの介在を嗅ぎつけられてしまうことから「臭い」にたとえられることがあります。ビーレフェルト大学の研究グループBIREPはAI生成U...",
-    "hatenaDate": "2026-12-07T21:08:38Z",
-    "users": [],
-    "firstSeenAt": "2026-12-08T09:00:10.246830+09:00",
-    "lastSeenAt": "2026-12-08T17:15:12.153618+09:00",
-    "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
   }
 ]
