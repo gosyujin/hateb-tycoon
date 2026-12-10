@@ -1,16 +1,31 @@
 [
   {
+    "title": "Find Pekora | Guess-Free Logic Puzzle",
+    "url": "https://pekopuzzle.conao3.com/",
+    "domain": "pekopuzzle.conao3.com",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/pekopuzzle.conao3.com/",
+    "screenshot": null,
+    "description": "RulesPlace exactly 1 Pekora in every row, column, and color region. Pekoras cannot touch, even diagonally. ×Tap to mark × where Pekora cannot be. Drag across cells to mark or clear multiple at once. PlaceDouble-tap (or right-click on desktop) to place Pekora. LivesA wrong placement costs 1 carrot...",
+    "hatenaDate": "2026-12-09T09:44:25Z",
+    "users": [],
+    "firstSeenAt": "2026-12-10T19:15:15.255576+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
     "title": "Astraで自動車設計を見直すマツダとOpenAIの取り組み",
     "url": "https://openai.com/ja-JP/index/mazda-openai-automotive-design-astra/",
     "domain": "openai.com",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/openai.com/ja-JP/index/mazda-openai-automotive-design-astra/",
     "screenshot": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/d6bd836336cd401ec5b97badfa5eac3f/mazda-openai-automotive-design-astra-social-ja-jp.png?w=1600&h=900&fit=fill",
     "description": "OpenAIは先日、物理エンジニアリング分野でのAI活用を加速させるモデルの能力向上について紹介しました。現在、私たちはパートナー企業とともに、こうした能力を実際の課題に活用しています。今回は、マツダとの協業から得られた知見を詳しくご紹介します。 OpenAIのForward Deployed Engineer（FDE）は、マツダの空力開発チームおよび衝突安全チームとともに、それぞれの技術課題を理解し、既存のツール、ワークフロー、設計制約の中でAIをどのように活用できるかを検討しました。 マツダの衝突安全チームとともに、クラッシュカンの設計に取り組みました。クラッシュカンはバンパーの後ろに配…",
     "hatenaDate": "2026-12-10T01:09:33Z",
     "users": [],
     "firstSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,23 +39,23 @@
     "hatenaDate": "2026-12-09T23:52:17Z",
     "users": [],
     "firstSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "現実の半導体設計データから『マインクラフト』のレッドストーン回路を自動生成するコンパイラで「12階建ての32ビットRISC-V CPU」を構築",
     "url": "https://gigazine.net/news/20261210-risc-v-on-minecraft/",
     "domain": "gigazine.net",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261210-risc-v-on-minecraft/",
     "screenshot": "https://i.gzn.jp/img/2026/12/10/risc-v-on-minecraft/00.png",
     "description": "半導体の設計に使われるハードウェア記述言語「Verilog」で記述した電子回路を『マインクラフト』のレッドストーン回路に自動変換するコンパイラを、アメリカの半導体スタートアップ・Pure Engineeringが開発しました。実際の半導体設計に用いられる技術を応用することで、手作業による配線やコマンドブロックを一切必要...",
     "hatenaDate": "2026-12-09T23:08:51Z",
     "users": [],
     "firstSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "動画生成AI「FLUX 3.1 Video」が登場、複数参照からの動画生成で世界一の性能を達成",
@@ -53,52 +68,52 @@
     "hatenaDate": "2026-12-10T02:14:27Z",
     "users": [],
     "firstSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "企業向けの「Gemini エージェント」がGoogle Workspaceに直接統合される、特定の用途に特化したエージェントの「minis」も登場",
     "url": "https://gigazine.net/news/20261210-gemini-agent-minis/",
     "domain": "gigazine.net",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261210-gemini-agent-minis/",
     "screenshot": "https://i.gzn.jp/img/2026/12/10/gemini-agent-minis/00.png",
     "description": "仕事のためのAIエージェントとして作られたGoogleの「Geminiエージェント」がGoogle Workspaceに直接統合されました。多くのアプリをまたいだ動作を一括で実行してくれるようになります。また同製品のグローバル展開が始まり、加えてGemini 4 Neon向けに最適化されたAIエージェントの「minis」も登場しています。 Gemini...",
     "hatenaDate": "2026-12-10T05:35:53Z",
     "users": [],
     "firstSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "ローカルで実行できる画像生成AI「Ideogram 4.6 Dev」が登場、高度な画像編集能力を備えNano Banana 3超えのテスト結果も",
     "url": "https://gigazine.net/news/20261210-ideogram-4-6-dev/",
     "domain": "gigazine.net",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261210-ideogram-4-6-dev/",
     "screenshot": "https://i.gzn.jp/img/2026/12/10/ideogram-4-6-dev/00.png",
     "description": "カナダのトロントに拠点を置くAI開発企業のIdeogramが画像生成AI「Ideogram 4.6 Dev」をオープンウェイトモデルとして公開しました。 Ideogram 4.6 Dev: Open-Weights Image Editing Model | Ideogram https://ideogram.ai/models/4.6-dev Ideogram 4.6 Devは93億パラメーターのフローマッチングTransformerモデルで、テ...",
     "hatenaDate": "2026-12-10T03:16:03Z",
     "users": [],
     "firstSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "Webの設定画面は3-wayマージで保存しよう - エムスリーテックブログ",
     "url": "https://www.m3tech.blog/entry/3way-merge-on-save",
     "domain": "www.m3tech.blog",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.m3tech.blog/entry/3way-merge-on-save",
     "screenshot": "https://ogimage.blog.st-hatena.com/8599973812294943206/14729835035347646297/1796828422",
     "description": "Webシステムを設計していればなにかしらの「設定画面」を作ることは日常的なお仕事かと思います。動作設定、プライバシー設定から個人のプロフィール設定、その他「設定画面」とは呼んでいなくてもシステム上の様々なアイテムについてプロパティを編集保存できるようなUIも今回扱う広義の「設定画面」であります。さてその設定画面のことで今回私が問題提起したいことはなにか、それは「AさんとBさんが設定画面を開いて、Aさんが編集・保存したあとにBさんが別の編集・保存をしたら、Bさんは知らずにAさんの変更を上書きして消してしまう」問題についてです。長かったですね、「同時編集で上書きされる問題」と呼ぶことにしておきま…",
     "hatenaDate": "2026-12-09T23:21:48Z",
     "users": [],
     "firstSeenAt": "2026-12-10T18:45:13.741495+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -169,7 +184,7 @@
     "hatenaDate": "2026-12-10T02:12:28Z",
     "users": [],
     "firstSeenAt": "2026-12-10T18:00:14.931234+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -205,28 +220,28 @@
     "title": "「ウマ娘」「グラブル」などAWSに移行へ　再開は21日以降　Cygames、一部データの漏えい確認",
     "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
     "domain": "www.itmedia.co.jp",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/10/2000003921/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003921/10014346/2048",
     "description": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す（1/2 ページ） Cygamesは12月10日、サーバ管理会社のNHNテコラスへの不正アクセスにより、「ウマ娘 プリティーダービー」「グランブルーファンタジー」「プリンセスコネクト！Re:Dive」など5タイトルを7日から停止している問題で、それぞれAWSに移行してサービスを再開すると発表した。 ゲームの公式Xなどによると、グラブルは12月21日、ウマ娘は23日、プリコネは24日の再開を目指している。 Cygamesによると、NHNテコラスへの不正アクセスにより一部のゲームタイトルで「ゲームの利用に関するデータ」…",
     "hatenaDate": "2026-12-10T06:57:20Z",
     "users": [],
     "firstSeenAt": "2026-12-10T17:16:17.880169+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
     "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
     "domain": "teleport.jp",
-    "count": 35,
+    "count": 44,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/teleport.jp/dataiscity/feature-meta-muse-2/",
     "screenshot": "https://teleport.jp/dataiscity/feature-meta-muse-2/og.jpg",
     "description": "前編では、MetaのAI「Muse（ミューズ）」と、それを作るMetaが人の心をどう扱ってきたかを書いた（11月30日「Metaに、あなたの人生を預けていいのか。」）。Museは、メールやメッセージを読み、予定を組み、買い物を代わりに済ませ、あなたの家族や友人のことを覚える相棒だ。日本でも10月23日から使える。 それでも、こう思う人もいるだろう。「嫌なら、使わなければいい。使う人は、自分の責任で使えばいい」。 これまでのサービスなら、そのとおりだった。Facebookは、嫌ならやめればよかった。使うなら、何を載せるかは自分で決められた。困ったことが起きても、たいていは自分のアカウントの中で…",
     "hatenaDate": "2026-12-10T03:03:20Z",
     "users": [],
     "firstSeenAt": "2026-12-10T17:00:16.235155+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -249,14 +264,14 @@
     "title": "一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）",
     "url": "https://www.cygames.co.jp/news/id-25214/",
     "domain": "www.cygames.co.jp",
-    "count": 126,
+    "count": 130,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cygames.co.jp/news/id-25214/",
     "screenshot": "https://www.cygames.co.jp/assets/images/ogp.png",
     "description": "ゲームの企画・開発・運営事業を展開する株式会社Cygames（本社：東京都渋谷区、代表取締役社長：渡邊耕一）の一部ゲームタイトルにおいて、NHN テコラス株式会社（以下、NHN テコラス社）が管理するサーバーへの不正アクセスが確認されたため、12月7日（月）から緊急メンテナンスを実施しております。 また、12月8日（...",
     "hatenaDate": "2026-12-10T06:26:25Z",
     "users": [],
     "firstSeenAt": "2026-12-10T16:00:15.032258+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -320,14 +335,14 @@
     "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法　欧州チームが実証",
     "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
     "domain": "www.itmedia.co.jp",
-    "count": 29,
+    "count": 30,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/10/2000003785/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003785/10013935/2048",
     "description": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2 ドイツのシュトラールズント応用科学大学などに所属する研究者らが国際セキュリティ会議「CCS ’26」で発表した「Blue Bubbles, Red Flags: Investigating Privacy Leakage in Apple iMessage…",
     "hatenaDate": "2026-12-10T03:20:41Z",
     "users": [],
     "firstSeenAt": "2026-12-10T14:30:10.029350+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -391,14 +406,14 @@
     "title": "JAL、モバイルバッテリーの機内持ち込み上限を160→100Wh以下に変更。2027年1月1日搭乗分から",
     "url": "https://travel.watch.impress.co.jp/docs/news/2163417.html",
     "domain": "travel.watch.impress.co.jp",
-    "count": 83,
+    "count": 86,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/travel.watch.impress.co.jp/docs/news/2163417.html",
     "screenshot": "https://travel.watch.impress.co.jp/img/trw/list/2163/417/01.jpg",
     "description": "JALは12月9日、機内に持ち込み可能なモバイルバッテリーの容量上限（ワット時定格量：Wh）を、2027年1月1日搭乗分から100Wh以下に変更すると発表した。IATA（国際航空運送協会）の安全基準強化に伴う措置となる。 2026年12月31日の搭乗分までは160Wh以下が上限で、年明け以降は100Whを超えるモバイルバッテリーは持ち込めなくなる。これまで持ち込めた大容量タイプも制限の対象となる場合があるため、JALは手持ちの製品を事前に確認するよう呼びかけている。年末に出発し年始に戻る旅程では、往路と復路で適用される上限が異なる点にも注意したい。 モバイルバッテリーは、リチウムイオン電池を…",
     "hatenaDate": "2026-12-09T16:47:17Z",
     "users": [],
     "firstSeenAt": "2026-12-10T13:00:12.004979+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -435,14 +450,14 @@
     "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
     "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 82,
+    "count": 83,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2163/489/yajiuma-watch_1.png",
     "description": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ AmazonがKindleのソフトウェアアップデートで従来のコレクション機能を廃止し、新たにタグ機能をサポートしたことが明らかになった。 これはKindle端末の新ファームウェア5.20において、従来のコレクションによる分類を廃止し、新たに「#」ではじまるタグシステムが導入されたというもの。既存のコレクションは自動的に移行され、ライブラリへの表示方法も変更される。今のところ、WindowsやMacのKindleアプリにはこのアップデートが行き渡っておらず、海外では自動移行によってコレクションが削除され…",
     "hatenaDate": "2026-12-10T02:47:46Z",
     "users": [],
     "firstSeenAt": "2026-12-10T12:30:11.162662+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -479,14 +494,14 @@
     "title": "避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊",
     "url": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
     "domain": "bookplus.nikkei.com",
-    "count": 110,
+    "count": 114,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/bookplus.nikkei.com/atcl/column/100100571/100800006/",
     "screenshot": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/top_m.jpg",
     "description": "「頻発する数百万人規模の情報漏洩の裏にAI（人工知能）がいる」「開発中のAIが勝手に他社のシステムに不正アクセスした」「AIが人類の存亡にかかわる脅威となる」――。そんな見出しのニュースを目にする機会が増えました。AIの能力が急激に進化しており、今後は人間が予想しない振る舞いをし、制御不能になるのではないかと心配されています。仕事の効率化などで大活躍するAIですが、それが私たちの社会、そして将来にどのような影響をもたらすのか、より高い視点から俯瞰（ふかん）しておくことも大切です。そこで、技術系の書籍を編集している部長2人が、全力でおすすめできる「AI教養」が身につく日経の本を9冊、紹介します…",
     "hatenaDate": "2026-12-04T07:34:59Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:45:12.986001+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -502,7 +517,7 @@
     "hatenaDate": "2026-12-10T02:35:12Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:45:12.986001+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -532,7 +547,7 @@
     "hatenaDate": "2026-12-10T01:52:15Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:15:18.012210+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -546,7 +561,7 @@
     "hatenaDate": "2026-12-10T01:05:39Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:15:18.012210+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -590,7 +605,7 @@
     "hatenaDate": "2026-12-10T01:33:50Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:00:15.770668+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -761,7 +776,7 @@
     "hatenaDate": "2026-12-09T23:32:15Z",
     "users": [],
     "firstSeenAt": "2026-12-10T09:15:14.087368+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -777,7 +792,7 @@
     "hatenaDate": "2026-12-09T23:03:58Z",
     "users": [],
     "firstSeenAt": "2026-12-10T09:00:15.141067+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -807,7 +822,7 @@
     "hatenaDate": "2026-12-09T22:26:00Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:45:13.034134+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -831,14 +846,14 @@
     "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
     "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
     "domain": "www.publickey1.jp",
-    "count": 167,
+    "count": 168,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.publickey1.jp/blog/26/aisdlc2026.html",
     "screenshot": "https://www.publickey1.jp/2026/gartner-ai-2026beyond01.png",
     "description": "米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in Software Engineering for 2026 and Beyond」を発表しました。 同社アナリストのManjunath Bhat氏は「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築されている。そうした中でソフトウェアエンジニアリングのリーダーたちは、短期的な生産性の向上と、長期的な運用モデル、スキル、ガバナンスへ…",
     "hatenaDate": "2026-12-09T13:54:47Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:30:14.381831+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -852,7 +867,7 @@
     "hatenaDate": "2026-12-09T10:30:18Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:30:14.381831+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -868,7 +883,7 @@
     "hatenaDate": "2026-12-09T13:09:55Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:30:14.381831+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -884,7 +899,7 @@
     "hatenaDate": "2026-12-09T16:33:48Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:00:18.043954+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -928,7 +943,7 @@
     "hatenaDate": "2026-12-09T16:09:36Z",
     "users": [],
     "firstSeenAt": "2026-12-10T07:45:13.251471+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -963,14 +978,14 @@
     "title": "個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1週間区切り」の運用フロー｜bingo+ | 仕事と暮らしを整える",
     "url": "https://note.com/bingo10/n/n6ae59c33be8b",
     "domain": "note.com",
-    "count": 369,
+    "count": 372,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/bingo10/n/n6ae59c33be8b",
     "screenshot": "https://assets.st-note.com/production/uploads/images/243890494/rectangle_large_type_2_757ac5febf11b2c5f48acbb707369c36.png?fit=bounds&quality=85&width=1280",
     "description": "今日は、私が長年抱えていた「仕事のタスクはスムーズに進むのに、プライベートのタスク管理だけがうまくいかない」という悩みと、それを解決してくれた仕組みとツールについてお話しします。 この記事が、かつての私と同じようにタスクに追われる感覚から抜け出し、自分のペースで生活をコントロールするための「きっかけ」になれば嬉しいです。 私は普段、ソフトウェアエンジニアとして働いています。仕事では、チームで決めた期間内に効率的にタスクを消化し、毎週確実に成果を出す仕組みの中で動いています。 しかし、一歩会社を出てプライベートに戻ると、途端にタスクの消化スピードが落ちてしまうのです。 「noteの記事を書きた…",
     "hatenaDate": "2026-08-14T02:26:36Z",
     "users": [],
     "firstSeenAt": "2026-12-10T05:45:15.710390+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body"
   },
   {
@@ -1159,7 +1174,7 @@
     "hatenaDate": "2026-12-09T09:24:31Z",
     "users": [],
     "firstSeenAt": "2026-12-09T23:30:13.988807+09:00",
-    "lastSeenAt": "2026-12-10T19:00:17.002555+09:00",
+    "lastSeenAt": "2026-12-10T19:15:15.255576+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4347,20 +4362,5 @@
     "firstSeenAt": "2026-12-07T23:30:16.460775+09:00",
     "lastSeenAt": "2026-12-08T07:45:19.000304+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "AppleがAIエージェント向けのApp Storeを検討中との報道",
-    "url": "https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/",
-    "domain": "gigazine.net",
-    "count": 7,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261207-apple-build-app-store-ai-agents/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/07/apple-build-app-store-ai-agents/00_m.jpg",
-    "description": "Apple関連のリーク情報でおなじみのBloombergのマーク・ガーマン記者が、AppleがAI時代に向けてAIエージェント向けのApp Storeの開発を検討していると報じました。 Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement - Bloomberg https://www.bloomberg.com/news/newsletters/2026-12-...",
-    "hatenaDate": "2026-12-07T05:12:56Z",
-    "users": [],
-    "firstSeenAt": "2026-12-07T23:30:16.460775+09:00",
-    "lastSeenAt": "2026-12-07T23:30:16.460775+09:00",
-    "bodyTries": 3,
-    "bodyReason": "crawl-delay-too-long"
   }
 ]
