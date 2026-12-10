@@ -1,5 +1,19 @@
 [
   {
+    "title": "Webの設定画面は3-wayマージで保存しよう - エムスリーテックブログ",
+    "url": "https://www.m3tech.blog/entry/3way-merge-on-save",
+    "domain": "www.m3tech.blog",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.m3tech.blog/entry/3way-merge-on-save",
+    "screenshot": "https://ogimage.blog.st-hatena.com/8599973812294943206/14729835035347646297/1796828422",
+    "description": "Webシステムを設計していればなにかしらの「設定画面」を作ることは日常的なお仕事かと思います。動作設定、プライバシー設定から個人のプロフィール設定、その他「設定画面」とは呼んでいなくてもシステム上の様々なアイテムについてプロパティを編集保存できるようなUIも今回扱う広義の「設定画面」であります。さてその設定画面のことで今回私が問題提起したいことはなにか、それは「AさんとBさんが設定画面を開いて、Aさんが編集・保存したあとにBさんが別の編集・保存をしたら、Bさんは知らずにAさんの変更を上書きして消してしまう」問題についてです。長かったですね、「同時編集で上書きされる問題」と呼ぶことにしておきま…",
+    "hatenaDate": "2026-12-09T23:21:48Z",
+    "users": [],
+    "firstSeenAt": "2026-12-10T18:45:13.741495+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Anthropicのダリオ・アモデイCEOが海賊版ライブラリからのファイル入手を承認していたと証拠開示手続きで指摘される",
     "url": "https://gigazine.net/news/20261210-anthropic-ceo-torrent/",
     "domain": "gigazine.net",
@@ -10,9 +24,9 @@
     "hatenaDate": "2026-12-10T04:59:09Z",
     "users": [],
     "firstSeenAt": "2026-12-10T18:30:19.481488+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "学研の共通IDに不正アクセス　未成年含む最大262万件の個人情報漏えい",
@@ -25,7 +39,7 @@
     "hatenaDate": "2026-12-10T08:12:35Z",
     "users": [],
     "firstSeenAt": "2026-12-10T18:30:19.481488+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -39,7 +53,7 @@
     "hatenaDate": "2026-12-10T02:19:24Z",
     "users": [],
     "firstSeenAt": "2026-12-10T18:15:14.636169+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -67,7 +81,7 @@
     "hatenaDate": "2026-12-10T02:12:28Z",
     "users": [],
     "firstSeenAt": "2026-12-10T18:00:14.931234+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -81,7 +95,7 @@
     "hatenaDate": "2026-12-09T11:26:49Z",
     "users": [],
     "firstSeenAt": "2026-12-10T18:00:14.931234+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -110,21 +124,21 @@
     "hatenaDate": "2026-12-10T06:57:20Z",
     "users": [],
     "firstSeenAt": "2026-12-10T17:16:17.880169+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
     "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
     "domain": "teleport.jp",
-    "count": 29,
+    "count": 31,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/teleport.jp/dataiscity/feature-meta-muse-2/",
     "screenshot": "https://teleport.jp/dataiscity/feature-meta-muse-2/og.jpg",
     "description": "前編では、MetaのAI「Muse（ミューズ）」と、それを作るMetaが人の心をどう扱ってきたかを書いた（11月30日「Metaに、あなたの人生を預けていいのか。」）。Museは、メールやメッセージを読み、予定を組み、買い物を代わりに済ませ、あなたの家族や友人のことを覚える相棒だ。日本でも10月23日から使える。 それでも、こう思う人もいるだろう。「嫌なら、使わなければいい。使う人は、自分の責任で使えばいい」。 これまでのサービスなら、そのとおりだった。Facebookは、嫌ならやめればよかった。使うなら、何を載せるかは自分で決められた。困ったことが起きても、たいていは自分のアカウントの中で…",
     "hatenaDate": "2026-12-10T03:03:20Z",
     "users": [],
     "firstSeenAt": "2026-12-10T17:00:16.235155+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -147,14 +161,14 @@
     "title": "一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）",
     "url": "https://www.cygames.co.jp/news/id-25214/",
     "domain": "www.cygames.co.jp",
-    "count": 113,
+    "count": 119,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cygames.co.jp/news/id-25214/",
     "screenshot": "https://www.cygames.co.jp/assets/images/ogp.png",
     "description": "ゲームの企画・開発・運営事業を展開する株式会社Cygames（本社：東京都渋谷区、代表取締役社長：渡邊耕一）の一部ゲームタイトルにおいて、NHN テコラス株式会社（以下、NHN テコラス社）が管理するサーバーへの不正アクセスが確認されたため、12月7日（月）から緊急メンテナンスを実施しております。 また、12月8日（...",
     "hatenaDate": "2026-12-10T06:26:25Z",
     "users": [],
     "firstSeenAt": "2026-12-10T16:00:15.032258+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -225,7 +239,7 @@
     "hatenaDate": "2026-12-10T03:20:41Z",
     "users": [],
     "firstSeenAt": "2026-12-10T14:30:10.029350+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -239,7 +253,7 @@
     "hatenaDate": "2026-12-10T03:15:39Z",
     "users": [],
     "firstSeenAt": "2026-12-10T13:30:13.460237+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -289,14 +303,14 @@
     "title": "JAL、モバイルバッテリーの機内持ち込み上限を160→100Wh以下に変更。2027年1月1日搭乗分から",
     "url": "https://travel.watch.impress.co.jp/docs/news/2163417.html",
     "domain": "travel.watch.impress.co.jp",
-    "count": 77,
+    "count": 81,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/travel.watch.impress.co.jp/docs/news/2163417.html",
     "screenshot": "https://travel.watch.impress.co.jp/img/trw/list/2163/417/01.jpg",
     "description": "JALは12月9日、機内に持ち込み可能なモバイルバッテリーの容量上限（ワット時定格量：Wh）を、2027年1月1日搭乗分から100Wh以下に変更すると発表した。IATA（国際航空運送協会）の安全基準強化に伴う措置となる。 2026年12月31日の搭乗分までは160Wh以下が上限で、年明け以降は100Whを超えるモバイルバッテリーは持ち込めなくなる。これまで持ち込めた大容量タイプも制限の対象となる場合があるため、JALは手持ちの製品を事前に確認するよう呼びかけている。年末に出発し年始に戻る旅程では、往路と復路で適用される上限が異なる点にも注意したい。 モバイルバッテリーは、リチウムイオン電池を…",
     "hatenaDate": "2026-12-09T16:47:17Z",
     "users": [],
     "firstSeenAt": "2026-12-10T13:00:12.004979+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -333,14 +347,14 @@
     "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
     "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 75,
+    "count": 77,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2163/489/yajiuma-watch_1.png",
     "description": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ AmazonがKindleのソフトウェアアップデートで従来のコレクション機能を廃止し、新たにタグ機能をサポートしたことが明らかになった。 これはKindle端末の新ファームウェア5.20において、従来のコレクションによる分類を廃止し、新たに「#」ではじまるタグシステムが導入されたというもの。既存のコレクションは自動的に移行され、ライブラリへの表示方法も変更される。今のところ、WindowsやMacのKindleアプリにはこのアップデートが行き渡っておらず、海外では自動移行によってコレクションが削除され…",
     "hatenaDate": "2026-12-10T02:47:46Z",
     "users": [],
     "firstSeenAt": "2026-12-10T12:30:11.162662+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -377,14 +391,14 @@
     "title": "避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊",
     "url": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
     "domain": "bookplus.nikkei.com",
-    "count": 105,
+    "count": 107,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/bookplus.nikkei.com/atcl/column/100100571/100800006/",
     "screenshot": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/top_m.jpg",
     "description": "「頻発する数百万人規模の情報漏洩の裏にAI（人工知能）がいる」「開発中のAIが勝手に他社のシステムに不正アクセスした」「AIが人類の存亡にかかわる脅威となる」――。そんな見出しのニュースを目にする機会が増えました。AIの能力が急激に進化しており、今後は人間が予想しない振る舞いをし、制御不能になるのではないかと心配されています。仕事の効率化などで大活躍するAIですが、それが私たちの社会、そして将来にどのような影響をもたらすのか、より高い視点から俯瞰（ふかん）しておくことも大切です。そこで、技術系の書籍を編集している部長2人が、全力でおすすめできる「AI教養」が身につく日経の本を9冊、紹介します…",
     "hatenaDate": "2026-12-04T07:34:59Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:45:12.986001+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -393,14 +407,14 @@
     "title": "AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話 - Speee DEVELOPER BLOG",
     "url": "https://tech.speee.jp/entry/ai-mock-better-product",
     "domain": "tech.speee.jp",
-    "count": 60,
+    "count": 61,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-mock-better-product",
     "screenshot": "https://ogimage.blog.st-hatena.com/6653586347153657344/14729835035346822798/1796869801",
     "description": "この記事は 2026 Speee Advent Calendar 10日目の記事です 昨日の記事はこちら 初めまして、Speee新卒4年目の坂下と申します。Housiiという1事業のプロダクト企画をしながら、直近は少しエンジニアリングの領域に重心を寄せて部署横断の生産性改善のミッションを遂行している者です。 Speeeは「解き尽くす。未来を引きよせる。」をミッションに据えており、いかにして良いものを早く作るかという問いと日々向き合い続けています。 その中で直近半年で、AIによって非エンジニアでも簡単に作れるようになったモックを起点として、開発コミュニケーションが「メンバー間の情報共有」から「…",
     "hatenaDate": "2026-12-10T02:35:12Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:45:12.986001+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -430,21 +444,21 @@
     "hatenaDate": "2026-12-10T01:52:15Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:15:18.012210+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Terraform共通モジュールをバージョン管理できるようにして、みんなで育てられるようにした話 - ANDPAD Tech Blog",
     "url": "https://tech.andpad.co.jp/entry/2026/12/10/100000",
     "domain": "tech.andpad.co.jp",
-    "count": 34,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.andpad.co.jp/entry/2026/12/10/100000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/d0d11628e1b445107aecab681b69a3908bcf62b6/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fo%2Foct88%2F20261204%2F20261204142304.png",
     "description": "この記事は ANDPAD Advent Calendar 2026 の10日目の記事です。 アンドパッドでは、AWSなどのインフラをTerraformで管理しています。その中でも、S3バケットやKMSキーなどよく使われるリソースは、複数のプロジェクトから使えるように共通モジュールとして用意しています。ただし、これらの共通モジュールは、直したくても直しづらい状態になっていました。 今回は、この共通モジュールにバージョン管理の仕組みを導入して、どのチームでも気軽に改修できる状態にした取り組みを紹介します。 モノレポでTerraformを管理していて、複数のプロジェクトで共通モジュールを使い回して…",
     "hatenaDate": "2026-12-10T01:05:39Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:15:18.012210+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -474,7 +488,7 @@
     "hatenaDate": "2026-12-10T00:50:05Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:00:15.770668+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -488,7 +502,7 @@
     "hatenaDate": "2026-12-10T01:33:50Z",
     "users": [],
     "firstSeenAt": "2026-12-10T11:00:15.770668+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -652,14 +666,14 @@
     "title": "それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」／「Chrome」「Firefox」などに対応する拡張機能。特定の国・地域のポストを隠すことも【やじうまの杜】",
     "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 138,
+    "count": 139,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2162/921/image_top.png",
     "description": "それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」 「Chrome」「Firefox」などに対応する拡張機能。特定の国・地域のポストを隠すことも 日本のタクシー運転手の体験談のような投稿が約200万回表示された例（NHKの放送画面より） 最近、海外アカウントが日本人を装い、物議を醸す体験談を「X」（Twitter）へ投稿してインプレッション（表示数）を稼ぐ事例が確認されている。たとえばNHKによると、『さっき乗せた外国人が精算時に文句を言ってトラブルになった』などとする日本のタクシー運転手の体験談のような投稿が「X」で拡散され、200万回近く表示…",
     "hatenaDate": "2026-12-09T23:32:15Z",
     "users": [],
     "firstSeenAt": "2026-12-10T09:15:14.087368+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -668,14 +682,14 @@
     "title": "「Googleスプレッドシート」が自然な日本語だけで独自のミニアプリを作成できるように／Geminiが表データをもとにアプリを生成する［Sheets canvas］の対応言語が拡大",
     "url": "https://forest.watch.impress.co.jp/docs/news/2163025.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 110,
+    "count": 111,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2163025.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2163/025/01.png",
     "description": "「Googleスプレッドシート」が自然な日本語だけで独自のミニアプリを作成できるように Geminiが表データをもとにアプリを生成する［Sheets canvas］の対応言語が拡大 「Googleスプレッドシート」が自然な日本語だけで独自のミニアプリを作成できるように 米Googleは12月7日（現地時間）、「Googleスプレッドシート」の機能［Sheets canvas］の対応言語を拡大し、新たに日本語を含む28言語で利用可能になったと発表した。 ［Sheets canvas］は、2026年8月に英語環境向けに提供が開始されたGemini搭載機能。スプレッドシートのデータを基盤とし、プロ…",
     "hatenaDate": "2026-12-09T23:03:58Z",
     "users": [],
     "firstSeenAt": "2026-12-10T09:00:15.141067+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -698,14 +712,14 @@
     "title": "米NotionでAIチャット流出　国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
     "domain": "www.nikkei.com",
-    "count": 119,
+    "count": 120,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4006450009122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c28515960f24edf0e7af042f549895db",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 米国発の業務用クラウドツール「Notion（ノーション）」の情報漏洩の影響が日本で広がっている。人工知能（AI）とのチャットを通じて人事や顧客情報などが漏れた企業が多く、漏洩やその可能性を発表した上場企業は10日までに約20社に達した。企業は利用ルールの見直しを急いでいる。 「個人情報を入力しないことをルールとして定めていたが、徹底されていなかった」。キリンホールディングス 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 カーブスHD、個人情報32万…",
     "hatenaDate": "2026-12-09T22:26:00Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:45:13.034134+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -729,14 +743,14 @@
     "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
     "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
     "domain": "www.publickey1.jp",
-    "count": 164,
+    "count": 166,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.publickey1.jp/blog/26/aisdlc2026.html",
     "screenshot": "https://www.publickey1.jp/2026/gartner-ai-2026beyond01.png",
     "description": "米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in Software Engineering for 2026 and Beyond」を発表しました。 同社アナリストのManjunath Bhat氏は「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築されている。そうした中でソフトウェアエンジニアリングのリーダーたちは、短期的な生産性の向上と、長期的な運用モデル、スキル、ガバナンスへ…",
     "hatenaDate": "2026-12-09T13:54:47Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:30:14.381831+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -750,7 +764,7 @@
     "hatenaDate": "2026-12-09T10:30:18Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:30:14.381831+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -766,7 +780,7 @@
     "hatenaDate": "2026-12-09T13:09:55Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:30:14.381831+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -782,7 +796,7 @@
     "hatenaDate": "2026-12-09T16:33:48Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:00:18.043954+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -810,7 +824,7 @@
     "hatenaDate": "2026-12-09T13:50:16Z",
     "users": [],
     "firstSeenAt": "2026-12-10T08:00:18.043954+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -826,7 +840,7 @@
     "hatenaDate": "2026-12-09T16:09:36Z",
     "users": [],
     "firstSeenAt": "2026-12-10T07:45:13.251471+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -861,14 +875,14 @@
     "title": "個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1週間区切り」の運用フロー｜bingo+ | 仕事と暮らしを整える",
     "url": "https://note.com/bingo10/n/n6ae59c33be8b",
     "domain": "note.com",
-    "count": 363,
+    "count": 364,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/bingo10/n/n6ae59c33be8b",
     "screenshot": "https://assets.st-note.com/production/uploads/images/243890494/rectangle_large_type_2_757ac5febf11b2c5f48acbb707369c36.png?fit=bounds&quality=85&width=1280",
     "description": "今日は、私が長年抱えていた「仕事のタスクはスムーズに進むのに、プライベートのタスク管理だけがうまくいかない」という悩みと、それを解決してくれた仕組みとツールについてお話しします。 この記事が、かつての私と同じようにタスクに追われる感覚から抜け出し、自分のペースで生活をコントロールするための「きっかけ」になれば嬉しいです。 私は普段、ソフトウェアエンジニアとして働いています。仕事では、チームで決めた期間内に効率的にタスクを消化し、毎週確実に成果を出す仕組みの中で動いています。 しかし、一歩会社を出てプライベートに戻ると、途端にタスクの消化スピードが落ちてしまうのです。 「noteの記事を書きた…",
     "hatenaDate": "2026-08-14T02:26:36Z",
     "users": [],
     "firstSeenAt": "2026-12-10T05:45:15.710390+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body"
   },
   {
@@ -1050,14 +1064,14 @@
     "title": "MuseとLinearで人生の進捗を管理する｜三雲岳斗",
     "url": "https://note.com/nimbus_iii/n/nfb7f426b07f9",
     "domain": "note.com",
-    "count": 489,
+    "count": 492,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/nimbus_iii/n/nfb7f426b07f9",
     "screenshot": "https://assets.st-note.com/production/uploads/images/346652104/rectangle_large_type_2_63ef047cebff7a09adcf6bbf9554ba07.png?fit=bounds&quality=85&width=1280",
     "description": "もともと私がAIに期待していたのは、仕事から私生活まですべてを管理してくれる、秘書というか相棒というかお目付け役のような役割でした。 ちょっとルーズなマスターの世話を焼く口うるさい随行支援ユニットとか、そんな感じ。そういうのいいよね。 そんなMuseに「なるべく個人情報を渡すことなく」仕事上のタスクも私生活の予定もすべて管理させて、面倒な判断はすべて丸投げしたい。 面倒な判断はすべてMuseに任せて、Museに命令されるままに働いて、毎晩「今日も頑張りましたね」とMuseにヨシヨシしてもらうのだ。 Museには、SlackやGoogleドライブなどの様々なサービスと連携するためのコネクターが…",
     "hatenaDate": "2026-12-09T09:24:31Z",
     "users": [],
     "firstSeenAt": "2026-12-09T23:30:13.988807+09:00",
-    "lastSeenAt": "2026-12-10T18:30:19.481488+09:00",
+    "lastSeenAt": "2026-12-10T18:45:13.741495+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4346,20 +4360,5 @@
     "firstSeenAt": "2026-12-07T22:45:14.745090+09:00",
     "lastSeenAt": "2026-12-08T07:45:19.000304+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "GitHub - kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver: Independent PHOTON reconstruction and .photon tools.",
-    "url": "https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-    "domain": "github.com",
-    "count": 4,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-    "screenshot": "https://opengraph.githubassets.com/0b2f7f01ef7ca49b6c62807088bc29e09d5dd7b4a938d7b92156fcec4011e1ed/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-    "description": "Dr. Yuma Ichikawa of Fujitsu's Artificial Intelligence Research Institute granted permission to publish this independent implementation for noncommercial, no-fee use only. PHOTON Rebuilt was independently implemented using the published PHOTON paper as a reference. This is an unofficial implement...",
-    "hatenaDate": "2026-12-07T04:29:00Z",
-    "users": [],
-    "firstSeenAt": "2026-12-07T22:45:14.745090+09:00",
-    "lastSeenAt": "2026-12-07T22:45:14.745090+09:00",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
   }
 ]
