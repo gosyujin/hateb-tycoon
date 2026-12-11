@@ -24,6 +24,9 @@ const CACHE_VERSION = '__BUILD_SHA__';
 const SHELL_CACHE = `hateb-tycoon-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `hateb-tycoon-data-${CACHE_VERSION}`;
 const CURRENT_CACHES = [SHELL_CACHE, DATA_CACHE];
+// 同じオリジン(gosyujin.com)に別アプリが同居していて Cache Storage を共有するため、
+// 消してよいのはこの接頭辞のキャッシュだけ。
+const CACHE_PREFIX = 'hateb-tycoon-';
 
 const SHELL_FILES = [
   'index.html',
@@ -111,7 +114,11 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       const keys = await caches.keys();
-      await Promise.all(keys.filter((key) => !CURRENT_CACHES.includes(key)).map((key) => caches.delete(key)));
+      await Promise.all(
+        keys
+          .filter((key) => key.startsWith(CACHE_PREFIX) && !CURRENT_CACHES.includes(key))
+          .map((key) => caches.delete(key))
+      );
       await self.clients.claim();
     })()
   );
@@ -159,11 +166,20 @@ async function networkFirstThenCache(event, request, cacheName) {
 // (アプリを完全終了して機内モードで新規起動した場合にのみ再現し、サスペンドから
 // 復帰した場合は実際のfetchが走らないため気づけなかった)。そのため常に
 // 'index.html'という固定キーで読み書きする。
+//
+// ただし保存するのは、scope 直下(/hateb-tycoon/)か index.html へのナビゲーションだけ。
+// scope 内の別URL(例: 外部ページの iframe が data/hotentry-all.json を開く)の応答を
+// 'index.html' のキーに入れると、次のオフライン起動でそれが表示されてしまう。
+function isAppEntryPath(pathname) {
+  const scopePath = new URL(self.registration.scope).pathname;
+  return pathname === scopePath || pathname === `${scopePath}index.html`;
+}
+
 async function handleNavigate(request) {
   const cache = await caches.open(SHELL_CACHE);
   try {
     const response = await fetch(request);
-    if (response && response.ok) {
+    if (response && response.ok && isAppEntryPath(new URL(request.url).pathname)) {
       cache.put('index.html', response.clone());
     }
     return response;

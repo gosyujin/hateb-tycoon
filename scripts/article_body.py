@@ -10,9 +10,12 @@ docs/decisions/article-body-description.md を参照。
 - 同じホストへは間隔を空ける(HOST_MIN_INTERVAL_SEC。robots.txtのCrawl-delayがあればそれ以上)。
 - 全体を直列で行い、並列にしない。429/503を返したホストは、その実行中はもう叩かない。
 - HTML以外・大きすぎる応答は読み込まない。<meta name="robots" content="nosnippet">は尊重して使わない。
+- 取得先は http(s) で、解決先が公開アドレス(ipaddress の is_global)のものだけ。転送先の各ホップでも確かめる。
 - 取得するのは抜粋(MAX_BODY_CHARS文字)だけで、全文は保存しない。
 """
+import ipaddress
 import re
+import socket
 import time
 import urllib.error
 import urllib.parse
@@ -27,7 +30,9 @@ ROBOTS_TOKEN = "hateb-tycoon-bot"
 MAX_BODY_CHARS = 300  # 抜粋の長さ。RSSのdescription(平均150字ほど)の約2倍
 MIN_USEFUL_CHARS = 100  # 本文として拾えた文字数がこれ未満なら、<meta>のdescriptionのほうを優先して見る
 MIN_BLOCK_CHARS = 40  # これより短い塊(メニュー・見出し・日付など)は本文とみなさない
-FETCH_TIMEOUT_SEC = 10
+FETCH_TIMEOUT_SEC = 10  # 1回の通信(接続・1回のrecv)の待ち時間
+FETCH_TOTAL_TIMEOUT_SEC = 30  # 1リクエストの本文を読み終えるまでの総時間。少しずつ返し続けるサイトで止まらないように
+READ_CHUNK_BYTES = 16_384
 MAX_HTML_BYTES = 600_000
 MAX_REDIRECTS = 3
 HOST_MIN_INTERVAL_SEC = 3.0
@@ -249,15 +254,63 @@ class BodyFetcher:
     def _request(self, url, accept):
         """1回だけリクエストする。戻り値は (status, headers, body)。リダイレクトも(status, ...)で返す。"""
         req = urllib.request.Request(url, headers={"User-Agent": self.user_agent, "Accept": accept, "Accept-Language": "ja,en;q=0.5"})
+        deadline = self._clock() + FETCH_TOTAL_TIMEOUT_SEC
         try:
             with self._opener.open(req, timeout=FETCH_TIMEOUT_SEC) as res:
-                return res.status, res.headers, res.read(MAX_HTML_BYTES)
+                return res.status, res.headers, self._read_limited(res, deadline)
         except urllib.error.HTTPError as e:
             try:
-                body = e.read(MAX_HTML_BYTES) if e.code < 300 or e.code >= 400 else b""
+                body = self._read_limited(e, deadline) if e.code < 300 or e.code >= 400 else b""
             except Exception:
                 body = b""
             return e.code, e.headers, body
+
+    def _read_limited(self, res, deadline):
+        """本文をMAX_HTML_BYTESまで読む。deadlineを過ぎたらTimeoutError(OSError)で打ち切る。
+
+        res.read(n)の10秒制限は1回のrecvごとなので、少しずつ返し続けるサイトに対しては
+        総時間の上限にならない。小さな塊で読みながら、塊ごとに総時間を確かめる。
+        """
+        chunks = []
+        total = 0
+        while total < MAX_HTML_BYTES:
+            if self._clock() > deadline:
+                raise TimeoutError("total-timeout")
+            chunk = res.read(min(READ_CHUNK_BYTES, MAX_HTML_BYTES - total))
+            if not chunk:
+                break
+            chunks.append(chunk)
+            total += len(chunk)
+        return b"".join(chunks)
+
+    @staticmethod
+    def _check_destination(url):
+        """取得先として許せるか。戻り値は理由(許せるならNone)。
+
+        http(s)以外(ftp:// や file:// への転送など)と、ホストが公開アドレスでないもの
+        (localhost・プライベート・リンクローカル等)は取りに行かない。
+        名前解決の結果を全て確かめる(1つでも公開アドレスでなければ見送る)。
+        """
+        parts = urllib.parse.urlsplit(url)
+        if parts.scheme not in ("http", "https"):
+            return "bad-scheme"
+        host = parts.hostname
+        if not host:
+            return "bad-url"
+        try:
+            infos = socket.getaddrinfo(host, parts.port or (443 if parts.scheme == "https" else 80), type=socket.SOCK_STREAM)
+        except (socket.gaierror, UnicodeError, ValueError):
+            return "dns-failed"
+        if not infos:
+            return "dns-failed"
+        for info in infos:
+            addr = info[4][0].split("%")[0]  # IPv6のスコープID(fe80::1%eth0)を除く
+            try:
+                if not ipaddress.ip_address(addr).is_global:
+                    return "non-global-address"
+            except ValueError:
+                return "non-global-address"
+        return None
 
     # ---- robots.txt ----
     def _robots_for(self, origin, host):
@@ -319,6 +372,13 @@ class BodyFetcher:
             host = parts.netloc
             if host in self._blocked_hosts:
                 return RETRY, None, "host-blocked"
+
+            # 転送先も含めて、各ホップで取得先を確かめる(robots.txtの取得より前に)
+            bad = self._check_destination(current)
+            if bad == "dns-failed":
+                return RETRY, None, bad  # 名前解決の一時的な失敗は次回に再挑戦
+            if bad is not None:
+                return SKIP, None, bad
 
             verdict, reason = self._check_robots(current)
             if verdict is not None:

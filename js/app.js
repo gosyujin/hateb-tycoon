@@ -1,4 +1,10 @@
 (function () {
+  // 他サイトの iframe に埋め込まれたときは何も表示しない(「×」などを押させる操作の乗っ取り対策)。
+  // 判定は js/theme.js(<head>)で行う。
+  if (window.__hatebFramed) {
+    document.body.replaceChildren();
+    return;
+  }
   const listView = document.getElementById('view-list');
   const entryView = document.getElementById('view-entry');
   const entryNavBar = document.getElementById('entry-nav-bar');
@@ -190,6 +196,17 @@
       .replace(/'/g, '&#39;');
   }
 
+  // href に入れる URL は http(s) だけ通す(`javascript:` などは `#` に置き換える)。
+  // 記事ページの URL は `#/entry?url=` から来る任意文字列なので、必ずここを通す。
+  function safeHref(u) {
+    return /^https?:\/\//i.test(String(u)) ? escapeHtml(u) : '#';
+  }
+
+  // 件数は HTML に入れる前に必ず数値にする(データが壊れていても文字列が混ざらない)。
+  function safeCount(n) {
+    return Number(n) || 0;
+  }
+
   // ---- CSV(エクスポート/インポート用、type,value の2列) ----
   function csvField(value) {
     const s = String(value);
@@ -336,12 +353,15 @@
     if (await canReachNetwork()) {
       try {
         if ('serviceWorker' in navigator) {
+          // 同じオリジンの別アプリの Service Worker は消さない(自分の scope だけ)
+          const ownScope = new URL('./', location.href).href;
           const registrations = await navigator.serviceWorker.getRegistrations();
-          await Promise.all(registrations.map((r) => r.unregister()));
+          await Promise.all(registrations.filter((r) => r.scope === ownScope).map((r) => r.unregister()));
         }
         if ('caches' in window) {
           const keys = await caches.keys();
-          await Promise.all(keys.map((key) => caches.delete(key)));
+          // 同じオリジンの別アプリのキャッシュは消さない(自分の接頭辞だけ)
+          await Promise.all(keys.filter((key) => key.startsWith('hateb-tycoon-')).map((key) => caches.delete(key)));
         }
       } catch (err) {
         // 消せなくても再読み込み自体は続行する(消えていなければ従来のnetworkFirstが効く)
@@ -974,11 +994,11 @@
           <div class="card-top-row">
             <span class="card-top-left">${updatedBadge}${firstSeen}</span>
             <span class="card-top-right">
-              <a class="card-count-link${countTierClass(item.count)}${noCommentClass}" href="${href}"${countTitle}>${item.count} users →</a>
+              <a class="card-count-link${countTierClass(item.count)}${noCommentClass}" href="${href}"${countTitle}>${safeCount(item.count)} users →</a>
             </span>
           </div>
           <button type="button" class="card-domain" data-domain="${escapeHtml(item.domain)}" data-url="${escapeHtml(item.url)}">${escapeHtml(item.domain)}</button>
-          <a class="card-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+          <a class="card-title" href="${safeHref(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
         </div>
       </article>`;
   }
@@ -1010,8 +1030,8 @@
         <span class="entry-row-time">${time}</span>
         <button type="button" class="card-domain entry-row-domain" data-domain="${escapeHtml(item.domain)}" data-url="${escapeHtml(item.url)}">${escapeHtml(item.domain)}</button>
         <span class="entry-row-main">
-          <a class="entry-row-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
-          <a class="card-count-link entry-row-count${countTierClass(item.count)}${noCommentClass}" href="${href}"${countTitle}>${item.count} users →</a>
+          <a class="entry-row-title" href="${safeHref(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+          <a class="card-count-link entry-row-count${countTierClass(item.count)}${noCommentClass}" href="${href}"${countTitle}>${safeCount(item.count)} users →</a>
         </span>
       </li>`;
   }
@@ -1075,10 +1095,10 @@
           <div class="stream-meta">
             <button type="button" class="card-domain stream-domain" data-domain="${escapeHtml(item.domain)}" data-url="${escapeHtml(item.url)}">${escapeHtml(item.domain)}</button>
             <span class="stream-time">${escapeHtml(time)}</span>
-            <a class="card-count-link${countTierClass(item.count)}" href="${href}">${item.count} users →</a>
+            <a class="card-count-link${countTierClass(item.count)}" href="${href}">${safeCount(item.count)} users →</a>
             <button type="button" class="card-close-btn stream-close" data-url="${escapeHtml(item.url)}" title="このページを非表示にする" aria-label="このページを非表示にする">×</button>
           </div>
-          <a class="stream-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+          <a class="stream-title" href="${safeHref(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
           ${desc}
           <ul class="comment-list stream-comments${commentLayout === 'rich' ? ' comment-list--rich' : ''}"></ul>
         </div>
@@ -1101,8 +1121,8 @@
         <div class="stream-line">
           <span class="stream-time">${escapeHtml(time)}</span>
           <button type="button" class="card-domain stream-domain" data-domain="${escapeHtml(item.domain)}" data-url="${escapeHtml(item.url)}">${escapeHtml(item.domain)}</button>
-          <a class="stream-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
-          <a class="card-count-link${countTierClass(item.count)}" href="${href}">${item.count} users →</a>
+          <a class="stream-title" href="${safeHref(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+          <a class="card-count-link${countTierClass(item.count)}" href="${href}">${safeCount(item.count)} users →</a>
           <button type="button" class="card-close-btn stream-close" data-url="${escapeHtml(item.url)}" title="このページを非表示にする" aria-label="このページを非表示にする">×</button>
         </div>
         ${desc}
@@ -1559,10 +1579,10 @@
   // 両者でtitle/url/domain/count/entryUrlを同じ形で扱えるため同じ関数で描画する。
   function renderEntryHeader(info) {
     entryHeader.innerHTML = `
-        <a class="entry-title" href="${escapeHtml(info.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(info.title)}</a>
+        <a class="entry-title" href="${safeHref(info.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(info.title)}</a>
         <div class="entry-meta">
           <button type="button" class="card-domain entry-meta-domain" data-domain="${escapeHtml(info.domain)}" data-url="${escapeHtml(info.url)}">${escapeHtml(info.domain)}</button>
-          <span>${info.count} users</span>
+          <span>${safeCount(info.count)} users</span>
           ${info.entryUrl ? `<button type="button" class="entry-hatena-link">はてなブックマークページ →</button>` : ''}
         </div>`;
     // href付きの<a>だとiOS Safariのコンテンツブロッカーに隠されるため、ボタン+window.openにしている
@@ -1615,6 +1635,11 @@
     updateEntryNavButtons(url);
     if (!url) {
       entryStatus.textContent = 'URLが指定されていません。';
+      return;
+    }
+    // http(s) 以外(javascript: など)は取得もリンク化もしない
+    if (!/^https?:\/\//i.test(url)) {
+      entryStatus.textContent = 'http(s) 以外のURLは開けません。';
       return;
     }
     // 一覧取得済みのデータに概要(RSSのdescription)があれば流用する。
@@ -2023,7 +2048,7 @@
   }
 
   function meCountLink(item) {
-    return `<a class="card-count-link${countTierClass(item.count)}" href="${meEntryHref(item)}">${item.count} users →</a>`;
+    return `<a class="card-count-link${countTierClass(item.count)}" href="${meEntryHref(item)}">${safeCount(item.count)} users →</a>`;
   }
 
   function meDomainBtn(item) {
@@ -2040,7 +2065,7 @@
       <li>
         ${MY_CLOSE_BTN(item)}
         <div class="me-item-body">
-          <div><span class="comment-date">${meDate(item)}</span> ${meDomainBtn(item)} <a class="me-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a> ${meCountLink(item)}${comment}${meTagsHtml(item) ? ` ${meTagsHtml(item)}` : ''}</div>
+          <div><span class="comment-date">${meDate(item)}</span> ${meDomainBtn(item)} <a class="me-title" href="${safeHref(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a> ${meCountLink(item)}${comment}${meTagsHtml(item) ? ` ${meTagsHtml(item)}` : ''}</div>
         </div>
       </li>`;
   }
@@ -2061,7 +2086,7 @@
           ${MY_CLOSE_BTN(item)}
         </div>
         <div class="me-item-body">
-          <a class="me-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+          <a class="me-title" href="${safeHref(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
           <div class="me-meta">
             <span class="comment-date">${meDate(item)}</span>
             ${meDomainBtn(item)}

@@ -12,17 +12,30 @@
 
   function getToken() {
     try {
-      const stored = localStorage.getItem(TOKEN_KEY);
-      if (stored !== null) return stored;
-      // 旧仕様からの移行: 既読同期の設定に入っていたトークンを引き継ぐ
-      const legacy = JSON.parse(localStorage.getItem(LEGACY_SYNC_KEY) || '{}');
-      const token = legacy && typeof legacy.token === 'string' ? legacy.token : '';
-      if (token) localStorage.setItem(TOKEN_KEY, token);
-      return token;
+      return localStorage.getItem(TOKEN_KEY) || '';
     } catch (e) {
       return '';
     }
   }
+
+  // 旧仕様からの移行: 既読同期の設定(LEGACY_SYNC_KEY)に同居していたトークンを新しいキーへ移し、
+  // 古い側からは必ず消す(同じオリジンの別アプリから平文のトークンが読めるまま残さないため)。
+  // js/sync.js が読み込み時に旧キーの内容を state に取り込む前(このファイルのほうが先に読まれる)に行う。
+  function migrateLegacyToken() {
+    try {
+      const raw = localStorage.getItem(LEGACY_SYNC_KEY);
+      if (!raw) return;
+      const legacy = JSON.parse(raw);
+      if (!legacy || typeof legacy !== 'object' || !('token' in legacy)) return;
+      const token = typeof legacy.token === 'string' ? legacy.token.trim() : '';
+      if (token && localStorage.getItem(TOKEN_KEY) === null) localStorage.setItem(TOKEN_KEY, token);
+      delete legacy.token;
+      localStorage.setItem(LEGACY_SYNC_KEY, JSON.stringify(legacy));
+    } catch (e) {
+      // localStorageが使えない・壊れたJSONのときはあきらめる
+    }
+  }
+  migrateLegacyToken();
 
   function setToken(token) {
     try {

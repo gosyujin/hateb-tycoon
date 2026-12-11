@@ -8,6 +8,10 @@
  * 初回描画のちらつきを避けるため<head>で同期的に読み込む。設定画面のUI配線は
  * DOMContentLoaded後に行う。
  */
+// 他サイトの iframe に入れられたときの目印(js/app.js が見て何も表示しない)。
+// `top` が別オリジンでも `!==` の比較は例外にならない。
+window.__hatebFramed = window.top !== window.self;
+
 (function () {
   const MODE_KEY = 'hateb-tycoon:themeMode';
   const START_KEY = 'hateb-tycoon:themeDarkStart';

@@ -19,6 +19,8 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    # 取得先が応答を返し続けて止まっても、既定の6時間ではなく10分で打ち切る
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
