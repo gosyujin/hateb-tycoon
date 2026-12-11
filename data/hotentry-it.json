@@ -1,5 +1,34 @@
 [
   {
+    "title": "マイクロソフト製品に重大な脆弱性　各地で悪用確認、日本に攻撃も：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html",
+    "domain": "www.asahi.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html",
+    "screenshot": "https://imgopt.asahi.com/ogp/AS20261211003438_comm.jpg",
+    "description": "ウェブサイトや業務システムなどを動かす米マイクロソフトのソフトウェアに、重大な脆弱（ぜいじゃく）性が見つかり、同社が修正プログラムの実行を利用者に呼びかけている。すでに世界各地で悪用された事案などが見つかっており、専門家も早急な対応を訴える。 今回の脆弱性は「NemesIIS（ネメシス）」と呼ばれている。悪用されると、認証を受けていない攻撃者が外部から不正なプログラムを実行でき、情報流出や内部ネットワークへの侵入につながるおそれがある。 マイクロソフトは8日にこの情報を公表。深刻度を0～10で示す国際的な指標「CVSS」では9.8と評価されている。10月にプログラミング言語「PHP」でみつか…",
+    "hatenaDate": "2026-12-11T10:34:53Z",
+    "users": [],
+    "firstSeenAt": "2026-12-12T06:00:19.460832+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
+    "url": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
+    "domain": "gigazine.net",
+    "count": 7,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
+    "screenshot": "https://i.gzn.jp/img/2026/12/12/xbox-responds-big-walk-creator-boycott-call/00_m.jpg",
+    "description": "世界最大級のゲーム表彰イベント・The Game Awardsが開催され、協力型マルチプレイヤーアドベンチャーゲームの「Big Walk」が、社会的な意義や深いメッセージ性を持つ作品に贈られるGames for Impact賞を受賞しました。Big Walkの開発元であるオーストラリアのインディーゲームスタジオHouse Houseの共同創設者であるジ...",
+    "hatenaDate": "2026-12-11T15:08:11Z",
+    "users": [],
+    "firstSeenAt": "2026-12-12T06:00:19.460832+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
+    "bodyTries": 1,
+    "bodyReason": "crawl-delay-too-long"
+  },
+  {
     "title": "【速報】楽天証券への不正アクセス　　資産情報漏えいした約271万件の顧客に対し見舞金2000円　楽天証券の441万件情報流出「実際のデータを役員に申請なくテストに使用」（テレビ朝日系（ANN）） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/52ae31fdbb0b59c2992a4661c4c38ce87c4db634",
     "domain": "news.yahoo.co.jp",
@@ -10,7 +39,7 @@
     "hatenaDate": "2026-12-11T08:28:41Z",
     "users": [],
     "firstSeenAt": "2026-12-12T05:45:13.741221+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +53,7 @@
     "hatenaDate": "2026-12-11T04:07:32Z",
     "users": [],
     "firstSeenAt": "2026-12-12T02:45:15.833714+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -32,14 +61,14 @@
     "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
     "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
     "domain": "zenn.dev",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/turing_motors/articles/60be102bac7cb4",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--Eij5E1xV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AF%258C%25E5%25B2%25B3%25E3%2582%2592%25E8%25B6%2585%25E3%2581%2588%25E3%2581%25A6%25EF%25BC%259A1000GPU%25E8%25B6%2585%25E3%2581%25AE%25E8%25A8%2588%25E7%25AE%2597%25E5%259F%25BA%25E7%259B%25A4%25E3%2580%258CGaggle%2520Cluster%25202%25E3%2580%258D%25E3%2582%2592%25E6%25A7%258B%25E6%2588%2590%25E3%2581%2599%25E3%2582%258B%25E6%258A%2580%25E8%25A1%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:ymg_aq%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VhNmQ4MDk1OGQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Tech%2520Blog%2520-%2520Turing%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JlYTNlZmM1ZjYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運転AIを開発しています。2025年11月には都心の公道で30分間の無介入運転に成功し、その後も峠道や夜間の繁華街、非常に狭い住宅地の路地など、全国さまざまな環境での走行を発信…",
     "hatenaDate": "2026-12-11T11:26:48Z",
     "users": [],
     "firstSeenAt": "2026-12-12T02:45:15.833714+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,7 +82,7 @@
     "hatenaDate": "2026-12-11T05:10:47Z",
     "users": [],
     "firstSeenAt": "2026-12-12T02:00:15.144785+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -67,7 +96,7 @@
     "hatenaDate": "2026-12-11T11:26:37Z",
     "users": [],
     "firstSeenAt": "2026-12-12T01:15:20.228519+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -76,14 +105,14 @@
     "title": "MuseにLinux入りPCを与えて自由に使えるようにしたら、ふんわりとした指示で色々仕事をしてくれるので便利「技術とリスクがわかってるなら助けになる」",
     "url": "https://togetter.com/li/2781732",
     "domain": "togetter.com",
-    "count": 17,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2781732",
     "screenshot": "https://s.tgstc.com/ogp3/adf0aad4b6612e1314a078f2668d12c7-1200x630.jpeg",
     "description": "Museに自宅設置Linux入りPCを与えるの、マジで便利すぎるので全員やったほうがいい。 ふんわり指示でHEMSとかSwitchbotとかTVとか乗っ取ったり、ESP32ボードをUSBで繋いで「こんなのほしい！」で完成したり、新しく繋いだネットワーク機器の管理画面に勝手に入って設定したり、積極的に掌握してくれる やり方はヤフオクで中古のミニPCを買ってきてUbuntu入れてTailscale設定して（ACL切って）sshの鍵渡すだけ。 あとはOpenClawか何か入れて別のAIを使役させて妹を増やしてやることを我々は「準委任の妹メソッド」と呼んでいます。 長姉はMuseが良い。 ORIGI…",
     "hatenaDate": "2026-12-11T13:20:22Z",
     "users": [],
     "firstSeenAt": "2026-12-12T01:15:20.228519+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -97,7 +126,7 @@
     "hatenaDate": "2026-12-11T14:04:39Z",
     "users": [],
     "firstSeenAt": "2026-12-12T00:15:13.976075+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -105,14 +134,14 @@
     "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
     "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote?slide=68",
     "domain": "speakerdeck.com",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/harunatsujita/railstokyo-7-keynote?slide=68",
     "screenshot": "https://files.speakerdeck.com/presentations/96512ee790f7495f994e57224458f0d1/slide_67.jpg?41700369",
     "description": "招待講演 / 人 7 生 0 1 2 1 6 / 2 の仕事を奪った話と、 私の Haruna Tsujita 0 2 AIを使って Haruna Tsujita エンジニア5年 フィヨルドブートキャンプ → 株式会社キャタル 過去の登壇 4 2 0 6 2 目 2 0 2 Kaigi on Rails 己 自 紹介 RubyKaigi LT 🤚 実際に先ほどのAIを使った機能が、 の業務を代替したことがあるよという 人 人 質問 今 話すこと 生 行 文 日 • 2年弱かけて英 添削業務をAIに移 し、添削教師の仕事を奪った話 • そこで気づいた、このままだとコードを書く仕事も危ういこと…",
     "hatenaDate": "2026-12-11T01:40:53Z",
     "users": [],
     "firstSeenAt": "2026-12-12T00:15:13.976075+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -170,7 +199,7 @@
     "hatenaDate": "2026-12-11T13:31:27Z",
     "users": [],
     "firstSeenAt": "2026-12-11T23:30:18.488369+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -184,21 +213,21 @@
     "hatenaDate": "2026-12-11T11:48:14Z",
     "users": [],
     "firstSeenAt": "2026-12-11T23:30:18.488369+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Geminiに対人関係の悩みを相談するとリスクを回避したような回答ばかりするので問い詰めてみたところ、面白い回答を出してきた",
     "url": "https://togetter.com/li/2781743",
     "domain": "togetter.com",
-    "count": 28,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2781743",
     "screenshot": "https://s.tgstc.com/ogp3/472a1bb66a1fb0701e4bf5f2315549ff-1200x630.jpeg",
     "description": "GoogleのAI「Gemini」に、対人関係（家族、職場、男女交際、交友など）の悩みを相談すると、極端にリスクを回避する回答ばかりするので「なんでそんなリスクゼロ志向の極端な回答になるのか」とGeminiを問い詰めたところ、なかなかおもしろい「自白」をしたのでみなさんにもシェアします。 AIと倫理的知能 共進化する未来 (単行本) / マルクスガブリエル (著) 柴田さとみ (翻訳)＋［販売店ノベルティー］2026年11月18日発売 AI 倫理 哲学 未来予測 Kindleクリスマスセール 話題のSF小説を一気読みするチャンス！ 最大75%OFF １）企業の免責を最優先する非対称な報酬設計…",
     "hatenaDate": "2026-12-11T13:21:05Z",
     "users": [],
     "firstSeenAt": "2026-12-11T23:15:14.975101+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -220,14 +249,14 @@
     "title": "Muse 30本ノック 〜MetaのパーソナルAIエージェントに私生活を丸投げしてみた〜 | SIOS Tech Lab",
     "url": "https://tech-lab.sios.jp/archives/57104",
     "domain": "tech-lab.sios.jp",
-    "count": 23,
+    "count": 24,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech-lab.sios.jp/archives/57104",
     "screenshot": "https://tech-lab.sios.jp/wp-content/uploads/2026/12/muse-30knock-eyecatch.jpg",
     "description": "こんにちは、武井です。サイオステクノロジーのアドベントカレンダー3日目の記事です。 今回は、AIエージェントのMuseの便利な使い方を、30本ノック形式で紹介したいと思います。 7 5. 変化があったときだけ知らせる（再入荷、空き、新着。変わらなければ沈黙） 9 7. 「いつか来る日」を逃さない（発売日、申込開始、締切、更新期限、配達完了） 15 13. 専属のAIパーソナルトレーナーを作る（ヘルスケア連携で歩数・体重・睡眠・運動を自動収集、目標とグラフ、食事は写真報告） 16 14. おでかけの工程表を作る（買い物巡り、旅行、通院のハシゴを順番と移動時間つきに） 17 15. 散歩しながら…",
     "hatenaDate": "2026-12-06T22:12:54Z",
     "users": [],
     "firstSeenAt": "2026-12-11T22:45:14.564190+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -283,7 +312,7 @@
     "hatenaDate": "2026-12-11T04:40:28Z",
     "users": [],
     "firstSeenAt": "2026-12-11T22:15:14.980050+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -297,7 +326,7 @@
     "hatenaDate": "2026-12-11T10:23:58Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:45:20.199761+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -311,21 +340,21 @@
     "hatenaDate": "2026-12-11T11:41:36Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:45:20.199761+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY",
     "url": "https://note.com/hiromu0228/n/n5a8035a86245",
     "domain": "note.com",
-    "count": 83,
+    "count": 85,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/hiromu0228/n/n5a8035a86245",
     "screenshot": "https://assets.st-note.com/production/uploads/images/347433651/rectangle_large_type_2_9dac9ba0ee2715168cdc8f8fc3ef7eeb.png?fit=bounds&quality=85&width=1280",
     "description": "Cloudflareの新サービスや機能改善に合わせて、随時内容の追記・修正を行っていきます。ぜひ本記事をブックマークして、 Cloudflareを学ぶ際の参考書として長く活用していただければ嬉しいです。 AIの進化によって、個人でも本格的なWebサービスを開発できる時代になりました。そして、そうしたサービスを公開し、運用するためのインフラも大きく進化しています。 独自ドメインの取得、Webサイトの公開、バックエンドの実行、データベース、ファイルストレージ、定期処理、AI、セキュリティ対策。これらの多くをCloudflareという一つのプラットフォームで実現でき、しかも小規模なサービスであれば…",
     "hatenaDate": "2026-12-11T01:56:47Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:45:20.199761+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -362,14 +391,14 @@
     "title": "LeanでAPIを検証する仕組み - エムスリーテックブログ",
     "url": "https://www.m3tech.blog/entry/lean-api-verification",
     "domain": "www.m3tech.blog",
-    "count": 48,
+    "count": 49,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.m3tech.blog/entry/lean-api-verification",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/5757235e94b1ee50215f8d881035e2283680dcb7/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fm3tech%2F20261211%2F20261211180029.jpg",
     "description": "この記事はエムスリー Advent Calendar 2026 11日目の記事になります。 前日は三浦さんによるWebの設定画面は3-wayマージで保存しようでした。 このエムスリーテックブログでも、ここ1か月で林さん・河合さんによるLeanの記事が2本、田尻さんによるOCamlのエントリー、北川さんによるproperty-based testing (PBT)のエントリーが公開されました。 さらに昨日は社内でLean勉強会が開かれて20人近くが参加するなど、AI駆動開発を前提としたプログラム・ソフトウェアの検証は、エムスリーのエンジニアの間でもホットな話題となっています。 AI agent…",
     "hatenaDate": "2026-12-11T09:47:56Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:15:14.368783+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -385,7 +414,7 @@
     "hatenaDate": "2026-12-11T09:25:26Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:15:14.368783+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -399,7 +428,7 @@
     "hatenaDate": "2026-12-11T08:35:09Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:15:14.368783+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -456,7 +485,7 @@
     "hatenaDate": "2026-12-11T09:12:23Z",
     "users": [],
     "firstSeenAt": "2026-12-11T20:30:15.518352+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -465,14 +494,14 @@
     "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
     "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
     "domain": "zenn.dev",
-    "count": 108,
+    "count": 110,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/b43b54961559ea",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--eoP6Uikl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%259C%25B0%25E7%258D%2584%25E3%2581%25B8%25E3%2581%25AE%25E9%2581%2593%25E3%2581%25AF%25E3%2580%2581AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E3%2580%258C%25E9%259D%259E%25E6%25B1%25BA%25E5%25AE%259A%25E8%25AB%2596%25C3%2597%25E9%259D%259E%25E6%25B1%25BA%25E5%25AE%259A%25E8%25AB%2596%25E3%2580%258D%25E3%2581%25A7%25E8%2588%2597%25E8%25A3%2585%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛け算で膨らませて過剰にトークンを消費し、全体のフローを不安定にしているのです。 https://zenn.dev/karamage/articles/506ee10c5fdc59 https://x.com/poteto/status/2128593148456898836?a=PQOQMwTwjlpjGoW8_dM&s=20 コードベースにある自由形式のテキストは、すべてとは言わないまでも、その大半が負債にな…",
     "hatenaDate": "2026-12-11T10:17:59Z",
     "users": [],
     "firstSeenAt": "2026-12-11T20:30:15.518352+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -559,7 +588,7 @@
     "hatenaDate": "2026-12-11T08:57:31Z",
     "users": [],
     "firstSeenAt": "2026-12-11T19:30:16.487324+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -580,14 +609,14 @@
     "title": "私のdiscordの時代が終わって私の知るインターネットも終わった - シロクマの屑籠",
     "url": "https://p-shirokuma.hatenadiary.com/entry/20261211/1796976000",
     "domain": "p-shirokuma.hatenadiary.com",
-    "count": 130,
+    "count": 132,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/p-shirokuma.hatenadiary.com/entry/20261211/1796976000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/c755c2495b702da602b1a57b89c56abf58809143/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fp_shirokuma%2F20261211%2F20261211155715.png",
     "description": "タイトルを読めばわかるように、以下は個人的な感傷でしかなく社会全体の話ではない。しかし、私が生きてきた狭いインターネットのなかでは驚天動地の出来事だったので、そういうものとして書き残したくなった。 今回、私の生きてきた狭いインターネットを脅かすメインイベントになったのは、にゃるらさんのdiscordサーバーで起こった「児童に対する脅威」についての騒動だった。 伝え聞くところでは、2026年12月10日未明、攻撃者がにゃるらさんのdiscordにセンシティブな投稿を行い、みずから運営にセンシティブな投稿を報告したらしい。この攻撃でにゃるらさんのdiscordサーバが吹き飛び、そこに参加している…",
     "hatenaDate": "2026-12-11T08:43:31Z",
     "users": [],
     "firstSeenAt": "2026-12-11T19:15:17.257891+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -596,14 +625,14 @@
     "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
     "domain": "www.itmedia.co.jp",
-    "count": 180,
+    "count": 183,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
     "screenshot": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048",
     "description": "デジタルコマース（東京都港区）が運営する成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。成人向け画像を作成し、審査を経てサービスサイト上で公開できる。 画像の生成方法は、AIと会話しながら作る「かんたんモード」と、直接指示文（プロンプト）を入力する「プロ向けモード」の2種類。作成したい画像の画風や色調に応じ、利用するAIモデルも選べる。 同サービスの利用には「DMMアカウント」が必要で、画像の生成は有料。利用料金は作品の形式や利用するAIモデルによって異なり、生成画面に利用料金を表示する仕組みという。 AIモデルは外…",
     "hatenaDate": "2026-12-11T08:36:50Z",
     "users": [],
     "firstSeenAt": "2026-12-11T19:00:10.404427+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -619,7 +648,7 @@
     "hatenaDate": "2026-12-11T07:57:50Z",
     "users": [],
     "firstSeenAt": "2026-12-11T18:45:16.678038+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -719,7 +748,7 @@
     "hatenaDate": "2026-12-11T07:23:06Z",
     "users": [],
     "firstSeenAt": "2026-12-11T17:30:22.488966+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body"
   },
   {
@@ -768,14 +797,14 @@
     "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知",
     "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
     "domain": "hatena-announce.hatenastaff.com",
-    "count": 673,
+    "count": 675,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
     "screenshot": "https://ogimage.blog.st-hatena.com/26006613547248301/14729835035353331698/1796974200",
     "description": "当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが判明しました。 また、この脆弱性を起点に、一部（128名）のユーザーについては第三者になりすまして利用されたことを確認しました。また、一部の方については、ほかのサービスの非公開の情報も閲覧されました（「3.」の(4)）。 原因は当社のシステムの不備にあります。お預かりしている情報を守ることができず、ユーザーの皆さまに多大なご迷惑とご心配をおかけしております…",
     "hatenaDate": "2026-12-11T07:37:23Z",
     "users": [],
     "firstSeenAt": "2026-12-11T16:45:15.042019+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1060,7 +1089,7 @@
     "hatenaDate": "2026-12-11T04:04:17Z",
     "users": [],
     "firstSeenAt": "2026-12-11T13:15:14.248468+09:00",
-    "lastSeenAt": "2026-12-12T05:45:13.741221+09:00",
+    "lastSeenAt": "2026-12-12T06:00:19.460832+09:00",
     "bodyStatus": "skip",
     "bodyReason": "http-403"
   },
@@ -4324,34 +4353,6 @@
     "users": [],
     "firstSeenAt": "2026-12-09T11:15:14.307379+09:00",
     "lastSeenAt": "2026-12-09T11:30:13.560938+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で　日本でも広がる「AI駆動開発」",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
-    "domain": "www.itmedia.co.jp",
-    "count": 4,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
-    "screenshot": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003845/10014099/2048",
-    "description": "人手なら数日かかるはずだった「PHP」の脆弱性対応の影響調査がAI活用で38分に――開発者向けの自律型エージェント「Devin」開発元の日本法人、Cognition AI Japanが開催したイベントに登壇したみずほ証券の杉谷剛氏（IT・システムグループ上級技術統括）はこう述べ、AI駆動開発の効果をアピールした。 同社は2024年度を「AI駆動開発元年」と位置づけ、25年1月には「GitHub Copilot」の実環境での利用を開始。25年7月にDevinと出合い、12月にはエンタープライズ契約を締結したという。約半年でのスピード導入だったが、杉谷氏は「デモを見た瞬間にもうこれを入れるしかな…",
-    "hatenaDate": "2026-12-08T22:32:40Z",
-    "users": [],
-    "firstSeenAt": "2026-12-09T11:15:14.307379+09:00",
-    "lastSeenAt": "2026-12-09T11:30:13.560938+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス",
-    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/",
-    "domain": "www.itmedia.co.jp",
-    "count": 19,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/09/2000003850/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003850/10014118/2048",
-    "description": "（1/2 ページ） Cygamesが開発する「ウマ娘」「グランブルーファンタジー」など人気5ゲームが、12月9日朝時点でもメンテナンスで遊べない状態が続いている。サーバ管理会社のNHNテコラスが管理するサーバへの不正アクセスに伴いサービスへの影響を調べているためで、各ゲームとも7日昼ごろからサービスを停止してメンテナンスに入っており、再開が見えない状態だ。 7日昼からメンテが続いているのは、ウマ娘、グラブルの他「プリンセスコネクト！Re:Dive」「神撃のバハムート」「アイドルマスター シンデレラガールズ スターライトステージ」（デレステ）。それぞれ、9日以降に続報を伝えるとしている。 NH…",
-    "hatenaDate": "2026-12-08T23:36:42Z",
-    "users": [],
-    "firstSeenAt": "2026-12-09T11:00:14.950619+09:00",
-    "lastSeenAt": "2026-12-09T14:45:12.906387+09:00",
     "descriptionSource": "body"
   }
 ]
