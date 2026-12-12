@@ -3,42 +3,42 @@
     "title": "【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について） | UPKI電子証明書発行サービス",
     "url": "https://certs.nii.ac.jp/news/20261212",
     "domain": "certs.nii.ac.jp",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/certs.nii.ac.jp/news/20261212",
     "screenshot": null,
     "description": "UPKI電子証明書発行サービスの発行元CAを運用するセコムトラストシステムズ株式会社において、証明書のシリアル番号を生成する仕組みに不備があることが判明しました。 利用機関の皆様には、年末のお忙しい時期に多大なご負担をおかけし、誠に申し訳ございません。 発行元CAで、証明書のシリアル番号が第三者に予測され得る方法で生成されていました。ブラウザのルートプログラム（Mozilla）はこれを業界基準（CA/Browser Forum Baseline Requirements）に適合しないと判断し、セコムトラストシステムズは対象証明書を失効することを決定しました。 この事象はシリアル番号の生成に限…",
     "hatenaDate": "2026-12-12T03:14:31Z",
     "users": [],
     "firstSeenAt": "2026-12-12T20:45:13.606732+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「食べログ」開発環境に不正アクセス　氏名など8.5万件流出の恐れ　開発パートナー向けゲートウェイから侵入",
     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
     "domain": "www.itmedia.co.jp",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/11/2000003942/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003942/10014427/2048",
     "description": "カカクコムは12月10日、「食べログ」の開発環境と検証環境が不正アクセスを受け、ユーザーの氏名など個人情報を含むデータの一部が第三者に取得されたことと、閲覧された可能性があることを発表した。 攻撃者は、外部の開発パートナーが開発環境へ接続するために公開していたゲートウェイで、IPアドレスによるアクセス制限を回避して開発環境に侵入。その後、不正なプログラムを設置し、開発環境のデータベースと検証環境の社内向けAPIに接続したという。 攻撃者に取得されたことを確認したのは、開発環境のデータベースのデータの一部。検証環境では、データの一部が閲覧されたか、閲覧された可能性があるが、外部への持ち出しは確…",
     "hatenaDate": "2026-12-11T02:32:31Z",
     "users": [],
     "firstSeenAt": "2026-12-12T20:30:15.036325+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "domain": "github.com",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/ACE-Music/ACE-Music-V1-Flash",
     "screenshot": "https://opengraph.githubassets.com/ef4407818bb098b95fa659ca36b45effbe3df8675dccc9ba37628ca8393e284d/ACE-Music/ACE-Music-V1-Flash",
     "description": "Loop Is All You Need for SOTA Music Generation ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we…",
     "hatenaDate": "2026-12-12T03:58:40Z",
     "users": [],
     "firstSeenAt": "2026-12-12T19:45:17.812898+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-12-12T04:48:59Z",
     "users": [],
     "firstSeenAt": "2026-12-12T19:00:14.790227+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -67,7 +67,7 @@
     "hatenaDate": "2026-12-12T04:13:25Z",
     "users": [],
     "firstSeenAt": "2026-12-12T18:45:13.318553+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -81,7 +81,7 @@
     "hatenaDate": "2026-12-12T01:29:30Z",
     "users": [],
     "firstSeenAt": "2026-12-12T18:29:46.841826+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -95,7 +95,7 @@
     "hatenaDate": "2026-12-11T02:00:26Z",
     "users": [],
     "firstSeenAt": "2026-12-12T18:29:46.841826+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -110,7 +110,7 @@
     "hatenaDate": "2026-12-11T03:48:27Z",
     "users": [],
     "firstSeenAt": "2026-12-12T18:15:13.216728+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,21 +124,21 @@
     "hatenaDate": "2026-12-11T07:39:11Z",
     "users": [],
     "firstSeenAt": "2026-12-12T17:30:16.244973+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
     "url": "https://gigazine.net/news/20261212firefox-on-ios/",
     "domain": "gigazine.net",
-    "count": 41,
+    "count": 43,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261212firefox-on-ios/",
     "screenshot": "https://i.gzn.jp/img/2026/12/12/firefox-on-ios/00_m.png",
     "description": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefox...",
     "hatenaDate": "2026-12-12T06:01:52Z",
     "users": [],
     "firstSeenAt": "2026-12-12T17:15:14.114230+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 6
   },
@@ -153,7 +153,7 @@
     "hatenaDate": "2026-12-11T22:08:35Z",
     "users": [],
     "firstSeenAt": "2026-12-12T17:15:14.114230+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -167,21 +167,21 @@
     "hatenaDate": "2026-12-11T14:25:05Z",
     "users": [],
     "firstSeenAt": "2026-12-12T17:15:14.114230+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
     "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
     "domain": "zenn.dev",
-    "count": 81,
+    "count": 84,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/pdfractal/articles/c996862f085b5b",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--DAXpHefC--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25AA%25E3%2581%259C%25E3%2580%2581%25E3%2580%258C%25E9%2587%2591%25E6%258C%2581%25E3%2581%25A1%25E7%2588%25B6%25E3%2581%2595%25E3%2582%2593%25E3%2580%258D%25E3%2581%25A8%25E3%2580%258C%25E3%2582%25A4%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%258B%25E3%2582%2589%25E3%2581%25AF%25E3%2581%2598%25E3%2582%2581%25E3%2582%2588%25E3%2580%258D%25E3%2581%25AF%25E8%25AA%25AD%25E3%2582%2580%25E4%25BE%25A1%25E5%2580%25A4%25E3%2581%258C%25E7%2584%25A1%25E3%2581%2584%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:pdfractal%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRlNDNiMmEyODIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "ロバート・キヨサキの『金持ち父さん 貧乏父さん』と安宅和人の『イシューからはじめよ』は、一方が資産形成に関する書籍であり、もう一方が知的生産に関する書籍であるため、まったく異なる種類の書籍として扱われています。しかし、両者が読者に提供している成功のイメージや、そこに至るまでの論理構造は非常によく似ています。 『金持ち父さん 貧乏父さん』では、給料を得るために働き続ける生活をラットレースと呼び、そこから脱出することを推奨しています。一方、『イシューからはじめよ』では、取り組むべき問題を見極めないまま作業量によって解の質を上げようとすることを犬の道と呼び、そこから脱出することを推奨しています。ど…",
     "hatenaDate": "2026-12-12T05:46:58Z",
     "users": [],
     "firstSeenAt": "2026-12-12T16:15:14.010254+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -190,14 +190,14 @@
     "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
     "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
     "domain": "speakerdeck.com",
-    "count": 77,
+    "count": 81,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
     "screenshot": "https://files.speakerdeck.com/presentations/a2510691381d475aa0997f7810505d21/slide_0.jpg?41727713",
     "description": "2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。 https://classmethod.connpass.com/event/411411/ 5. 実行結果をキャプチャで添付する（gh pr create --attach、Storybook、Argent、Maestro） 鹿野 壮（かの たけし） 株式会社Ubie Staff Product Engineer @tonkotsuboy_com 大量のPRの課題 1人で1日数十本作るのが当たり前 自分が作るPR + 他者のPRのレビュー すべて理解しようとすると時間がいくらあっても足りない じゃ…",
     "hatenaDate": "2026-12-12T05:47:00Z",
     "users": [],
     "firstSeenAt": "2026-12-12T16:15:14.010254+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -206,14 +206,14 @@
     "title": "自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズモード・ジャパン",
     "url": "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
     "domain": "www.gizmodo.jp",
-    "count": 40,
+    "count": 42,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
     "screenshot": "https://media.loom-app.com/loom/2026/12/10/230aa517-f44e-4670-948d-f49a38190d47/original.jpg?w=1200&h=630",
     "description": "Museで作ったミニアプリやカスタマイズしたアバターを、iPhoneのホーム画面に置けるって知ってました？ 私がやってみたのは、MetaのパーソナルAIエージェント「Muse」のスペース機能で作ったミニアプリのウィジェット化。なんだか難しそうに聞こえますが、やってみると、普段iPhoneにウィジェットを追加するのとほとんど同じでした。 置き方は簡単。iPhoneのホーム画面の空いているところを長押しして、「編集」→「ウィジェットを追加」。 検索欄で「Muse」を探すと、ウィジェットを選べます。あとはホーム画面の好きな場所に置くだけ。 ウィジェットとして配置できるMuse内の機能も細かく選ぶこ…",
     "hatenaDate": "2026-12-12T03:47:08Z",
     "users": [],
     "firstSeenAt": "2026-12-12T16:00:16.951723+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -229,7 +229,7 @@
     "hatenaDate": "2026-12-11T00:02:46Z",
     "users": [],
     "firstSeenAt": "2026-12-12T16:00:16.951723+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -243,7 +243,7 @@
     "hatenaDate": "2026-12-06T10:25:39Z",
     "users": [],
     "firstSeenAt": "2026-12-12T15:45:13.829499+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -257,21 +257,21 @@
     "hatenaDate": "2026-12-11T23:28:09Z",
     "users": [],
     "firstSeenAt": "2026-12-12T15:00:14.906708+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【異変】マンション地下に突如『データセンター』　水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発　熱風で商品破損の酒店は怒り　AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
     "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
     "domain": "newsdig.tbs.co.jp",
-    "count": 102,
+    "count": 106,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/newsdig.tbs.co.jp/articles/-/3150776",
     "screenshot": "https://newsdig.ismcdn.jp/mwimgs/3/4/1200w/img_348b50abf19a057097cdcd25eb0cc3e5435324.jpg",
     "description": "生成AIの普及などで、耳にすることも増えている「データセンター」。個人や企業が扱う膨大なデータを集積・処理する施設です。例えばSNSでメッセージを送る場合、メッセージは自分のスマホから相手のスマホに直接… 全身に包帯 少しの刺激で皮膚がめくれる難病と闘う9歳 指の癒着や変形も… 約1年試した新薬の効果も ｢表皮水疱症｣ ノーベル賞と「本質は同じ」 わさび使った警報装置にガスマスクになるブラジャー 思わず笑えるイグ・ノーベル賞 日本担当ディレクターが語る 前編 「行ってきます」のまま帰らなかった朝…登校中の高専生（15）死亡事故、両親が胸中語る 歩車分離式信号の導入求め署名活動 「ここが地獄」…",
     "hatenaDate": "2026-12-12T02:09:08Z",
     "users": [],
     "firstSeenAt": "2026-12-12T15:00:14.906708+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -287,7 +287,7 @@
     "hatenaDate": "2026-12-12T03:45:15Z",
     "users": [],
     "firstSeenAt": "2026-12-12T14:45:13.540766+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -301,7 +301,7 @@
     "hatenaDate": "2026-12-10T01:20:13Z",
     "users": [],
     "firstSeenAt": "2026-12-12T14:45:13.540766+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -309,14 +309,14 @@
     "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々",
     "url": "https://ascii.jp/elem/000/004/460/4460024/",
     "domain": "ascii.jp",
-    "count": 140,
+    "count": 146,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/460/4460024/",
     "screenshot": "https://ascii.jp/img/2026/12/11/4563793/xl/c37ba0de447bceeb.jpg?20200122",
     "description": "Googleが12月8日に公開した画像生成AIモデル「Nano Banana 3」を使った、漫画の仕上げ、1枚のイラストからのアバター作成、動画制作、画像認識など、幅広い活用事例が報告されている。 漫画家のだろめおんさんは、以前のテストと同じページのラフを使い、Nano Banana 3で一度に仕上げた例を投稿した。作画の仕上げや影、網点を加えた作例で、ラフと参照画像を使ったという。 Live2D風のアバター作成では、LivLivが自社の自動リギングモデル「LivLiv-R3-NB」にNano Banana 3を組み合わせた。投稿によると、1枚のイラストから髪や服に隠れた部分も補完し、約60…",
     "hatenaDate": "2026-12-11T02:14:21Z",
     "users": [],
     "firstSeenAt": "2026-12-12T14:15:13.449980+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -332,7 +332,7 @@
     "hatenaDate": "2026-12-10T09:56:40Z",
     "users": [],
     "firstSeenAt": "2026-12-12T13:45:14.847942+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -347,7 +347,7 @@
     "hatenaDate": "2026-12-11T23:04:36Z",
     "users": [],
     "firstSeenAt": "2026-12-12T13:15:20.578985+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -385,14 +385,14 @@
     "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能",
     "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 98,
+    "count": 102,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2164081.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2164/081/cd01.jpg",
     "description": "Anthropicは10日(米国時間)、仕事向けの自律型AIエージェント「Claude Duet」の一般提供を開始した。リサーチプレビューを終了し、日本を含む150カ国以上で利用可能になった。対象はPro(20ドル/月)、Max(110ドル～/月)、Ultra(220ドル/月)、Teamプランのユーザーで、iOS、Android、Mac、Webで利用できる。 Claude Duetは、ユーザーからの指示を待たずに、連携するメールやカレンダーなどの情報を確認し、必要な業務を自律的に進めるAIエージェント。クラウド上に専用のコンピュータとブラウザを備え、ユーザーが離席している間も作業を継続できる…",
     "hatenaDate": "2026-12-11T06:31:27Z",
     "users": [],
     "firstSeenAt": "2026-12-12T11:30:13.070716+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -408,7 +408,7 @@
     "hatenaDate": "2026-12-11T20:39:48Z",
     "users": [],
     "firstSeenAt": "2026-12-12T11:30:13.070716+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -422,7 +422,7 @@
     "hatenaDate": "2026-12-11T21:19:51Z",
     "users": [],
     "firstSeenAt": "2026-12-12T10:30:14.951032+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -436,7 +436,7 @@
     "hatenaDate": "2026-12-11T14:51:12Z",
     "users": [],
     "firstSeenAt": "2026-12-12T10:30:14.951032+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -452,7 +452,7 @@
     "hatenaDate": "2026-12-11T23:28:07Z",
     "users": [],
     "firstSeenAt": "2026-12-12T09:30:09.442455+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
@@ -495,7 +495,7 @@
     "hatenaDate": "2026-12-11T10:34:53Z",
     "users": [],
     "firstSeenAt": "2026-12-12T06:00:19.460832+09:00",
-    "lastSeenAt": "2026-12-12T20:45:13.606732+09:00",
+    "lastSeenAt": "2026-12-12T21:00:17.328294+09:00",
     "descriptionSource": "body"
   },
   {
