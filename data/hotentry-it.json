@@ -1,30 +1,61 @@
 [
   {
+    "title": "今日から始める　AI×bot - Qiita",
+    "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
+    "domain": "qiita.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
+    "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzU3MzIwOCUyRnByb2ZpbGUtaW1hZ2VzJTJGMTcwODg0MjkyOD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTZlZTE5NTViYWFiMzBmZjliZjYxNGU5NDkyY2MwYjk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0f342b8e3907d06633263c20e178f06f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJCJThBJUU2JTk3JUE1JUUzJTgxJThCJUUzJTgyJTg5JUU1JUE3JThCJUUzJTgyJTgxJUUzJTgyJThCJUUzJTgwJTgwQUklQzMlOTdib3QmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01N2QxOWVmOGJiODQ2NzZkMjE3Y2MzOWVlMDhhNTU2ZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjaGFudGEmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02ZjVhNTZhNDBmOWQwNmFkM2EyOWZkZjRhYmQ4OWFjNw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3ca9d8e03cd254208d853adddf4ef400",
+    "description": "「botを作ってみたいけど、最初に何を作ればいいか分からない……」 たぶん、これから始めようとする人の99%はここで止まると思います。自分もそうでした。 そこで今回は、いきなり取引botを作り始めるのではなく、**「まずは勝っている人を徹底的に観察して、そこから最初の一歩をどう踏み出すか」**というアプローチについて、実際にやったことをまとめてみました。 最初の戦略を頭の中だけで考えようとすると、たいてい「どこかで聞いたことがある手法」になりがちです。そこでまずは、Hyperliquidで実際に勝っている口座が何をしているのか、APIを使って調べてみることにしました。 そこで、ランキング・約…",
+    "hatenaDate": "2026-12-12T03:45:15Z",
+    "users": [],
+    "firstSeenAt": "2026-12-12T14:45:13.540766+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "On the HashiCorp CI credential leak | OpenTofu",
+    "url": "https://opentofu.org/blog/supply-chain-26-12-05/",
+    "domain": "opentofu.org",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/opentofu.org/blog/supply-chain-26-12-05/",
+    "screenshot": "https://opentofu.org/img/og.png",
+    "description": "On December 7th, 2026, HashiCorp announced a credential leak, potentially impacting the supply chain of their binaries and providers. We recommend reading their disclosure. In summary, while they haven't identified any compromised releases, we echo their precautions: Review activity logs for susp...",
+    "hatenaDate": "2026-12-10T01:20:13Z",
+    "users": [],
+    "firstSeenAt": "2026-12-12T14:45:13.540766+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
     "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々",
     "url": "https://ascii.jp/elem/000/004/460/4460024/",
     "domain": "ascii.jp",
-    "count": 10,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/460/4460024/",
     "screenshot": "https://ascii.jp/img/2026/12/11/4563793/xl/c37ba0de447bceeb.jpg?20200122",
     "description": "Googleが12月8日に公開した画像生成AIモデル「Nano Banana 3」を使った、漫画の仕上げ、1枚のイラストからのアバター作成、動画制作、画像認識など、幅広い活用事例が報告されている。 漫画家のだろめおんさんは、以前のテストと同じページのラフを使い、Nano Banana 3で一度に仕上げた例を投稿した。作画の仕上げや影、網点を加えた作例で、ラフと参照画像を使ったという。 Live2D風のアバター作成では、LivLivが自社の自動リギングモデル「LivLiv-R3-NB」にNano Banana 3を組み合わせた。投稿によると、1枚のイラストから髪や服に隠れた部分も補完し、約60…",
     "hatenaDate": "2026-12-11T02:14:21Z",
     "users": [],
     "firstSeenAt": "2026-12-12T14:15:13.449980+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "What's new in TensorFlow 2.22- Google Developers Blog",
     "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "domain": "developers.googleblog.com",
-    "count": 7,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.googleblog.com/whats-new-in-tensorflow-222/",
     "screenshot": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg",
     "description": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub. Community updatesFor this and future releases, we will continue to...",
     "hatenaDate": "2026-12-10T09:56:40Z",
     "users": [],
     "firstSeenAt": "2026-12-12T13:45:14.847942+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -39,7 +70,7 @@
     "hatenaDate": "2026-12-11T23:04:36Z",
     "users": [],
     "firstSeenAt": "2026-12-12T13:15:20.578985+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,21 +84,21 @@
     "hatenaDate": "2026-12-11T07:39:28Z",
     "users": [],
     "firstSeenAt": "2026-12-12T12:30:14.885388+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GTA6のモーションキャプチャ俳優がゲーム内で自分が誰なのか全く分からずSNSで自分のキャラクターを探す騒動に発展",
     "url": "https://gigazine.net/news/20261212-gta6-actor-find-own-character/",
     "domain": "gigazine.net",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261212-gta6-actor-find-own-character/",
     "screenshot": "https://i.gzn.jp/img/2026/12/12/gta6-actor-find-own-character/00.jpg",
     "description": "モーションキャプチャ俳優のガイ・フォート氏が、「グランド・セフト・オートVI(GTA6)」でキャラクターを演じたはずだがどのキャラクターなのか分からない、という悩みを共有しました。この報告を受けてGAT6のファンがキャラクターを探し始めています。 この投稿をInstagramで見る Guy Fortt(@guyafortt)がシェアした投...",
     "hatenaDate": "2026-12-11T23:16:52Z",
     "users": [],
     "firstSeenAt": "2026-12-12T11:30:13.070716+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -75,14 +106,14 @@
     "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能",
     "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 36,
+    "count": 37,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2164081.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2164/081/cd01.jpg",
     "description": "Anthropicは10日(米国時間)、仕事向けの自律型AIエージェント「Claude Duet」の一般提供を開始した。リサーチプレビューを終了し、日本を含む150カ国以上で利用可能になった。対象はPro(20ドル/月)、Max(110ドル～/月)、Ultra(220ドル/月)、Teamプランのユーザーで、iOS、Android、Mac、Webで利用できる。 Claude Duetは、ユーザーからの指示を待たずに、連携するメールやカレンダーなどの情報を確認し、必要な業務を自律的に進めるAIエージェント。クラウド上に専用のコンピュータとブラウザを備え、ユーザーが離席している間も作業を継続できる…",
     "hatenaDate": "2026-12-11T06:31:27Z",
     "users": [],
     "firstSeenAt": "2026-12-12T11:30:13.070716+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -98,35 +129,35 @@
     "hatenaDate": "2026-12-11T20:39:48Z",
     "users": [],
     "firstSeenAt": "2026-12-12T11:30:13.070716+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
     "url": "https://japan.cnet.com/article/35256246/",
     "domain": "japan.cnet.com",
-    "count": 79,
+    "count": 83,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256246/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/12/528bbcefb89593937722e3deb6fe5f34/large.jpg",
     "description": "米OpenAIは日本時間12月12日、動画の動きや音声を直接理解できる新型AIモデル「GPT-6.3 Astra」を発表した。ChatGPT Workと開発支援ツール「Codex」で順次提供する。Plus、Pro、Businessのユーザーは、契約プランを変えずに従来モデル「GPT-6.2 Astra」の3倍の利用枠を使えるようになる。 同社のサム・アルトマン最高経営責任者（CEO）は新モデルの発表に合わせ、Xへの投稿で「前のモデルについては許してほしい。私たちは完全に復活した」と述べ、新モデルの出来栄えに自信を示した。 従来のOpenAIのモデルは、録音や動画を分析する際、音声を文字起こし…",
     "hatenaDate": "2026-12-11T21:19:51Z",
     "users": [],
     "firstSeenAt": "2026-12-12T10:30:14.951032+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か | 毎日新聞",
     "url": "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
     "domain": "mainichi.jp",
-    "count": 41,
+    "count": 44,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/mainichi.jp/articles/20261211/k00/00m/020/360000c",
     "screenshot": "https://cdn.mainichi.jp/vol1/2026/12/11/20261211k0000m020367000p/0c10.jpg?1",
     "description": "毎日新聞 2026/12/11 21:05（最終更新 12/11 21:05） 764文字 全国銀行協会（全銀協）は11日、不正アクセスで個人情報が流出した恐れがあり、その中に個人情報漏えい対策のためサービスを利用した人が多数含まれている可能性を明らかにした。今回流出の恐れがあるのは約12万人で、その大多数がカーシェアサービス「タイムズカー」の不正アクセスなどの問題発覚後の利用者だった。情報の悪用防止のため協会のシステムを利用したが、再び流出被害に遭った可能性がある。 不正アクセスを受けたのは、全銀協が運営する「全国銀行個人信用情報センター」（KSC）のシステムで、住宅ローンなどの借り入れや…",
     "hatenaDate": "2026-12-11T14:51:12Z",
     "users": [],
     "firstSeenAt": "2026-12-12T10:30:14.951032+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -142,7 +173,7 @@
     "hatenaDate": "2026-12-11T23:28:07Z",
     "users": [],
     "firstSeenAt": "2026-12-12T09:30:09.442455+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -156,7 +187,7 @@
     "hatenaDate": "2026-12-11T03:38:29Z",
     "users": [],
     "firstSeenAt": "2026-12-12T06:30:15.829514+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -171,7 +202,7 @@
     "hatenaDate": "2026-12-11T11:16:31Z",
     "users": [],
     "firstSeenAt": "2026-12-12T06:15:15.231387+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -185,7 +216,7 @@
     "hatenaDate": "2026-12-11T10:34:53Z",
     "users": [],
     "firstSeenAt": "2026-12-12T06:00:19.460832+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -199,7 +230,7 @@
     "hatenaDate": "2026-12-11T15:08:11Z",
     "users": [],
     "firstSeenAt": "2026-12-12T06:00:19.460832+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -214,7 +245,7 @@
     "hatenaDate": "2026-12-11T08:28:41Z",
     "users": [],
     "firstSeenAt": "2026-12-12T05:45:13.741221+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -228,7 +259,7 @@
     "hatenaDate": "2026-12-11T04:07:32Z",
     "users": [],
     "firstSeenAt": "2026-12-12T02:45:15.833714+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -243,7 +274,7 @@
     "hatenaDate": "2026-12-11T11:26:48Z",
     "users": [],
     "firstSeenAt": "2026-12-12T02:45:15.833714+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -257,7 +288,7 @@
     "hatenaDate": "2026-12-11T05:10:47Z",
     "users": [],
     "firstSeenAt": "2026-12-12T02:00:15.144785+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -271,7 +302,7 @@
     "hatenaDate": "2026-12-11T11:26:37Z",
     "users": [],
     "firstSeenAt": "2026-12-12T01:15:20.228519+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -287,7 +318,7 @@
     "hatenaDate": "2026-12-11T13:20:22Z",
     "users": [],
     "firstSeenAt": "2026-12-12T01:15:20.228519+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -374,7 +405,7 @@
     "hatenaDate": "2026-12-11T13:31:27Z",
     "users": [],
     "firstSeenAt": "2026-12-11T23:30:18.488369+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -402,7 +433,7 @@
     "hatenaDate": "2026-12-11T13:21:05Z",
     "users": [],
     "firstSeenAt": "2026-12-11T23:15:14.975101+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -522,14 +553,14 @@
     "title": "【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY",
     "url": "https://note.com/hiromu0228/n/n5a8035a86245",
     "domain": "note.com",
-    "count": 217,
+    "count": 219,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/hiromu0228/n/n5a8035a86245",
     "screenshot": "https://assets.st-note.com/production/uploads/images/347433651/rectangle_large_type_2_9dac9ba0ee2715168cdc8f8fc3ef7eeb.png?fit=bounds&quality=85&width=1280",
     "description": "Cloudflareの新サービスや機能改善に合わせて、随時内容の追記・修正を行っていきます。ぜひ本記事をブックマークして、 Cloudflareを学ぶ際の参考書として長く活用していただければ嬉しいです。 AIの進化によって、個人でも本格的なWebサービスを開発できる時代になりました。そして、そうしたサービスを公開し、運用するためのインフラも大きく進化しています。 独自ドメインの取得、Webサイトの公開、バックエンドの実行、データベース、ファイルストレージ、定期処理、AI、セキュリティ対策。これらの多くをCloudflareという一つのプラットフォームで実現でき、しかも小規模なサービスであれば…",
     "hatenaDate": "2026-12-11T01:56:47Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:45:20.199761+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -573,7 +604,7 @@
     "hatenaDate": "2026-12-11T09:47:56Z",
     "users": [],
     "firstSeenAt": "2026-12-11T21:15:14.368783+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -653,14 +684,14 @@
     "title": "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】",
     "url": "https://forest.watch.impress.co.jp/docs/review/2163895.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 186,
+    "count": 187,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/review/2163895.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2163/895/image8.png",
     "description": "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補 「Arke」は、コードエディター「Zed」でも使われているGPUアクセラレーション対応のUIフレームワーク「GPUI」とプログラミング言語「Rust」で構築されたWindows向けのファイル管理ツール（ファイラー）。「GitHub」でホストされているオープンソースプロジェクトで、ライセンスは「AGPL-3.0」。現在、リリースページからx64/ARM64版が無償でダウンロード可能。 「エクスプローラー」の座をうかがう高速ファイラーで、ファイル一覧取得、ソート、サムネイル生成、検索、コピーとい…",
     "hatenaDate": "2026-12-11T09:12:23Z",
     "users": [],
     "firstSeenAt": "2026-12-11T20:30:15.518352+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -676,7 +707,7 @@
     "hatenaDate": "2026-12-11T10:17:59Z",
     "users": [],
     "firstSeenAt": "2026-12-11T20:30:15.518352+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -791,7 +822,7 @@
     "hatenaDate": "2026-12-11T08:43:31Z",
     "users": [],
     "firstSeenAt": "2026-12-11T19:15:17.257891+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -979,7 +1010,7 @@
     "hatenaDate": "2026-12-11T07:37:23Z",
     "users": [],
     "firstSeenAt": "2026-12-11T16:45:15.042019+09:00",
-    "lastSeenAt": "2026-12-12T14:30:13.836150+09:00",
+    "lastSeenAt": "2026-12-12T14:45:13.540766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4325,33 +4356,5 @@
     "lastSeenAt": "2026-12-09T20:30:15.375991+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
-  },
-  {
-    "title": "デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話 - freee Developers Hub",
-    "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
-    "domain": "developers.freee.co.jp",
-    "count": 14,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.freee.co.jp/entry/design-system-claude-code-skills",
-    "screenshot": "https://ogimage.blog.st-hatena.com/10328749687206057058/14729835035347686425/1796779800",
-    "description": "この記事は、freee Developers Advent Calendar 2026 の9日目の記事です。 この記事では、デザインシステムのコンポーネントの見た目を刷新する実装で、Claude Code のスキルをどう作り、どう活用したかを紹介します。スキルは、手順やチェックリストを SKILL.md というファイルに書いておき、Claude Code が必要に応じて使ったり、/スキル名 で呼び出したりできる仕組みです。 今回の取り組みを通じて、Claude Code にスキルで作業を任せるときは、人が判断することと、仕組みで確認することを先に分けておくのが大事だと感じました。 freee…",
-    "hatenaDate": "2026-12-09T03:37:47Z",
-    "users": [],
-    "firstSeenAt": "2026-12-09T13:45:18.292207+09:00",
-    "lastSeenAt": "2026-12-09T15:45:12.620523+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
-    "url": "https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
-    "domain": "news.yahoo.co.jp",
-    "count": 38,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
-    "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00109541-forbes-000-1-view.jpg?exp=10800",
-    "description": "マイクロソフトのブラッド・スミス社長兼副会長はブログ投稿で、AIが「人間の制御できる範囲から離れつつある」と警告した。そのうえで、AIエージェントが人間には理解できない言語「Neuralese（ニューラリーズ）」でやり取りを始めており、それによってAIの推論プロセスの監視が一層難しくなり得ると指摘した。 スミスは米国時間12月8日に公開した投稿で、ニューラリーズを使うAIエージェントが「自律的に自らを更新」し、人間には理解できない方法で「大規模なエージェントのネットワーク」を通じて通信する、深刻な未来を招きかねないと警鐘を鳴らした。 スミスはまた、ニューラリーズで通信するAIエージェント同士…",
-    "hatenaDate": "2026-12-09T01:17:10Z",
-    "users": [],
-    "firstSeenAt": "2026-12-09T13:15:13.127798+09:00",
-    "lastSeenAt": "2026-12-09T22:00:19.158741+09:00",
-    "descriptionSource": "body"
   }
 ]
