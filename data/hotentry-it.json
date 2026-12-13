@@ -1,5 +1,19 @@
 [
   {
+    "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用 | Amazon Web Services",
+    "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+    "domain": "aws.amazon.com",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+    "screenshot": "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/02/amazon-athena-duckdb-faster-analytics-queries_aws-duckdb-amazon-news-hero-1-1120x630.jpeg",
+    "description": "AI エージェントがデータを最も多く使う利用者になりつつある中、AWS は分析サービスを DuckDB で作り変えます。DuckDB を搭載した Amazon Athena はクエリを最大 2 倍速く実行し、100 GB 以上のクエリでコストを最大 50% 削減します。DuckDB は今後 Amazon EMR と Amazon Redshift にも導入されます。",
+    "hatenaDate": "2026-12-04T05:32:40Z",
+    "users": [],
+    "firstSeenAt": "2026-12-14T02:00:14.057567+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "中国系ハッカーが米政府機関のシステムに侵入　数時間で80サイト以上",
     "url": "https://www.cnn.co.jp/tech/35256274.html",
     "domain": "www.cnn.co.jp",
@@ -10,7 +24,7 @@
     "hatenaDate": "2026-12-13T03:35:49Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:30:16.324773+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +38,7 @@
     "hatenaDate": "2026-12-13T07:12:18Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:00:23.971419+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +52,7 @@
     "hatenaDate": "2026-12-13T11:03:03Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +66,7 @@
     "hatenaDate": "2026-12-13T12:41:30Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +80,7 @@
     "hatenaDate": "2026-12-13T11:56:29Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,21 +94,21 @@
     "hatenaDate": "2026-12-13T04:00:35Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:30:12.617841+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル",
     "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "domain": "hktelebuild-sec2.hatenablog.jp",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/03ca2377b9d22dbe6b308f34d6313b32c44a20a5/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpineshrine%2F20261211%2F20261211220942.jpg",
     "description": "どうも、matsuです。ひとりアドベントカレンダー、通信エンジニア中年会 Advent Calendar 2026、13日目です。今日は日曜日なので家族サービス日、大丈夫。ちゃんと書き溜めてます。 今日は局舎やデータセンターの電気まわりの話を書こうと思います。僕は工業高校の頃に第二種電気工事士の免状を取ったのですが、それのおかげ（せい？）か、DC電源の線を付ける外すなどのタイミングで駆り出される場面が多いです。第二種なんて、家庭の電気だから、正味関係ないんだけど。で、いろいろやっているうちに、電気関係はこだわりが出てきましたので、いろいろ書こうと思います。 さて。通信局舎に入ると、床や天井を…",
     "hatenaDate": "2026-12-13T09:19:49Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:30:12.617841+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,7 +122,7 @@
     "hatenaDate": "2026-12-13T12:50:32Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:00:16.795322+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -124,7 +138,7 @@
     "hatenaDate": "2026-12-12T23:04:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:45:14.683575+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -138,7 +152,7 @@
     "hatenaDate": "2026-12-13T06:08:51Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:45:14.683575+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -147,14 +161,14 @@
     "title": "反差別平和主義者からのネットリンチでハナブサノブユキさんがＸを休止",
     "url": "https://posfie.com/@Elif87995911/p/2L8a7jS",
     "domain": "posfie.com",
-    "count": 33,
+    "count": 34,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/posfie.com/@Elif87995911/p/2L8a7jS",
     "screenshot": "https://s.tgstc.com/ogp3/06c1423f53c599e65696bf2c35d3f5f3-1200x630.jpeg",
     "description": "【あと2時間】週末マンガセール 12/13まで 「ベルセルク」や「暁のヨナ」がお得 50%ポイント還元 Kindleクリスマスセール 話題のSF小説を一気読みするチャンス！ 最大75%OFF 鍋倉さん、かとさん、アワザードさん ちだいさん、ドンマッツさん、菅野さん、もちろん野間さん 路哲のみなさん、アンティファのみなさん それらの支持者のみなさん 共産党のみなさん 社民党のみなさん 見て見ぬ振りをしてきたみなさん あなた方の勝ちです 逃げ切りましたね おめでとうございます ちだいさん 悪口楽しそうでよかったです こんなこともきっとすぐに みなさん忘れると思います きっと内ゲバだと楽しんでいる…",
     "hatenaDate": "2026-12-13T05:42:10Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -168,7 +182,7 @@
     "hatenaDate": "2026-12-13T08:43:46Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -211,7 +225,7 @@
     "hatenaDate": "2026-12-12T10:17:12Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:30:14.907677+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -226,7 +240,7 @@
     "hatenaDate": "2026-12-13T04:09:33Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:00:20.847785+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -240,21 +254,21 @@
     "hatenaDate": "2026-12-13T02:01:12Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:45:11.776602+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "なんか、『ついに出たか…』という感じのパッケージ「コスト安いからね…」「ずっと疑問なんだけどなんで食品会社はAI食品画像の嫌悪感に気づけないの」",
     "url": "https://togetter.com/li/2782845",
     "domain": "togetter.com",
-    "count": 123,
+    "count": 126,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2782845",
     "screenshot": "https://s.tgstc.com/ogp3/22e2d6569e690576ca97b4e03f5be221-1200x630.jpeg",
     "description": "なんか、「ついに出たか…」という感じのパッケージ pic.x.com/4uIfKHEXib @sotugyo1000 今日セブンイレブンで見かけたこれが強烈でした。 pic.x.com/wgBbyNk2E7 @jinkou_ovo 以前からのっぺりしたパッケージだった格安海外メーカー品がAIに移行しだした感じですよね… @sotugyo1000 定番でない商品はもうこういうので回転数上げてく感じでしょうね、しかし違和感が勝つので手に取らない要因のひとつにもなってるんですが…。 7プレミアムゴールド 金のマルゲリータ 1枚入×1袋 冷凍 マルゲリータ セブンイレブン 冷凍食品 お取り寄せ 家事…",
     "hatenaDate": "2026-12-13T10:48:36Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:30:16.168307+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -263,14 +277,14 @@
     "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
     "url": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "domain": "jprs.jp",
-    "count": 79,
+    "count": 83,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "screenshot": null,
     "description": "サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - 平素よりJPRSサーバー証明書発行サービスをご利用いただき、誠にありがとうございます。 このたび、JPRSサーバー証明書発行サービスの発行局（IA）のシステムを運用するセコムトラストシステムズ株式会社（以下、STS社）の、サーバー証明書のシリアル番号を生成するプログラムについて、その仕様が業界基準であるCA/Browser ForumのBaseline…",
     "hatenaDate": "2026-12-13T05:51:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:15:19.280901+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -286,7 +300,7 @@
     "hatenaDate": "2026-12-12T14:48:38Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:15:19.280901+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -300,7 +314,7 @@
     "hatenaDate": "2026-12-12T23:19:50Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:00:17.119733+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -351,14 +365,14 @@
     "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
     "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "domain": "blog.craftz.dog",
-    "count": 109,
+    "count": 112,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "screenshot": "https://storage.ghost.io/c/74/1c/741ce06b-d2c7-43b3-affc-fd93bcefc5be/content/images/size/w1200/2026/12/inu-san-narrator.png",
     "description": "僕は個人開発で Inkdrop というアプリを作っています。新しいバージョンを出すとき、新機能や改善点、バグ修正を顔出しして説明する動画を撮ることがあります。最近、この動画とユーザーマニュアル用の動画を、Claude Code と Remotion で生成するようになりました。これが今のところ上手く回っています。 skills/skills/make-app-videos/SKILL.md at main · craftzdog/skills My personal agent skills. Contribute to craftzdog/skills development by cre…",
     "hatenaDate": "2026-12-13T01:28:06Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:15:14.977648+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -374,7 +388,7 @@
     "hatenaDate": "2026-12-13T07:12:33Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:15:14.977648+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -402,7 +416,7 @@
     "hatenaDate": "2026-11-23T14:24:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:00:15.314466+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -418,7 +432,7 @@
     "hatenaDate": "2026-12-12T23:58:58Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:45:12.873149+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -432,7 +446,7 @@
     "hatenaDate": "2026-12-13T05:58:56Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:45:12.873149+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -448,7 +462,7 @@
     "hatenaDate": "2026-11-24T09:13:09Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:15:19.060130+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -464,7 +478,7 @@
     "hatenaDate": "2026-12-13T08:07:18Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:00:16.393820+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -485,14 +499,14 @@
     "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
     "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
     "domain": "note.com",
-    "count": 193,
+    "count": 196,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/clever_toucan166/n/nabf0bf954881",
     "screenshot": "https://assets.st-note.com/production/uploads/images/349128581/rectangle_large_type_2_12f0a8dd870b34a503b88af188a5c4b9.png?fit=bounds&quality=85&width=1280",
     "description": "実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強く、体感としては好景気が続いてきたのが実態である 目下のところ金融市場の混乱を背景として、SNSや市場では「今回は違う、成長は止まらない」という強気論と、「すべてが崩壊する」という極端な悲観論が交互に消費されている。だが本当に見るべきは株価の上下そのものではない。私たちがここ15年ほど「…",
     "hatenaDate": "2026-12-13T06:29:27Z",
     "users": [],
     "firstSeenAt": "2026-12-13T17:00:14.631464+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -550,7 +564,7 @@
     "hatenaDate": "2026-12-13T01:49:29Z",
     "users": [],
     "firstSeenAt": "2026-12-13T14:30:14.519107+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -707,14 +721,14 @@
     "title": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
     "url": "https://note.com/renovia/n/nee1cfee53f07",
     "domain": "note.com",
-    "count": 347,
+    "count": 348,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/renovia/n/nee1cfee53f07",
     "screenshot": "https://assets.st-note.com/production/uploads/images/346020270/rectangle_large_type_2_6b3af59170e9fbabc8d0191c2b1cc482.png?fit=bounds&quality=85&width=1280",
     "description": "リノビアパートナーズは、建設業に特化した投資会社です。社内でも、AIアシスタントの「Claude（クロード）」を日々の業務で活用しています。 この記事は、「AIは聞いたことがあるけれど、まだ使ったことがない」という方から、「Claudeをもっと使いこなして業務改善や生産性向上につなげたい」という方までを対象とした実践ガイドです。 実際の画面を見ながら、どこを押せば何ができるのかを順番に説明していきます。基本的な使い方はもちろん、調査・資料作成・データ整理・文章作成など、日々の業務に活用するための実践的な使い方まで学ぶことができます。 ・Claude in Chromeと、Excel・Powe…",
     "hatenaDate": "2026-12-12T12:56:41Z",
     "users": [],
     "firstSeenAt": "2026-12-13T10:00:09.382861+09:00",
-    "lastSeenAt": "2026-12-14T01:45:14.218222+09:00",
+    "lastSeenAt": "2026-12-14T02:00:14.057567+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4344,21 +4358,5 @@
     "firstSeenAt": "2026-12-10T12:00:11.495120+09:00",
     "lastSeenAt": "2026-12-10T13:00:12.004979+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊",
-    "url": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
-    "domain": "bookplus.nikkei.com",
-    "count": 184,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/bookplus.nikkei.com/atcl/column/100100571/100800006/",
-    "screenshot": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/top_m.jpg",
-    "description": "「頻発する数百万人規模の情報漏洩の裏にAI（人工知能）がいる」「開発中のAIが勝手に他社のシステムに不正アクセスした」「AIが人類の存亡にかかわる脅威となる」――。そんな見出しのニュースを目にする機会が増えました。AIの能力が急激に進化しており、今後は人間が予想しない振る舞いをし、制御不能になるのではないかと心配されています。仕事の効率化などで大活躍するAIですが、それが私たちの社会、そして将来にどのような影響をもたらすのか、より高い視点から俯瞰（ふかん）しておくことも大切です。そこで、技術系の書籍を編集している部長2人が、全力でおすすめできる「AI教養」が身につく日経の本を9冊、紹介します…",
-    "hatenaDate": "2026-12-04T07:34:59Z",
-    "users": [],
-    "firstSeenAt": "2026-12-10T11:45:12.986001+09:00",
-    "lastSeenAt": "2026-12-11T05:15:15.017387+09:00",
-    "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
   }
 ]
