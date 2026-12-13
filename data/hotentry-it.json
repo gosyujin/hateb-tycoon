@@ -1,5 +1,19 @@
 [
   {
+    "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+    "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+    "domain": "zenn.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--fLTahsSL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2583%2585%25E5%25A0%25B1%25E6%25BC%258F%25E6%25B4%25A9%25E3%2581%25AE%25E5%25A4%259A%25E3%2581%258F%25E3%2581%25AF%25E3%2580%258C%25E8%25AA%258D%25E5%258F%25AF%25E3%2580%258D%25E3%2581%25AE%25E6%259B%25B8%25E3%2581%258D%25E5%25BF%2598%25E3%2582%258C%25EF%25BC%259F%2520%25E2%2594%2580%25E2%2594%2580%2520Azure%2520%25E3%2582%2584%2520AWS%2520%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E9%2598%25B2%25E3%2581%2592%25E3%2582%258B%25E3%2581%258B%25E3%2582%2592%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:zundamon_IT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJlZWI5ZWM4YzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "https://developers.gmo.jp/technology/89786/ 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 情報漏洩の多くは、この認可の甘さから起きているのかもしれません。それで、元の記事を見て、2 つ気になりました。 マネージドサービスに任せると、セキュリティは上がります。書き忘れても、手前のサービスや DB が断るからで…",
+    "hatenaDate": "2026-12-13T13:20:11Z",
+    "users": [],
+    "firstSeenAt": "2026-12-14T05:15:13.465522+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "還暦が見えてきたエンジニアの現実",
     "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
     "domain": "zenn.dev",
@@ -10,7 +24,7 @@
     "hatenaDate": "2026-12-11T23:41:54Z",
     "users": [],
     "firstSeenAt": "2026-12-14T05:00:14.943486+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +38,7 @@
     "hatenaDate": "2026-12-04T05:32:40Z",
     "users": [],
     "firstSeenAt": "2026-12-14T02:00:14.057567+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +52,7 @@
     "hatenaDate": "2026-12-13T03:35:49Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:30:16.324773+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,21 +66,21 @@
     "hatenaDate": "2026-12-13T07:12:18Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:00:23.971419+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "OpenAIによる\"abc予想の証明\"の検証は現在どこまで進んでいるか｜加藤文元",
     "url": "https://note.com/katobungen/n/nece0bd45bee5",
     "domain": "note.com",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/katobungen/n/nece0bd45bee5",
     "screenshot": "https://assets.st-note.com/production/uploads/images/349012124/rectangle_large_type_2_51b2a79bf48b1dcb74a5c4e462aa9d5f.png?fit=bounds&quality=85&width=1280",
     "description": "★ 2026年12月13日現在。Andrew Sutherland氏の公開検証記録は、日本時間12月13日午前6時39分（12月12日21時39分 UTC）の版を参照した。以下、時刻は日本時間で記す。 先月、リーマン予想の証明として公表されたLeanコードについて、第三者による検証の経過をこのnoteで紹介した。Leanでは、数学の証明を、コンピューターが推論の一歩一歩を確かめられる言葉で書く。その検証にあたったMITの数学者Andrew Sutherland氏が、今度はOpenAIの公表したabc予想の証明について、同様の記録を公開している。 今回は、最初に結論から述べよう。古典的なabc…",
     "hatenaDate": "2026-12-13T11:03:03Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,7 +94,7 @@
     "hatenaDate": "2026-12-13T12:41:30Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -94,7 +108,7 @@
     "hatenaDate": "2026-12-13T11:56:29Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,21 +122,21 @@
     "hatenaDate": "2026-12-13T04:00:35Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:30:12.617841+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル",
     "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "domain": "hktelebuild-sec2.hatenablog.jp",
-    "count": 25,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/03ca2377b9d22dbe6b308f34d6313b32c44a20a5/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpineshrine%2F20261211%2F20261211220942.jpg",
     "description": "どうも、matsuです。ひとりアドベントカレンダー、通信エンジニア中年会 Advent Calendar 2026、13日目です。今日は日曜日なので家族サービス日、大丈夫。ちゃんと書き溜めてます。 今日は局舎やデータセンターの電気まわりの話を書こうと思います。僕は工業高校の頃に第二種電気工事士の免状を取ったのですが、それのおかげ（せい？）か、DC電源の線を付ける外すなどのタイミングで駆り出される場面が多いです。第二種なんて、家庭の電気だから、正味関係ないんだけど。で、いろいろやっているうちに、電気関係はこだわりが出てきましたので、いろいろ書こうと思います。 さて。通信局舎に入ると、床や天井を…",
     "hatenaDate": "2026-12-13T09:19:49Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:30:12.617841+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -138,7 +152,7 @@
     "hatenaDate": "2026-12-13T12:50:32Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:00:16.795322+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -154,7 +168,7 @@
     "hatenaDate": "2026-12-12T23:04:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:45:14.683575+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -168,7 +182,7 @@
     "hatenaDate": "2026-12-13T06:08:51Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:45:14.683575+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -177,14 +191,14 @@
     "title": "反差別平和主義者からのネットリンチでハナブサノブユキさんがＸを休止",
     "url": "https://posfie.com/@Elif87995911/p/2L8a7jS",
     "domain": "posfie.com",
-    "count": 42,
+    "count": 43,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/posfie.com/@Elif87995911/p/2L8a7jS",
     "screenshot": "https://s.tgstc.com/ogp3/06c1423f53c599e65696bf2c35d3f5f3-1200x630.jpeg",
     "description": "【あと2時間】週末マンガセール 12/13まで 「ベルセルク」や「暁のヨナ」がお得 50%ポイント還元 Kindleクリスマスセール 話題のSF小説を一気読みするチャンス！ 最大75%OFF 鍋倉さん、かとさん、アワザードさん ちだいさん、ドンマッツさん、菅野さん、もちろん野間さん 路哲のみなさん、アンティファのみなさん それらの支持者のみなさん 共産党のみなさん 社民党のみなさん 見て見ぬ振りをしてきたみなさん あなた方の勝ちです 逃げ切りましたね おめでとうございます ちだいさん 悪口楽しそうでよかったです こんなこともきっとすぐに みなさん忘れると思います きっと内ゲバだと楽しんでいる…",
     "hatenaDate": "2026-12-13T05:42:10Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -198,7 +212,7 @@
     "hatenaDate": "2026-12-13T08:43:46Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -241,7 +255,7 @@
     "hatenaDate": "2026-12-12T10:17:12Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:30:14.907677+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -256,7 +270,7 @@
     "hatenaDate": "2026-12-13T04:09:33Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:00:20.847785+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -284,7 +298,7 @@
     "hatenaDate": "2026-12-13T10:48:36Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:30:16.168307+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -293,14 +307,14 @@
     "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
     "url": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "domain": "jprs.jp",
-    "count": 105,
+    "count": 106,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "screenshot": null,
     "description": "サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - 平素よりJPRSサーバー証明書発行サービスをご利用いただき、誠にありがとうございます。 このたび、JPRSサーバー証明書発行サービスの発行局（IA）のシステムを運用するセコムトラストシステムズ株式会社（以下、STS社）の、サーバー証明書のシリアル番号を生成するプログラムについて、その仕様が業界基準であるCA/Browser ForumのBaseline…",
     "hatenaDate": "2026-12-13T05:51:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:15:19.280901+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -316,7 +330,7 @@
     "hatenaDate": "2026-12-12T14:48:38Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:15:19.280901+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -330,7 +344,7 @@
     "hatenaDate": "2026-12-12T23:19:50Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:00:17.119733+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -381,14 +395,14 @@
     "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
     "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "domain": "blog.craftz.dog",
-    "count": 130,
+    "count": 132,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "screenshot": "https://storage.ghost.io/c/74/1c/741ce06b-d2c7-43b3-affc-fd93bcefc5be/content/images/size/w1200/2026/12/inu-san-narrator.png",
     "description": "僕は個人開発で Inkdrop というアプリを作っています。新しいバージョンを出すとき、新機能や改善点、バグ修正を顔出しして説明する動画を撮ることがあります。最近、この動画とユーザーマニュアル用の動画を、Claude Code と Remotion で生成するようになりました。これが今のところ上手く回っています。 skills/skills/make-app-videos/SKILL.md at main · craftzdog/skills My personal agent skills. Contribute to craftzdog/skills development by cre…",
     "hatenaDate": "2026-12-13T01:28:06Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:15:14.977648+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -404,7 +418,7 @@
     "hatenaDate": "2026-12-13T07:12:33Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:15:14.977648+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -425,14 +439,14 @@
     "title": "【ツール比較】Alloy、TLA+、Dafny、Leanの使いどころを整理する - Qiita",
     "url": "https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
     "domain": "qiita.com",
-    "count": 80,
+    "count": 81,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
     "screenshot": null,
     "description": "これを最初に全部一気に理解しようとすると、だいたい心が折れます。というか普通に挫折します。 この記事では、Web系エンジニアにも比較的馴染みやすい Alloy、TLA+、Dafny、Lean の4つを中心に、「結局どれをいつ使えばいいの？」という使いどころをざっくり整理します。 「システム全体」ではなく、壊れたらヤバい部分だけを極小のスコープで切り出して反例を探すので、仕様の抜け漏れチェックにめちゃくちゃ向いています。 「このタイミングで割り込まれたらシステムが死ぬ」みたいなバグを探すなら、TLA+の右に出るものはありません。 「設計書」ではなく、実装に近いレイヤで「このコードは絶対にこの仕…",
     "hatenaDate": "2026-11-23T14:24:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:00:15.314466+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -448,21 +462,21 @@
     "hatenaDate": "2026-12-12T23:58:58Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:45:12.873149+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "28卒から始まる、ホワイトカラーの就職氷河期 ― AIが消した「新人の仕事」｜久松剛",
     "url": "https://comemo.nikkei.com/n/ne8180f317e4a",
     "domain": "comemo.nikkei.com",
-    "count": 62,
+    "count": 63,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/comemo.nikkei.com/n/ne8180f317e4a",
     "screenshot": "https://assets.st-note.com/production/uploads/images/348707234/rectangle_large_type_2_3b1eafb58f11cf6ae6c9c53493e729c6.jpeg?fit=bounds&quality=85&width=1280",
     "description": "就活の早期化が、また問題になっています。内定出しのタイミングは年々早まっていて、採用に関わる立場からすると、毎年のキャッチアップが大変だというのが正直なところです。 従来は、サマーインターンで母集団を形成し、その後に本選考が始まる流れでした。28卒では、それより早く動いている会社があります。形骸化している解禁日の見直しが議論されるのは当然だと思います。 就活内定は10月→7月に、政府新指針 早期選考の歯止め難しく - 日本経済新聞 政府は大学生の就職活動の日程について、現行より3カ月前倒しする目安を示す。10月1日以降としていた内定日は7月以降と定め、 www.nikkei.com ただ、今…",
     "hatenaDate": "2026-12-13T05:58:56Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:45:12.873149+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -478,7 +492,7 @@
     "hatenaDate": "2026-11-24T09:13:09Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:15:19.060130+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -494,7 +508,7 @@
     "hatenaDate": "2026-12-13T08:07:18Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:00:16.393820+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -515,14 +529,14 @@
     "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
     "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
     "domain": "note.com",
-    "count": 216,
+    "count": 218,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/clever_toucan166/n/nabf0bf954881",
     "screenshot": "https://assets.st-note.com/production/uploads/images/349128581/rectangle_large_type_2_12f0a8dd870b34a503b88af188a5c4b9.png?fit=bounds&quality=85&width=1280",
     "description": "実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強く、体感としては好景気が続いてきたのが実態である 目下のところ金融市場の混乱を背景として、SNSや市場では「今回は違う、成長は止まらない」という強気論と、「すべてが崩壊する」という極端な悲観論が交互に消費されている。だが本当に見るべきは株価の上下そのものではない。私たちがここ15年ほど「…",
     "hatenaDate": "2026-12-13T06:29:27Z",
     "users": [],
     "firstSeenAt": "2026-12-13T17:00:14.631464+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -744,7 +758,7 @@
     "hatenaDate": "2026-12-12T12:56:41Z",
     "users": [],
     "firstSeenAt": "2026-12-13T10:00:09.382861+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4346,19 +4360,5 @@
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "「クリスタ」開発元からイラストSNS　独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向",
-    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003896/",
-    "domain": "www.itmedia.co.jp",
-    "count": 25,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/10/2000003896/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003896/10014250/2048",
-    "description": "イラスト制作ソフト「CLIP STUDIO PAINT」を手掛けるセルシスは12月9日、イラスト投稿SNS「Chiact」（チアクト）を発表した。同日から無料でオープンβ版を提供している。主要なSNSがアルゴリズムに基づくコンテンツの掲出を進める中「アルゴリズムに埋もれて届けたい人に届かないというクリエイターの負担をなくす」という。 Chiactはイラストにテキストやハッシュタグ、URLなどを添えて投稿できるWebサービス。アルゴリズムによるサジェスト機能自体は搭載しているが、ユーザーの閲覧傾向などを基にした「フォロワー数や過去の拡散実績だけに依存しない独自のレコメンド設計」を採用したといい…",
-    "hatenaDate": "2026-12-10T02:11:50Z",
-    "users": [],
-    "firstSeenAt": "2026-12-10T12:30:11.162662+09:00",
-    "lastSeenAt": "2026-12-10T17:45:16.575855+09:00",
-    "descriptionSource": "body"
   }
 ]

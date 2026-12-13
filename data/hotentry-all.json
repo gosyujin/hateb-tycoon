@@ -1,5 +1,19 @@
 [
   {
+    "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+    "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+    "domain": "zenn.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--fLTahsSL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2583%2585%25E5%25A0%25B1%25E6%25BC%258F%25E6%25B4%25A9%25E3%2581%25AE%25E5%25A4%259A%25E3%2581%258F%25E3%2581%25AF%25E3%2580%258C%25E8%25AA%258D%25E5%258F%25AF%25E3%2580%258D%25E3%2581%25AE%25E6%259B%25B8%25E3%2581%258D%25E5%25BF%2598%25E3%2582%258C%25EF%25BC%259F%2520%25E2%2594%2580%25E2%2594%2580%2520Azure%2520%25E3%2582%2584%2520AWS%2520%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E9%2598%25B2%25E3%2581%2592%25E3%2582%258B%25E3%2581%258B%25E3%2582%2592%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:zundamon_IT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJlZWI5ZWM4YzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "https://developers.gmo.jp/technology/89786/ 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 情報漏洩の多くは、この認可の甘さから起きているのかもしれません。それで、元の記事を見て、2 つ気になりました。 マネージドサービスに任せると、セキュリティは上がります。書き忘れても、手前のサービスや DB が断るからで…",
+    "hatenaDate": "2026-12-13T13:20:11Z",
+    "users": [],
+    "firstSeenAt": "2026-12-14T05:15:13.465522+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "還暦が見えてきたエンジニアの現実",
     "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
     "domain": "zenn.dev",
@@ -10,7 +24,7 @@
     "hatenaDate": "2026-12-11T23:41:54Z",
     "users": [],
     "firstSeenAt": "2026-12-14T04:45:16.839518+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -26,7 +40,7 @@
     "hatenaDate": "2026-12-13T10:01:51Z",
     "users": [],
     "firstSeenAt": "2026-12-14T04:30:13.671894+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -34,28 +48,28 @@
     "title": "女性はトイレが長い？　調べてみたら意外なデータ　個室は「用を足す」だけではなさそうで：東京新聞デジタル",
     "url": "https://www.tokyo-np.co.jp/article/533335",
     "domain": "www.tokyo-np.co.jp",
-    "count": 26,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.tokyo-np.co.jp/article/533335",
     "screenshot": "https://static.tokyo-np.co.jp/image/article/size1/f/7/8/5/f785e97d1a6a91c3d4bd5a43dca055de_1.jpg",
     "description": "女性はトイレが長い？ 調べてみたら意外なデータ 個室は「用を足す」だけではなさそうで 「SNSで『女性はトイレが長い』という意見があるが、個室の利用時間は男性の方が長いと思う」 近畿地方の商業施設で清掃業務をしている30代女性から、そんな投稿が「ニュースあなた発」に寄せられた。急いでいるときや切羽詰まっているとき「先客」が出てこず、冷や汗をかいた経験がある人も多いはず。外からはうかがい知れない個室の中の事情を探った。（北條香子） 東京新聞は読者の皆さんの投稿や情報提供をもとに、記者が取材し、記事にする企画「ニュースあなた発」に取り組んでいます。身の回りのモヤモヤや疑問から不正の告発まで、広く…",
     "hatenaDate": "2026-12-13T12:44:28Z",
     "users": [],
     "firstSeenAt": "2026-12-14T04:15:12.336449+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "高市首相　米国に出発、G20出席へ　トランプ氏と立ち話も調整 | 毎日新聞",
     "url": "https://mainichi.jp/articles/20261213/k00/00m/010/075000c",
     "domain": "mainichi.jp",
-    "count": 17,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/mainichi.jp/articles/20261213/k00/00m/010/075000c",
     "screenshot": "https://cdn.mainichi.jp/vol1/2026/12/13/20261213k0000m010077000p/0c10.jpg?1",
     "description": "毎日新聞 2026/12/13 19:31（最終更新 12/13 22:46） 461文字 高市早苗首相は13日夕、米国で主要20カ国・地域首脳会議（G20サミット）に出席するため、政府専用機で羽田空港を出発した。米南部マイアミに現地時間13日夕（日本時間14日午前）に到着する。首相の訪米は就任後、3回目。 首相はG20サミットで、ルールに基づく自由で公正な経済秩序の維持・強化を訴える。中国を念頭に、重要鉱物の輸出規制への懸念も示すとみられる。中東情勢を踏まえたエネルギー安全保障強化に向け、湾岸諸国の復旧復興に協力し、産油国とアジアの連携を進める「パワー・ガルフ」構想も提唱する。 首相は出発…",
     "hatenaDate": "2026-12-13T15:21:52Z",
     "users": [],
     "firstSeenAt": "2026-12-14T03:30:13.200473+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -69,7 +83,7 @@
     "hatenaDate": "2026-12-13T01:42:20Z",
     "users": [],
     "firstSeenAt": "2026-12-14T03:00:14.008811+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -77,14 +91,14 @@
     "title": "雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル",
     "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "domain": "hktelebuild-sec2.hatenablog.jp",
-    "count": 25,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/03ca2377b9d22dbe6b308f34d6313b32c44a20a5/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpineshrine%2F20261211%2F20261211220942.jpg",
     "description": "どうも、matsuです。ひとりアドベントカレンダー、通信エンジニア中年会 Advent Calendar 2026、13日目です。今日は日曜日なので家族サービス日、大丈夫。ちゃんと書き溜めてます。 今日は局舎やデータセンターの電気まわりの話を書こうと思います。僕は工業高校の頃に第二種電気工事士の免状を取ったのですが、それのおかげ（せい？）か、DC電源の線を付ける外すなどのタイミングで駆り出される場面が多いです。第二種なんて、家庭の電気だから、正味関係ないんだけど。で、いろいろやっているうちに、電気関係はこだわりが出てきましたので、いろいろ書こうと思います。 さて。通信局舎に入ると、床や天井を…",
     "hatenaDate": "2026-12-13T09:19:49Z",
     "users": [],
     "firstSeenAt": "2026-12-14T02:30:15.272147+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -98,35 +112,35 @@
     "hatenaDate": "2026-12-13T15:00:46Z",
     "users": [],
     "firstSeenAt": "2026-12-14T02:15:15.531105+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「ある日本のプレイヤーが寄せてくれた長文のレビューとフィードバックには、本当に感動した」宿屋経営ストラテジー『ダンジョン・イン』【開発者インタビュー】 | Game*Spark - 国内・海外ゲーム情報サイト",
     "url": "https://www.gamespark.jp/article/2026/12/13/176080.html",
     "domain": "www.gamespark.jp",
-    "count": 18,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.gamespark.jp/article/2026/12/13/176080.html",
     "screenshot": "https://www.gamespark.jp/imgs/ogp_f/1227544.png",
     "description": "気になる新作インディーゲームの開発者にインタビューする本企画。今回は、Cat Society開発、PC/Mac向けに10月23日にリリースされた宿屋経営ストラテジー『ダンジョン・イン』開発者へのミニインタビューをお届けします。 本作は、宿屋の女将であるサラとしてダンジョンにいるドラゴンと契約し、犬猿の仲である2つのギルドを手玉に取りながらうまくあこぎに商売を行うターン制ストラテジー。目指すは1年以内に宿屋を成功させ、巨万の富を得ること。日本語にも対応済みです。 『ダンジョン・イン』は、1,800円（12月18日までは20%オフの1,440円）で配信中。 MinjinGame*Spark読者の…",
     "hatenaDate": "2026-12-13T08:45:07Z",
     "users": [],
     "firstSeenAt": "2026-12-14T02:00:14.057567+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「アジア系はもう黙らない」米各地で反差別デモ　中国移民の暴行死で：朝日新聞",
     "url": "https://www.asahi.com/articles/ASVDF16C6VDFUHBI008M.html",
     "domain": "www.asahi.com",
-    "count": 56,
+    "count": 57,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDF16C6VDFUHBI008M.html",
     "screenshot": "https://imgopt.asahi.com/ogp/AS20261213001415_comm.jpg",
     "description": "米ニューヨークの地下鉄で中国人移民の男性が少年らから暴行を受けて死亡した事件をめぐり、米国各地で12日、差別や暴力への抗議デモや追悼集会が開かれた。主催した中国系米国人の団体によると、ニューヨークのほか、ワシントンやサンフランシスコなど100カ所以上で市民らが連帯の声を上げた。 【動画】中国系移民の男性が暴行を受け死亡した事件を受け、米ニューヨークでアジア系への差別に抗議するデモが行われた＝ロイター 事件が起きたのは11月25日午後9時半ごろ。ニューヨーク・ブルックリン在住で中華料理店の調理師として働いていたリャン・ジエツァイさん（42）が地下鉄での帰宅途中に3人の若者に襲われ、顔を何度も蹴…",
     "hatenaDate": "2026-12-13T06:48:33Z",
     "users": [],
     "firstSeenAt": "2026-12-14T02:00:14.057567+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -154,7 +168,7 @@
     "hatenaDate": "2026-12-13T15:12:49Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:15:13.684147+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -168,7 +182,7 @@
     "hatenaDate": "2026-12-13T15:00:54Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:00:23.971419+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -182,7 +196,7 @@
     "hatenaDate": "2026-12-13T15:09:22Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -211,7 +225,7 @@
     "hatenaDate": "2026-12-13T10:07:24Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:00:15.276584+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -225,7 +239,7 @@
     "hatenaDate": "2021-03-26T15:24:05Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:00:15.276584+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -253,21 +267,21 @@
     "hatenaDate": "2026-12-13T12:50:32Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:45:14.941332+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "米国とイスラエルによるイラン政権打倒計画、冗談レベルで実行不可能",
     "url": "https://grandfleet.info/us-related/the-us-israel-plan-to-topple-the-iranian-regime-is-so-unfeasible-its-practically-a-joke/",
     "domain": "grandfleet.info",
-    "count": 42,
+    "count": 44,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/grandfleet.info/us-related/the-us-israel-plan-to-topple-the-iranian-regime-is-so-unfeasible-its-practically-a-joke/",
     "screenshot": null,
     "description": "フィナンシャル･タイムズは米国とイスラエルによるイラン政権打倒計画がいかにして崩壊したのかを詳細に報じており、本来の計画は「イラン指導部の排除、国内の反政府運動、クルド人武装勢力による軍事的圧力が重なればイラン政権が崩壊する」というもので、モサド上層部は「冗談みたいな作戦で実行不可能だ」と進言していた。 参考：How the plan to topple Iran’s regime fell apart 体制転換とは革命であり単なる混乱ではない。連中はバケツをひと蹴りすればそこから何か新しいものが芽吹いてくるとでも思ったのだろう トランプ政権は2026年1月3日未明にベネズエラ侵攻作戦を開始…",
     "hatenaDate": "2026-12-13T10:27:32Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:30:12.617841+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -281,7 +295,7 @@
     "hatenaDate": "2026-12-13T09:50:43Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:15:13.597537+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -295,21 +309,21 @@
     "hatenaDate": "2026-12-13T12:04:48Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "反差別平和主義者からのネットリンチでハナブサノブユキさんがＸを休止",
     "url": "https://posfie.com/@Elif87995911/p/2L8a7jS",
     "domain": "posfie.com",
-    "count": 42,
+    "count": 43,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/posfie.com/@Elif87995911/p/2L8a7jS",
     "screenshot": "https://s.tgstc.com/ogp3/06c1423f53c599e65696bf2c35d3f5f3-1200x630.jpeg",
     "description": "【あと2時間】週末マンガセール 12/13まで 「ベルセルク」や「暁のヨナ」がお得 50%ポイント還元 Kindleクリスマスセール 話題のSF小説を一気読みするチャンス！ 最大75%OFF 鍋倉さん、かとさん、アワザードさん ちだいさん、ドンマッツさん、菅野さん、もちろん野間さん 路哲のみなさん、アンティファのみなさん それらの支持者のみなさん 共産党のみなさん 社民党のみなさん 見て見ぬ振りをしてきたみなさん あなた方の勝ちです 逃げ切りましたね おめでとうございます ちだいさん 悪口楽しそうでよかったです こんなこともきっとすぐに みなさん忘れると思います きっと内ゲバだと楽しんでいる…",
     "hatenaDate": "2026-12-13T05:42:10Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -323,7 +337,7 @@
     "hatenaDate": "2026-12-13T11:40:05Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -337,21 +351,21 @@
     "hatenaDate": "2026-12-13T09:15:08Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:15:13.144737+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "町山智浩氏「VIVANTお正月25時間一挙放送の中止を求めます」→もう戦争や進撃の巨人も否定か？",
     "url": "https://posfie.com/@ide_ozisan/p/SQghqME",
     "domain": "posfie.com",
-    "count": 83,
+    "count": 85,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/posfie.com/@ide_ozisan/p/SQghqME",
     "screenshot": "https://s.tgstc.com/ogp3/b4f8602eeccc4a9f21c38051cc9aaaef-1200x630.jpeg",
     "description": "本気でこんなこと言い出したら「残酷な映画」「戦争映画」とかいっさい放映できなくなるやん。 映画評論家が「現実の国家を悪役にした作品の全否定」とかやりだすとか政治制で自分の根本を否定するんやなぁ。 x.com/TomoMachi/stat… #VIVANTお正月25時間一挙放送の中止を求めます VIVANTで自衛隊別班が中国人殺害を肯定的に描いたのは以下の民放連放送基準違反です。 第1章(1)「人命を軽視する扱いはしない」 第1章(5)「人種・民族、性、職業、境遇、信条などによって、差別的な取り扱いをしない」 #VIVANTお正月25時間一挙放送の中止を求めます VIVANTで自衛隊別班が中国…",
     "hatenaDate": "2026-12-13T09:05:39Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:15:13.144737+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -386,14 +400,14 @@
     "title": "南京事件追悼式典で中国副首相「軍国主義再燃決して許さない」 | NHKニュース",
     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90815",
     "domain": "news.web.nhk",
-    "count": 66,
+    "count": 68,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261213de90815",
     "screenshot": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90815/20261213de90815_E0000270143_1_l.jpg",
     "description": "【NHK】日中関係の悪化した状態が続く中、中国の南京で旧日本軍が多くの市民を殺害したなどとされる「南京事件」の追悼式典が開かれ劉国中副首相は、「軍国主義の再燃は決して許さない」と主張しました。 中国政府は1",
     "hatenaDate": "2026-12-13T08:33:28Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:15:19.831973+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -407,7 +421,7 @@
     "hatenaDate": "2026-12-13T10:48:36Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:15:19.831973+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -421,21 +435,21 @@
     "hatenaDate": "2026-12-13T07:01:51Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:15:19.831973+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
     "url": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "domain": "jprs.jp",
-    "count": 105,
+    "count": 106,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "screenshot": null,
     "description": "サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - 平素よりJPRSサーバー証明書発行サービスをご利用いただき、誠にありがとうございます。 このたび、JPRSサーバー証明書発行サービスの発行局（IA）のシステムを運用するセコムトラストシステムズ株式会社（以下、STS社）の、サーバー証明書のシリアル番号を生成するプログラムについて、その仕様が業界基準であるCA/Browser ForumのBaseline…",
     "hatenaDate": "2026-12-13T05:51:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:00:20.847785+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -449,7 +463,7 @@
     "hatenaDate": "2026-12-13T03:08:15Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:30:16.168307+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -470,14 +484,14 @@
     "title": "【ツール比較】Alloy、TLA+、Dafny、Leanの使いどころを整理する - Qiita",
     "url": "https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
     "domain": "qiita.com",
-    "count": 80,
+    "count": 81,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
     "screenshot": null,
     "description": "これを最初に全部一気に理解しようとすると、だいたい心が折れます。というか普通に挫折します。 この記事では、Web系エンジニアにも比較的馴染みやすい Alloy、TLA+、Dafny、Lean の4つを中心に、「結局どれをいつ使えばいいの？」という使いどころをざっくり整理します。 「システム全体」ではなく、壊れたらヤバい部分だけを極小のスコープで切り出して反例を探すので、仕様の抜け漏れチェックにめちゃくちゃ向いています。 「このタイミングで割り込まれたらシステムが死ぬ」みたいなバグを探すなら、TLA+の右に出るものはありません。 「設計書」ではなく、実装に近いレイヤで「このコードは絶対にこの仕…",
     "hatenaDate": "2026-11-23T14:24:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:15:19.280901+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -498,28 +512,28 @@
     "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
     "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "domain": "blog.craftz.dog",
-    "count": 130,
+    "count": 132,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "screenshot": "https://storage.ghost.io/c/74/1c/741ce06b-d2c7-43b3-affc-fd93bcefc5be/content/images/size/w1200/2026/12/inu-san-narrator.png",
     "description": "僕は個人開発で Inkdrop というアプリを作っています。新しいバージョンを出すとき、新機能や改善点、バグ修正を顔出しして説明する動画を撮ることがあります。最近、この動画とユーザーマニュアル用の動画を、Claude Code と Remotion で生成するようになりました。これが今のところ上手く回っています。 skills/skills/make-app-videos/SKILL.md at main · craftzdog/skills My personal agent skills. Contribute to craftzdog/skills development by cre…",
     "hatenaDate": "2026-12-13T01:28:06Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:45:14.273853+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "無料配布のPCゲームを自動入手するブラウザー拡張「Free Game Claimer」。Epic、Steam、GOGなどに対応 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/13/5986.html",
     "domain": "www.techno-edge.net",
-    "count": 139,
+    "count": 141,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/13/5986.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/36724.jpg",
     "description": "ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 PlayStationやXbox向けのゲームサブスクリプションには、プレイヤーに無料ゲームを提供する特典がありますが、主要なPCゲーム販売プラットフォームでも、Epic Games Storeは定期的に無料でゲームを提供しており、Steamなどでも時折、無料配布されるゲームがあります。 ただ、普段PC向けのゲームストアをチェックしていなければ、気づいたときにはもう配布が終わっていたということも起こりえます。そん…",
     "hatenaDate": "2026-12-13T08:19:11Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:30:19.923221+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -533,21 +547,21 @@
     "hatenaDate": "2026-11-24T09:13:09Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:15:14.977648+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "パリのメイドと料理人 - 森永ミキ / パリのメイドと料理人 | コミックバンチKai",
     "url": "https://kuragebunch.com/episode/12207421984638542619",
     "domain": "kuragebunch.com",
-    "count": 264,
+    "count": 268,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kuragebunch.com/episode/12207421984638542619",
     "screenshot": "https://cdn-img.kuragebunch.com/public/series-thumbnail/12207421984638541269-80fba552733fd017acbf9bbe8833fbda?1796914101",
     "description": "舞台は１９世紀のパリ。食いしん坊なメイドのマドレーヌは、思いがけず仕事をクビになってしまう。再就職先を探すなか、偶然立ち寄ったクレープ屋で出会ったのは、かつて一流の料理人として名を馳せた紳士だった――。 美麗なタッチでファンタジーから日常劇まで幅広く作品を手掛ける。過去作に『ルビー・オンザ・ケーキ ー人喰い魔女の晩餐会ー』（スクウェア・エニックス）『アルバの少年と地獄の女王』（芳文社）等。",
     "hatenaDate": "2026-12-11T15:57:35Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:45:12.873149+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -568,14 +582,14 @@
     "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
     "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
     "domain": "note.com",
-    "count": 216,
+    "count": 218,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/clever_toucan166/n/nabf0bf954881",
     "screenshot": "https://assets.st-note.com/production/uploads/images/349128581/rectangle_large_type_2_12f0a8dd870b34a503b88af188a5c4b9.png?fit=bounds&quality=85&width=1280",
     "description": "実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強く、体感としては好景気が続いてきたのが実態である 目下のところ金融市場の混乱を背景として、SNSや市場では「今回は違う、成長は止まらない」という強気論と、「すべてが崩壊する」という極端な悲観論が交互に消費されている。だが本当に見るべきは株価の上下そのものではない。私たちがここ15年ほど「…",
     "hatenaDate": "2026-12-13T06:29:27Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:00:16.393820+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -597,14 +611,14 @@
     "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
     "url": "https://www.asahi.com/articles/ASVDB1F5LVDBOXIE002M.html",
     "domain": "www.asahi.com",
-    "count": 296,
+    "count": 299,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDB1F5LVDBOXIE002M.html",
     "screenshot": "https://imgopt.asahi.com/ogp/AS20261210002232_comm.jpg",
     "description": "家の中にいる人を呪文で呼び出す術や、飼い犬の鳴き声から身の危険を察する方法、水遁（すいとん）の術の道具――。一風変わった術や道具が記された新発見の忍術書7冊が、三重大学国際忍者研究センター（三重県伊賀市）に寄贈された。忍者研究の第一人者で三重大学人文学部の山田雄司教授（59）=日本古代・中世信仰史=は「これだけ多くの忍術書が、一度に新たに見つかるのは非常に珍しい」と評価している。 センターによると、昭和初期に活躍した忍術研究者で、1939年に55歳で亡くなったという大澤休象（きゅうしょう）がもともと所蔵していた忍術書とみられる。大澤は伊賀や甲賀（滋賀県）を何度も訪れて、忍者の史料を集めていた…",
     "hatenaDate": "2026-12-13T07:10:14Z",
     "users": [],
     "firstSeenAt": "2026-12-13T17:15:14.149095+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -618,7 +632,7 @@
     "hatenaDate": "2026-12-13T07:15:08Z",
     "users": [],
     "firstSeenAt": "2026-12-13T17:00:14.631464+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -646,21 +660,21 @@
     "hatenaDate": "2026-12-12T22:40:12Z",
     "users": [],
     "firstSeenAt": "2026-12-13T16:45:12.657516+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「551は普通の豚まん」という声に「普通でも騙されててもええから、普段食ってるその豚まんを教えてくれ」→切実な訴えにおすすめの肉まん集まる",
     "url": "https://togetter.com/li/2782594",
     "domain": "togetter.com",
-    "count": 276,
+    "count": 277,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2782594",
     "screenshot": "https://s.tgstc.com/ogp3/e0b387d79d8e2c06d6100b2911bab820-1200x630.jpeg",
     "description": "別に普通でも騙されててもええから、その普段食ってる豚まんを教えてくれすぎる… これでコンビニの豚まんだったら横転するけどほんとに551が普通に感じるくらい美味いならワイもそっちでいいわ… x.com/igz0/status/21… え。551を食べたらめっちゃ普通の豚まんなんだけど……これをみんな並んで買っているの……みんな騙されてない？？ x.com/igz0/status/21… 【あと12時間】週末マンガセール 12/13まで 「ベルセルク」や「暁のヨナ」がお得 50%ポイント還元 @noranekoko 豚まんは中身に舌がいきがちなんですけど、551は皮が格段に美味い。 @noran…",
     "hatenaDate": "2026-12-13T03:10:09Z",
     "users": [],
     "firstSeenAt": "2026-12-13T16:45:12.657516+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -752,14 +766,14 @@
     "title": "ポリティカルパン unofficial情報庫｜のぎといういきもの ≒ 野木亜紀子",
     "url": "https://note.com/nog_ak/n/n2a860e630abc",
     "domain": "note.com",
-    "count": 118,
+    "count": 119,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/nog_ak/n/n2a860e630abc",
     "screenshot": "https://assets.st-note.com/production/uploads/images/348924673/rectangle_large_type_2_c2601f7bc6cb4e28be9004aac70c09ba.png?fit=bounds&quality=85&width=1280",
     "description": "ときは清華、ところは民主主義国ニッポニア。大泥棒・如月弥生が国家の枢軸たる永谷町に入り込み、ダークな政治の金（ポリティカルマネー）を盗み出すポリティカルドラマ。フジテレビ系 水曜よる10時放送。 各種公式SNSには出演者の画像や映像がたくさん上がっているので見てみてください。 本作は『フェンス』『フェイクニュース』の北野拓プロデューサーと作った三作目のドラマです。演出は高野舞×谷村政樹×及川拓郎、主題歌はRADWIMPS、音楽は岩崎太整、ポスタービジュアル＆タイトルバック＆タヌキ動画＆お札デザインなどでタローマン藤井亮監督も参加してくれています。 第3話の見逃し配信は #TVer で📺#石原…",
     "hatenaDate": "2026-12-13T05:07:08Z",
     "users": [],
     "firstSeenAt": "2026-12-13T15:30:16.366337+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -780,14 +794,14 @@
     "title": "辺野古転覆事故で同志社国際高、一転して「報告書開示しない」…武石さん両親「隠さなければならないことがあるのか」",
     "url": "https://www.yomiuri.co.jp/national/incident/20261213-GYT1T00080/",
     "domain": "www.yomiuri.co.jp",
-    "count": 334,
+    "count": 336,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.yomiuri.co.jp/national/incident/20261213-GYT1T00080/",
     "screenshot": "https://www.yomiuri.co.jp/media/2026/12/20261213-GYT1I00081-1.jpg?type=ogp",
     "description": "沖縄県名護市辺野古沖で３月、研修旅行中だった同志社国際高（京都府京田辺市）の武石 知華（ともか） さん（当時１７歳）ら２人が死亡した小型船転覆事故を巡り、同高は１２日、乗船者の保護者を対象とした説明会を開いた。学校が独自にまとめた事故報告書の開示を巡って紛糾し、改めて公表について学内で検討することになった。 出席者によると、オンラインを含めて約２０人が参加し、午後３時から９時間近く行われた。学校側は同高を運営する学校法人同志社の八田英二理事長や、事故時に校長を務めていた西田喜久夫氏らが出席した。 １１月に開かれた説明会で、学校側は独自の報告書を公表する意向を示していたが、この日は一転して開示…",
     "hatenaDate": "2026-12-13T02:55:46Z",
     "users": [],
     "firstSeenAt": "2026-12-13T14:45:17.278717+09:00",
-    "lastSeenAt": "2026-12-14T05:00:14.943486+09:00",
+    "lastSeenAt": "2026-12-14T05:15:13.465522+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4215,20 +4229,6 @@
     "users": [],
     "firstSeenAt": "2026-12-11T10:59:48.950840+09:00",
     "lastSeenAt": "2026-12-11T17:15:13.896162+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "AI時代に見直したエンジニアのキャリアマップ ― 基礎力で越えるミドルの壁、全員のゴールとしてのシニア - Findy Tech Blog",
-    "url": "https://tech.findy.co.jp/entry/2026/12/11/070000",
-    "domain": "tech.findy.co.jp",
-    "count": 30,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.findy.co.jp/entry/2026/12/11/070000",
-    "screenshot": "https://cdn.image.st-hatena.com/image/scale/ca4d9221beee824f7db82efedce3982fcebba866/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstarfish719%2F20261126%2F20261126124300.png",
-    "description": "ファインディでは、AI時代の到来を受けて、エンジニアの等級と役職をまとめたキャリアマップの見直しを進めています。 等級制度やキャリアラダーを作る・見直すとき、どの等級までを全員に求めるのか、その先をどう広げるのかは悩むところだと思います。 この記事では、2つの節目と、その先のエキスパート・EMの考え方を紹介します。等級制度を作る・見直す立場の方にも、自分のキャリアを考えているエンジニアの方にも、参考にしてもらえる内容になっていると思います。 ファインディには、もともとエンジニアのキャリアマップがありました。見直しのきっかけは、生成AIの普及です。AIがコードを書くのが当たり前になり、エンジニ…",
-    "hatenaDate": "2026-12-11T00:30:42Z",
-    "users": [],
-    "firstSeenAt": "2026-12-11T10:45:13.743520+09:00",
-    "lastSeenAt": "2026-12-11T14:00:16.011113+09:00",
     "descriptionSource": "body"
   }
 ]
