@@ -1,58 +1,72 @@
 [
   {
+    "title": "求人マッチング「Wantedly」不正アクセスで全サービス停止　名刺管理や採用管理も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003985/",
+    "domain": "www.itmedia.co.jp",
+    "count": 7,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/14/2000003985/",
+    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003985/10014564/2048",
+    "description": "求人マッチングサイト「Wantedly」を運営するウォンテッドリー（東証グロース上場）は12月13日、同社のサービスが不正アクセスを受け、被害拡大防止のため全サービスを一時停止した。個人情報や機密情報への影響は調査中としている。 停止したのはWantedlyのほか、名刺管理アプリ「Wantedly People」、企業向けの採用管理システム「Wantedly Hire」、企業向けのツール群「Engagement Suite」、転職AIエージェント「Mendy」。 13日午前10時32分ごろに不正アクセスを確認。午後2時8分に全サービスを止め、対象の範囲と原因を調べている。漏えい範囲の確認やシ…",
+    "hatenaDate": "2026-12-13T22:31:50Z",
+    "users": [],
+    "firstSeenAt": "2026-12-14T08:15:13.296837+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査",
     "url": "https://prtimes.jp/main/html/rd/p/000000021.000033773.html",
     "domain": "prtimes.jp",
-    "count": 6,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/prtimes.jp/main/html/rd/p/000000021.000033773.html",
     "screenshot": "https://prcdn.freetls.fastly.net/release_image/33773/21/33773-21-576e7021a9ee8dce1a616a0bf5a9f1ce-2400x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
     "description": "AI制作だと感じた20代の69.0％が企業・店舗への印象「良くなった」と回答。好印象は男女とも37.7％の一方、悪印象は女性29.9％、男性13.0％。年代・男女・生成AI利用頻度別の違いも分析。 販促×オペレーションの課題を解決する「販促クラウドSPinno」を提供する株式会社SPinno（本社：東京都中央区、代表取締役CEO：松原 秀樹、以下「SPinno」）は、23～65歳の男女224名を対象に、「生成AIで作られた店頭販促物に関する消費者意識」を実施しました。 近年、生成AIを活用して、店頭POPや店内ポスター、メニューなどの画像や文章を制作することが身近になっています。 企業や店舗…",
     "hatenaDate": "2026-11-03T20:29:36Z",
     "users": [],
     "firstSeenAt": "2026-12-14T08:00:21.258872+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "日本で使える住所正規化ツールまとめ（OSS／公的データ／商用） - 一色政彦の技術ノート",
     "url": "https://blog.masahiko.info/entry/2026/11/23/113000",
     "domain": "blog.masahiko.info",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.masahiko.info/entry/2026/11/23/113000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7587f80e5d2674a8263bdde1ec9b64f0695b2b0e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmisshiki%2F20261122%2F20261122005641.png",
     "description": "住所データを整えようと調べると、住所正規化ライブラリ、住所パーサー、ジオコーダー、公的な住所データ、商用のデータクレンジングサービスが候補に挙がります。どれも住所を扱いますが、同じ処理をする道具ではありません。 例えば、住所の書き方をそろえたい場合と、都道府県や市区町村へ分割したい場合、緯度経度まで取得したい場合では、必要な機能が異なります。外部へ送れない顧客住所を扱うなら、公開APIよりローカルで実行できることが重要です。 この記事では、2026年11月時点で日本の住所に使える主なOSS、公的データ、商用サービスを、役割と選び方から紹介します。 1つのツールが複数の役割を持つ場合もあります…",
     "hatenaDate": "2026-11-24T09:01:01Z",
     "users": [],
     "firstSeenAt": "2026-12-14T07:00:17.826514+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
     "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
     "domain": "zenn.dev",
-    "count": 24,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--fLTahsSL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2583%2585%25E5%25A0%25B1%25E6%25BC%258F%25E6%25B4%25A9%25E3%2581%25AE%25E5%25A4%259A%25E3%2581%258F%25E3%2581%25AF%25E3%2580%258C%25E8%25AA%258D%25E5%258F%25AF%25E3%2580%258D%25E3%2581%25AE%25E6%259B%25B8%25E3%2581%258D%25E5%25BF%2598%25E3%2582%258C%25EF%25BC%259F%2520%25E2%2594%2580%25E2%2594%2580%2520Azure%2520%25E3%2582%2584%2520AWS%2520%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E9%2598%25B2%25E3%2581%2592%25E3%2582%258B%25E3%2581%258B%25E3%2582%2592%25E8%25AA%25BF%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:zundamon_IT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJlZWI5ZWM4YzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "https://developers.gmo.jp/technology/89786/ 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 情報漏洩の多くは、この認可の甘さから起きているのかもしれません。それで、元の記事を見て、2 つ気になりました。 マネージドサービスに任せると、セキュリティは上がります。書き忘れても、手前のサービスや DB が断るからで…",
     "hatenaDate": "2026-12-13T13:20:11Z",
     "users": [],
     "firstSeenAt": "2026-12-14T05:15:13.465522+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "還暦が見えてきたエンジニアの現実",
     "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
     "domain": "zenn.dev",
-    "count": 27,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/moshjp/articles/42dab8d7d0a429",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--d4z1EJ-A--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2582%2584%25E6%259A%25A6%25E3%2581%258C%25E8%25A6%258B%25E3%2581%2588%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E7%258F%25BE%25E5%25AE%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:masuyama%2520kazuyuki%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRkYzRiMzQ0MTEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:MOSH%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0YjRkZDU5MDAuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり[1]、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元ポケットのないドラえもんくらいは見ることができるでしょうか？ 思えば私の30年超のエンジニア人生は重工系のメーカーから始まり、ゲームなどのエンターテインメント、そして今のソフトウェアサービスと技術の軸は変わらずとも時代とともに変化してきました。その現在地とちょっとだけ未来を考えてみたいと思います。 https://zenn.dev/moshjp/articles/…",
     "hatenaDate": "2026-12-11T23:41:54Z",
     "users": [],
     "firstSeenAt": "2026-12-14T05:00:14.943486+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +80,7 @@
     "hatenaDate": "2026-12-04T05:32:40Z",
     "users": [],
     "firstSeenAt": "2026-12-14T02:00:14.057567+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,7 +94,7 @@
     "hatenaDate": "2026-12-13T03:35:49Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:30:16.324773+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -94,7 +108,7 @@
     "hatenaDate": "2026-12-13T07:12:18Z",
     "users": [],
     "firstSeenAt": "2026-12-14T01:00:23.971419+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,7 +122,7 @@
     "hatenaDate": "2026-12-13T11:03:03Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -122,7 +136,7 @@
     "hatenaDate": "2026-12-13T12:41:30Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -136,7 +150,7 @@
     "hatenaDate": "2026-12-13T11:56:29Z",
     "users": [],
     "firstSeenAt": "2026-12-14T00:30:19.068849+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -150,21 +164,21 @@
     "hatenaDate": "2026-12-13T04:00:35Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:30:12.617841+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル",
     "url": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "domain": "hktelebuild-sec2.hatenablog.jp",
-    "count": 39,
+    "count": 40,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/03ca2377b9d22dbe6b308f34d6313b32c44a20a5/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpineshrine%2F20261211%2F20261211220942.jpg",
     "description": "どうも、matsuです。ひとりアドベントカレンダー、通信エンジニア中年会 Advent Calendar 2026、13日目です。今日は日曜日なので家族サービス日、大丈夫。ちゃんと書き溜めてます。 今日は局舎やデータセンターの電気まわりの話を書こうと思います。僕は工業高校の頃に第二種電気工事士の免状を取ったのですが、それのおかげ（せい？）か、DC電源の線を付ける外すなどのタイミングで駆り出される場面が多いです。第二種なんて、家庭の電気だから、正味関係ないんだけど。で、いろいろやっているうちに、電気関係はこだわりが出てきましたので、いろいろ書こうと思います。 さて。通信局舎に入ると、床や天井を…",
     "hatenaDate": "2026-12-13T09:19:49Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:30:12.617841+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -173,14 +187,14 @@
     "title": "リグレッションテストほぼ自動化したやで (^_^)v",
     "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
     "domain": "zenn.dev",
-    "count": 78,
+    "count": 80,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kauche/articles/8bf74bb1e73085",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--VlxuPSlX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AA%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25BB%25E3%2581%25BC%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%25E3%2581%2597%25E3%2581%259F%25E3%2582%2584%25E3%2581%25A7%2520%2528%255E_%255E%2529v%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BA%2580%25E4%25BA%2595%25E4%25BA%25AE%25E4%25BB%258B%2540%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0YzgwYTVkNzEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0lRSHcyTGhTUVIwd2tHMU5fdURSSnNGQjNkUFljMkFaRnJhd1UySFRkTU00TGxxSUE9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてくれます。 カウシェでは、全PRの83%がAIレビューだけでマージされています。AIに書かせる前に計画書をマージする進め方や、PRDから実装計画を作って1回の指示で5〜15件のPRを出すAI駆動開発も広がっています。アプリの審査提出も、3つ入力するだけで自動になりました。 こうした流れの…",
     "hatenaDate": "2026-12-13T12:50:32Z",
     "users": [],
     "firstSeenAt": "2026-12-13T23:00:16.795322+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -196,7 +210,7 @@
     "hatenaDate": "2026-12-12T23:04:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:45:14.683575+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -210,7 +224,7 @@
     "hatenaDate": "2026-12-13T06:08:51Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:45:14.683575+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -226,7 +240,7 @@
     "hatenaDate": "2026-12-13T05:42:10Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -240,7 +254,7 @@
     "hatenaDate": "2026-12-13T08:43:46Z",
     "users": [],
     "firstSeenAt": "2026-12-13T22:30:13.076706+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -276,14 +290,14 @@
     "title": "Lean is cool, but have you heard of Dafny?",
     "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
     "domain": "gavinray97.github.io",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
     "screenshot": "https://gavinray97.github.io/static/images/dafny-vs-lean-opengraph.png",
     "description": "Lean is having a moment. AlphaProof got IMO silver with it. Harmonic got gold with it. Terence Tao livestreams in it. Every other week there's a new \"LLM + Lean\" paper on the front page. All of that is deserved. But it's created a weird blind spot: when people say \"AI + formal verification\", they...",
     "hatenaDate": "2026-12-12T10:17:12Z",
     "users": [],
     "firstSeenAt": "2026-12-13T21:30:14.907677+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -312,21 +326,21 @@
     "hatenaDate": "2026-12-13T02:01:12Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:45:11.776602+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "なんか、『ついに出たか…』という感じのパッケージ「コスト安いからね…」「ずっと疑問なんだけどなんで食品会社はAI食品画像の嫌悪感に気づけないの」",
     "url": "https://togetter.com/li/2782845",
     "domain": "togetter.com",
-    "count": 150,
+    "count": 155,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2782845",
     "screenshot": "https://s.tgstc.com/ogp3/22e2d6569e690576ca97b4e03f5be221-1200x630.jpeg",
     "description": "なんか、「ついに出たか…」という感じのパッケージ pic.x.com/4uIfKHEXib @sotugyo1000 今日セブンイレブンで見かけたこれが強烈でした。 pic.x.com/wgBbyNk2E7 @jinkou_ovo 以前からのっぺりしたパッケージだった格安海外メーカー品がAIに移行しだした感じですよね… @sotugyo1000 定番でない商品はもうこういうので回転数上げてく感じでしょうね、しかし違和感が勝つので手に取らない要因のひとつにもなってるんですが…。 7プレミアムゴールド 金のマルゲリータ 1枚入×1袋 冷凍 マルゲリータ セブンイレブン 冷凍食品 お取り寄せ 家事…",
     "hatenaDate": "2026-12-13T10:48:36Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:30:16.168307+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -335,14 +349,14 @@
     "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
     "url": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "domain": "jprs.jp",
-    "count": 125,
+    "count": 128,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
     "screenshot": null,
     "description": "サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - 平素よりJPRSサーバー証明書発行サービスをご利用いただき、誠にありがとうございます。 このたび、JPRSサーバー証明書発行サービスの発行局（IA）のシステムを運用するセコムトラストシステムズ株式会社（以下、STS社）の、サーバー証明書のシリアル番号を生成するプログラムについて、その仕様が業界基準であるCA/Browser ForumのBaseline…",
     "hatenaDate": "2026-12-13T05:51:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:15:19.280901+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -358,7 +372,7 @@
     "hatenaDate": "2026-12-12T14:48:38Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:15:19.280901+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -372,7 +386,7 @@
     "hatenaDate": "2026-12-12T23:19:50Z",
     "users": [],
     "firstSeenAt": "2026-12-13T20:00:17.119733+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -423,14 +437,14 @@
     "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
     "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "domain": "blog.craftz.dog",
-    "count": 163,
+    "count": 164,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
     "screenshot": "https://storage.ghost.io/c/74/1c/741ce06b-d2c7-43b3-affc-fd93bcefc5be/content/images/size/w1200/2026/12/inu-san-narrator.png",
     "description": "僕は個人開発で Inkdrop というアプリを作っています。新しいバージョンを出すとき、新機能や改善点、バグ修正を顔出しして説明する動画を撮ることがあります。最近、この動画とユーザーマニュアル用の動画を、Claude Code と Remotion で生成するようになりました。これが今のところ上手く回っています。 skills/skills/make-app-videos/SKILL.md at main · craftzdog/skills My personal agent skills. Contribute to craftzdog/skills development by cre…",
     "hatenaDate": "2026-12-13T01:28:06Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:15:14.977648+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -446,7 +460,7 @@
     "hatenaDate": "2026-12-13T07:12:33Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:15:14.977648+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body"
   },
   {
@@ -467,14 +481,14 @@
     "title": "【ツール比較】Alloy、TLA+、Dafny、Leanの使いどころを整理する - Qiita",
     "url": "https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
     "domain": "qiita.com",
-    "count": 96,
+    "count": 98,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
     "screenshot": null,
     "description": "これを最初に全部一気に理解しようとすると、だいたい心が折れます。というか普通に挫折します。 この記事では、Web系エンジニアにも比較的馴染みやすい Alloy、TLA+、Dafny、Lean の4つを中心に、「結局どれをいつ使えばいいの？」という使いどころをざっくり整理します。 「システム全体」ではなく、壊れたらヤバい部分だけを極小のスコープで切り出して反例を探すので、仕様の抜け漏れチェックにめちゃくちゃ向いています。 「このタイミングで割り込まれたらシステムが死ぬ」みたいなバグを探すなら、TLA+の右に出るものはありません。 「設計書」ではなく、実装に近いレイヤで「このコードは絶対にこの仕…",
     "hatenaDate": "2026-11-23T14:24:26Z",
     "users": [],
     "firstSeenAt": "2026-12-13T19:00:15.314466+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -504,7 +518,7 @@
     "hatenaDate": "2026-12-13T05:58:56Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:45:12.873149+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -513,14 +527,14 @@
     "title": "バッチアプリケーション設計の原則 | 技術評論社",
     "url": "https://gihyo.jp/book/2026/978-4-297-16001-2",
     "domain": "gihyo.jp",
-    "count": 139,
+    "count": 140,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gihyo.jp/book/2026/978-4-297-16001-2",
     "screenshot": "https://gihyo.jp/assets/images/ogp/2026/9784297160012.jpg",
     "description": "─⁠─大量データを確実に処理するための「信頼性」と「性能効率性」の両立 バッチ処理とは、複数のデータや処理を一括で実行する方式です。紙テープやパンチカードによるプログラミングが主流だった時代から存在する歴史ある処理方式ですが、現代でも利用される処理方式です。また近年では、クラウドサービスやKubernetesといったモダンな実行環境でのバッチアプリケーションの利用も拡大しています。オンライン処理と比較して、バッチアプリケーションは処理が比較的単純であり、設計や実装の複雑度も低い傾向にあります。しかし、バッチアプリケーションの設計にはバッチ処理特有の設計観点が存在するため、これらが見落とされが…",
     "hatenaDate": "2026-11-24T09:13:09Z",
     "users": [],
     "firstSeenAt": "2026-12-13T18:15:19.060130+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -557,14 +571,14 @@
     "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
     "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
     "domain": "note.com",
-    "count": 247,
+    "count": 249,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/clever_toucan166/n/nabf0bf954881",
     "screenshot": "https://assets.st-note.com/production/uploads/images/349211296/rectangle_large_type_2_7795e50410a23a76661b1916cfd7bc96.jpeg?fit=bounds&quality=85&width=1280",
     "description": "実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強く、体感としては好景気が続いてきたのが実態である 目下のところ金融市場の混乱を背景として、SNSや市場では「今回は違う、成長は止まらない」という強気論と、「すべてが崩壊する」という極端な悲観論が交互に消費されている。だが本当に見るべきは株価の上下そのものではない。私たちがここ15年ほど「…",
     "hatenaDate": "2026-12-13T06:29:27Z",
     "users": [],
     "firstSeenAt": "2026-12-13T17:00:14.631464+09:00",
-    "lastSeenAt": "2026-12-14T08:00:21.258872+09:00",
+    "lastSeenAt": "2026-12-14T08:15:13.296837+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4344,19 +4358,5 @@
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "【やじうまミニレビュー】 自宅がハードオフのジャンクコーナーに!? あの青いコンテナのミニチュア版をゲットした",
-    "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2163368.html",
-    "domain": "pc.watch.impress.co.jp",
-    "count": 8,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2163368.html",
-    "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2163/368/01.jpg",
-    "description": "自宅がハードオフのジャンクコーナーに!? あの青いコンテナのミニチュア版をゲットした やじうまミニレビューは、1つ持っておくと便利なPC周りのグッズや、ちょっとしたガジェットなど幅広いジャンルの製品を試して紹介するコーナーです。 「ミニJUNKブルーBOX」を2段重ねした状態。店頭以外にAmazonでも販売されているが、送料がかなり高額だ(後述) PCユーザーなら、見つからないパーツを求めてハードオフのジャンクコーナーを引っ掻き回したことが一度はあるだろう。値札がついて棚に並んでいる品には目もくれず、ジャンクコーナーにばかり通い詰めている人もいるはずだ。 今回紹介するのはそんなハードオフが販…",
-    "hatenaDate": "2026-12-09T21:26:16Z",
-    "users": [],
-    "firstSeenAt": "2026-12-10T13:00:12.004979+09:00",
-    "lastSeenAt": "2026-12-10T13:00:12.004979+09:00",
-    "descriptionSource": "body"
   }
 ]
