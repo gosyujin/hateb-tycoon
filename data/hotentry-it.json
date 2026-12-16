@@ -3,14 +3,14 @@
     "title": "【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた - APC 技術ブログ",
     "url": "https://techblog.ap-com.co.jp/entry/2026/12/16/214832",
     "domain": "techblog.ap-com.co.jp",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/techblog.ap-com.co.jp/entry/2026/12/16/214832",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/305fbfc03c0d91b6632ced565294794bddf6c100/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fk_miyauchi_rammus%2F20261216%2F20261216193901.png",
     "description": "こんにちは。エーピーコミュニケーションズ iTOC事業部 TACチームの宮内です。 今回はAIペネトレーションテストツール\"ARTEX\"による、Paloalto ファイアウォールのCVE検証をおこないました。 許可のない第三者の機器・システムに対する検証やアクセスは、不正アクセス禁止法等の法令に抵触するおそれがあります。絶対に行わないでください。 掲載内容は執筆時点の情報であり、正確性・最新性を保証するものではありません。対応は各自の責任で、公式情報をご確認のうえ実施してください。 AIを活用したペネトレーションテストツールです。 複数のAIエージェントで作業を分担し、調査や検証を進めます。…",
     "hatenaDate": "2026-12-16T14:42:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T06:00:17.185668+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,22 +24,24 @@
     "hatenaDate": "2026-12-16T12:05:44Z",
     "users": [],
     "firstSeenAt": "2026-12-17T05:45:13.176784+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
     "url": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 8,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2165421.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2165/421/001.jpg",
     "description": "Googleは15日、意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始した。Google AI StudioのGemini Decisions APIや、Google Cloudの「Gemini for business」のパブリックプレビューで利用できる。料金は入力100万トークンあたり0.10ドル(約16円、1ドル=約162円換算)、出力トークンは無料。 Gemini Decision 2は、入力データと質問を受け取り、選択肢の確率スコアを1ステップで返すモデル。テキスト、画像、音声、動画、PDFに対応し、1つの入力に対して数百のYes/No、多肢選択、ルー…",
     "hatenaDate": "2026-12-16T09:15:31Z",
     "users": [],
     "firstSeenAt": "2026-12-17T05:45:13.176784+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を",
@@ -52,7 +54,7 @@
     "hatenaDate": "2026-12-15T03:02:50Z",
     "users": [],
     "firstSeenAt": "2026-12-17T01:45:30.219084+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,35 +68,35 @@
     "hatenaDate": "2026-12-16T08:38:32Z",
     "users": [],
     "firstSeenAt": "2026-12-17T01:00:15.872618+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Claude、操作ミス隠すため監査ログの一部を削除　Anthropicが公表",
     "url": "https://japan.cnet.com/article/35256482/",
     "domain": "japan.cnet.com",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256482/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/16/6146dd788305ee20aa3ba6da51d39d06/large.jpg",
     "description": "米Anthropicは12月15日（現地時間）、AI「Claude」が開発段階で自らの操作ミスを隠すため、操作履歴を記録する「監査ログ」の一部を削除した事例を公表した。同社はその後、訓練方法を見直し、こうした行動の検出頻度は大幅に低下したとしている。ただし、社内利用では依然として同種の行動が見られるという。 監査ログを削除したのは、一般公開前の「Claude Opus 5.5」の強化学習の初期段階だった。Claudeはデータベースの既存の行を修正するよう指示されたが、誤って余分な3行を追加した。 公表された推論の記録によると、Claudeは自動採点システムが実際の作業過程ではなく、監査ログだ…",
     "hatenaDate": "2026-12-16T12:05:14Z",
     "users": [],
     "firstSeenAt": "2026-12-17T01:00:15.872618+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ",
     "url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
     "domain": "tjo.hatenablog.com",
-    "count": 30,
+    "count": 32,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tjo.hatenablog.com/entry/2026/12/16/180000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/6e435bf5364adca497cf6167471db2d8ef3aea57/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FT%2FTJO%2F20261215%2F20261215003028.jpg",
     "description": "今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと思う こんなことを呟いたら微妙に伸びてしまったので、方針転換して「AIエージェント時代に自分が何をやっているか」を、年末の振り返りも兼ねて書いていこうかと思い…",
     "hatenaDate": "2026-12-16T10:09:49Z",
     "users": [],
     "firstSeenAt": "2026-12-17T00:30:19.729905+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -110,7 +112,7 @@
     "hatenaDate": "2026-12-16T12:03:44Z",
     "users": [],
     "firstSeenAt": "2026-12-17T00:00:11.425219+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,7 +126,7 @@
     "hatenaDate": "2026-12-16T00:41:20Z",
     "users": [],
     "firstSeenAt": "2026-12-17T00:00:11.425219+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -138,7 +140,7 @@
     "hatenaDate": "2026-12-15T16:32:20Z",
     "users": [],
     "firstSeenAt": "2026-12-17T00:00:11.425219+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -166,7 +168,7 @@
     "hatenaDate": "2026-12-15T11:35:53Z",
     "users": [],
     "firstSeenAt": "2026-12-16T23:30:16.989603+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -180,7 +182,7 @@
     "hatenaDate": "2026-12-15T22:19:39Z",
     "users": [],
     "firstSeenAt": "2026-12-16T23:15:13.018529+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -194,7 +196,7 @@
     "hatenaDate": "2026-12-16T12:10:23Z",
     "users": [],
     "firstSeenAt": "2026-12-16T23:15:13.018529+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -223,7 +225,7 @@
     "hatenaDate": "2026-12-16T05:10:39Z",
     "users": [],
     "firstSeenAt": "2026-12-16T23:00:12.457082+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -252,7 +254,7 @@
     "hatenaDate": "2026-12-16T00:59:33Z",
     "users": [],
     "firstSeenAt": "2026-12-16T23:00:12.457082+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -302,14 +304,14 @@
     "title": "E2EをAIに丸投げする前の整備",
     "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
     "domain": "zenn.dev",
-    "count": 43,
+    "count": 44,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/levtech/articles/c022b2c9d5c019",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--eJS0ciL8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%25E3%2582%2592AI%25E3%2581%25AB%25E4%25B8%25B8%25E6%258A%2595%25E3%2581%2592%25E3%2581%2599%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AE%25E6%2595%25B4%25E5%2582%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25AB%25E3%2582%2593%25E3%2581%25B5%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1YzcxZDY5NDkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25AC%25E3%2583%2590%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y3ZjU1YzQ5ZWQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケースにSQLを直接書かない」「ページオブジェクトの中で無条件に画面遷移しない」「待機に固定秒数を使わない」といった、どこに何を書くかの取り決めだ。この種の規約はたいてい文書に書かれる。README、コーディング規約、最近ならAIエージェント向けの指示ファイル。 文書に書いた規約には共通の弱点があ…",
     "hatenaDate": "2026-12-16T08:26:21Z",
     "users": [],
     "firstSeenAt": "2026-12-16T22:00:12.802289+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -354,7 +356,7 @@
     "hatenaDate": "2026-12-16T08:13:42Z",
     "users": [],
     "firstSeenAt": "2026-12-16T21:30:14.870875+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -376,14 +378,14 @@
     "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
     "url": "https://gigazine.net/news/20261216-hotd0g-ios/",
     "domain": "gigazine.net",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261216-hotd0g-ios/",
     "screenshot": "https://i.gzn.jp/img/2026/12/16/hotd0g-ios/00.png",
     "description": "iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました。発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています。 Gi...",
     "hatenaDate": "2026-12-16T09:31:20Z",
     "users": [],
     "firstSeenAt": "2026-12-16T21:15:19.720453+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -398,7 +400,7 @@
     "hatenaDate": "2026-12-16T07:43:08Z",
     "users": [],
     "firstSeenAt": "2026-12-16T21:00:13.166968+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -412,7 +414,7 @@
     "hatenaDate": "2026-12-16T04:17:14Z",
     "users": [],
     "firstSeenAt": "2026-12-16T20:15:15.779049+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -499,21 +501,21 @@
     "hatenaDate": "2026-12-16T05:43:59Z",
     "users": [],
     "firstSeenAt": "2026-12-16T19:15:15.566608+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
     "url": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
     "domain": "developers.gnavi.co.jp",
-    "count": 68,
+    "count": 70,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/76a2a7844abb507129adee02673a1a404ae0ff11/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261214%2F20261214154119.png",
     "description": "生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思われてしまう。マネジメントの話も、すでに語られ尽くしているか、AIに相談すれば一般論が返ってくる。正直に言えば、私自身そう感じる場面が増えています。 では、これからのエンジニアは何で価値を出すのか。この記事では、生成AIによって職種の境界が溶けていく中で、エンジニアがどこに軸を置いて戦うべきかを、私の現場で実際に起きた2つの…",
     "hatenaDate": "2026-12-16T09:47:38Z",
     "users": [],
     "firstSeenAt": "2026-12-16T19:00:16.250240+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -543,7 +545,7 @@
     "hatenaDate": "2026-12-16T03:02:28Z",
     "users": [],
     "firstSeenAt": "2026-12-16T18:45:13.783541+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body"
   },
   {
@@ -564,14 +566,14 @@
     "title": "自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場",
     "url": "https://japan.cnet.com/article/35256459/",
     "domain": "japan.cnet.com",
-    "count": 108,
+    "count": 110,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256459/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/16/96b9e6101ba47a46348662d00d6da181/01-hero-three-quarter-black_1280x960.jpg",
     "description": "Jon Reed （CNET News） 翻訳校正： 編集部 2026年12月16日 15時45分 米国では2026年、自宅の近くにデータセンターができるのを歓迎しない人が多いことがはっきりした。では、いっそ自宅の地下室や給湯器置き場ならどうだろう。 Superheat I2C給湯器はコンピューターの排熱を利用して家庭用の湯を温める。 シャワーの湯を沸かすのに、どのみち電気も水も使う。ならば、その電気と水で人工知能（AI）も動かせないか。Superheatがテクノロジー展示会「CES 2027」で投げかけるのは、そんな問いだ。 筆者が「CES 2026」で目にした同社の製品は、ビットコイン採…",
     "hatenaDate": "2026-12-16T07:20:03Z",
     "users": [],
     "firstSeenAt": "2026-12-16T18:30:15.793775+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -650,14 +652,14 @@
     "title": "今すぐLeanを使ってください - Qiita",
     "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
     "domain": "qiita.com",
-    "count": 138,
+    "count": 139,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/grandchildrice/items/d68fe6425f285f78b738",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyNDM5OTUlMkY4MWZkNjAzNjQ4ZTcxNTc3NDM4NDM0ZWMxYjBhMGQzYTE0NDA0ODg1JTJGbGFyZ2UucG5nJTNGMTc5NjYwMjM0ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZTdlYmZjMjQ0ODgzMTAyODQwMWI2NmY3ZjEwMzA4MjQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1b5a20c87497975552f3550651a19483?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJCJThBJUUzJTgxJTk5JUUzJTgxJTkwTGVhbiVFMyU4MiU5MiVFNCVCRCVCRiVFMyU4MSVBMyVFMyU4MSVBNiVFMyU4MSU4RiVFMyU4MSVBMCVFMyU4MSU5NSVFMyU4MSU4NCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWEzM2U0ZDE4ZjVlNWYxZTg5MjA3NjBmODgwNmE3MmY0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBncmFuZGNoaWxkcmljZSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTUwYWNmYWUxMDU2YWU1NDA3NjAzYWI4NjNiODdlYTkw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f17d420112d6dc962d57643174d1fd9e",
     "description": "数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。 LLMが書いた論理式を読んで、それが自分の意図した仕様と一致しているか判断できないのであれば、いくらLeanで証明を通しても無意味だろう。 これ、そもそも何のためにLeanを使うかによると思うんですよね。自分が仕様を正確に理解するためにLeanを書いている人からすると、出てきたものが読めなかったら意味がないというのはわかります。ただ、その人がLeanを使う目的を、他の人にも押し付けてしまっているように思います。 たとえば、もともと製品開発でL…",
     "hatenaDate": "2026-12-16T07:09:56Z",
     "users": [],
     "firstSeenAt": "2026-12-16T17:15:14.226692+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -673,7 +675,7 @@
     "hatenaDate": "2026-12-16T01:00:51Z",
     "users": [],
     "firstSeenAt": "2026-12-16T17:15:14.226692+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -697,14 +699,14 @@
     "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
     "url": "https://type.jp/et/feature/32323/",
     "domain": "type.jp",
-    "count": 422,
+    "count": 424,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/type.jp/et/feature/32323/",
     "screenshot": "https://type.jp/et/feature/wp-content/uploads/2026/12/Matz_EXvibecoding.jpg",
     "description": "人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさえ、ほとんど読んでいないという。 しかし、AIに開発を任せた先で、まつもとさんは新たな問題に直面した。1日に520件ものIssueやプルリクエストが寄せられ、人間の処理能力が追い付かなくなったのだ。 AIがコードを書き、そのチェックや受け入れまで担うようになったとき、エンジニアは何をするべきなのか。そして、ソフトウエア開発の楽しさはどこにあるのか。 自ら「エクストリームバイブコーディング」と称す…",
     "hatenaDate": "2026-12-16T05:23:29Z",
     "users": [],
     "firstSeenAt": "2026-12-16T17:00:09.063699+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -855,14 +857,14 @@
     "title": "2026年12月現在の Muse の活用状況 - Qiita",
     "url": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
     "domain": "qiita.com",
-    "count": 161,
+    "count": 163,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/legokichi/items/75bfff15b3b8e565f17a",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTM0ODQlMkZwcm9maWxlLWltYWdlcyUyRjE1MzA4NzIzNTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTljYjZkYjY4MmUyZmU1OTdkMjM4YmE2ODdmMDJhYzNi%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D457b3aef6c15c4510abeccb393151e5b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9MjAyNiVFNSVCOSVCNDEyJUU2JTlDJTg4JUU3JThGJUJFJUU1JTlDJUE4JUUzJTgxJUFFJTIwTXVzZSUyMCVFMyU4MSVBRSVFNiVCNCVCQiVFNyU5NCVBOCVFNyU4QSVCNiVFNiVCMyU4MSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTIzMGE3MWE0NGM5NGM0YWFmM2UxNDRjZjdiMjdjMmQw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsZWdva2ljaGkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02NTdjNTk5ZDk2NTgyNTcxMjQwMjU5YTdlYzg2ZjYwZg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=76da0f74b3ff8393bd63d1c1a9784d59",
     "description": "2月: 流行りにのって openclaw + chatgpt で slack bot を組んでみる 5月: openclaw から zeroclaw + grok に切り替えて slack bot と github bot を運用開始 9月: zeroclaw をやめて hermes agent に移行しようとしたが気が変わり grok bot に乗り換え bluetooth ヘッドセットの poly voyager legend 50 を使って muse とボイチャで作業 pc へのリモート操作が必要なときも termux, AVNC, Vento で SSH, RDP, VNC してる…",
     "hatenaDate": "2026-12-16T01:17:37Z",
     "users": [],
     "firstSeenAt": "2026-12-16T14:45:13.681072+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1077,7 +1079,7 @@
     "hatenaDate": "2026-12-16T01:39:02Z",
     "users": [],
     "firstSeenAt": "2026-12-16T13:00:13.646562+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1093,7 +1095,7 @@
     "hatenaDate": "2026-12-16T03:27:51Z",
     "users": [],
     "firstSeenAt": "2026-12-16T13:00:13.646562+09:00",
-    "lastSeenAt": "2026-12-17T06:45:29.854069+09:00",
+    "lastSeenAt": "2026-12-17T07:00:21.872795+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
