@@ -10,21 +10,21 @@
     "hatenaDate": "2026-12-17T12:16:24Z",
     "users": [],
     "firstSeenAt": "2026-12-18T02:15:14.520480+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
     "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
     "domain": "zenn.dev",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/aishift/articles/4cca1dab7c3ee6",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--zqq0scZq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:HCP%2520Terraform%2520%25E3%2581%25AE%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%2587%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E5%258F%2597%25E3%2581%2591%25E3%2581%25A6%25E3%2580%2581%25E3%2582%2584%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258A%25E3%2581%2584%25E3%2581%25A6%25E8%2589%25AF%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2580%2581%25E3%2582%2584%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258A%25E3%2581%2591%25E3%2581%25B0%25E8%2589%25AF%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:KEY60228%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhNDQwNmNlMGUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:AI%2520Shift%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwNWRjYjM3YmIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "この記事は AI Shift Advent Calendar 2026 の17日目の記事です。 AI Shift では Terraform の実行環境として HCP Terraform を採用しています。 …そう、日本時間12月10日から急遽サービスを停止したあの HCP Terraform (旧 Terraform Cloud) です。 幸い日本時間12月15日には復旧して AI Shift 冬の大 import 祭りは逃れたものの、BCP (Business Continuity Plan) について考える良い機会になりました。(あとサービス障害時のユーザーへのアナウンス体制について)…",
     "hatenaDate": "2026-12-17T06:08:13Z",
     "users": [],
     "firstSeenAt": "2026-12-18T01:30:18.070709+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +38,7 @@
     "hatenaDate": "2026-12-17T10:34:10Z",
     "users": [],
     "firstSeenAt": "2026-12-18T01:15:14.801320+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-12-17T06:10:50Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:45:16.938162+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +66,7 @@
     "hatenaDate": "2026-12-17T12:00:56Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:15:20.735555+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -81,7 +81,7 @@
     "hatenaDate": "2026-12-16T06:04:28Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:15:20.735555+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -95,7 +95,7 @@
     "hatenaDate": "2026-12-17T13:45:34Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:00:14.629084+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -109,7 +109,7 @@
     "hatenaDate": "2026-12-17T10:36:32Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:00:14.629084+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -153,7 +153,7 @@
     "hatenaDate": "2026-12-17T04:33:51Z",
     "users": [],
     "firstSeenAt": "2026-12-17T23:37:18.767298+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -161,14 +161,14 @@
     "title": "自分の個人情報の流出履歴をSpotifyの年間まとめ風に振り返れる「Pwned Rewind」が登場",
     "url": "https://gigazine.net/news/20261217-pwned-rewind/",
     "domain": "gigazine.net",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261217-pwned-rewind/",
     "screenshot": "https://i.gzn.jp/img/2026/12/17/pwned-rewind/00.png",
     "description": "2026年12月16日、 メールアドレスやパスワードなどの個人情報が過去に流出していないかを確認できるウェブサービス「Have I Been Pwned」に、音楽ストリーミングサービスのSpotifyが年末に公開する年間まとめ「Spotify Wrapped」のような形式で個人情報の流出履歴を振り返ることができる「Pwned Rewind」が登場しました...",
     "hatenaDate": "2026-12-17T08:27:59Z",
     "users": [],
     "firstSeenAt": "2026-12-17T23:37:18.767298+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -183,7 +183,7 @@
     "hatenaDate": "2026-12-17T01:35:09Z",
     "users": [],
     "firstSeenAt": "2026-12-17T23:15:15.534617+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -211,7 +211,7 @@
     "hatenaDate": "2026-12-17T07:38:17Z",
     "users": [],
     "firstSeenAt": "2026-12-17T23:00:17.699496+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -241,7 +241,7 @@
     "hatenaDate": "2026-12-17T12:44:13Z",
     "users": [],
     "firstSeenAt": "2026-12-17T22:30:16.173629+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -250,14 +250,14 @@
     "title": "タイムズカー運営元、行政指導に異論　「そのまま受け入れることは困難」",
     "url": "https://japan.cnet.com/article/35256520/",
     "domain": "japan.cnet.com",
-    "count": 36,
+    "count": 37,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256520/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/17/50e426f4c737fb437cb187aa5386e4ad/large.jpg",
     "description": "パーク24は、事実認定や法的評価を巡り、同社グループと委員会との間に見解の相違があると説明した。具体的にどの指摘に異論があるのかは明らかにしていない。 委員会は16日、パーク24と、タイムズカーを運営する同社子会社のタイムズモビリティに行政指導したと発表した。 委員会によると、パーク24は不正アクセスに悪用されたシステムの脆弱性を2022年ごろから把握していた。脆弱性診断で「中」や「Low」（低）などと判定されていたことや、大規模なシステム改修が必要だったことなどから、脆弱性を修正せず、代替措置も講じていなかったという。 委員会はまた、タイムズモビリティが運転免許証などの画像を会員の退会後も…",
     "hatenaDate": "2026-12-17T07:00:11Z",
     "users": [],
     "firstSeenAt": "2026-12-17T22:30:16.173629+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -266,14 +266,14 @@
     "title": "AI利用？海外視察の写真“改ざん”消えた人物…議会事務局が認める　職員「自分の判断で画像を修正した」福岡県議会（KBC九州朝日放送） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f",
     "domain": "news.yahoo.co.jp",
-    "count": 26,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010000-kbcv-000-5-view.jpg?exp=10800",
     "description": "福岡県議会がホームページで公開している、去年3月の韓国視察の報告書の画像を、議会事務局の職員が改ざんし、写っていた人を消していたことが分かりました。 そして、こちらが「福岡県議会・大韓民国慶尚南道議会友好訪問団 報告書」の中にあった写真です。 後列の人物が消えた写真の右下には、GoogleのAI「Gemini」で画像を生成した時にできるダイヤマークの“透かし”のようなものが確認できます。 KBCが議会事務局に確認したところ、去年3月の韓国視察の報告書の画像を、議会事務局の職員が改ざんし、写っていた人を消していたことを認めました。 関係者によりますと、消された左端の男性は、当時、議会事務局の幹…",
     "hatenaDate": "2026-12-17T10:02:50Z",
     "users": [],
     "firstSeenAt": "2026-12-17T22:15:13.793464+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -316,7 +316,7 @@
     "hatenaDate": "2026-12-17T10:23:11Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:45:23.708784+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -344,7 +344,7 @@
     "hatenaDate": "2026-12-17T06:36:19Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:15:18.849619+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -353,14 +353,14 @@
     "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services",
     "url": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
     "domain": "aws.amazon.com",
-    "count": 51,
+    "count": 52,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
     "screenshot": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
     "description": "は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます",
     "hatenaDate": "2026-12-17T08:03:11Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:00:16.147627+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -368,14 +368,14 @@
     "title": "Rethinking Claude Code best practices / claude.dev Blog",
     "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
     "domain": "claude.dev",
-    "count": 62,
+    "count": 65,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/claude.dev/blog/rethinking-claude-code-best-practices/",
     "screenshot": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
     "description": "Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup. Models have gotten really good at unde...",
     "hatenaDate": "2026-12-17T01:34:42Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:00:16.147627+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -411,14 +411,14 @@
     "title": "AI駆動開発実践ガイドブック",
     "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
     "domain": "www.digital.go.jp",
-    "count": 150,
+    "count": 152,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
     "screenshot": null,
     "description": "DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026 年（令和 8 年） デジタル庁 戦略・組織グループ Informative 改定履歴 改定年月日 版 改定内容 2026年12月17日 1.0 初版公開 CONTENTS 1. 考え方とルール...............................",
     "hatenaDate": "2026-12-17T06:08:15Z",
     "users": [],
     "firstSeenAt": "2026-12-17T20:00:19.103488+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-html"
   },
@@ -448,7 +448,7 @@
     "hatenaDate": "2026-12-17T09:17:10Z",
     "users": [],
     "firstSeenAt": "2026-12-17T19:45:13.522396+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -572,14 +572,14 @@
     "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
     "domain": "www.itmedia.co.jp",
-    "count": 29,
+    "count": 30,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004148/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004148/10015100/2048",
     "description": "（1/2 ページ） プログラミング言語「PHP」の開発元が12月17日（日本時間）、深刻度「緊急」を含む脆弱性を修正するプログラムを同日午後11時～11時半に公開すると予告したことを受け、ゲームから公的機関のサイトまで、官民の多くのサービスが対応のために一時停止すると予告している。 PHPの「緊急」脆弱性の修正は、10月の「PHP2Shell」以来3カ月連続。脆弱性の修正に合わせ、サービスを止めてメンテナンスする動きが恒例になりつつある。 ゲームでは、Cygamesの「Shadowverse: Worlds Beyond」（シャドバWB）やガンホー・オンライン・エンターテイメントの「サモンズ…",
     "hatenaDate": "2026-12-17T08:12:55Z",
     "users": [],
     "firstSeenAt": "2026-12-17T18:15:18.173006+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -593,7 +593,7 @@
     "hatenaDate": "2026-12-17T08:07:05Z",
     "users": [],
     "firstSeenAt": "2026-12-17T18:15:18.173006+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -680,7 +680,7 @@
     "hatenaDate": "2026-12-17T06:28:40Z",
     "users": [],
     "firstSeenAt": "2026-12-17T17:00:15.733306+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -710,7 +710,7 @@
     "hatenaDate": "2026-12-17T07:33:15Z",
     "users": [],
     "firstSeenAt": "2026-12-17T16:45:08.614262+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -754,7 +754,7 @@
     "hatenaDate": "2026-12-17T01:36:14Z",
     "users": [],
     "firstSeenAt": "2026-12-17T16:15:11.960307+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -763,14 +763,14 @@
     "title": "Software Factoryも形式検証も必要ありません",
     "url": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
     "domain": "shuymn.me",
-    "count": 51,
+    "count": 52,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/shuymn.me/posts/2026-12-17-rethinking-software-factory",
     "screenshot": "https://shuymn.me/og/ja/2026-12-17-rethinking-software-factory-998cfc89.png",
     "description": "最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as Theory Building1、No Silver Bullet2におけるAccidental ComplexityとEssential Complexi…",
     "hatenaDate": "2026-12-17T01:24:55Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:45:10.559066+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body"
   },
   {
@@ -805,14 +805,14 @@
     "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
     "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
     "domain": "www.digital.go.jp",
-    "count": 288,
+    "count": 290,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
     "screenshot": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
     "description": "デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、「AI駆動開発実践ガイドブック」（DS-930）を、デジタル社会推進標準ガイドライン群の一つとして公表します。AIに開発作業の多くを担わせ、判断と責任は人間が負うという考え方のもと、行政機関の職員と受託事業者がAIを安全かつ効果的に活用するための考え方と方法をまとめたもので、どなたでもご覧いただけます。 AI技術の急速な進展に伴い、作業を計画し、要件定義書、設計書の作成、プログラムの作成・修正・テストまで行うことができる「AIコーディングエージェント」の利用が広がっています。一方で、入力した情報の取扱い、生成物の…",
     "hatenaDate": "2026-12-17T04:05:40Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:15:19.600517+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -899,7 +899,7 @@
     "hatenaDate": "2026-12-17T04:19:06Z",
     "users": [],
     "firstSeenAt": "2026-12-17T14:15:16.669979+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1236,7 +1236,7 @@
     "hatenaDate": "2026-12-17T01:27:53Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:15:17.801228+09:00",
-    "lastSeenAt": "2026-12-18T03:30:16.242641+09:00",
+    "lastSeenAt": "2026-12-18T03:45:33.118678+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
