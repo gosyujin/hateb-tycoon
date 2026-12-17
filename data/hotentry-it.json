@@ -1,5 +1,33 @@
 [
   {
+    "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
+    "domain": "www.itmedia.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004153/",
+    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004153/10015124/2048",
+    "description": "ソニー銀行は12月17日、Webサイトで顧客情報を照会する機能の一部が不正アクセスを受け、顧客121人分の個人情報が漏えいしたと発表した。漏えいしたのは漢字氏名、住所、店番（支店番号）、口座番号。パスワードやデビットカード番号、本人確認書類などは含まない。 同行は12月15日にWebサイトの異常を検知し、調査を開始。外部からの不正アクセスと特定しログを調べた結果、顧客情報の漏えいが判明した。同行は該当するアプリケーションの修正を終えている。また、インターネットバンキングのサービスや取引に影響はないという。 同行は17日の発表時点で、今回の不正アクセスに起因する不正取引や、漏えいした情報のイン…",
+    "hatenaDate": "2026-12-17T10:28:03Z",
+    "users": [],
+    "firstSeenAt": "2026-12-18T04:15:13.174441+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "同じ5Gでも「低遅延」に大差--KDDIが「au・ソフトバンク・ドコモ・楽天」の比較地図を公開",
+    "url": "https://japan.cnet.com/article/35256502/",
+    "domain": "japan.cnet.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256502/",
+    "screenshot": "https://japan.cnet.com/storage/2026/12/17/aca8704ad5b1529611d8c8d93882e3f1/large.jpg",
+    "description": "KDDIは12月16日に開いた通信品質に関する説明会で、国内の携帯電話4社の5G通信の応答時間（レイテンシ）を比較した地図を公開した。 携帯電話4社の5G通信の応答時間を比較した地図。青いエリアほど応答時間が30ミリ秒以下に収まる割合が高い（画像：KDDI、地図：国土地理院） KDDIが公開した地図は、対戦型のオンラインゲームなどで推奨される30ミリ秒（0.03秒）以下の応答時間を実現できた割合を色分けしたものだ。90％以上を青、80～90％を緑、70～80％をオレンジ、70％未満を赤で示している。データは2026年11月末時点のKDDIによる独自調査で、3カ月間の全時間帯を対象としたという…",
+    "hatenaDate": "2026-12-17T03:44:26Z",
+    "users": [],
+    "firstSeenAt": "2026-12-18T04:15:13.174441+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Famelack – Free Live TV, Radio & Webcams Worldwide",
     "url": "https://famelack.com/",
     "domain": "famelack.com",
@@ -10,7 +38,7 @@
     "hatenaDate": "2025-04-03T05:09:06Z",
     "users": [],
     "firstSeenAt": "2026-12-18T04:00:34.077545+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -25,7 +53,7 @@
     "hatenaDate": "2026-12-17T12:16:24Z",
     "users": [],
     "firstSeenAt": "2026-12-18T02:15:14.520480+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -39,7 +67,7 @@
     "hatenaDate": "2026-12-17T06:08:13Z",
     "users": [],
     "firstSeenAt": "2026-12-18T01:30:18.070709+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,7 +81,7 @@
     "hatenaDate": "2026-12-17T10:34:10Z",
     "users": [],
     "firstSeenAt": "2026-12-18T01:15:14.801320+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -67,21 +95,21 @@
     "hatenaDate": "2026-12-17T06:10:50Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:45:16.938162+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
     "url": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
     "domain": "gigazine.net",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
     "screenshot": "https://i.gzn.jp/img/2026/12/17/cve-2026-86990-camera-permission-bypass-ios/00_m.jpg",
     "description": "iPhoneではあるアプリから「連絡先」や「写真」など別アプリの情報にアクセスする場合、ユーザーからの許可が必要となります。アプリによるカメラへのアクセスを「許可しない」とした選択した場合でも、アプリがライブカメラ映像を受信することを止めることができない脆弱性「CVE-2026-86990」を、セキュリティエンジニ...",
     "hatenaDate": "2026-12-17T12:00:56Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:15:20.735555+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -96,7 +124,7 @@
     "hatenaDate": "2026-12-16T06:04:28Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:15:20.735555+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -110,7 +138,7 @@
     "hatenaDate": "2026-12-17T13:45:34Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:00:14.629084+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,7 +152,7 @@
     "hatenaDate": "2026-12-17T10:36:32Z",
     "users": [],
     "firstSeenAt": "2026-12-18T00:00:14.629084+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -176,14 +204,14 @@
     "title": "自分の個人情報の流出履歴をSpotifyの年間まとめ風に振り返れる「Pwned Rewind」が登場",
     "url": "https://gigazine.net/news/20261217-pwned-rewind/",
     "domain": "gigazine.net",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261217-pwned-rewind/",
     "screenshot": "https://i.gzn.jp/img/2026/12/17/pwned-rewind/00.png",
     "description": "2026年12月16日、 メールアドレスやパスワードなどの個人情報が過去に流出していないかを確認できるウェブサービス「Have I Been Pwned」に、音楽ストリーミングサービスのSpotifyが年末に公開する年間まとめ「Spotify Wrapped」のような形式で個人情報の流出履歴を振り返ることができる「Pwned Rewind」が登場しました...",
     "hatenaDate": "2026-12-17T08:27:59Z",
     "users": [],
     "firstSeenAt": "2026-12-17T23:37:18.767298+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -198,7 +226,7 @@
     "hatenaDate": "2026-12-17T01:35:09Z",
     "users": [],
     "firstSeenAt": "2026-12-17T23:15:15.534617+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -219,14 +247,14 @@
     "title": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化",
     "url": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 25,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2165629.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2165/629/1.jpg",
     "description": "DeNAは12月16日、Aratako氏が公開しているオープンウェイト(モデルの重み)の日本語音声合成モデル「Irodori-TTS」を蒸留し、生成を高速にしたモデルをHugging Faceで公開した。ライセンスは元モデルと同じMITライセンス。Hugging Face Spacesではデモも公開しており、声のクローンや、テキストによる声の指定を試せる。 蒸留したのはv4.1-Small(0.8B)と、12月7日に公開された最新のv5-Small(1B)。それぞれに4ステップ版と2ステップ版がある。4ステップ版は、拡散/フローマッチングモデル向けの蒸留手法「PDD(Parallel Dec…",
     "hatenaDate": "2026-12-17T07:38:17Z",
     "users": [],
     "firstSeenAt": "2026-12-17T23:00:17.699496+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -249,14 +277,14 @@
     "title": "Rex というターミナルが最高だった",
     "url": "https://tellme.tokyo/post/2026/12/16/rex/",
     "domain": "tellme.tokyo",
-    "count": 77,
+    "count": 78,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tellme.tokyo/post/2026/12/16/rex/",
     "screenshot": "https://tellme.tokyo/og.png",
     "description": "メインのターミナルを Rex にした。これまでの SWE 人生で、メインのツールをここまで頻繁に入れ替えたことはなかった。ただ、ここ2年くらいは落ち着きなく変わってきた。 Ghostty はタブ1つにして、その中の Herdr1 でペインやワークスペースを分ける Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になっ…",
     "hatenaDate": "2026-12-17T12:44:13Z",
     "users": [],
     "firstSeenAt": "2026-12-17T22:30:16.173629+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -272,7 +300,7 @@
     "hatenaDate": "2026-12-17T07:00:11Z",
     "users": [],
     "firstSeenAt": "2026-12-17T22:30:16.173629+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -288,7 +316,7 @@
     "hatenaDate": "2026-12-17T10:02:50Z",
     "users": [],
     "firstSeenAt": "2026-12-17T22:15:13.793464+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -331,7 +359,7 @@
     "hatenaDate": "2026-12-17T10:23:11Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:45:23.708784+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
@@ -359,7 +387,7 @@
     "hatenaDate": "2026-12-17T06:36:19Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:15:18.849619+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -375,7 +403,7 @@
     "hatenaDate": "2026-12-17T08:03:11Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:00:16.147627+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -383,14 +411,14 @@
     "title": "Rethinking Claude Code best practices / claude.dev Blog",
     "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
     "domain": "claude.dev",
-    "count": 66,
+    "count": 67,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/claude.dev/blog/rethinking-claude-code-best-practices/",
     "screenshot": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
     "description": "Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup. Models have gotten really good at unde...",
     "hatenaDate": "2026-12-17T01:34:42Z",
     "users": [],
     "firstSeenAt": "2026-12-17T21:00:16.147627+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -426,14 +454,14 @@
     "title": "AI駆動開発実践ガイドブック",
     "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
     "domain": "www.digital.go.jp",
-    "count": 157,
+    "count": 161,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
     "screenshot": null,
     "description": "DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026 年（令和 8 年） デジタル庁 戦略・組織グループ Informative 改定履歴 改定年月日 版 改定内容 2026年12月17日 1.0 初版公開 CONTENTS 1. 考え方とルール...............................",
     "hatenaDate": "2026-12-17T06:08:15Z",
     "users": [],
     "firstSeenAt": "2026-12-17T20:00:19.103488+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-html"
   },
@@ -463,7 +491,7 @@
     "hatenaDate": "2026-12-17T09:17:10Z",
     "users": [],
     "firstSeenAt": "2026-12-17T19:45:13.522396+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -594,21 +622,21 @@
     "hatenaDate": "2026-12-17T08:12:55Z",
     "users": [],
     "firstSeenAt": "2026-12-17T18:15:18.173006+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 120,
+    "count": 121,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2165702.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/702/01-1.png",
     "description": "Google Workspaceのエンジニアリングを統括しているChandu Thota氏は17日、外部のメールアドレスを差出人に設定する機能の終了の方針を見直す旨をXで表明した。英語版のGmailヘルプページにおいても、同様の方針が案内されている。編集部の確認時点では、日本語版ページには反映されていない。 同社は2027年1月に、メインのGmailアカウントから、他社のメールアドレスを差出人としてメールを送信する「送信元」機能を終了すると発表していた。今回の見直しにより同機能の終了は撤回されることになり、現在Gmailから外部アドレスを差出人として送信している場合でも、送信機能に関する既存…",
     "hatenaDate": "2026-12-17T08:07:05Z",
     "users": [],
     "firstSeenAt": "2026-12-17T18:15:18.173006+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -695,7 +723,7 @@
     "hatenaDate": "2026-12-17T06:28:40Z",
     "users": [],
     "firstSeenAt": "2026-12-17T17:00:15.733306+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -725,7 +753,7 @@
     "hatenaDate": "2026-12-17T07:33:15Z",
     "users": [],
     "firstSeenAt": "2026-12-17T16:45:08.614262+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -762,14 +790,14 @@
     "title": "全社セキュリティ組織の設計と配置について - ANDPAD Tech Blog",
     "url": "https://tech.andpad.co.jp/entry/2026/12/17/100000",
     "domain": "tech.andpad.co.jp",
-    "count": 91,
+    "count": 92,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.andpad.co.jp/entry/2026/12/17/100000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/517966e34e9820767f7f8d2493989cb8c1f32718/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsezemi%2F20261216%2F20261216180935.jpg",
     "description": "こちらは ANDPAD Advent Calendar 2026 の17日目の記事です。 セキュリティグループの川村です。2026年11月に情報セキュリティ推進室という新しい組織を管理部門側に立ち上げ、全社的なセキュリティ課題にも取り組んでいます。 この全社的なセキュリティ組織は、アンドパッドの現在の企業規模・フェーズにおいてどうあるべきか?という議論が、情報セキュリティ推進室が発足した後も続いています。同様の悩みは多くの企業が直面するテーマではないでしょうか。この記事では「支援とモニタリング」という論点で整理してみました。 GRC : ガバナンス、リスク管理、コンプライアンス。セキュリティ…",
     "hatenaDate": "2026-12-17T01:36:14Z",
     "users": [],
     "firstSeenAt": "2026-12-17T16:15:11.960307+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -820,14 +848,14 @@
     "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
     "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
     "domain": "www.digital.go.jp",
-    "count": 290,
+    "count": 291,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
     "screenshot": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
     "description": "デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、「AI駆動開発実践ガイドブック」（DS-930）を、デジタル社会推進標準ガイドライン群の一つとして公表します。AIに開発作業の多くを担わせ、判断と責任は人間が負うという考え方のもと、行政機関の職員と受託事業者がAIを安全かつ効果的に活用するための考え方と方法をまとめたもので、どなたでもご覧いただけます。 AI技術の急速な進展に伴い、作業を計画し、要件定義書、設計書の作成、プログラムの作成・修正・テストまで行うことができる「AIコーディングエージェント」の利用が広がっています。一方で、入力した情報の取扱い、生成物の…",
     "hatenaDate": "2026-12-17T04:05:40Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:15:19.600517+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -914,7 +942,7 @@
     "hatenaDate": "2026-12-17T04:19:06Z",
     "users": [],
     "firstSeenAt": "2026-12-17T14:15:16.669979+09:00",
-    "lastSeenAt": "2026-12-18T04:00:34.077545+09:00",
+    "lastSeenAt": "2026-12-18T04:15:13.174441+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4343,36 +4371,5 @@
     "firstSeenAt": "2026-12-15T09:00:14.581485+09:00",
     "lastSeenAt": "2026-12-15T21:45:14.575655+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "Meet Skydive | OpenAI",
-    "url": "https://openai.com/index/meet-skydive/",
-    "domain": "openai.com",
-    "count": 36,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/openai.com/index/meet-skydive/",
-    "screenshot": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
-    "description": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster⁠ than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for ...",
-    "hatenaDate": "2026-12-14T19:24:41Z",
-    "users": [],
-    "firstSeenAt": "2026-12-15T09:00:14.581485+09:00",
-    "lastSeenAt": "2026-12-15T16:30:13.814769+09:00",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
-  },
-  {
-    "title": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解／Plus/Pro/Businessの利用枠は「GPT-6.2 Astra」の3倍に、APIの標準料金は据え置き",
-    "url": "https://forest.watch.impress.co.jp/docs/news/2164385.html",
-    "domain": "forest.watch.impress.co.jp",
-    "count": 16,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2164385.html",
-    "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2164/385/image1.png",
-    "description": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解 Plus/Pro/Businessの利用枠は「GPT-6.2 Astra」の3倍に、APIの標準料金は据え置き 米OpenAIは12月11日（現地時間）、新しいフラッグシップモデル 「GPT-6.3 Astra」 を発表した。もっとも難しい仕事に取り組むための最上位モデルで、より賢く、より速くなったほか、ユーザーとともに働くパートナーとしても進化したという。 GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to…",
-    "hatenaDate": "2026-12-14T06:14:24Z",
-    "users": [],
-    "firstSeenAt": "2026-12-15T08:45:13.791598+09:00",
-    "lastSeenAt": "2026-12-15T12:30:19.793984+09:00",
-    "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
   }
 ]
