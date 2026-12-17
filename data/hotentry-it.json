@@ -3,28 +3,28 @@
     "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
     "domain": "www.itmedia.co.jp",
-    "count": 4,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004100/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004100/10015001/2048",
     "description": "米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティアAIモデル「Gemini Titanium」（チタニウム）を発表した。AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防御側の能力を高めることを目的とする。Google社内の一部のチームや、厳格な審査を通過したサイバー防御組織への提供を開始した。 Googleは9月以降、「Gemini 4 Argon」「Gemini 4 Carbon」「Gemini 4 Hydrogen」と、元素名を冠した汎用AIモデルを相次いで発表してきた。Titaniumはこれらとは異なり、…",
     "hatenaDate": "2026-12-16T22:03:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:55:27.947617+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "React Routerのmiddlewareで返したエラーは途中で形を変える ― single-fetchの内側で起きていること - カミナシ エンジニアブログ",
     "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors",
     "domain": "kaminashi-developer.hatenablog.jp",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/87ecc3b071d426f6cdc9bed2880290f4b62d8bea/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaminashi-developer%2F20261215%2F20261215230239.png",
     "description": "こんにちは。カミナシで「カミナシ 設備保全」サービスの開発を行っている澤木です。今回はReact Routerのmiddleware、特に「サーバーのmiddlewareで返した401は、クライアントのどこに届くのか」という話を書いていこうと思います。 React Routerのmiddlewareはv8で標準の機能になり、ルートの手前に認証のような共通の処理を置きやすくなりました。私たちのアプリケーションでも、ログインが必要なルートをまとめたpathless layoutのmiddlewareで認証を確かめていて、セッションが切れていたら401を返し、クライアントでそれを拾ってセッションを…",
     "hatenaDate": "2026-12-16T23:13:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:55:27.947617+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +38,7 @@
     "hatenaDate": "2026-12-16T10:35:56Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:30:14.682602+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,21 +52,21 @@
     "hatenaDate": "2026-12-16T22:15:39Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:15:12.330461+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「住所もばれた、本当に怖い」　楽天証券が見逃したデータ管理の穴 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
     "domain": "www.nikkei.com",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3985172004122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=ae6598967afb097ad5d0a074938d062e",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 「住所もばれている。万が一でも狙われるかと思うと本当に怖い」。楽天証券への不正アクセスで勤務先や資産などの個人情報が流出した愛知県在住の女性（26）は吐露する。 楽天のネット通販やカードを使う「楽天経済圏」にいた女性は楽天証券の口座で積み立て投資をしてきた。信頼は崩れ、楽天証券への集団訴訟の参加希望者を募るサイトにも「少しでも補償があればいいし、困ると意思表示したい」と申し込んだ。 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。",
     "hatenaDate": "2026-12-16T19:31:41Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:15:12.330461+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,7 +80,7 @@
     "hatenaDate": "2025-12-06T05:05:49Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:15:12.330461+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "bodyStatus": "skip",
     "bodyReason": "http-404"
   },
@@ -95,7 +95,7 @@
     "hatenaDate": "2026-12-16T05:00:36Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:15:12.330461+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -110,7 +110,7 @@
     "hatenaDate": "2026-12-16T02:16:19Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:00:14.609645+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,35 +124,35 @@
     "hatenaDate": "2026-12-16T22:49:42Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:30:14.387001+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
     "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
     "domain": "zenn.dev",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/972697325291316/articles/ce108d386849af",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--4rilzGSf--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABLLM%25E3%2581%25A7%25E3%2583%25A1%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%258B%25E3%2582%2589%25E4%25BA%2588%25E5%25AE%259A%25E3%2582%2592%25E5%258F%2596%25E3%2582%258A%25E5%2587%25BA%25E3%2581%2599%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258A%25E3%2581%25AA%25E3%2581%258C%25E3%2582%2589%25E5%25AD%25A6%25E3%2582%2593%25E3%2581%25A0%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:972697325291316%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvOS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、Web アプリを作った経験がある人です。LLM の呼び出し方そのものより、「LLM を組み込んだアプリを、実際に使える形にするには何が要るか」に重点を置いています。 メールを受信箱に入れると、裏で LL…",
     "hatenaDate": "2026-12-16T00:11:27Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:30:14.387001+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
     "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
     "domain": "www.publickey1.jp",
-    "count": 31,
+    "count": 33,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
     "screenshot": "https://www.publickey1.jp/2026/5S_dqRTQ.jpg",
     "description": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an Artifacts tab for attaching Markdown or HTML evidence like analysis, demos, and visual reports tied to specific commits. https://t.co/NXmLzgPSEC — GitHub Changelog (@GHchangelog) D…",
     "hatenaDate": "2026-12-16T15:45:27Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -166,7 +166,7 @@
     "hatenaDate": "2026-12-16T15:47:36Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -182,7 +182,7 @@
     "hatenaDate": "2026-12-16T13:54:18Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -196,7 +196,7 @@
     "hatenaDate": "2026-12-16T19:25:30Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -211,7 +211,7 @@
     "hatenaDate": "2026-12-16T20:09:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -225,7 +225,7 @@
     "hatenaDate": "2026-12-16T11:50:01Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -233,14 +233,14 @@
     "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog",
     "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
     "domain": "engineers.ntt.com",
-    "count": 41,
+    "count": 44,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202612-chisaka/entry",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/657037c0e9c0c0b235130fe5cddf9e40675ef8f0/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035355736734",
     "description": "この記事は、NTT docomo Business Advent Calendar 2026 16日目の記事です。 スクラムの振り返り（スプリントレトロスペクティブ）でファシリテーターを任されて8か月。「自分が議論を進めなきゃ」という思い込みを手放し、「次のアクションを決める」ことを会議のゴールに据えたことで、議論がうまく回り始めました。若手エンジニアの視点から、実践して効果のあった工夫を紹介します。 こんにちは。イノベーションセンター テクノロジー部門Applied Security Implementationプロジェクト（ASI PJ）の千坂です。 ASI PJではAttack Sur…",
     "hatenaDate": "2026-12-16T03:25:53Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -254,21 +254,21 @@
     "hatenaDate": "2026-12-16T03:28:56Z",
     "users": [],
     "firstSeenAt": "2026-12-17T07:30:09.000089+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
     "url": "https://ascii.jp/elem/000/004/455/4455142/",
     "domain": "ascii.jp",
-    "count": 90,
+    "count": 95,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/455/4455142/",
     "screenshot": "https://ascii.jp/img/2026/12/16/4566018/xl/7e04923f8b716a8a.png?20200122",
     "description": "AIにパソコンの操作を任せられるGeminiの機能が、日本でも無料で使えるようになる。グーグルは12月15日（米国時間）、MacおよびWindows向けのGeminiアプリのアップデートを発表した。Mac版ではApple純正アプリとの連携にも対応するなど、大幅な機能強化が図られている。 11月登場時には有料プラン向けに提供されていたMac版Geminiのパソコン操作機能が、日本、米国、インド、韓国の4カ国で無料ユーザーにも順次開放されることになった。対象は18歳以上の個人用Googleアカウントで、対応言語は英語。 PDFに記載された製品情報をもとにウェブサイトで見積もりを取ったり、画像編集…",
     "hatenaDate": "2026-12-16T08:14:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T07:15:14.607430+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -282,21 +282,21 @@
     "hatenaDate": "2026-12-16T14:42:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T06:00:17.185668+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え　表示再開のめど示さず",
     "url": "https://japan.cnet.com/article/35256480/",
     "domain": "japan.cnet.com",
-    "count": 28,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256480/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/16/fefcc553825e4f51c3b94ac11633e77c/image4.jpg",
     "description": "GMOインターネットは12月16日、「お名前.com レンタルサーバー」と「ConoHa WING」で、同日午後6時時点でも利用者のWebサイトを閲覧できない状態が続いていると発表した。不正アクセスを受けてWebサーバーを停止してから3日以上が経過したが、Webサイトの表示再開のめどは立っていない。メールの送受信はすでに復旧した。 同社は12日午後7時50分ごろ、「お名前.com レンタルサーバー」の一部で不正アクセスの可能性を検知した。翌13日午後1時20分ごろに不正アクセスを確認し、被害の拡大を防ぐため、両サービスの全Webサーバーを停止した。「お名前.com レンタルサーバー」では「ベ…",
     "hatenaDate": "2026-12-16T12:05:44Z",
     "users": [],
     "firstSeenAt": "2026-12-17T05:45:13.176784+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -310,7 +310,7 @@
     "hatenaDate": "2026-12-16T09:15:31Z",
     "users": [],
     "firstSeenAt": "2026-12-17T05:45:13.176784+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -354,21 +354,21 @@
     "hatenaDate": "2026-12-16T12:05:14Z",
     "users": [],
     "firstSeenAt": "2026-12-17T01:00:15.872618+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ",
     "url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
     "domain": "tjo.hatenablog.com",
-    "count": 79,
+    "count": 81,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tjo.hatenablog.com/entry/2026/12/16/180000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/6e435bf5364adca497cf6167471db2d8ef3aea57/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FT%2FTJO%2F20261215%2F20261215003028.jpg",
     "description": "今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと思う こんなことを呟いたら微妙に伸びてしまったので、方針転換して「AIエージェント時代に自分が何をやっているか」を、年末の振り返りも兼ねて書いていこうかと思い…",
     "hatenaDate": "2026-12-16T10:09:49Z",
     "users": [],
     "firstSeenAt": "2026-12-17T00:30:19.729905+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -412,7 +412,7 @@
     "hatenaDate": "2026-12-15T16:32:20Z",
     "users": [],
     "firstSeenAt": "2026-12-17T00:00:11.425219+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -440,7 +440,7 @@
     "hatenaDate": "2026-12-15T11:35:53Z",
     "users": [],
     "firstSeenAt": "2026-12-16T23:30:16.989603+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body"
   },
   {
@@ -576,14 +576,14 @@
     "title": "E2EをAIに丸投げする前の整備",
     "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
     "domain": "zenn.dev",
-    "count": 66,
+    "count": 67,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/levtech/articles/c022b2c9d5c019",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--eJS0ciL8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%25E3%2582%2592AI%25E3%2581%25AB%25E4%25B8%25B8%25E6%258A%2595%25E3%2581%2592%25E3%2581%2599%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AE%25E6%2595%25B4%25E5%2582%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25AB%25E3%2582%2593%25E3%2581%25B5%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1YzcxZDY5NDkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25AC%25E3%2583%2590%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y3ZjU1YzQ5ZWQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケースにSQLを直接書かない」「ページオブジェクトの中で無条件に画面遷移しない」「待機に固定秒数を使わない」といった、どこに何を書くかの取り決めだ。この種の規約はたいてい文書に書かれる。README、コーディング規約、最近ならAIエージェント向けの指示ファイル。 文書に書いた規約には共通の弱点があ…",
     "hatenaDate": "2026-12-16T08:26:21Z",
     "users": [],
     "firstSeenAt": "2026-12-16T22:00:12.802289+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -845,7 +845,7 @@
     "hatenaDate": "2026-12-16T07:20:03Z",
     "users": [],
     "firstSeenAt": "2026-12-16T18:30:15.793775+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -924,14 +924,14 @@
     "title": "今すぐLeanを使ってください - Qiita",
     "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
     "domain": "qiita.com",
-    "count": 156,
+    "count": 157,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/grandchildrice/items/d68fe6425f285f78b738",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyNDM5OTUlMkY4MWZkNjAzNjQ4ZTcxNTc3NDM4NDM0ZWMxYjBhMGQzYTE0NDA0ODg1JTJGbGFyZ2UucG5nJTNGMTc5NjYwMjM0ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZTdlYmZjMjQ0ODgzMTAyODQwMWI2NmY3ZjEwMzA4MjQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1b5a20c87497975552f3550651a19483?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJCJThBJUUzJTgxJTk5JUUzJTgxJTkwTGVhbiVFMyU4MiU5MiVFNCVCRCVCRiVFMyU4MSVBMyVFMyU4MSVBNiVFMyU4MSU4RiVFMyU4MSVBMCVFMyU4MSU5NSVFMyU4MSU4NCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWEzM2U0ZDE4ZjVlNWYxZTg5MjA3NjBmODgwNmE3MmY0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBncmFuZGNoaWxkcmljZSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTUwYWNmYWUxMDU2YWU1NDA3NjAzYWI4NjNiODdlYTkw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f17d420112d6dc962d57643174d1fd9e",
     "description": "数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。 LLMが書いた論理式を読んで、それが自分の意図した仕様と一致しているか判断できないのであれば、いくらLeanで証明を通しても無意味だろう。 これ、そもそも何のためにLeanを使うかによると思うんですよね。自分が仕様を正確に理解するためにLeanを書いている人からすると、出てきたものが読めなかったら意味がないというのはわかります。ただ、その人がLeanを使う目的を、他の人にも押し付けてしまっているように思います。 たとえば、もともと製品開発でL…",
     "hatenaDate": "2026-12-16T07:09:56Z",
     "users": [],
     "firstSeenAt": "2026-12-16T17:15:14.226692+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -971,14 +971,14 @@
     "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
     "url": "https://type.jp/et/feature/32323/",
     "domain": "type.jp",
-    "count": 520,
+    "count": 524,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/type.jp/et/feature/32323/",
     "screenshot": "https://type.jp/et/feature/wp-content/uploads/2026/12/Matz_EXvibecoding.jpg",
     "description": "人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさえ、ほとんど読んでいないという。 しかし、AIに開発を任せた先で、まつもとさんは新たな問題に直面した。1日に520件ものIssueやプルリクエストが寄せられ、人間の処理能力が追い付かなくなったのだ。 AIがコードを書き、そのチェックや受け入れまで担うようになったとき、エンジニアは何をするべきなのか。そして、ソフトウエア開発の楽しさはどこにあるのか。 自ら「エクストリームバイブコーディング」と称す…",
     "hatenaDate": "2026-12-16T05:23:29Z",
     "users": [],
     "firstSeenAt": "2026-12-16T17:00:09.063699+09:00",
-    "lastSeenAt": "2026-12-17T09:55:27.947617+09:00",
+    "lastSeenAt": "2026-12-17T10:00:31.191800+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
