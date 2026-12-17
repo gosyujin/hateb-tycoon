@@ -1,16 +1,30 @@
 [
   {
+    "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
+    "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+    "domain": "tech.kickflow.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.kickflow.co.jp/entry/2026/12/17/150256",
+    "screenshot": "https://cdn.image.st-hatena.com/image/scale/4e49a4c6b0a783e9ee19eceb8c98c6931e3edd74/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkickflow%2F20261216%2F20261216193309.png",
+    "description": "先日、「Devin Bot に毎朝のパフォーマンス改善を任せてみた」という記事が公開されました。 社内では Devin Bot を使った取り組みが複数始まっており、Devin の機運が高まっています。 今回は、それより以前から私がコツコツ取り組んでいた Claude Code を使った自律的なコードベースの改善と、仕組み自体の改善ループを回し続けてみた事例を紹介してみたいと思います。 12月8日の朝、Claude Code が1週間前に見送った修正を PR にしていました。 ある API で使わないデータの先読みをやめる修正です。 1週間前には実装もテストも済んでいましたが、手元で測ると思っ…",
+    "hatenaDate": "2026-12-17T07:33:15Z",
+    "users": [],
+    "firstSeenAt": "2026-12-17T16:45:08.614262+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円 - AUTOMATON",
     "url": "https://automaton-media.com/articles/newsjp/20261217-485548/",
     "domain": "automaton-media.com",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/automaton-media.com/articles/newsjp/20261217-485548/",
     "screenshot": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485548-header.jpg",
     "description": "給湯器メーカーのSuperheatはこのたび、AIの推論処理に伴う排熱を利用した給湯器「Superheat I2C」を発表した。同製品の試作機にはNVIDIAのハイエンドGPU「GeForce RTX 4090」が2基搭載されているという。海外メディアVideoCardzなどが報じている。 GeForce RTX 4090は、NVIDIAが2022年10月に発売したGeForce RTX 40シリーズの最上位モデルだ。高いグラフィック性能を誇る一方で、カード単体の消費電力は仕様上450Wに達する。長時間ゲームをプレイしているうちに、GPUの排熱で部屋が暖まってしまった経験をもつPCゲーマーも…",
     "hatenaDate": "2026-12-17T06:34:29Z",
     "users": [],
     "firstSeenAt": "2026-12-17T16:30:19.223349+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +38,7 @@
     "hatenaDate": "2026-12-16T23:49:18Z",
     "users": [],
     "firstSeenAt": "2026-12-17T16:15:11.960307+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,35 +52,35 @@
     "hatenaDate": "2026-12-17T01:36:14Z",
     "users": [],
     "firstSeenAt": "2026-12-17T16:15:11.960307+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Software Factoryも形式検証も必要ありません",
     "url": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
     "domain": "shuymn.me",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/shuymn.me/posts/2026-12-17-rethinking-software-factory",
     "screenshot": "https://shuymn.me/og/ja/2026-12-17-rethinking-software-factory-998cfc89.png",
     "description": "最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as Theory Building1、No Silver Bullet2におけるAccidental ComplexityとEssential Complexi…",
     "hatenaDate": "2026-12-17T01:24:55Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:45:10.559066+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "デスクトップAIのゲームチェンジャー「Skydive」にクローン続々登場。ChatGPTクレジットが尽きたので自分もクローン「SkyOne」を開発してみた（CloseBox） | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/17/6042.html",
     "domain": "www.techno-edge.net",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/17/6042.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/36941.jpg",
     "description": "テクノエッジ編集部 シニアエディター / コミュニティストラテジスト @mazzo 超高速でMacをコントロールするSkydiveがOpenAIから登場しました。AIコミュニティでは大きな衝撃が走り、使った人々からは絶賛の嵐。 Siriが本来やるべきことを実現？ ナレッジナビゲーターに近づいたChatGPTの新機能Skydive（CloseBox） | テクノエッジ TechnoEdge OpenAIがChatGPTアプリMac版の新しい機能としてSkydiveというものを投入しました。これがちょっとすごすぎて、どう説明していいものか。まだ始めて数十分なんですが、とりあえずできることについて…",
     "hatenaDate": "2026-12-17T02:55:26Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:30:13.505680+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,21 +94,21 @@
     "hatenaDate": "2026-12-17T04:40:58Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:30:13.505680+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
     "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
     "domain": "www.digital.go.jp",
-    "count": 35,
+    "count": 43,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
     "screenshot": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
     "description": "デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、「AI駆動開発実践ガイドブック」（DS-930）を、デジタル社会推進標準ガイドライン群の一つとして公表します。AIに開発作業の多くを担わせ、判断と責任は人間が負うという考え方のもと、行政機関の職員と受託事業者がAIを安全かつ効果的に活用するための考え方と方法をまとめたもので、どなたでもご覧いただけます。 AI技術の急速な進展に伴い、作業を計画し、要件定義書、設計書の作成、プログラムの作成・修正・テストまで行うことができる「AIコーディングエージェント」の利用が広がっています。一方で、入力した情報の取扱い、生成物の…",
     "hatenaDate": "2026-12-17T04:05:40Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:15:19.600517+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -124,7 +138,7 @@
     "hatenaDate": "2026-12-16T22:13:25Z",
     "users": [],
     "firstSeenAt": "2026-12-17T15:00:28.820667+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -152,7 +166,7 @@
     "hatenaDate": "2026-12-17T04:56:57Z",
     "users": [],
     "firstSeenAt": "2026-12-17T14:30:12.921057+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -174,14 +188,14 @@
     "title": "外付けSSDを最大60.1%値下げ、バッファローが価格改定",
     "url": "https://pc.watch.impress.co.jp/docs/news/2165608.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 37,
+    "count": 42,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2165608.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2165/608/01.jpg",
     "description": "バッファローは12月16日、外付けSSDやカードリーダー/ライター製品の価格改定を実施すると発表した。いずれも値下げが行なわれ、新価格は同日より適用される。 外付けSSD製品では、希望小売価格設定商品のうち18型番で0.9～58.4%の値下げ、オープンプライス商品のうち12型番で7～60.1%の値下げを実施する。 カードリーダー/ライター製品では、オープンプライス商品のうち3型番で5.3～10.7%の値下げが行なわれる。 同社では、今後も新商品の開発並びに品質の向上に加え、商品の安定供給に努めていくとしている。",
     "hatenaDate": "2026-12-17T04:19:06Z",
     "users": [],
     "firstSeenAt": "2026-12-17T14:15:16.669979+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -204,14 +218,14 @@
     "title": "PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ",
     "url": "https://pc.watch.impress.co.jp/docs/news/2165561.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 23,
+    "count": 24,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2165561.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2165/561/1.jpg",
     "description": "Webサイトで広く使われている「PHP」で、再び深刻度「Critical(緊急)」の脆弱性が修正される。PHPのセキュリティチームは、サポート対象のすべてのバージョンに影響する脆弱性を修正するセキュリティリリースを、日本時間12月17日23時から23時30分にかけて公開すると予告した。 PHPは、Webサイトやアプリケーションのサーバー側の処理に広く使われているオープンソースのスクリプト言語。今回のリリースは4週間ごとの定例リリースサイクルの一環で、修正される脆弱性の深刻度はもっとも高いものでCritical。ただし、Criticalと評価された問題は、既定以外の設定や一般的でない構成にのみ…",
     "hatenaDate": "2026-12-17T03:07:35Z",
     "users": [],
     "firstSeenAt": "2026-12-17T13:15:17.718975+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -239,7 +253,7 @@
     "hatenaDate": "2026-12-16T21:30:51Z",
     "users": [],
     "firstSeenAt": "2026-12-17T13:15:17.718975+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -254,7 +268,7 @@
     "hatenaDate": "2026-12-16T22:54:28Z",
     "users": [],
     "firstSeenAt": "2026-12-17T13:00:09.956875+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -289,14 +303,14 @@
     "title": "Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～ - ぐるなびをちょっと良くするエンジニアブログ",
     "url": "https://developers.gnavi.co.jp/entry/lambda-step-functions/",
     "domain": "developers.gnavi.co.jp",
-    "count": 29,
+    "count": 32,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.gnavi.co.jp/entry/lambda-step-functions/",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/5a57c2f2fe55d81e98980976b752ff2129e5da97/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261208%2F20261208174240.png",
     "description": "はじめまして、社内システムのインフラとバックエンド開発を担当している諏訪戸です。 今回は、人事マスタと各種社内システムをつなぐ「データ連携基盤」をAWS Step FunctionsとAWS Lambdaで構築した際のアーキテクチャ設計の裏側と、開発中に直面した泥臭い技術的課題・解決策（Tips）をご紹介します。 サーバーレスアーキテクチャでの非同期処理や、外部SaaSとのAPI連携を設計・運用している方の参考になれば幸いです！ 近年、SaaSの導入が進む中で「人事マスタ（今回は外部SaaS）のデータを、他の社内システムやSaaSのアカウント管理へどうやって自動で連携するか」が大きな課題とな…",
     "hatenaDate": "2026-12-17T03:04:02Z",
     "users": [],
     "firstSeenAt": "2026-12-17T12:30:15.213998+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -355,7 +369,7 @@
     "hatenaDate": "2026-12-17T02:26:04Z",
     "users": [],
     "firstSeenAt": "2026-12-17T12:15:17.925131+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -428,7 +442,7 @@
     "hatenaDate": "2026-12-16T20:08:17Z",
     "users": [],
     "firstSeenAt": "2026-12-17T12:00:07.904955+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -458,7 +472,7 @@
     "hatenaDate": "2026-12-17T02:37:43Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:45:11.100986+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -467,14 +481,14 @@
     "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明",
     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
     "domain": "www.itmedia.co.jp",
-    "count": 71,
+    "count": 72,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/17/2000004102/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004102/10015010/2048",
     "description": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導 カーシェアリングサービス「タイムズカー」への不正アクセスで、免許証画像などを含む個人情報が漏えいした問題を巡り、個人情報保護委員会（個情委）は12月16日、パーク24と子会社のタイムズモビリティに対して、個人情報保護法に基づき個人データの適正な管理を求める行政指導を行ったとし、指導文書を公表した。 文書によると不正アクセスは、システムのWebサーバで利用していたフレームワークの脆弱性を悪用して行われた。パーク24は2022年ごろからこの脆弱性を把握していたが、脆弱性診断で判定が「中」…",
     "hatenaDate": "2026-12-16T23:48:31Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:30:16.094412+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -511,14 +525,14 @@
     "title": "「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了",
     "url": "https://forest.watch.impress.co.jp/docs/news/2165505.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 106,
+    "count": 109,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2165505.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2165/505/php.jpg",
     "description": "スクリプト言語「PHP」のセキュリティチームは12月16日（協定世界時）、「PHP」のセキュリティリリースを行うと事前告知した。リリースは12月17日14時から14時30分（協定世界時、日本時間では同日23時から23時30分）に予定されている。 今回のリリースは、4週間ごとの定期リリースサイクルの一環。サポート中のすべてのバージョンに影響する脆弱性が修正される。深刻度は最大で4段階中最高の「Critical」と評価されているが、この「Critical」な脆弱性を悪用するには既定ではない構成や一般的ではないセットアップが必要とされている。 脆弱性の技術的な詳細や修正済みのバージョン番号は、リリ…",
     "hatenaDate": "2026-12-17T01:27:53Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:15:17.801228+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -534,7 +548,7 @@
     "hatenaDate": "2026-12-16T23:53:36Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -564,7 +578,7 @@
     "hatenaDate": "2026-12-16T23:16:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -737,7 +751,7 @@
     "hatenaDate": "2026-12-16T22:49:42Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:30:14.387001+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -758,14 +772,14 @@
     "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
     "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
     "domain": "www.publickey1.jp",
-    "count": 90,
+    "count": 91,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
     "screenshot": "https://www.publickey1.jp/2026/5S_dqRTQ.jpg",
     "description": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an Artifacts tab for attaching Markdown or HTML evidence like analysis, demos, and visual reports tied to specific commits. https://t.co/NXmLzgPSEC — GitHub Changelog (@GHchangelog) D…",
     "hatenaDate": "2026-12-16T15:45:27Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -779,7 +793,7 @@
     "hatenaDate": "2026-12-16T15:47:36Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -809,7 +823,7 @@
     "hatenaDate": "2026-12-16T19:25:30Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -824,7 +838,7 @@
     "hatenaDate": "2026-12-16T20:09:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -846,14 +860,14 @@
     "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog",
     "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
     "domain": "engineers.ntt.com",
-    "count": 132,
+    "count": 135,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202612-chisaka/entry",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/657037c0e9c0c0b235130fe5cddf9e40675ef8f0/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035355736734",
     "description": "この記事は、NTT docomo Business Advent Calendar 2026 16日目の記事です。 スクラムの振り返り（スプリントレトロスペクティブ）でファシリテーターを任されて8か月。「自分が議論を進めなきゃ」という思い込みを手放し、「次のアクションを決める」ことを会議のゴールに据えたことで、議論がうまく回り始めました。若手エンジニアの視点から、実践して効果のあった工夫を紹介します。 こんにちは。イノベーションセンター テクノロジー部門Applied Security Implementationプロジェクト（ASI PJ）の千坂です。 ASI PJではAttack Sur…",
     "hatenaDate": "2026-12-16T03:25:53Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -874,14 +888,14 @@
     "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
     "url": "https://ascii.jp/elem/000/004/455/4455142/",
     "domain": "ascii.jp",
-    "count": 346,
+    "count": 352,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/455/4455142/",
     "screenshot": "https://ascii.jp/img/2026/12/16/4566018/xl/7e04923f8b716a8a.png?20200122",
     "description": "AIにパソコンの操作を任せられるGeminiの機能が、日本でも無料で使えるようになる。グーグルは12月15日（米国時間）、MacおよびWindows向けのGeminiアプリのアップデートを発表した。Mac版ではApple純正アプリとの連携にも対応するなど、大幅な機能強化が図られている。 11月登場時には有料プラン向けに提供されていたMac版Geminiのパソコン操作機能が、日本、米国、インド、韓国の4カ国で無料ユーザーにも順次開放されることになった。対象は18歳以上の個人用Googleアカウントで、対応言語は英語。 PDFに記載された製品情報をもとにウェブサイトで見積もりを取ったり、画像編集…",
     "hatenaDate": "2026-12-16T08:14:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T07:15:14.607430+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body"
   },
   {
@@ -923,7 +937,7 @@
     "hatenaDate": "2026-12-16T09:15:31Z",
     "users": [],
     "firstSeenAt": "2026-12-17T05:45:13.176784+09:00",
-    "lastSeenAt": "2026-12-17T16:30:19.223349+09:00",
+    "lastSeenAt": "2026-12-17T16:45:08.614262+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4358,21 +4372,6 @@
     "users": [],
     "firstSeenAt": "2026-12-14T20:15:16.810216+09:00",
     "lastSeenAt": "2026-12-14T21:45:14.555603+09:00",
-    "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
-  },
-  {
-    "title": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
-    "url": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
-    "domain": "gigazine.net",
-    "count": 15,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/14/anthropic-ai-transition-defenders-advantage/00.jpg",
-    "description": "AIの性能向上によってソフトウェアなどの脆弱性の報告数が劇的に増加しています。こうした状況は攻撃者に悪用されかねないと危惧するところですが、Anthropicは「長期的には防衛側有利に働く」と主張しています。 Giving defenders the advantage in the AI transition | Claude by Anthropic https://claude.com/ja/res...",
-    "hatenaDate": "2026-12-14T04:12:07Z",
-    "users": [],
-    "firstSeenAt": "2026-12-14T20:15:16.810216+09:00",
-    "lastSeenAt": "2026-12-15T02:30:14.480522+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   }
