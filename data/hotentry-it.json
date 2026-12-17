@@ -1,44 +1,58 @@
 [
   {
+    "title": "「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2165505.html",
+    "domain": "forest.watch.impress.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2165505.html",
+    "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2165/505/php.jpg",
+    "description": "スクリプト言語「PHP」のセキュリティチームは12月16日（協定世界時）、「PHP」のセキュリティリリースを行うと事前告知した。リリースは12月17日14時から14時30分（協定世界時、日本時間では同日23時から23時30分）に予定されている。 今回のリリースは、4週間ごとの定期リリースサイクルの一環。サポート中のすべてのバージョンに影響する脆弱性が修正される。深刻度は最大で4段階中最高の「Critical」と評価されているが、この「Critical」な脆弱性を悪用するには既定ではない構成や一般的ではないセットアップが必要とされている。 脆弱性の技術的な詳細や修正済みのバージョン番号は、リリ…",
+    "hatenaDate": "2026-12-17T01:27:53Z",
+    "users": [],
+    "firstSeenAt": "2026-12-17T11:15:17.801228+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Google検索、4ページ目以降は「ログイン」必須に？--報告相次ぐ",
     "url": "https://japan.cnet.com/article/35256499/",
     "domain": "japan.cnet.com",
-    "count": 6,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256499/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/17/728517e049de75c9293a3eaaca48d1ab/IMG_7039_2__1_.jpeg",
     "description": "Googleアカウントにログインしていない状態で検索結果の4ページ目を開こうとすると、「ログインして続行」という画面が表示された。「ログインして人間であることが確認されると、さらに多くの結果が表示されます。」との説明があり、その下にログインボタンが設けられている。 今回の変化は、WebサイトがGoogle検索で何位に表示されるかを調べるSEOツールにも影響している。 検索データを提供するDataForSEOや、検索順位の計測サービスを手掛けるAccuRankerも、日本時間12月16日午前9時ごろから同様の現象を確認したという。 AccuRankerの説明によると、同社のサービスでは上位30…",
     "hatenaDate": "2026-12-16T23:53:36Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ES|QL Data Federationを試してみた ― Amazon S3直接検索の速度調査 - Taste of Tech Topics",
     "url": "https://acro-engineer.hatenablog.com/entry/2026/12/17/070000",
     "domain": "acro-engineer.hatenablog.com",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/acro-engineer.hatenablog.com/entry/2026/12/17/070000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7d40e726faa8cb7168f65ae29d3c243189ba9d94/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Facro-kidokoro%2F20261216%2F20261216021814.png",
     "description": "そばは細く長く、ということで長寿を願って食べるそうですが、仕事柄、検索時間だけは短い方がありがたいものです。 さて、今回はそばのすすり方ではなく、Amazon S3の検索の仕方についてお話しします。 この記事は、Elastic Stack (Elasticsearch) Advent Calendar 2026の17日目の記事です。 障害調査などで、Amazon S3（以下、S3）に保管していた過去のログを調べたいことがあります。 調査にElasticsearchを使う場合、従来はS3からログを取得し、インデックスに取り込んでから検索する必要がありました。 この取り込みを省略できるのが、El…",
     "hatenaDate": "2026-12-17T00:40:04Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Claudeを駆使し科学論文の信頼性を検証、「実測値」が「乱数」と一致した論文が500本見つかる",
     "url": "https://japan.cnet.com/article/35256493/",
     "domain": "japan.cnet.com",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256493/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/17/e87aded82cd7d0ff8113ed660e7b89fe/large.jpg",
     "description": "科学論文を検証する米新興企業Blacklightは12月10日、100万本を超える科学論文を調査した結果、500本で実測値として示されたデータの一部が、コンピューターで生成した乱数と一致したと発表した。ノーベル賞受賞者が関わった論文も含まれる。 コンピューターで生成した乱数の並び（左）と論文に掲載された酸素摂取量のグラフ（右）（画像：Blacklight、Seyed Houtan Shahidi／PLOS One（CC BY）） 米科学専門メディアSTATによると、Blacklightの創業者は米Anthropicの生成AI「Claude」などを活用し、わずか7週間で分析をまとめた。従来のプ…",
     "hatenaDate": "2026-12-16T23:16:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,9 +66,9 @@
     "hatenaDate": "2026-12-16T07:09:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "Amazon Bedrock AgentCoreを活用したAI駆動ビジネス営業 - NTT WEST Engineers' Blog",
@@ -67,7 +81,7 @@
     "hatenaDate": "2026-12-16T13:42:28Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -81,7 +95,7 @@
     "hatenaDate": "2026-12-16T13:15:05Z",
     "users": [],
     "firstSeenAt": "2026-12-17T11:00:07.307307+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -95,7 +109,7 @@
     "hatenaDate": "2026-12-16T22:03:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:55:27.947617+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -109,7 +123,7 @@
     "hatenaDate": "2026-12-16T23:13:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:55:27.947617+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -123,7 +137,7 @@
     "hatenaDate": "2026-12-16T10:35:56Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:30:14.682602+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -137,21 +151,21 @@
     "hatenaDate": "2026-12-16T22:15:39Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:15:12.330461+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「住所もバレた、本当に怖い」　楽天証券が見逃したデータ管理の穴 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
     "domain": "www.nikkei.com",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3985172004122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=ae6598967afb097ad5d0a074938d062e",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 「住所もばれている。万が一でも狙われるかと思うと本当に怖い」。楽天証券への不正アクセスで勤務先や資産などの個人情報が流出した愛知県在住の女性（26）は吐露する。 楽天のネット通販やカードを使う「楽天経済圏」にいた女性は楽天証券の口座で積み立て投資をしてきた。信頼は崩れ、楽天証券への集団訴訟の参加希望者を募るサイトにも「少しでも補償があればいいし、困ると意思表示したい」と申し込んだ。 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。",
     "hatenaDate": "2026-12-16T19:31:41Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:15:12.330461+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -180,7 +194,7 @@
     "hatenaDate": "2026-12-16T05:00:36Z",
     "users": [],
     "firstSeenAt": "2026-12-17T09:15:12.330461+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -202,14 +216,14 @@
     "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
     "url": "https://blog.flatt.tech/entry/redis_cicd_attacked",
     "domain": "blog.flatt.tech",
-    "count": 32,
+    "count": 33,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.flatt.tech/entry/redis_cicd_attacked",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/eb0e34c899a95dca0c9ae8b85b1840ee9bb6e3fc/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Fflattsecurity%2F20261216%2F20261216182812.png",
     "description": "2026 年 12 月 14 日（UTC）、Redis の開発者 2 人の GitHub アカウントが何者かに悪用され、同社の CI/CD（GitHub Actions）に対する攻撃が発生しました。 12 月 16 日には Redis 社からも公式のインシデント報告が公開され、社内リポジトリにおいても悪性ワークフローの実行が確認され、一部のクレデンシャルが露出したと報告されています。 現時点で Redis パッケージやコンテナイメージの改ざんは確認されていません。しかし同社報告の中でも、一部調査は未完とされており（2026年12月17日 03:00現在）、今後のビルドや公開への影響に備える必…",
     "hatenaDate": "2026-12-16T22:49:42Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:30:14.387001+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -223,7 +237,7 @@
     "hatenaDate": "2026-12-16T00:11:27Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:30:14.387001+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -237,21 +251,21 @@
     "hatenaDate": "2026-12-16T15:45:27Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに",
     "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 22,
+    "count": 25,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/566/001.jpg",
     "description": "AIコーディングでプログラミングのハードルが下がり、誰もが自分専用のツールを自作しやすい時代になりました。Webブラウザで動くWebアプリだけでなく、ネイティブのスマホアプリやパソコンのデスクトップアプリも、簡単な指示文を打ち込むだけでAIが作ってくれます。 筆者も自分用のアプリをいくつか作成して仕事で活用しています。スマホだと、Google Pixel 10 ProのTPUを使ったローカルAIによるリアルタイム文字起こしツールと、テキストエディタの2つを頻繁に使っています。 このうち後者のテキストエディタは、どうやら身の回りのライター界隈でも自作している方が何人かいらっしゃるようです。筆者…",
     "hatenaDate": "2026-12-16T15:47:36Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -267,21 +281,21 @@
     "hatenaDate": "2026-12-16T13:54:18Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:15:35.969521+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
     "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
     "domain": "blog.cloudflare.com",
-    "count": 33,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.cloudflare.com/oidc-workers-bindings/",
     "screenshot": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y49ZS85M83HP79W72V1HSP.png",
     "description": "December 16, 2026You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it. OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tok...",
     "hatenaDate": "2026-12-16T19:25:30Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -289,14 +303,14 @@
     "title": "子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒",
     "url": "https://togetter.com/li/2784857",
     "domain": "togetter.com",
-    "count": 40,
+    "count": 42,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2784857",
     "screenshot": "https://s.tgstc.com/ogp3/8a754f26de7bc9e28cf0ad213a33ac36-1200x630.jpeg",
     "description": "小学生の頃は水銀が憧れの物質で中学生の頃は温度計とか傾斜スイッチを割りまくって掻き集めて大学生でやっと試薬として買えるようになったけど、別にヤフオクに無限に落ちてる旧式血圧計をポチれば1個あたり50g程度の水銀が入手できるんよな。もっと早く知りたかった。 我が家の水銀1900グラム。 pic.x.com/zRXmJjHaYY x.com/ohmagatoxin330… 多摩科技9期ET→薬学部生命創薬科学科→再受験/専門:薬品化学,有機合成化学/元素,薬毒物,宝石鉱物,博物,オカルト,ホラー映画,犬,猫/モラトリアム人間/Shojinmeat Project培地添加物/巨人の肩で車輪の再発明…",
     "hatenaDate": "2026-12-16T20:09:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -310,7 +324,7 @@
     "hatenaDate": "2026-12-16T11:50:01Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -318,14 +332,14 @@
     "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog",
     "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
     "domain": "engineers.ntt.com",
-    "count": 63,
+    "count": 66,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt.com/entry/202612-chisaka/entry",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/657037c0e9c0c0b235130fe5cddf9e40675ef8f0/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035355736734",
     "description": "この記事は、NTT docomo Business Advent Calendar 2026 16日目の記事です。 スクラムの振り返り（スプリントレトロスペクティブ）でファシリテーターを任されて8か月。「自分が議論を進めなきゃ」という思い込みを手放し、「次のアクションを決める」ことを会議のゴールに据えたことで、議論がうまく回り始めました。若手エンジニアの視点から、実践して効果のあった工夫を紹介します。 こんにちは。イノベーションセンター テクノロジー部門Applied Security Implementationプロジェクト（ASI PJ）の千坂です。 ASI PJではAttack Sur…",
     "hatenaDate": "2026-12-16T03:25:53Z",
     "users": [],
     "firstSeenAt": "2026-12-17T08:00:16.325776+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -339,21 +353,21 @@
     "hatenaDate": "2026-12-16T03:28:56Z",
     "users": [],
     "firstSeenAt": "2026-12-17T07:30:09.000089+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
     "url": "https://ascii.jp/elem/000/004/455/4455142/",
     "domain": "ascii.jp",
-    "count": 141,
+    "count": 151,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/455/4455142/",
     "screenshot": "https://ascii.jp/img/2026/12/16/4566018/xl/7e04923f8b716a8a.png?20200122",
     "description": "AIにパソコンの操作を任せられるGeminiの機能が、日本でも無料で使えるようになる。グーグルは12月15日（米国時間）、MacおよびWindows向けのGeminiアプリのアップデートを発表した。Mac版ではApple純正アプリとの連携にも対応するなど、大幅な機能強化が図られている。 11月登場時には有料プラン向けに提供されていたMac版Geminiのパソコン操作機能が、日本、米国、インド、韓国の4カ国で無料ユーザーにも順次開放されることになった。対象は18歳以上の個人用Googleアカウントで、対応言語は英語。 PDFに記載された製品情報をもとにウェブサイトで見積もりを取ったり、画像編集…",
     "hatenaDate": "2026-12-16T08:14:33Z",
     "users": [],
     "firstSeenAt": "2026-12-17T07:15:14.607430+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
@@ -367,35 +381,35 @@
     "hatenaDate": "2026-12-16T14:42:38Z",
     "users": [],
     "firstSeenAt": "2026-12-17T06:00:17.185668+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え　表示再開のめど示さず",
     "url": "https://japan.cnet.com/article/35256480/",
     "domain": "japan.cnet.com",
-    "count": 35,
+    "count": 36,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256480/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/16/fefcc553825e4f51c3b94ac11633e77c/image4.jpg",
     "description": "GMOインターネットは12月16日、「お名前.com レンタルサーバー」と「ConoHa WING」で、同日午後6時時点でも利用者のWebサイトを閲覧できない状態が続いていると発表した。不正アクセスを受けてWebサーバーを停止してから3日以上が経過したが、Webサイトの表示再開のめどは立っていない。メールの送受信はすでに復旧した。 同社は12日午後7時50分ごろ、「お名前.com レンタルサーバー」の一部で不正アクセスの可能性を検知した。翌13日午後1時20分ごろに不正アクセスを確認し、被害の拡大を防ぐため、両サービスの全Webサーバーを停止した。「お名前.com レンタルサーバー」では「ベ…",
     "hatenaDate": "2026-12-16T12:05:44Z",
     "users": [],
     "firstSeenAt": "2026-12-17T05:45:13.176784+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
     "url": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 60,
+    "count": 61,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2165421.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2165/421/001.jpg",
     "description": "Googleは15日、意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始した。Google AI StudioのGemini Decisions APIや、Google Cloudの「Gemini for business」のパブリックプレビューで利用できる。料金は入力100万トークンあたり0.10ドル(約16円、1ドル=約162円換算)、出力トークンは無料。 Gemini Decision 2は、入力データと質問を受け取り、選択肢の確率スコアを1ステップで返すモデル。テキスト、画像、音声、動画、PDFに対応し、1つの入力に対して数百のYes/No、多肢選択、ルー…",
     "hatenaDate": "2026-12-16T09:15:31Z",
     "users": [],
     "firstSeenAt": "2026-12-17T05:45:13.176784+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -446,14 +460,14 @@
     "title": "AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ",
     "url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
     "domain": "tjo.hatenablog.com",
-    "count": 85,
+    "count": 87,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tjo.hatenablog.com/entry/2026/12/16/180000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/6e435bf5364adca497cf6167471db2d8ef3aea57/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FT%2FTJO%2F20261215%2F20261215003028.jpg",
     "description": "今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと思う こんなことを呟いたら微妙に伸びてしまったので、方針転換して「AIエージェント時代に自分が何をやっているか」を、年末の振り返りも兼ねて書いていこうかと思い…",
     "hatenaDate": "2026-12-16T10:09:49Z",
     "users": [],
     "firstSeenAt": "2026-12-17T00:30:19.729905+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -668,7 +682,7 @@
     "hatenaDate": "2026-12-16T08:26:21Z",
     "users": [],
     "firstSeenAt": "2026-12-16T22:00:12.802289+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1056,14 +1070,14 @@
     "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
     "url": "https://type.jp/et/feature/32323/",
     "domain": "type.jp",
-    "count": 540,
+    "count": 541,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/type.jp/et/feature/32323/",
     "screenshot": "https://type.jp/et/feature/wp-content/uploads/2026/12/Matz_EXvibecoding.jpg",
     "description": "人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRubyのコンパイラを開発するにあたって、自分では1行もコードを書いていない。AIが書いたコードさえ、ほとんど読んでいないという。 しかし、AIに開発を任せた先で、まつもとさんは新たな問題に直面した。1日に520件ものIssueやプルリクエストが寄せられ、人間の処理能力が追い付かなくなったのだ。 AIがコードを書き、そのチェックや受け入れまで担うようになったとき、エンジニアは何をするべきなのか。そして、ソフトウエア開発の楽しさはどこにあるのか。 自ら「エクストリームバイブコーディング」と称す…",
     "hatenaDate": "2026-12-16T05:23:29Z",
     "users": [],
     "firstSeenAt": "2026-12-16T17:00:09.063699+09:00",
-    "lastSeenAt": "2026-12-17T11:00:07.307307+09:00",
+    "lastSeenAt": "2026-12-17T11:15:17.801228+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4356,19 +4370,5 @@
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "食べログAndroidアプリの Android17（APIレベル37）への対応について - Tabelog Tech Blog",
-    "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261214",
-    "domain": "tech-blog.tabelog.com",
-    "count": 5,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/tech-blog.tabelog.com/entry/advent-calendar-20261214",
-    "screenshot": "https://cdn.image.st-hatena.com/image/scale/29f9770a37b72d934776d4f26960d596abcac24e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261210%2F20261210101552.jpg",
-    "description": "こんにちは。食べログでAndroidアプリのテックリードをしている sada です。 普段は食べログAndroidアプリのリアーキテクチャ、自動テスト環境整備、開発基盤のアップデートなどを担当しています。 毎年この時期になると、Androidアプリ開発者は新しいAndroid OSへの対応に追われているのではないでしょうか？ 食べログAndroidアプリでは、これまで毎年アドベントカレンダーでAndroid OSのアップデート対応についてご紹介してきました。 昨年はAndroid16対応が小規模だったためお休みし、食べログ20周年にあわせて食べログAndroidアプリ開発の14年という記事を…",
-    "hatenaDate": "2026-12-14T00:42:06Z",
-    "users": [],
-    "firstSeenAt": "2026-12-14T12:15:12.511992+09:00",
-    "lastSeenAt": "2026-12-14T12:30:21.278690+09:00",
-    "descriptionSource": "body"
   }
 ]
