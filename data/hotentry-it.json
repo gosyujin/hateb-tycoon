@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-17T23:03:49Z",
     "users": [],
     "firstSeenAt": "2026-12-19T05:30:05.342713+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -18,14 +18,14 @@
     "title": "Claude Codeの2026年の振り返りと、2027年の展望",
     "url": "https://speakerdeck.com/oikon48/claude-code-2026-2027",
     "domain": "speakerdeck.com",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/oikon48/claude-code-2026-2027",
     "screenshot": "https://files.speakerdeck.com/presentations/888e92c989d349bcbd2848d93fa7ef36/slide_0.jpg?41812462",
     "description": "Oikonさんと振り返る！2026年のClaude Codeと、 2027年の備え https://findy.connpass.com/event/414147/ Claude Codeの 2026年の振り返りと、 2027年の展望 Oikon #claudecode_findy @oikon48 2026 / 12 自己紹介 ― Software Engineer / 個人開発 ― Xとブログで Claude Code について発信 Oikon ― 『Claude Code実践入門』（SBクリエイティブ） @oikon48 ― 『Claude Code実践レシピ集』（技術評論社） 今回の…",
     "hatenaDate": "2026-12-18T04:20:37Z",
     "users": [],
     "firstSeenAt": "2026-12-19T01:00:14.948949+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -39,7 +39,7 @@
     "hatenaDate": "2026-12-18T00:55:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T00:44:29.896524+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,21 +53,21 @@
     "hatenaDate": "2026-12-18T13:44:05Z",
     "users": [],
     "firstSeenAt": "2026-12-19T00:30:16.758968+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
     "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
     "domain": "zenn.dev",
-    "count": 24,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/atamaplus/articles/04f7cca0ef37b0",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--N7wQ5TbP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520Projects%25E3%2581%25AB%25E3%2581%2599%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25AE%25E4%25BD%259C%25E6%25A5%25AD%25E3%2582%2592%25E7%25A7%25BB%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%259F%25E3%2583%258A%25E3%2583%25AB%25E3%2581%25A7Claude%2520Code%25E3%2582%2592%25E8%25B5%25B7%25E5%258B%2595%25E3%2581%2597%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yutake27%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RjOTM3M2I1YWUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:atama%2520plus%2520techblog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyNTc2ZTM0OTQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "最近、Claude CodeのProjectsがTeamプランでも使えるようになりました[1]。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使っていたのですが、Projectsのおかげでほぼすべての作業がクラウドでできるようになりました。この記事では、どんなところを気に入っているかを書きます。 Projectsは、指示、メモリ、ファイル、リポジトリを「プロジェクト」という単位でまとめ、その…",
     "hatenaDate": "2026-12-18T13:07:33Z",
     "users": [],
     "firstSeenAt": "2026-12-19T00:15:18.448372+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -76,28 +76,28 @@
     "title": "事務職437万人余剰、AI人材339万人不足　人手不足より深刻な人材ミスマッチ",
     "url": "https://business.nikkei.com/atcl/gen/19/00800/120700057/",
     "domain": "business.nikkei.com",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/business.nikkei.com/atcl/gen/19/00800/120700057/",
     "screenshot": "https://business.nikkei.com/atcl/gen/19/00800/120700057/fb.jpg",
     "description": "人工知能（AI）の普及と人口減少が進む日本では、人手不足よりも人材のミスマッチが深刻な課題となる。経済産業省の推計では、2040年に事務職が437万人余る一方で、AIやロボットの利活用を担う人材は339万人不足する見通しだ。人材は石油のようには備蓄できず、新たな世代の成長を待つ時間もない。国家が環境変化に適応するためには、働く大人のリスキリング（学び直し）やリカレント教育を通じて人材の流れを円滑にする必要がある。情報や資金、技術よりもはるかに遅い「人材の流れ」こそ、AI時代の国家競争力を左右する鍵になる。 政治的イデオロギーや人種・民族の違いなど多方面で分断が進む時代、経済と安全保障を分ける…",
     "hatenaDate": "2026-12-17T15:09:59Z",
     "users": [],
     "firstSeenAt": "2026-12-19T00:00:13.320088+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】",
     "url": "https://av.watch.impress.co.jp/docs/series/rt/2165075.html",
     "domain": "av.watch.impress.co.jp",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/av.watch.impress.co.jp/docs/series/rt/2165075.html",
     "screenshot": "https://av.watch.impress.co.jp/img/avw/list/2165/075/title.jpg",
     "description": "ソニーが小型の空間再現ディスプレイを発売した。「ELF-MN1」がそれだ。出荷は12月11日より始まっているが、初回分は人気の集中により、すでに品薄となっているようだ。市場想定価格は54,000円前後。 ソニー、6インチの小型“空間再現ディスプレイ”。PC/スマホとUSB-C接続でお手軽裸眼3D ソニーが空間再現ディスプレイ初代機「ELF-SR1」を発売したのは2020年10月のことだ。その話は僚誌・Impress Watchの連載で記事にしている。 あれから6年が経過した。ソニー内での「空間」関係技術とビジネスには「XYN」のブランドがつき、主に映像制作支援を軸にビジネスが始まっている。そ…",
     "hatenaDate": "2026-12-18T01:51:07Z",
     "users": [],
     "firstSeenAt": "2026-12-18T23:30:20.812778+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,63 +111,63 @@
     "hatenaDate": "2026-12-18T11:48:45Z",
     "users": [],
     "firstSeenAt": "2026-12-18T23:00:33.848790+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』／Oracleの公式声明ではないが……期待できそう【やじうまの杜】",
     "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 26,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2166/091/virtualbox.jpg",
     "description": "「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』 「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。 「VirtualBox」の元開発メンバーによる新名称での存続検討を伝えるAlexander Eichner氏のコメント（GitHubより） 開発の先行きが危ぶまれている「Oracle VM VirtualBox」で、プロジェクトをフォーク（派生・分岐）する動きがあるようだ。長く「VirtualBox」の開発に携わってきたAlexander Eichner氏が12月17日（日本時間）、「GitHub」のイシューに寄せた…",
     "hatenaDate": "2026-12-18T10:58:14Z",
     "users": [],
     "firstSeenAt": "2026-12-18T22:15:16.521400+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
     "domain": "atmarkit.itmedia.co.jp",
-    "count": 24,
+    "count": 25,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
     "screenshot": "https://image.itmedia.co.jp/ait/articles/2612/18/cover_news055.jpg",
     "description": "年末年始に振り返る2026年ニュース Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。 目前の課題解決、緊急の障害対応など、IT部門の日常は非常に多忙。そうした中で、「中長期的な視点を持とう」「攻めと守りを両立せよ」「ビジネスに貢献せよ」「漏えいしていないのか」などと言われても、なかなか難しいものです。それならば、せめて年末年始の間だけでも今年の振り返りをしてみてはいかがでしょうか。ここでは、この冬に…",
     "hatenaDate": "2026-12-18T02:11:49Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:45:17.170683+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ | NHKニュース",
     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
     "domain": "news.web.nhk",
-    "count": 60,
+    "count": 62,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261218de93978",
     "screenshot": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93978/20261218de93978_E0000290722_1_l.jpg",
     "description": "JUST IN【速報中】「北海道・三陸沖後発地震注意情報」発表 気象庁(00:27) JUST IN【速報中】「北海道・三陸沖後発地震注意情報」発表 気象庁(00:27) ファミリーマートは、スマートフォンのアプリで登録した写真や書類などを店舗のコピー機で印刷できるサービスが不正アクセスを受け、36万件あまりの印刷データが漏えいしたおそれがあると発表しました。",
     "hatenaDate": "2026-12-18T11:33:36Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:30:20.488012+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
     "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
     "domain": "zenn.dev",
-    "count": 29,
+    "count": 30,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--8NflF98B--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E8%25AA%258D%25E7%259F%25A5%25E8%25B2%25A0%25E8%258D%25B7%25E3%2582%2592%25E4%25B8%258B%25E3%2581%2592%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E8%2587%25AA%25E5%2588%2586%25E3%2581%258C%25E3%2582%2584%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E5%25B7%25A5%25E5%25A4%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:choimake%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MwYTQzYjhhZjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 最初は自分も、AIが出力したドキュメントやコード、調査結果を直接読んでいました。ただ、そのまま読んでも99.9%くらい頭に入ってきま…",
     "hatenaDate": "2026-12-18T08:05:40Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:30:20.488012+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -181,7 +181,7 @@
     "hatenaDate": "2026-12-18T09:43:00Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:30:20.488012+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -209,7 +209,7 @@
     "hatenaDate": "2026-12-18T09:19:16Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:15:31.068774+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -223,7 +223,7 @@
     "hatenaDate": "2026-12-18T01:45:07Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:00:22.536820+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -238,7 +238,7 @@
     "hatenaDate": "2026-12-18T04:44:45Z",
     "users": [],
     "firstSeenAt": "2026-12-18T20:45:18.067157+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -252,7 +252,7 @@
     "hatenaDate": "2026-12-18T06:07:37Z",
     "users": [],
     "firstSeenAt": "2026-12-18T20:15:24.659857+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -280,7 +280,7 @@
     "hatenaDate": "2026-12-17T13:58:44Z",
     "users": [],
     "firstSeenAt": "2026-12-18T19:45:19.489563+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -301,14 +301,14 @@
     "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
     "url": "https://ascii.jp/elem/000/004/462/4462158/",
     "domain": "ascii.jp",
-    "count": 130,
+    "count": 132,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/462/4462158/",
     "screenshot": "https://ascii.jp/img/2026/12/18/4567341/xl/54b373f658dc69b3.png?20200122",
     "description": "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力する機能。1Passwordのロックを解除した状態で悪意のあるWebサイトを開くと、保存している氏名やメールアドレス、クレジットカード番号の最初と最後の4桁を読み取られる恐れがあった。ユーザーが自動入力機能を使わなくても、Webサイトを開くだけで情報を取得される可能性…",
     "hatenaDate": "2026-12-18T07:42:34Z",
     "users": [],
     "firstSeenAt": "2026-12-18T19:15:26.178897+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -338,7 +338,7 @@
     "hatenaDate": "2026-12-18T08:25:01Z",
     "users": [],
     "firstSeenAt": "2026-12-18T19:00:29.324946+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -352,7 +352,7 @@
     "hatenaDate": "2026-12-18T09:02:09Z",
     "users": [],
     "firstSeenAt": "2026-12-18T18:45:24.650888+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -380,7 +380,7 @@
     "hatenaDate": "2026-12-18T08:07:37Z",
     "users": [],
     "firstSeenAt": "2026-12-18T18:30:24.926854+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -408,7 +408,7 @@
     "hatenaDate": "2026-12-18T08:33:33Z",
     "users": [],
     "firstSeenAt": "2026-12-18T18:15:18.408508+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body"
   },
   {
@@ -443,14 +443,14 @@
     "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
     "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 142,
+    "count": 143,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/news/2166125.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2166/125/1.png",
     "description": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい 東日本旅客鉄道株式会社（JR東日本）は12月18日、きっぷ予約サービス「えきねっと」への不正アクセスにより、一部利用者の「JRE ID」が第三者に漏えいしたと発表した。 JRE IDは、JR東日本グループのオンラインサービスで利用できる共通ID。漏えいしたのは、1万3336人のJRE IDとして登録されたメールアドレスまたは利用者が設定した任意の文字列。氏名、住所、電話番号、クレジットカード情報、えきねっとユーザーID、パスワードなどの漏えいは確認されていないという。 JRE IDの利用者は、えきねっと公式サ…",
     "hatenaDate": "2026-12-18T08:08:13Z",
     "users": [],
     "firstSeenAt": "2026-12-18T17:45:26.919767+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -522,7 +522,7 @@
     "hatenaDate": "2026-12-18T07:38:26Z",
     "users": [],
     "firstSeenAt": "2026-12-18T17:30:18.336184+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -594,7 +594,7 @@
     "hatenaDate": "2026-12-18T05:48:25Z",
     "users": [],
     "firstSeenAt": "2026-12-18T16:15:31.455415+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -624,7 +624,7 @@
     "hatenaDate": "2026-12-18T05:51:27Z",
     "users": [],
     "firstSeenAt": "2026-12-18T16:00:15.828256+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -633,14 +633,14 @@
     "title": "2026年のローカルLLMまとめ - きしだのHatena",
     "url": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
     "domain": "nowokay.hatenablog.com",
-    "count": 234,
+    "count": 237,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nowokay.hatenablog.com/entry/2026/12/18/030822",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/a82ce1777a8c5c1384ee9dfe738adc4c9a76189c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnowokay%2F20261218%2F20261218030700.png",
     "description": "今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けになって、そして実行環境の最適化もはじまり、小さいハードウェアでもサイズの小さいタスクであれば十分に可能、大きいハードウェアならハードウェアの大きさに応じて可能というふうになっています。 2023年からの3年でおうちで動くLLMはどう変わったか - きしだのHatena 今年ローカルLLMで使われるようになった技術的には次のようなものが挙げられます。 3月のQwen3.5ではエージェントでぜんぜん使えなかったのが、4月のQw…",
     "hatenaDate": "2026-12-17T19:44:12Z",
     "users": [],
     "firstSeenAt": "2026-12-18T15:30:15.869433+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -726,7 +726,7 @@
     "hatenaDate": "2026-12-18T02:41:55Z",
     "users": [],
     "firstSeenAt": "2026-12-18T13:45:17.086286+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -784,7 +784,7 @@
     "hatenaDate": "2026-12-17T22:02:40Z",
     "users": [],
     "firstSeenAt": "2026-12-18T12:30:14.568411+09:00",
-    "lastSeenAt": "2026-12-19T06:00:20.012245+09:00",
+    "lastSeenAt": "2026-12-19T06:15:18.018791+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
