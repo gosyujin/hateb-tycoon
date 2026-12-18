@@ -3,14 +3,14 @@
     "title": "サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS",
     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
     "domain": "www.itmedia.co.jp",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/18/2000004197/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004197/10015282/2048",
     "description": "「.jp」ドメインを管理する日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。対象の中に、人命や重要インフラなどに重大な影響を及ぼしかねない証明書が混じっている可能性があることを踏まえ、利用状況を精査するための延期だという。 サーバ証明書は、接続先のWebサイトが本物だと示し、通信を暗号化するために使う。発端は、セコム子会社のセコムトラストシステムズが運用する証明書の発行システムで、証明書ごとに割り当てるシリアル番号を第三者が予測できる不備が見つかったことだ。 「Firefox」を手掛ける米Mozillaが業…",
     "hatenaDate": "2026-12-18T11:48:45Z",
     "users": [],
     "firstSeenAt": "2026-12-18T23:00:33.848790+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +24,7 @@
     "hatenaDate": "2026-12-18T10:58:14Z",
     "users": [],
     "firstSeenAt": "2026-12-18T22:15:16.521400+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +38,7 @@
     "hatenaDate": "2026-12-18T02:11:49Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:45:17.170683+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-12-18T11:33:36Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:30:20.488012+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +66,7 @@
     "hatenaDate": "2026-12-18T08:05:40Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:30:20.488012+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,7 +80,7 @@
     "hatenaDate": "2026-12-18T09:43:00Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:30:20.488012+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,21 +108,21 @@
     "hatenaDate": "2026-12-18T09:19:16Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:15:31.068774+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Terraform Monorepo: How to Structure Code and State",
     "url": "https://stategraph.com/blog/terraform-monorepo",
     "domain": "stategraph.com",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/stategraph.com/blog/terraform-monorepo",
     "screenshot": null,
     "description": "Say you have a repository that holds multiple Terraform root modules, a shared VPC module that three of them consume, and a pull request that sets out to add autoscaling support to a service module. The diff is forty lines of HCL, which the reviewer approves, but nobody on the thread can say whic...",
     "hatenaDate": "2026-12-18T01:45:07Z",
     "users": [],
     "firstSeenAt": "2026-12-18T21:00:22.536820+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -137,7 +137,7 @@
     "hatenaDate": "2026-12-18T04:44:45Z",
     "users": [],
     "firstSeenAt": "2026-12-18T20:45:18.067157+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -151,7 +151,7 @@
     "hatenaDate": "2026-12-18T06:07:37Z",
     "users": [],
     "firstSeenAt": "2026-12-18T20:15:24.659857+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -172,14 +172,14 @@
     "title": "東大、Linuxのプログラム読み込みを最大11倍に高速化　WindowsやmacOSの技術を導入",
     "url": "https://xenospectrum.com/linux-program-loading-11x-glibc/",
     "domain": "xenospectrum.com",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/xenospectrum.com/linux-program-loading-11x-glibc/",
     "screenshot": "https://media.xenospectrum.com/linux_program_loading_page_in_linking_dffc2f7d67.webp",
     "description": "東京大学の植山類氏と同大学大学院情報理工学系研究科教授の品川高廣氏は2026年12月15日、Linuxでプログラムの読み込みを2.7〜11倍に高速化する手法を開発し、論文をarXivに公開した。FFmpegではプログラム本体の処理が始まるまでの時間が104ミリ秒から20ミリ秒に、Blenderでは317ミリ秒から64ミリ秒に短縮された。植山氏は高速リンカ「mold」の作者として知られる。 高速化の柱となったのは、WindowsやmacOS、Solarisが以前から採用してきた3つの仕組みだ。これらをLinuxに導入することで、セキュリティ機能を維持したまま、プログラムの起動時に繰り返していた…",
     "hatenaDate": "2026-12-17T13:58:44Z",
     "users": [],
     "firstSeenAt": "2026-12-18T19:45:19.489563+09:00",
-    "lastSeenAt": "2026-12-18T22:45:18.738224+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -200,14 +200,14 @@
     "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
     "url": "https://ascii.jp/elem/000/004/462/4462158/",
     "domain": "ascii.jp",
-    "count": 64,
+    "count": 70,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/462/4462158/",
     "screenshot": "https://ascii.jp/img/2026/12/18/4567341/xl/54b373f658dc69b3.png?20200122",
     "description": "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力する機能。1Passwordのロックを解除した状態で悪意のあるWebサイトを開くと、保存している氏名やメールアドレス、クレジットカード番号の最初と最後の4桁を読み取られる恐れがあった。ユーザーが自動入力機能を使わなくても、Webサイトを開くだけで情報を取得される可能性…",
     "hatenaDate": "2026-12-18T07:42:34Z",
     "users": [],
     "firstSeenAt": "2026-12-18T19:15:26.178897+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -230,14 +230,14 @@
     "title": "デザインハーネスの設計パターン｜こぎそ",
     "url": "https://note.com/kgsi/n/n39ef074ef515",
     "domain": "note.com",
-    "count": 26,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/kgsi/n/n39ef074ef515",
     "screenshot": "https://assets.st-note.com/production/uploads/images/351613851/rectangle_large_type_2_e52dc0e56fd770468b9241fd4f62e752.png?fit=bounds&quality=85&width=1280",
     "description": "デザインハーネスという定義自体は広がってきたものの、実際の設計パターンの解説はまだ十分とは言えず、最近よくこの質問を受けます。デザインハーネスは、AIの出力品質を保つために「制約する・コンテキストを渡す・検証する・フィードバックする」の4層で組む仕組みを指します。 デザインハーネス | デザインにおけるハーネスエンジニアリング | Design Harness デザインハーネスとは、AIエージェントの力を人の判断で御しながら、デザインプロセスを前に進めるための考え方。制約・文脈・検 design-harness.com ただ、DESIGN.mdに方針を書く話も、Lintで機械的に止める話も、…",
     "hatenaDate": "2026-12-18T08:25:01Z",
     "users": [],
     "firstSeenAt": "2026-12-18T19:00:29.324946+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -251,7 +251,7 @@
     "hatenaDate": "2026-12-18T09:02:09Z",
     "users": [],
     "firstSeenAt": "2026-12-18T18:45:24.650888+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -279,7 +279,7 @@
     "hatenaDate": "2026-12-18T08:07:37Z",
     "users": [],
     "firstSeenAt": "2026-12-18T18:30:24.926854+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -300,14 +300,14 @@
     "title": "PHP脆弱性で即日終了したゲーム「ワールドクエスト」　運営者に聞いた当時の葛藤──決断までの20分",
     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
     "domain": "www.itmedia.co.jp",
-    "count": 28,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/18/2000004113/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004113/10015037/2048",
     "description": "（1/2 ページ） 10月21日、Webサイトで広く使われるプログラミング言語「PHP」に深刻な脆弱性が見つかり、国内の多くのWebサービスやゲームが相次いで緊急メンテナンスに入った。各社が修正版の適用を急ぐ中、2011年に始まった旅行ゲーム「ワールドクエスト」は、その日のうちにサービスの終了を決めた。 なぜ修正ではなく終了を選んだのか、理由をワールドクエストを運営するマナブ・イガラシ（東京都渋谷区）の五十嵐学社長に聞いた。 即日でのサービス終了を伝えたワールドクエスト公式Xの投稿（出典：ワールドクエスト公式X） ワールドクエストは、世界旅行をテーマにしたブラウザゲームだ。民族衣装などで着飾…",
     "hatenaDate": "2026-12-18T08:33:33Z",
     "users": [],
     "firstSeenAt": "2026-12-18T18:15:18.408508+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -342,14 +342,14 @@
     "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
     "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 103,
+    "count": 104,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/news/2166125.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2166/125/1.png",
     "description": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい 東日本旅客鉄道株式会社（JR東日本）は12月18日、きっぷ予約サービス「えきねっと」への不正アクセスにより、一部利用者の「JRE ID」が第三者に漏えいしたと発表した。 JRE IDは、JR東日本グループのオンラインサービスで利用できる共通ID。漏えいしたのは、1万3336人のJRE IDとして登録されたメールアドレスまたは利用者が設定した任意の文字列。氏名、住所、電話番号、クレジットカード情報、えきねっとユーザーID、パスワードなどの漏えいは確認されていないという。 JRE IDの利用者は、えきねっと公式サ…",
     "hatenaDate": "2026-12-18T08:08:13Z",
     "users": [],
     "firstSeenAt": "2026-12-18T17:45:26.919767+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -421,7 +421,7 @@
     "hatenaDate": "2026-12-18T07:38:26Z",
     "users": [],
     "firstSeenAt": "2026-12-18T17:30:18.336184+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -486,14 +486,14 @@
     "title": "年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
     "domain": "www.itmedia.co.jp",
-    "count": 104,
+    "count": 105,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/18/2000004180/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004180/10015230/2048",
     "description": "2026年後半は、サイバー攻撃による情報漏えいが激増している他、AIなどによってプログラムの脆弱性が次々に発見され、セキュリティ対策が企業の大きな課題になっている。 こうした状況を受け、年末年始の休暇中にWebサービスを予防的に止める「計画停止」を発表する企業や団体が相次いでいる。 計画停止を予定している顔ぶれは、求人サービスからECサイト、公的機関まで幅広い。 「昨今のセキュリティ事情と年末年始の運用体制を踏まえ、利用者の情報を保護するため」と説明。予防措置であり、Forkwellで不正アクセスが確認されたことによるものではないと説明している。 クオカードも12月17日、セキュリティ対策の…",
     "hatenaDate": "2026-12-18T05:48:25Z",
     "users": [],
     "firstSeenAt": "2026-12-18T16:15:31.455415+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -523,7 +523,7 @@
     "hatenaDate": "2026-12-18T05:51:27Z",
     "users": [],
     "firstSeenAt": "2026-12-18T16:00:15.828256+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -532,14 +532,14 @@
     "title": "2026年のローカルLLMまとめ - きしだのHatena",
     "url": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
     "domain": "nowokay.hatenablog.com",
-    "count": 141,
+    "count": 150,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nowokay.hatenablog.com/entry/2026/12/18/030822",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/a82ce1777a8c5c1384ee9dfe738adc4c9a76189c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnowokay%2F20261218%2F20261218030700.png",
     "description": "今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けになって、そして実行環境の最適化もはじまり、小さいハードウェアでもサイズの小さいタスクであれば十分に可能、大きいハードウェアならハードウェアの大きさに応じて可能というふうになっています。 2023年からの3年でおうちで動くLLMはどう変わったか - きしだのHatena 今年ローカルLLMで使われるようになった技術的には次のようなものが挙げられます。 3月のQwen3.5ではエージェントでぜんぜん使えなかったのが、4月のQw…",
     "hatenaDate": "2026-12-17T19:44:12Z",
     "users": [],
     "firstSeenAt": "2026-12-18T15:30:15.869433+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -569,7 +569,7 @@
     "hatenaDate": "2026-12-18T03:44:20Z",
     "users": [],
     "firstSeenAt": "2026-12-18T14:45:28.674774+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -583,7 +583,7 @@
     "hatenaDate": "2026-12-17T17:08:19Z",
     "users": [],
     "firstSeenAt": "2026-12-18T14:30:12.901561+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
@@ -625,7 +625,7 @@
     "hatenaDate": "2026-12-18T02:41:55Z",
     "users": [],
     "firstSeenAt": "2026-12-18T13:45:17.086286+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -683,7 +683,7 @@
     "hatenaDate": "2026-12-17T22:02:40Z",
     "users": [],
     "firstSeenAt": "2026-12-18T12:30:14.568411+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -699,7 +699,7 @@
     "hatenaDate": "2026-12-17T21:35:18Z",
     "users": [],
     "firstSeenAt": "2026-12-18T12:30:14.568411+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -914,7 +914,7 @@
     "hatenaDate": "2026-12-17T23:15:11Z",
     "users": [],
     "firstSeenAt": "2026-12-18T10:30:19.176173+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -930,7 +930,7 @@
     "hatenaDate": "2026-12-18T00:50:37Z",
     "users": [],
     "firstSeenAt": "2026-12-18T10:30:19.176173+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1069,14 +1069,14 @@
     "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
     "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
     "domain": "zenn.dev",
-    "count": 137,
+    "count": 138,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nanasess/articles/cloudflare-mcp-claude",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--QNdwoQuV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cloudflare%2520%25E5%2585%25AC%25E5%25BC%258F%2520MCP%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2582%2592%2520Claude%2520%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A7%25E3%2580%2581%25E4%25B8%258D%25E6%25AD%25A3%25E3%2582%25A2%25E3%2582%25AF%25E3%2582%25BB%25E3%2582%25B9%25E3%2581%25AE%25E8%25AA%25BF%25E6%259F%25BB%25E3%2582%2592%25E4%25B8%2580%25E5%25BA%25A6%25E3%2581%25AE%25E8%25B3%25AA%25E5%2595%258F%25E3%2581%25A7%25E6%25B8%2588%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kentaro%2520Ohkouchi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU3ZTBiYjEwMDcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来していた調査が、一度の質問で済むようになりました。 この記事では、Cloudflare の MCP サーバーの種類を整理したうえで、Claude への導入手順と実際の使用例を紹介します。 同じ MCP…",
     "hatenaDate": "2026-12-17T16:29:41Z",
     "users": [],
     "firstSeenAt": "2026-12-18T09:15:12.610698+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1161,14 +1161,14 @@
     "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
     "domain": "www.techno-edge.net",
-    "count": 436,
+    "count": 438,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/17/6049.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/37014.jpg",
     "description": "デジタル庁は12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック」（DS-930）を公表しました。作業の多くをAIコーディングエージェントに担わせ、人間が成果を確認・判断する開発を「AI駆動開発」と定義し、行政機関の職員と受託事業者向けに考え方と具体的な手順をまとめています。 ガイドブックは基本方針として、セキュリティ・プライバシーと法令遵守を最優先とする「安全第一」、AIが作業を担っても検証結果と重要な事項は人間が確認し、最終判断と責任は人間が負う「人間中心」、AIを使っても政府システムとして求められる品質を保つ「品質志向」、知見を組織で蓄積・共有…",
     "hatenaDate": "2026-12-17T08:19:20Z",
     "users": [],
     "firstSeenAt": "2026-12-18T07:30:14.858608+09:00",
-    "lastSeenAt": "2026-12-18T23:00:33.848790+09:00",
+    "lastSeenAt": "2026-12-18T23:15:37.169324+09:00",
     "descriptionSource": "body"
   },
   {
