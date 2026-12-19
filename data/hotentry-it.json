@@ -3,42 +3,42 @@
     "title": "SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明（ビジネス＋IT） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
     "domain": "news.yahoo.co.jp",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00189462-biz_plus-000-1-view.jpg?exp=10800",
     "description": "SBIネオバンキングシステムは12月18日、金融機関向けバンキングアプリへの不正アクセスの原因が、アプリ基盤「Volt MX Development Platform」の脆弱性だったと明らかにした。同日8時ごろから提供先13行すべてのアプリを停止しており、複数の地銀が氏名や口座番号などの漏えいの可能性を公表している。 SBIネオバンキングシステムは12月18日、金融機関向けに提供するバンキングアプリへの不正アクセスについて、原因がアプリ基盤「Volt MX Development Platform」（以下Volt MX）の脆弱性だったと明らかにした。同日8時ごろから、提供先13行すべてのアプ…",
     "hatenaDate": "2026-12-19T15:23:00Z",
     "users": [],
     "firstSeenAt": "2026-12-20T07:00:31.102208+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "1.PostgreSQLでデータレイク！？2026年現在の状況を確認する",
     "url": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
     "domain": "zenn.dev",
-    "count": 10,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s---FX9JTlc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:1.PostgreSQL%25E3%2581%25A7%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25AF%25EF%25BC%2581%25EF%25BC%259F2026%25E5%25B9%25B4%25E7%258F%25BE%25E5%259C%25A8%25E3%2581%25AE%25E7%258A%25B6%25E6%25B3%2581%25E3%2582%2592%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2593%25E3%2581%25B0%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1ZjRhYzE4MTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:NTT%2520DATA%2520TECH%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVmM2YwZjM3ZjguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "クリスマスも近づいてきたが、皆さんには欲しいプレゼントがあるだろうか。私は20年以上前から「何にでも使えて、無限にスケールするデータベースが欲しい」と願っているが、もちろんそれは叶っていない。 データベース技術は飛躍的に進歩しており、十数年で扱えるデータの種類や規模は圧倒的に大きくなった。かつては1TBにもいかないサイズで悲鳴をあげていたが、今ではペタバイトやそれを超えるサイズまで扱えるデータベースも珍しくはない。 扱えるデータの種類も大きく進化した。私が主に使うPostgreSQLでは、かつてスキーマが固定されており柔軟性がないと言われていたが、今ではJSONやベクトルなど多くのデータ型を…",
     "hatenaDate": "2026-12-19T01:02:07Z",
     "users": [],
     "firstSeenAt": "2026-12-20T06:15:16.326949+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ダイソーで550円の「Type-C充電池」は実用的か？　USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果",
     "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
     "domain": "www.itmedia.co.jp",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
     "screenshot": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news012.jpg",
     "description": "格安雑貨店のガジェットを試す 最近、いわゆる「100円ショップ」など格安雑貨店でスマートフォンやPCを便利に使えるアクセサリー類がよく販売されている。その“実力”はいかほどのものか……？ 今回はダイソーにおいて1本550円で販売されている「単3形 Type-C充電池 リチウムイオンバッテリー」（磁気研究所製）を試した。 実は本製品、ITmedia Mobileでも過去に取り上げたことがある。ダイソーで販売されている製品としては比較的長寿な製品なのだが、どうしても気になるので改めて本連載で取り上げることにした次第である。 本記事に掲載されている商品は、全ての店舗で販売されているとは限りません。…",
     "hatenaDate": "2026-12-19T02:22:45Z",
     "users": [],
     "firstSeenAt": "2026-12-20T01:45:18.185054+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-12-19T14:33:10Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:45:26.748532+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -68,7 +68,7 @@
     "hatenaDate": "2026-12-18T12:59:41Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:45:26.748532+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -83,7 +83,7 @@
     "hatenaDate": "2026-12-19T09:48:19Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:15:17.586605+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -92,14 +92,14 @@
     "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita",
     "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
     "domain": "qiita.com",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjI2OTM1OTYwOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1kMjU5YTRjZjZkMmZhYmI4ZDM5N2Q5Y2E2Yjc3Yjk0Nw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8f4b372addb150d6ac1c94317ce551cb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUFBJUUzJTgxJTlDQUklRTklQTclODYlRTUlOEIlOTUlRTklOTYlOEIlRTclOTklQkElRTMlODElQUUlRTUlQUUlOUYlRTYlODglQTYlRTYlQjQlQkUlRTMlODElQUYlRTQlQjglODAlRTUlOTElQTglRTUlOUIlOUUlRTMlODElQTMlRTMlODElQTYlRTMlODAlOEMlRTMlODMlOTMlRTMlODMlQUIlRTMlODMlODklRTMlODElQUElRTMlODElOTclRTMlODMlQkJWYW5pbGxhJTIwSlMlRTMlODAlOEQlRTMlODIlOTIlRTklODElQjglRTMlODElQjYlRTMlODElQUUlRTMlODElOEIlRTIlOTQlODAlRTIlOTQlODAlRTQlQkIlOTUlRTYlQTclOTglRTMlODElQUYlRTUlOUIlQkElRTMlODIlODElRTMlODElQTYlRTUlQUUlOUYlRTglQTMlODUlRTMlODElQUYlRTUlQkMlOTUlRTMlODElOEQlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yMjBhNjEzNWNhNzM5NmIwNzcwMDA2YmJmYWVkYmM5ZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBQdWxzYXItSyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWMyODJlYWE1NWUyZmZjMjExMmMzYTllZDg5OWVkYzMx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=d674d537e7daae0fe22e7c24171cc569",
     "description": "Gemini & Antigravity Advent Calendar 2026 なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab/ 私は今年、Google のエージェント統合開発環境 Antigravity（直近2週間のメインセッション1…",
     "hatenaDate": "2026-12-19T06:06:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:45:17.710025+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -113,21 +113,21 @@
     "hatenaDate": "2026-12-19T09:33:26Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:30:26.781107+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
     "url": "https://gigazine.net/news/20261219-electron-tesla-valve/",
     "domain": "gigazine.net",
-    "count": 34,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261219-electron-tesla-valve/",
     "screenshot": "https://i.gzn.jp/img/2026/12/19/electron-tesla-valve/00_m.png",
     "description": "発明家のニコラ・テスラが100年以上前に考案した、水などの流体を一方向に流れやすくする「テスラバルブ」を半導体上に再現することで、電子の流れを制御することにロシアの研究チームが成功しました。今回の実験結果は電子が粘性を持つ流体のように振る舞うことを裏付けるものです。 Rectification at High Currents in...",
     "hatenaDate": "2026-12-19T08:07:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:00:21.570635+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -137,26 +137,26 @@
     "domain": "github.com",
     "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/meta-models/muse-inference",
-    "screenshot": "https://opengraph.githubassets.com/36a47f5d6fa95041ed7ad4df2bc2dffff42bd490fd0d51a8679127196689f860/meta-models/muse-inference",
+    "screenshot": "https://opengraph.githubassets.com/f9f406cac7d70288acf6d4a651d0719acd1a18436c7bc3534c867ae22523526a/meta-models/muse-inference",
     "description": "Run Meta's Muse models, including Muse Glimmer 1.5 30B, on your own machine. Local inference needs no API key. You need macOS 26.2 or newer on Apple silicon, or Linux with an NVIDIA GPU or an AMD GPU supported by ROCm 10.0. Python 3.11+. Set up an environment with uv (skip if yours is already activ…",
     "hatenaDate": "2026-12-19T03:50:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:45:19.727061+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
     "domain": "news.yahoo.co.jp",
-    "count": 50,
+    "count": 52,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000108-kyodonews-000-11-view.jpg?exp=10800",
     "description": "生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種となっている。作業の効率化につながる一方、1アカウントの利用料が月90万円に上った例もあり、利用制限などに乗り出す企業も。海外を中心に人をAIで代替する動きも広がる中、人件費を含めた予算の管理が新たな経営課題となってきた。生成AIの利用は急拡大しており、対策を迫られる。 【画像】そのＡＩ、効果は出ていますか？ 「期待超えた」日本企業は９％ 成果を分ける要因は 名刺管理サービスのSansan（東京）では、ある社員のアカウントにひも付いたAI利用料が月額90万円に達した。個人で作成した商談用のAIエージェントを部署内…",
     "hatenaDate": "2026-12-19T11:08:11Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:30:19.957471+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -165,14 +165,14 @@
     "title": "AWS WAF introduces granular IP category labels for anonymization sources - AWS",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
     "domain": "aws.amazon.com",
-    "count": 33,
+    "count": 34,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
     "screenshot": null,
     "description": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared wit…",
     "hatenaDate": "2026-12-19T04:14:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -188,7 +188,7 @@
     "hatenaDate": "2026-12-19T09:57:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -196,14 +196,14 @@
     "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
     "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
     "domain": "nyosegawa.com",
-    "count": 120,
+    "count": 122,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
     "screenshot": "https://nyosegawa.com/og/chibi-tts-and-chibi-yomi.jpg",
     "description": "こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの1本目です。会社については会社をつくりました！！に書きました。 今日はWebアプリにすぐ組み込める小さな日本語の音声合成モデルchibi-ttsと、テキストの読みとアクセントを決めるモデルchibi-yomiを作ったので、使い方やしくみをまとめていきたいと思います。 まずは声を聞いてみてください。「読み上げる」を押すと、このページの中でchibi-ttsが動いて読み上げます。 最初の1回だけ約10 MBのモデルをダウンロードします。入力したテキスト…",
     "hatenaDate": "2026-12-19T10:41:33Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -219,7 +219,7 @@
     "hatenaDate": "2026-12-19T01:10:20Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:00:18.322381+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -233,7 +233,7 @@
     "hatenaDate": "2026-12-18T06:34:11Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -248,7 +248,7 @@
     "hatenaDate": "2026-12-18T12:02:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -263,7 +263,7 @@
     "hatenaDate": "2026-12-19T04:57:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -277,7 +277,7 @@
     "hatenaDate": "2026-12-19T10:05:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -291,7 +291,7 @@
     "hatenaDate": "2026-12-19T09:12:10Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -306,7 +306,7 @@
     "hatenaDate": "2026-12-19T08:27:55Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:44:31.635629+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -320,21 +320,21 @@
     "hatenaDate": "2026-12-18T22:01:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:15:17.531129+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
     "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
     "domain": "exawizards.com",
-    "count": 207,
+    "count": 213,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/exawizards.com/column/ai-trend/news-12-19-2026/",
     "screenshot": "https://exawizards.com/column/wp-content/uploads/2026/12/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-12-19-9.29.08-1024x569.png",
     "description": "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す必要があるのだろうか。 同氏は11月に公開されたインタビューで、開発ツールの設計について「人間が使うのだから、あまり複雑にはできない。そう考えて、安全性や信頼…",
     "hatenaDate": "2026-12-19T08:10:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -350,7 +350,7 @@
     "hatenaDate": "2026-12-19T08:04:07Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -380,7 +380,7 @@
     "hatenaDate": "2026-12-18T17:23:21Z",
     "users": [],
     "firstSeenAt": "2026-12-19T18:00:16.981053+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -436,7 +436,7 @@
     "hatenaDate": "2026-12-19T03:15:22Z",
     "users": [],
     "firstSeenAt": "2026-12-19T16:30:18.895020+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -466,7 +466,7 @@
     "hatenaDate": "2026-12-19T04:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-19T15:45:16.452156+09:00",
-    "lastSeenAt": "2026-12-20T06:45:16.483959+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
@@ -494,7 +494,7 @@
     "hatenaDate": "2026-12-15T00:50:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:30:19.818472+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -510,7 +510,7 @@
     "hatenaDate": "2026-12-18T06:25:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -526,7 +526,7 @@
     "hatenaDate": "2026-12-12T10:03:40Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-20T07:15:14.872946+09:00",
+    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
     "descriptionSource": "body"
   },
   {
