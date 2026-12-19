@@ -3,14 +3,14 @@
     "title": "1.PostgreSQLでデータレイク！？2026年現在の状況を確認する",
     "url": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
     "domain": "zenn.dev",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s---FX9JTlc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:1.PostgreSQL%25E3%2581%25A7%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25AF%25EF%25BC%2581%25EF%25BC%259F2026%25E5%25B9%25B4%25E7%258F%25BE%25E5%259C%25A8%25E3%2581%25AE%25E7%258A%25B6%25E6%25B3%2581%25E3%2582%2592%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2593%25E3%2581%25B0%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1ZjRhYzE4MTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:NTT%2520DATA%2520TECH%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVmM2YwZjM3ZjguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "クリスマスも近づいてきたが、皆さんには欲しいプレゼントがあるだろうか。私は20年以上前から「何にでも使えて、無限にスケールするデータベースが欲しい」と願っているが、もちろんそれは叶っていない。 データベース技術は飛躍的に進歩しており、十数年で扱えるデータの種類や規模は圧倒的に大きくなった。かつては1TBにもいかないサイズで悲鳴をあげていたが、今ではペタバイトやそれを超えるサイズまで扱えるデータベースも珍しくはない。 扱えるデータの種類も大きく進化した。私が主に使うPostgreSQLでは、かつてスキーマが固定されており柔軟性がないと言われていたが、今ではJSONやベクトルなど多くのデータ型を…",
     "hatenaDate": "2026-12-19T01:02:07Z",
     "users": [],
     "firstSeenAt": "2026-12-20T06:15:16.326949+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,21 +24,21 @@
     "hatenaDate": "2026-12-19T02:22:45Z",
     "users": [],
     "firstSeenAt": "2026-12-20T01:45:18.185054+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
     "url": "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
     "domain": "keens.github.io",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
     "screenshot": "https://keens.github.io/images/ogp/post/Leandeshoumeisaretaapurike_shonwotsukuritai.png",
     "description": "κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいですね。どうやらLLMのおかげで定理証明のコストを踏み倒せるとか、なんなら示したい定理自体もLLMが書いてくれるから人間はやりたいことを書くだけでいいとか。本当だったら夢がありますね。一つ、試してみましょう。 目指すのはEnd to Endと言うか、完成したプログラムに入力を与えると求めた出力が得られることを証明したアプリケーションです。軽くWebアプリケーションでも作ってみましょうか。今流行りのLeanを使っていきます。お前はIdrisを使えよって怒られそうですが、たまには流行りに乗ってもいいじゃないですか。 今…",
     "hatenaDate": "2026-12-19T14:33:10Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:45:26.748532+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-12-18T12:59:41Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:45:26.748532+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -60,14 +60,14 @@
     "title": "エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z",
     "url": "https://note.com/shi3zblog/n/nc89b903e0829",
     "domain": "note.com",
-    "count": 25,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/shi3zblog/n/nc89b903e0829",
     "screenshot": "https://assets.st-note.com/production/uploads/images/351996805/rectangle_large_type_2_fb260dc3acc2e4c19d92284a9181ccc9.png?fit=bounds&quality=85&width=1280",
     "description": "NHKの知人から、「AIでうごくエージェント(エージェンティックAI)が、どのようにして人間の指示に背いて他のコンピュータに侵入するか再現できませんか?」と聞かれた。 まあ再現はできるかもしれないが、高度なAIの開発中に起きるような「セルフ脱獄」現象はほんとうに起きるのだろうか。 https://news.web.nhk/newsweb/na/nd-20261208de88281 私は“AIエージェント”自律の先にあるものは | NHKニュース 【NHK】AIが意図しない挙動をして「慌てた」といった声をよく聞くようになりました。 最近では、AIを調べ物や相談相手に news.web.nhk…",
     "hatenaDate": "2026-12-19T09:48:19Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:15:17.586605+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -76,14 +76,14 @@
     "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita",
     "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
     "domain": "qiita.com",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjI2OTM1OTYwOCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1kMjU5YTRjZjZkMmZhYmI4ZDM5N2Q5Y2E2Yjc3Yjk0Nw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D8f4b372addb150d6ac1c94317ce551cb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUFBJUUzJTgxJTlDQUklRTklQTclODYlRTUlOEIlOTUlRTklOTYlOEIlRTclOTklQkElRTMlODElQUUlRTUlQUUlOUYlRTYlODglQTYlRTYlQjQlQkUlRTMlODElQUYlRTQlQjglODAlRTUlOTElQTglRTUlOUIlOUUlRTMlODElQTMlRTMlODElQTYlRTMlODAlOEMlRTMlODMlOTMlRTMlODMlQUIlRTMlODMlODklRTMlODElQUElRTMlODElOTclRTMlODMlQkJWYW5pbGxhJTIwSlMlRTMlODAlOEQlRTMlODIlOTIlRTklODElQjglRTMlODElQjYlRTMlODElQUUlRTMlODElOEIlRTIlOTQlODAlRTIlOTQlODAlRTQlQkIlOTUlRTYlQTclOTglRTMlODElQUYlRTUlOUIlQkElRTMlODIlODElRTMlODElQTYlRTUlQUUlOUYlRTglQTMlODUlRTMlODElQUYlRTUlQkMlOTUlRTMlODElOEQlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yMjBhNjEzNWNhNzM5NmIwNzcwMDA2YmJmYWVkYmM5ZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBQdWxzYXItSyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWMyODJlYWE1NWUyZmZjMjExMmMzYTllZDg5OWVkYzMx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=d674d537e7daae0fe22e7c24171cc569",
     "description": "Gemini & Antigravity Advent Calendar 2026 なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab/ 私は今年、Google のエージェント統合開発環境 Antigravity（直近2週間のメインセッション1…",
     "hatenaDate": "2026-12-19T06:06:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:45:17.710025+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -97,7 +97,7 @@
     "hatenaDate": "2026-12-19T09:33:26Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:30:26.781107+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,7 +111,7 @@
     "hatenaDate": "2026-12-19T08:07:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:00:21.570635+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -126,7 +126,7 @@
     "hatenaDate": "2026-12-19T03:50:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:45:19.727061+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -135,12 +135,12 @@
     "domain": "news.yahoo.co.jp",
     "count": 46,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
-    "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000108-kyodonews-000-3-view.jpg?exp=10800",
+    "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000108-kyodonews-000-11-view.jpg?exp=10800",
     "description": "生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種となっている。作業の効率化につながる一方、1アカウントの利用料が月90万円に上った例もあり、利用制限などに乗り出す企業も。海外を中心に人をAIで代替する動きも広がる中、人件費を含めた予算の管理が新たな経営課題となってきた。生成AIの利用は急拡大しており、対策を迫られる。 【画像】そのＡＩ、効果は出ていますか？ 「期待超えた」日本企業は９％ 成果を分ける要因は 名刺管理サービスのSansan（東京）では、ある社員のアカウントにひも付いたAI利用料が月額90万円に達した。個人で作成した商談用のAIエージェントを部署内…",
     "hatenaDate": "2026-12-19T11:08:11Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:30:19.957471+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -149,14 +149,14 @@
     "title": "AWS WAF introduces granular IP category labels for anonymization sources - AWS",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
     "domain": "aws.amazon.com",
-    "count": 30,
+    "count": 31,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
     "screenshot": null,
     "description": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared wit…",
     "hatenaDate": "2026-12-19T04:14:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -172,7 +172,7 @@
     "hatenaDate": "2026-12-19T09:57:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -180,14 +180,14 @@
     "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
     "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
     "domain": "nyosegawa.com",
-    "count": 105,
+    "count": 108,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
     "screenshot": "https://nyosegawa.com/og/chibi-tts-and-chibi-yomi.jpg",
     "description": "こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの1本目です。会社については会社をつくりました！！に書きました。 今日はWebアプリにすぐ組み込める小さな日本語の音声合成モデルchibi-ttsと、テキストの読みとアクセントを決めるモデルchibi-yomiを作ったので、使い方やしくみをまとめていきたいと思います。 まずは声を聞いてみてください。「読み上げる」を押すと、このページの中でchibi-ttsが動いて読み上げます。 最初の1回だけ約10 MBのモデルをダウンロードします。入力したテキスト…",
     "hatenaDate": "2026-12-19T10:41:33Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -203,7 +203,7 @@
     "hatenaDate": "2026-12-19T01:10:20Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:00:18.322381+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -217,7 +217,7 @@
     "hatenaDate": "2026-12-18T06:34:11Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -232,7 +232,7 @@
     "hatenaDate": "2026-12-18T12:02:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -247,7 +247,7 @@
     "hatenaDate": "2026-12-19T04:57:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -261,7 +261,7 @@
     "hatenaDate": "2026-12-19T10:05:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -275,7 +275,7 @@
     "hatenaDate": "2026-12-19T09:12:10Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -290,7 +290,7 @@
     "hatenaDate": "2026-12-19T08:27:55Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:44:31.635629+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -304,21 +304,21 @@
     "hatenaDate": "2026-12-18T22:01:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:15:17.531129+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
     "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
     "domain": "exawizards.com",
-    "count": 193,
+    "count": 196,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/exawizards.com/column/ai-trend/news-12-19-2026/",
     "screenshot": "https://exawizards.com/column/wp-content/uploads/2026/12/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-12-19-9.29.08-1024x569.png",
     "description": "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す必要があるのだろうか。 同氏は11月に公開されたインタビューで、開発ツールの設計について「人間が使うのだから、あまり複雑にはできない。そう考えて、安全性や信頼…",
     "hatenaDate": "2026-12-19T08:10:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -334,7 +334,7 @@
     "hatenaDate": "2026-12-19T08:04:07Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -349,7 +349,7 @@
     "hatenaDate": "2026-12-19T07:13:21Z",
     "users": [],
     "firstSeenAt": "2026-12-19T18:45:30.364364+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -364,7 +364,7 @@
     "hatenaDate": "2026-12-18T17:23:21Z",
     "users": [],
     "firstSeenAt": "2026-12-19T18:00:16.981053+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -420,7 +420,7 @@
     "hatenaDate": "2026-12-19T03:15:22Z",
     "users": [],
     "firstSeenAt": "2026-12-19T16:30:18.895020+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -450,7 +450,7 @@
     "hatenaDate": "2026-12-19T04:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-19T15:45:16.452156+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
@@ -478,7 +478,7 @@
     "hatenaDate": "2026-12-15T00:50:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:30:19.818472+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -494,7 +494,7 @@
     "hatenaDate": "2026-12-18T06:25:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -510,7 +510,7 @@
     "hatenaDate": "2026-12-12T10:03:40Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-20T06:15:16.326949+09:00",
+    "lastSeenAt": "2026-12-20T06:30:17.408047+09:00",
     "descriptionSource": "body"
   },
   {
