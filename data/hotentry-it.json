@@ -1,16 +1,31 @@
 [
   {
+    "title": "@eladgil のポスト on X（2026-12-18 05:46） / X",
+    "url": "https://x.com/eladgil/status/2133665154470683001",
+    "domain": "x.com",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/x.com/eladgil/status/2133665154470683001",
+    "screenshot": null,
+    "description": null,
+    "hatenaDate": "2026-12-19T07:13:21Z",
+    "users": [],
+    "firstSeenAt": "2026-12-19T18:45:30.364364+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
+    "bodyStatus": "skip",
+    "bodyReason": "robots-disallow"
+  },
+  {
     "title": "ECS Fargate の踏み台に移行した話",
     "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
     "domain": "zenn.dev",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/levtech/articles/99358abbdbb87f",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--CUg6DlpN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ECS%2520Fargate%2520%25E3%2581%25AE%25E8%25B8%258F%25E3%2581%25BF%25E5%258F%25B0%25E3%2581%25AB%25E7%25A7%25BB%25E8%25A1%258C%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Gardener%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1YzcxZDY5NDkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25AC%25E3%2583%2590%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjd2b0tYWU01YU1tN1o5REZKZGg0MTNWV3ZQNXpOTnVCaVB5UHBPeDZMaTFJc1NMcz1zOTYtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon Linux 2（AL2）のサポート終了をきっかけに、環境ごとに分かれていた EC2 の踏み台を整理し、主な踏み台を ECS Fargate のコンテナに移行しました。あわせて、Ansible の実行環境も踏み台から切り離しています。 新しい踏み台では SSH 鍵と22番ポートを使わず、接続を AWS CLI と SSM プラグインに統一しました。ただ、正直に書くとすべてを…",
     "hatenaDate": "2026-12-18T17:23:21Z",
     "users": [],
     "firstSeenAt": "2026-12-19T18:00:16.981053+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +39,7 @@
     "hatenaDate": "2026-12-18T10:06:29Z",
     "users": [],
     "firstSeenAt": "2026-12-19T17:45:18.060019+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +53,7 @@
     "hatenaDate": "2026-12-18T15:38:24Z",
     "users": [],
     "firstSeenAt": "2026-12-19T17:30:35.216676+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,21 +67,21 @@
     "hatenaDate": "2026-12-18T23:19:25Z",
     "users": [],
     "firstSeenAt": "2026-12-19T17:00:18.098183+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ",
     "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
     "domain": "touchlab.jp",
-    "count": 31,
+    "count": 34,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
     "screenshot": "https://touchlab.jp/wp-content/uploads/2026/12/3coins_mac_activity_monitor_0.jpg",
     "description": "3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、「Mac mini」のアクティビティモニタとして使ってみました。 12月11日のレビューでは、このモニターはiPhoneの画面をそのまま映すミラーリングしかできず、外カメラでの自撮りぐらいしか用途がない、という結論でした。 【レビュー】3COINSの「スマホ用サブモニター」を試す〜Macでは「Lightning Digital AV Adapter」と表示 3COINSが12月11日に発売した、iPhoneの背面に付ける自撮り用の小型モニター「スマホ用サブモニター」(税込3,850円)を購入してみました。外カメラで自撮り…",
     "hatenaDate": "2026-12-19T03:15:22Z",
     "users": [],
     "firstSeenAt": "2026-12-19T16:30:18.895020+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -75,28 +90,28 @@
     "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
     "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
     "domain": "openai.com",
-    "count": 9,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/openai.com/ja-JP/index/introducing-gpt-live-1-2/",
     "screenshot": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
     "description": "全二重ビデオにネイティブ対応した、OpenAI 史上最も賢く、最も自然な声で話す音声モデル、GPT‑Live‑1.2 を発表します。 GPT‑Live‑1.2 により、従来の GPT‑Live モデルでおなじみの自然なやり取りはそのままに、ChatGPT が聞く・話す・見るを同時にこなせるようになりました。ライブ映像は、手順を一つずつ案内してもらうときや、映っているものについてフィードバックをもらうとき、書かれた文字を翻訳するときなどに特に役立ちます。たとえば、組み立て中の家具にカメラを向けて各手順の進み具合をリアルタイムで確認したり、海外旅行中に道路標識を翻訳したりできます。 ChatGP…",
     "hatenaDate": "2026-12-18T16:49:47Z",
     "users": [],
     "firstSeenAt": "2026-12-19T16:15:15.916460+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp",
     "url": "https://gihyo.jp/article/2026/12/rattle-research-preview",
     "domain": "gihyo.jp",
-    "count": 13,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gihyo.jp/article/2026/12/rattle-research-preview",
     "screenshot": "https://gihyo.jp/assets/images/article/2026/12/rattle-research-preview/rattle.png",
     "description": "Anthropicは、プログラミング言語「Rattle」の研究プレビューをGitHubで公開した。Rattleでは、x86-64版Linux向けに生成した実行ファイルが、開発者の定めた仕様通りに動くことを数学的に証明できる。 証明には、x86-64プロセッサーとLinuxの動作を表すモデルを使う。ただし、他の言語で書かれた関数などを外部関数インターフェース経由で呼び出す場合、検証はコンパイル途中の中間表現までに限られる。 Rattleを開発したのは、AnthropicのSujay Jayakar氏とRohan Yadav氏、スタンフォード大学の博士課程に在籍するBenjamin Drisco…",
     "hatenaDate": "2026-12-19T04:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-19T15:45:16.452156+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -110,21 +125,21 @@
     "hatenaDate": "2026-12-19T03:26:37Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:30:19.818472+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO",
     "url": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
     "domain": "dev.classmethod.jp",
-    "count": 53,
+    "count": 57,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
     "screenshot": "https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1797295123/eyecatch/mkafoiorcparqn2mcrxd.jpg",
     "description": "私の職場では最近、Claude Code などの AI エージェントの「スキル（SKILL.md）」を作って共有しようという動きがあります。 しかし共有用のリポジトリやプラグインを用意してスキルを集めてみても、ほとんど使われていないように感じます。私がチームに共有したスキルも使われている様子はありませんし、他の人が共有してくれたスキルも結局私は使っていません。 他の会社ではどうなのかなと思っていたのですが、やはり同じようなことが起きているようです。2026年12月に公開されたウェルスナビの技術ブログ「AIの「スキル」を共有するリポジトリが流行らないので100人にアンケートしたら、70人から返…",
     "hatenaDate": "2026-12-15T00:50:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:30:19.818472+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -133,14 +148,14 @@
     "title": "「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate",
     "url": "https://gadget.phileweb.com/post-140022/",
     "domain": "gadget.phileweb.com",
-    "count": 68,
+    "count": 70,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gadget.phileweb.com/post-140022/",
     "screenshot": "https://gadget.phileweb.com/wp-content/uploads/2026/12/84573285bd8787666ad69891d80e6f2c.jpg",
     "description": "OpenAIのAIモデル「GPT-6.3 Astra」を使い、シュレッダーで細断された4枚の書類を復元したとする実演動画がX（旧Twitter）で公開され、話題となっている。 この動画を投稿したのは、元OpenAIインターンのThijs Simonian氏だ。同氏によると、細断された紙片をスマートフォンで撮影した画像をAIに入力したところ、約20分の処理時間で元の4枚の書類を再構築できたという。シュレッダーは機密情報の廃棄に広く利用されているだけに、今回の実演は情報セキュリティの観点からも注目を集めている。 Simonian氏は2026年12月15日、約1分の動画をXに投稿した。添えられたテ…",
     "hatenaDate": "2026-12-18T06:25:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -149,14 +164,14 @@
     "title": "仕事ができる人の「具体的ムーブ」大全｜もとやま",
     "url": "https://note.com/yusuke_motoyama/n/n4678447e172b",
     "domain": "note.com",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/yusuke_motoyama/n/n4678447e172b",
     "screenshot": "https://assets.st-note.com/production/uploads/images/348449346/rectangle_large_type_2_fbad947c6aeba65b39c83b30c37a3c9b.png?fit=bounds&quality=85&width=1280",
     "description": "ただ、1つひとつは言うは易く行うは難しで、「相手の立場にたって考えなさい」と言われても、具体的に何すればよいかわからないじゃないですか。 こういう1つひとつの考え方って「箇条書きは・を使うか①～③を使うか」とか「メールをPCでもスマホでも読みやすいレイアウトにする」とか、具体的な所作を真似していくうちに「あ、相手の立場にたつって、こういうことか」と体得しているものだと思うんですよね。 なので、そういった「シゴデキがやっていそうな、具体的なムーブ」を思いつく限り書きなぐってみました。 今後も思いつき次第、追記していこうと思いますが、とりあえず2万字超、書いてみました。 仕事ができる人とメールや…",
     "hatenaDate": "2026-12-12T10:03:40Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -170,7 +185,7 @@
     "hatenaDate": "2026-12-19T00:46:34Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:00:19.731661+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -184,7 +199,7 @@
     "hatenaDate": "2026-12-18T02:05:10Z",
     "users": [],
     "firstSeenAt": "2026-12-19T12:45:33.502384+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -198,7 +213,7 @@
     "hatenaDate": "2026-12-18T04:03:50Z",
     "users": [],
     "firstSeenAt": "2026-12-19T12:05:35.020598+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -212,7 +227,7 @@
     "hatenaDate": "2026-12-18T23:06:05Z",
     "users": [],
     "firstSeenAt": "2026-12-19T11:45:16.792607+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -226,7 +241,7 @@
     "hatenaDate": "2026-12-18T02:20:20Z",
     "users": [],
     "firstSeenAt": "2026-12-19T11:45:16.792607+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -269,7 +284,7 @@
     "hatenaDate": "2026-12-18T10:01:46Z",
     "users": [],
     "firstSeenAt": "2026-12-19T10:00:20.360919+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 6
   },
@@ -292,14 +307,14 @@
     "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
     "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 107,
+    "count": 108,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2166278.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2166/278/image1.png",
     "description": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く 米Googleは12月18日（現地時間）、「Gemini Helium」を発表した。高い推論能力を維持しながら、処理速度とコスト効率を改善したモデルで、同日より開発者、企業、一般ユーザー向けにグローバルで展開が始まっている。 「Helium」は、5週間前に発表された「Gemini 4 Hydrogen」の後継にあたるモデル。既定の思考レベルで「Hydrogen」の最上位（「xhigh」）と同等の知能スコアを40％以上少ない出力トークンで達成するなど、タスクあたりのコストパ…",
     "hatenaDate": "2026-12-18T23:15:29Z",
     "users": [],
     "firstSeenAt": "2026-12-19T09:30:18.823056+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -329,21 +344,21 @@
     "hatenaDate": "2026-12-18T15:30:02Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:54:04.311611+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub Apps now trust Actions workflows as credentials",
     "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
     "domain": "blog.github.com",
-    "count": 63,
+    "count": 64,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
     "screenshot": "https://blog.github.com/media/changelog/github-apps-now-trust-actions-workflows-as-credentials/hero.jpg",
     "description": "ReleaseDecember 18, 2026•2 minutes read GitHub Apps now trust Actions workflows as credentials As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can use...",
     "hatenaDate": "2026-12-18T19:31:57Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:45:15.908833+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -351,14 +366,14 @@
     "title": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog",
     "url": "https://techblog.goinc.jp/entry/2026/12/20/090000",
     "domain": "techblog.goinc.jp",
-    "count": 27,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/techblog.goinc.jp/entry/2026/12/20/090000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/2288068ee181e4b45f86a2195fcd251fedfe80e6/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgo_dev%2F20261216%2F20261216104331.jpg",
     "description": "こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 『GO』のiOS開発でも、動作確認や、その様子をスクリーンショット・動画に残す作業をAIエージェントに任せる機会が増えてきました。 アプリの動作確認をしやすくするために、特定の状態を再現できるデバッグ機能を用意している方も多いと思います。 『GO』のiOSアプリにも、APIの応答を検証用のデータに差し替えたり、位置情報を任意…",
     "hatenaDate": "2026-12-18T08:24:30Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:45:15.908833+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -372,7 +387,7 @@
     "hatenaDate": "2026-12-18T16:01:49Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:30:37.634135+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -388,7 +403,7 @@
     "hatenaDate": "2026-12-18T10:44:03Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:15:19.267679+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -433,21 +448,21 @@
     "hatenaDate": "2026-12-16T05:16:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T07:45:18.847641+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub - anthropics/rattle",
     "url": "https://github.com/anthropics/rattle",
     "domain": "github.com",
-    "count": 150,
+    "count": 153,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/anthropics/rattle",
     "screenshot": "https://opengraph.githubassets.com/6cd53bad2b7d8072c32a64b33f0aeaa622ab165c62f162a2997bed1fbb4a43d3/anthropics/rattle",
     "description": "Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to function...",
     "hatenaDate": "2026-12-18T16:42:56Z",
     "users": [],
     "firstSeenAt": "2026-12-19T07:30:17.674935+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -455,28 +470,28 @@
     "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
     "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
     "domain": "www.ipa.go.jp",
-    "count": 128,
+    "count": 132,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
     "screenshot": "https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg",
     "description": "1.はじめに 2.長期休暇期間前に行うべき確認 3.脆弱性に関する対応方針の確認 4.相次ぐ不正アクセスによる情報漏えい等の事案を踏まえた対策 国内の企業等の組織の皆様が年末年始の長期休暇を迎えるに当たり、長期休暇期間中に必要となるセキュリティ対策についてご案内します。長期休暇期間中は、システム管理者をはじめとする関係者が長期間不在となるなど、通常とは異なる体制となることが想定されます。その間にセキュリティインシデントが発生した場合、対応が遅れるなどして被害が拡大し、業務の継続に影響が及ぶおそれがあります。 今夏以降、業種や規模を問わず、様々な事業者において、不正アクセスによる情報漏えい事案…",
     "hatenaDate": "2026-12-17T14:01:23Z",
     "users": [],
     "firstSeenAt": "2026-12-19T07:15:15.980784+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Gemini Helium: fast AI for high-volume workloads",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "domain": "blog.google",
-    "count": 42,
+    "count": 43,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "screenshot": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
     "description": "Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security...",
     "hatenaDate": "2026-12-18T16:42:33Z",
     "users": [],
     "firstSeenAt": "2026-12-19T06:45:18.928950+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -491,7 +506,7 @@
     "hatenaDate": "2026-12-17T13:18:03Z",
     "users": [],
     "firstSeenAt": "2026-12-19T06:45:18.928950+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -505,7 +520,7 @@
     "hatenaDate": "2026-12-18T11:14:40Z",
     "users": [],
     "firstSeenAt": "2026-12-19T06:30:18.035011+09:00",
-    "lastSeenAt": "2026-12-19T18:30:18.303755+09:00",
+    "lastSeenAt": "2026-12-19T18:45:30.364364+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4341,21 +4356,5 @@
     "firstSeenAt": "2026-12-16T15:00:16.207426+09:00",
     "lastSeenAt": "2026-12-16T20:00:12.273259+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "2026年12月現在の Muse の活用状況 - Qiita",
-    "url": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
-    "domain": "qiita.com",
-    "count": 170,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/legokichi/items/75bfff15b3b8e565f17a",
-    "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTM0ODQlMkZwcm9maWxlLWltYWdlcyUyRjE1MzA4NzIzNTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTljYjZkYjY4MmUyZmU1OTdkMjM4YmE2ODdmMDJhYzNi%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D457b3aef6c15c4510abeccb393151e5b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9MjAyNiVFNSVCOSVCNDEyJUU2JTlDJTg4JUU3JThGJUJFJUU1JTlDJUE4JUUzJTgxJUFFJTIwTXVzZSUyMCVFMyU4MSVBRSVFNiVCNCVCQiVFNyU5NCVBOCVFNyU4QSVCNiVFNiVCMyU4MSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTIzMGE3MWE0NGM5NGM0YWFmM2UxNDRjZjdiMjdjMmQw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsZWdva2ljaGkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02NTdjNTk5ZDk2NTgyNTcxMjQwMjU5YTdlYzg2ZjYwZg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=76da0f74b3ff8393bd63d1c1a9784d59",
-    "description": "2月: 流行りにのって openclaw + chatgpt で slack bot を組んでみる 5月: openclaw から zeroclaw + grok に切り替えて slack bot と github bot を運用開始 9月: zeroclaw をやめて hermes agent に移行しようとしたが気が変わり grok bot に乗り換え bluetooth ヘッドセットの poly voyager legend 50 を使って muse とボイチャで作業 pc へのリモート操作が必要なときも termux, AVNC, Vento で SSH, RDP, VNC してる…",
-    "hatenaDate": "2026-12-16T01:17:37Z",
-    "users": [],
-    "firstSeenAt": "2026-12-16T14:45:13.681072+09:00",
-    "lastSeenAt": "2026-12-17T09:00:14.609645+09:00",
-    "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
   }
 ]
