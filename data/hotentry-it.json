@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-19T14:28:51Z",
     "users": [],
     "firstSeenAt": "2026-12-20T07:45:17.921241+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +24,7 @@
     "hatenaDate": "2026-12-19T10:53:30Z",
     "users": [],
     "firstSeenAt": "2026-12-20T07:45:17.921241+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -32,28 +32,28 @@
     "title": "SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明（ビジネス＋IT） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
     "domain": "news.yahoo.co.jp",
-    "count": 18,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00189462-biz_plus-000-1-view.jpg?exp=10800",
     "description": "SBIネオバンキングシステムは12月18日、金融機関向けバンキングアプリへの不正アクセスの原因が、アプリ基盤「Volt MX Development Platform」の脆弱性だったと明らかにした。同日8時ごろから提供先13行すべてのアプリを停止しており、複数の地銀が氏名や口座番号などの漏えいの可能性を公表している。 SBIネオバンキングシステムは12月18日、金融機関向けに提供するバンキングアプリへの不正アクセスについて、原因がアプリ基盤「Volt MX Development Platform」（以下Volt MX）の脆弱性だったと明らかにした。同日8時ごろから、提供先13行すべてのアプ…",
     "hatenaDate": "2026-12-19T15:23:00Z",
     "users": [],
     "firstSeenAt": "2026-12-20T07:00:31.102208+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "1.PostgreSQLでデータレイク！？2026年現在の状況を確認する",
     "url": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
     "domain": "zenn.dev",
-    "count": 14,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s---FX9JTlc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:1.PostgreSQL%25E3%2581%25A7%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25AC%25E3%2582%25A4%25E3%2582%25AF%25EF%25BC%2581%25EF%25BC%259F2026%25E5%25B9%25B4%25E7%258F%25BE%25E5%259C%25A8%25E3%2581%25AE%25E7%258A%25B6%25E6%25B3%2581%25E3%2582%2592%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2593%25E3%2581%25B0%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1ZjRhYzE4MTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:NTT%2520DATA%2520TECH%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVmM2YwZjM3ZjguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "クリスマスも近づいてきたが、皆さんには欲しいプレゼントがあるだろうか。私は20年以上前から「何にでも使えて、無限にスケールするデータベースが欲しい」と願っているが、もちろんそれは叶っていない。 データベース技術は飛躍的に進歩しており、十数年で扱えるデータの種類や規模は圧倒的に大きくなった。かつては1TBにもいかないサイズで悲鳴をあげていたが、今ではペタバイトやそれを超えるサイズまで扱えるデータベースも珍しくはない。 扱えるデータの種類も大きく進化した。私が主に使うPostgreSQLでは、かつてスキーマが固定されており柔軟性がないと言われていたが、今ではJSONやベクトルなど多くのデータ型を…",
     "hatenaDate": "2026-12-19T01:02:07Z",
     "users": [],
     "firstSeenAt": "2026-12-20T06:15:16.326949+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -67,21 +67,21 @@
     "hatenaDate": "2026-12-19T02:22:45Z",
     "users": [],
     "firstSeenAt": "2026-12-20T01:45:18.185054+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
     "url": "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
     "domain": "keens.github.io",
-    "count": 24,
+    "count": 25,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
     "screenshot": "https://keens.github.io/images/ogp/post/Leandeshoumeisaretaapurike_shonwotsukuritai.png",
     "description": "κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいですね。どうやらLLMのおかげで定理証明のコストを踏み倒せるとか、なんなら示したい定理自体もLLMが書いてくれるから人間はやりたいことを書くだけでいいとか。本当だったら夢がありますね。一つ、試してみましょう。 目指すのはEnd to Endと言うか、完成したプログラムに入力を与えると求めた出力が得られることを証明したアプリケーションです。軽くWebアプリケーションでも作ってみましょうか。今流行りのLeanを使っていきます。お前はIdrisを使えよって怒られそうですが、たまには流行りに乗ってもいいじゃないですか。 今…",
     "hatenaDate": "2026-12-19T14:33:10Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:45:26.748532+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -90,14 +90,14 @@
     "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
     "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
     "domain": "zenn.dev",
-    "count": 32,
+    "count": 33,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/books/bd6fad78f81c42",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--WGaJJslq--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci83NmJlMWI5Njg5LmpwZWc=%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
     "description": "「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。 Leanは、プログラミン...",
     "hatenaDate": "2026-12-18T12:59:41Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:45:26.748532+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -112,7 +112,7 @@
     "hatenaDate": "2026-12-19T09:48:19Z",
     "users": [],
     "firstSeenAt": "2026-12-20T00:15:17.586605+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -128,7 +128,7 @@
     "hatenaDate": "2026-12-19T06:06:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:45:17.710025+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -142,7 +142,7 @@
     "hatenaDate": "2026-12-19T09:33:26Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:30:26.781107+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -156,7 +156,7 @@
     "hatenaDate": "2026-12-19T08:07:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T23:00:21.570635+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -171,21 +171,21 @@
     "hatenaDate": "2026-12-19T03:50:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:45:19.727061+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
     "domain": "news.yahoo.co.jp",
-    "count": 55,
+    "count": 54,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000108-kyodonews-000-11-view.jpg?exp=10800",
     "description": "生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種となっている。作業の効率化につながる一方、1アカウントの利用料が月90万円に上った例もあり、利用制限などに乗り出す企業も。海外を中心に人をAIで代替する動きも広がる中、人件費を含めた予算の管理が新たな経営課題となってきた。生成AIの利用は急拡大しており、対策を迫られる。 【画像】そのＡＩ、効果は出ていますか？ 「期待超えた」日本企業は９％ 成果を分ける要因は 名刺管理サービスのSansan（東京）では、ある社員のアカウントにひも付いたAI利用料が月額90万円に達した。個人で作成した商談用のAIエージェントを部署内…",
     "hatenaDate": "2026-12-19T11:08:11Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:30:19.957471+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -194,14 +194,14 @@
     "title": "AWS WAF introduces granular IP category labels for anonymization sources - AWS",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
     "domain": "aws.amazon.com",
-    "count": 35,
+    "count": 36,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
     "screenshot": null,
     "description": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared wit…",
     "hatenaDate": "2026-12-19T04:14:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -217,7 +217,7 @@
     "hatenaDate": "2026-12-19T09:57:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -225,14 +225,14 @@
     "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
     "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
     "domain": "nyosegawa.com",
-    "count": 138,
+    "count": 143,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
     "screenshot": "https://nyosegawa.com/og/chibi-tts-and-chibi-yomi.jpg",
     "description": "こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの1本目です。会社については会社をつくりました！！に書きました。 今日はWebアプリにすぐ組み込める小さな日本語の音声合成モデルchibi-ttsと、テキストの読みとアクセントを決めるモデルchibi-yomiを作ったので、使い方やしくみをまとめていきたいと思います。 まずは声を聞いてみてください。「読み上げる」を押すと、このページの中でchibi-ttsが動いて読み上げます。 最初の1回だけ約10 MBのモデルをダウンロードします。入力したテキスト…",
     "hatenaDate": "2026-12-19T10:41:33Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:15:31.270063+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -248,7 +248,7 @@
     "hatenaDate": "2026-12-19T01:10:20Z",
     "users": [],
     "firstSeenAt": "2026-12-19T22:00:18.322381+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -262,7 +262,7 @@
     "hatenaDate": "2026-12-18T06:34:11Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -277,7 +277,7 @@
     "hatenaDate": "2026-12-18T12:02:43Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -292,7 +292,7 @@
     "hatenaDate": "2026-12-19T04:57:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -306,7 +306,7 @@
     "hatenaDate": "2026-12-19T10:05:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -320,7 +320,7 @@
     "hatenaDate": "2026-12-19T09:12:10Z",
     "users": [],
     "firstSeenAt": "2026-12-19T20:00:14.623244+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -335,35 +335,35 @@
     "hatenaDate": "2026-12-19T08:27:55Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:44:31.635629+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AWS でのセキュリティインシデント対応のためのログ記録戦略 | Amazon Web Services",
     "url": "https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/",
     "domain": "aws.amazon.com",
-    "count": 27,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/",
     "screenshot": "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/17/img1_featured.jpg",
     "description": "セキュリティインシデント対応を効果的に行うには、適切なログ記録が欠かせません。このブログ記事では、AWS 環境でのセキュリティインシデント対応のためのログ記録戦略を紹介します。AWS アカウント、OS とアプリケーション、データベース、ネットワーク、アクセス、サーバーレスの各レイヤーで取得すべきログを取り上げます。AWS CloudTrail、AWS Config、VPC Flow Logs、Amazon CloudWatch Logs などの有効化方法と保存オプションを解説します。さらに、Amazon Athena などを使ったログ分析の方法と、調査に役立つ SQL のサンプルクエリも紹介…",
     "hatenaDate": "2026-12-18T22:01:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:15:17.531129+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
     "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
     "domain": "exawizards.com",
-    "count": 224,
+    "count": 228,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/exawizards.com/column/ai-trend/news-12-19-2026/",
     "screenshot": "https://exawizards.com/column/wp-content/uploads/2026/12/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-12-19-9.29.08-1024x569.png",
     "description": "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す必要があるのだろうか。 同氏は11月に公開されたインタビューで、開発ツールの設計について「人間が使うのだから、あまり複雑にはできない。そう考えて、安全性や信頼…",
     "hatenaDate": "2026-12-19T08:10:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -379,7 +379,7 @@
     "hatenaDate": "2026-12-19T08:04:07Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -465,7 +465,7 @@
     "hatenaDate": "2026-12-19T03:15:22Z",
     "users": [],
     "firstSeenAt": "2026-12-19T16:30:18.895020+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -495,7 +495,7 @@
     "hatenaDate": "2026-12-19T04:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-19T15:45:16.452156+09:00",
-    "lastSeenAt": "2026-12-20T07:30:15.806856+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body"
   },
   {
@@ -523,7 +523,7 @@
     "hatenaDate": "2026-12-15T00:50:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:30:19.818472+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -539,7 +539,7 @@
     "hatenaDate": "2026-12-18T06:25:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-20T08:15:15.652612+09:00",
+    "lastSeenAt": "2026-12-20T08:30:16.374672+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
