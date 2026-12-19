@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-19T08:27:55Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:44:31.635629+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +24,7 @@
     "hatenaDate": "2026-12-18T22:01:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:15:17.531129+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +38,7 @@
     "hatenaDate": "2026-12-19T08:10:44Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-12-19T08:04:07Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:00:20.995133+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -67,7 +67,7 @@
     "hatenaDate": "2026-12-19T07:13:21Z",
     "users": [],
     "firstSeenAt": "2026-12-19T18:45:30.364364+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -75,14 +75,14 @@
     "title": "ECS Fargate の踏み台に移行した話",
     "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
     "domain": "zenn.dev",
-    "count": 11,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/levtech/articles/99358abbdbb87f",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--CUg6DlpN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ECS%2520Fargate%2520%25E3%2581%25AE%25E8%25B8%258F%25E3%2581%25BF%25E5%258F%25B0%25E3%2581%25AB%25E7%25A7%25BB%25E8%25A1%258C%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Gardener%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1YzcxZDY5NDkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%25AC%25E3%2583%2590%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E9%2596%258B%25E7%2599%25BA%25E9%2583%25A8%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjd2b0tYWU01YU1tN1o5REZKZGg0MTNWV3ZQNXpOTnVCaVB5UHBPeDZMaTFJc1NMcz1zOTYtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon Linux 2（AL2）のサポート終了をきっかけに、環境ごとに分かれていた EC2 の踏み台を整理し、主な踏み台を ECS Fargate のコンテナに移行しました。あわせて、Ansible の実行環境も踏み台から切り離しています。 新しい踏み台では SSH 鍵と22番ポートを使わず、接続を AWS CLI と SSM プラグインに統一しました。ただ、正直に書くとすべてを…",
     "hatenaDate": "2026-12-18T17:23:21Z",
     "users": [],
     "firstSeenAt": "2026-12-19T18:00:16.981053+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -96,7 +96,7 @@
     "hatenaDate": "2026-12-18T10:06:29Z",
     "users": [],
     "firstSeenAt": "2026-12-19T17:45:18.060019+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -110,7 +110,7 @@
     "hatenaDate": "2026-12-18T15:38:24Z",
     "users": [],
     "firstSeenAt": "2026-12-19T17:30:35.216676+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,7 +124,7 @@
     "hatenaDate": "2026-12-18T23:19:25Z",
     "users": [],
     "firstSeenAt": "2026-12-19T17:00:18.098183+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -138,7 +138,7 @@
     "hatenaDate": "2026-12-19T03:15:22Z",
     "users": [],
     "firstSeenAt": "2026-12-19T16:30:18.895020+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -147,14 +147,14 @@
     "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
     "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
     "domain": "openai.com",
-    "count": 11,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/openai.com/ja-JP/index/introducing-gpt-live-1-2/",
     "screenshot": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
     "description": "全二重ビデオにネイティブ対応した、OpenAI 史上最も賢く、最も自然な声で話す音声モデル、GPT‑Live‑1.2 を発表します。 GPT‑Live‑1.2 により、従来の GPT‑Live モデルでおなじみの自然なやり取りはそのままに、ChatGPT が聞く・話す・見るを同時にこなせるようになりました。ライブ映像は、手順を一つずつ案内してもらうときや、映っているものについてフィードバックをもらうとき、書かれた文字を翻訳するときなどに特に役立ちます。たとえば、組み立て中の家具にカメラを向けて各手順の進み具合をリアルタイムで確認したり、海外旅行中に道路標識を翻訳したりできます。 ChatGP…",
     "hatenaDate": "2026-12-18T16:49:47Z",
     "users": [],
     "firstSeenAt": "2026-12-19T16:15:15.916460+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -168,7 +168,7 @@
     "hatenaDate": "2026-12-19T04:13:16Z",
     "users": [],
     "firstSeenAt": "2026-12-19T15:45:16.452156+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -182,7 +182,7 @@
     "hatenaDate": "2026-12-19T03:26:37Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:30:19.818472+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -196,7 +196,7 @@
     "hatenaDate": "2026-12-15T00:50:52Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:30:19.818472+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -212,7 +212,7 @@
     "hatenaDate": "2026-12-18T06:25:31Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -228,7 +228,7 @@
     "hatenaDate": "2026-12-12T10:03:40Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:05:45.100928+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -242,7 +242,7 @@
     "hatenaDate": "2026-12-19T00:46:34Z",
     "users": [],
     "firstSeenAt": "2026-12-19T14:00:19.731661+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -270,7 +270,7 @@
     "hatenaDate": "2026-12-18T04:03:50Z",
     "users": [],
     "firstSeenAt": "2026-12-19T12:05:35.020598+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -284,21 +284,21 @@
     "hatenaDate": "2026-12-18T23:06:05Z",
     "users": [],
     "firstSeenAt": "2026-12-19T11:45:16.792607+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "e-honサイトの一時停止について│全国書店ネットワーク e-hon",
     "url": "https://www.e-hon.ne.jp/Sorry.html",
     "domain": "www.e-hon.ne.jp",
-    "count": 20,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.e-hon.ne.jp/Sorry.html",
     "screenshot": null,
     "description": "2026年12月18日 不正アクセスによるe-honサイト一時停止および個人情報漏えいのおそれに関するお詫びとお知らせ【第2報】 お客様ならびに関係者の皆様へ 先般お知らせいたしました、当社が運営するECサイト「全国書店ネットワークe-hon」（以下「本サイト」といいます）への不正アクセスにつきまして、その後の調査の結...",
     "hatenaDate": "2026-12-18T02:20:20Z",
     "users": [],
     "firstSeenAt": "2026-12-19T11:45:16.792607+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -341,7 +341,7 @@
     "hatenaDate": "2026-12-18T10:01:46Z",
     "users": [],
     "firstSeenAt": "2026-12-19T10:00:20.360919+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 6
   },
@@ -364,14 +364,14 @@
     "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
     "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 111,
+    "count": 110,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2166278.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2166/278/image1.png",
     "description": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く 米Googleは12月18日（現地時間）、「Gemini Helium」を発表した。高い推論能力を維持しながら、処理速度とコスト効率を改善したモデルで、同日より開発者、企業、一般ユーザー向けにグローバルで展開が始まっている。 「Helium」は、5週間前に発表された「Gemini 4 Hydrogen」の後継にあたるモデル。既定の思考レベルで「Hydrogen」の最上位（「xhigh」）と同等の知能スコアを40％以上少ない出力トークンで達成するなど、タスクあたりのコストパ…",
     "hatenaDate": "2026-12-18T23:15:29Z",
     "users": [],
     "firstSeenAt": "2026-12-19T09:30:18.823056+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -415,7 +415,7 @@
     "hatenaDate": "2026-12-18T19:31:57Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:45:15.908833+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -444,7 +444,7 @@
     "hatenaDate": "2026-12-18T16:01:49Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:30:37.634135+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -460,7 +460,7 @@
     "hatenaDate": "2026-12-18T10:44:03Z",
     "users": [],
     "firstSeenAt": "2026-12-19T08:15:19.267679+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -505,7 +505,7 @@
     "hatenaDate": "2026-12-16T05:16:13Z",
     "users": [],
     "firstSeenAt": "2026-12-19T07:45:18.847641+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -519,7 +519,7 @@
     "hatenaDate": "2026-12-18T16:42:56Z",
     "users": [],
     "firstSeenAt": "2026-12-19T07:30:17.674935+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -534,7 +534,7 @@
     "hatenaDate": "2026-12-17T14:01:23Z",
     "users": [],
     "firstSeenAt": "2026-12-19T07:15:15.980784+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -556,14 +556,14 @@
     "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
     "url": "https://anond.hatelabo.jp/20261205023035",
     "domain": "anond.hatelabo.jp",
-    "count": 295,
+    "count": 294,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261205023035",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "SNSで大流行したブラウザの人生シミュレーション『80億分の1（1 in 8 Billion）』。 どうやってあんなに広がったのか気になって、作者の制作記『八行』や日韓の報道をざっと追ってみた。 結論から言うと、緻密なマーケ戦略というより「AI時代の爆速リリース」と「あえてゲームっぽさを捨てた引き算」がきれいに噛み合った結果だった。 作者は韓国の匿名個人開発者「ジン・フィウス（運営名義 Jin’s Earth）」。顔も本名も出しておらず、企業からの提携打診も開発に集中するため断っている。 作者は2026年10月4日、AIと「エレベーターを手で動かすピクセルゲーム」を作ってThreadsに載せ…",
     "hatenaDate": "2026-12-17T13:18:03Z",
     "users": [],
     "firstSeenAt": "2026-12-19T06:45:18.928950+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
@@ -577,7 +577,7 @@
     "hatenaDate": "2026-12-18T11:14:40Z",
     "users": [],
     "firstSeenAt": "2026-12-19T06:30:18.035011+09:00",
-    "lastSeenAt": "2026-12-19T19:44:31.635629+09:00",
+    "lastSeenAt": "2026-12-19T19:45:17.049562+09:00",
     "descriptionSource": "body"
   },
   {
