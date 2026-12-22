@@ -9,6 +9,7 @@
 - **無限スクロールの再判定**: 一覧の継ぎ足しは`IntersectionObserver`(rootMargin 600px)で末尾のsentinelを監視していますが、これは「交差状態が変わった時」しか発火しません。縦長ディスプレイ(1080x1920等)×plain表示のように、20件追加してもsentinelがrootMargin内に残る場合、二度と発火せず継ぎ足しが止まっていました(件数表示は全件なのに実表示が40件で止まる)。そのため`renderNextPage()`の後にsentinelを`unobserve`→`observe`し直して現在の状態で再判定させています。この再監視を外さないでください。
 - **ミュート判定・既読判定の控え(キャッシュ)**: `Filters.isHidden`と`Visited.getReadState` / `hasNoComments` / `getLastVisitTime`は、localStorageを毎回読まず、メモリ上の控え(`js/filters.js`の`compiledCache`、`js/visited.js`の`readCache`)を使います。控えを捨てるのは`Filters.saveRules` / `Visited`の`save`・他タブの`storage`イベント・前面復帰の時だけです。**`hateb-tycoon:mute` / `unmute` / `forceMute` / `visited`を、これらの関数を通さず`localStorage.setItem`で直接書き換えると、控えが古いままになり画面に反映されません**。また、控えを外して1件ごとに読み直す形に戻さないでください(「全て」約1,900件×JSON.parseで、記事から一覧へ戻るたび・「既読なら非表示」のたびに秒単位で固まっていた。CPU 4倍遅延での計測で約2.8秒→約0.05秒、約2.5秒→約0.01秒)。
 - **スクロール位置の復元は全件描画にしない**: `updateListView(restoreScrollY)`は、直前に描画していた件数+高さが足りない分だけを描画します(`renderForRestore`)。以前の「残り全件を一度に描画」に戻すと、「全て」では戻るたびに1秒近く固まります。復元後も`setupScrollObserver()`を呼んで継ぎ足しを続ける必要があります。
+- **一覧へ戻る時に取得し直さない**: 同じカテゴリーへ戻る時は`resumeListView`(メモリの一覧から描き直す)を使います。`renderListView`に戻すと、戻るたびに一覧データ(「全て」で約2.9MB、gzip約0.9MB)を取り直し、Service WorkerがそれをCache Storageへ書き直し、スケルトンが一瞬出ます。`resumeListView`の中で`applyLoadedEntries`を呼ばないこと(`listLoadedAt`が更新され、自動リフレッシュの5分判定が戻るたびに延びて最新に追従しなくなる。ミュートの反映は`refilterLoadedEntries`で足りる)。また復元が同期になったため、`forceScrollTop()`の後続フレームと記事取得後の呼び出しは「まだその記事ページに居る時だけ」にしています。この条件を外すと、記事ページを開いてすぐ(コメントの取得完了前を含む)戻った時に、一覧が先頭へ飛びます。
 - **PWAの古いバージョン固定**: SPAは画面遷移がハッシュ変更だけなのでリロードが走らず、PWAがタスクに残っている間は起動時のJS/HTMLが動き続ける(Service Workerが新版に更新されても実行中のページは入れ替わらない)。前面復帰時に`codeVersion`を確認して再読み込みする`reloadIfNewVersionDeployed()`(`js/app.js`)を外さないこと。比較は`sha`ではなく`codeVersion`で行う(`sha`はデータ更新コミットでも変わるため、使うと復帰のたびにリロードされる)。`js/build-info.js`の`codeVersion: '...'`という書式はこの関数が正規表現で読むため、`deploy-pages.yml`の書き出し形式を変える時は合わせて直す。`git log`で求めるため`actions/checkout`は`fetch-depth: 0`が必要。
 - **長い文字列の折り返し**: タイトルがURLそのままの記事(未ブックマークのURL等)・長いドメイン・エラー文言中のURLなど、途中で区切れない長い文字列は、スマホ幅で横スクロールを起こさないよう`overflow-wrap: anywhere`で折り返す(`.entry-header` / `.status` / `.card-domain` / コメント一覧など)。新しく文字列を表示する要素を足す時は、同様に折り返し指定を付けること。
 - 完全なはてなブックマークUIの再現は行っておらず、記事一覧・コメント一覧の表示に必要最低限のリンク(元記事リンク・はてなブックマークページへのリンク・ユーザーページへのリンク)のみを組み込んでいます。
@@ -34,6 +35,7 @@
 
 ## 未検証
 
+- 一覧へ戻る時に取得し直さない変更(2026-12-23)は、実機での体感と秒数の確認が未了(ローカルのChromeで、CPU 4倍遅延・一覧データはディスクから配信、という条件でのみ確認)。実機では`?perf=1`を付けて開き、フッター直上の`resume: ...`の値を見る。
 
 - 設定モーダルのキーボード対応(`.modal--short`で固定ヘッダーを外す・`scroll-padding-top`・末尾の余白`.modal-kbd-spacer`・フォーカスした欄を中央へ寄せる`centerFocusedField`。余白が無いと末尾の欄=GitHubトークンを持ち上げられず、キーボード直上の入力補助バー・貼り付けメニューにかぶる。センタリングはsmoothにしない=キーボードのアニメーションと競合/検証ブラウザでは動かない)は、実機での貼り付けの確認が未了。ブラウザの高さ340px/700pxのエミュレーションでのみ確認済み(`visualViewport`の高さ500px未満で`.modal--short`が付く)。
 

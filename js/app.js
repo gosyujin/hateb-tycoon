@@ -488,7 +488,9 @@
       resetEntryNavSnapshot();
       currentCategory = newCategory;
       renderCategoryTabs();
-      renderListView(restoreScrollY);
+      // 同じカテゴリーへ戻った時は、メモリに残っている一覧から描き直すだけにする(取得し直さない)。
+      if (restoreScrollY != null && hasLoadedList) resumeListView(restoreScrollY);
+      else renderListView(restoreScrollY);
     }
   }
 
@@ -730,6 +732,7 @@
   // 時だけ差し替える。キャッシュが無い時だけ従来どおり「読み込み中…」で待つ。
   async function renderListView(restoreScrollY) {
     const seq = ++listRenderSeq;
+    const perfMark = createListPerf('load');
     disconnectScrollObserver();
     // スクロール位置を復元する時(記事ページから同じカテゴリーへ戻った時)は、離れる前に
     // 描画していた件数まで描き直す。下で0に戻す前に控えておく。
@@ -748,6 +751,7 @@
     try {
       const cached = await HatenaAPI.getCachedHotEntries(category).catch(() => null);
       if (seq !== listRenderSeq) return;
+      perfMark('cache-read');
       let shownFromCache = false;
       if (cached && cached.length > 0) {
         applyLoadedEntries(cached);
@@ -755,18 +759,23 @@
         shownFromCache = true;
         listCheckingNetwork = true;
         syncCheckingIndicator();
+        afterPaint(() => perfMark('cache-painted'));
       }
       const entries = await HatenaAPI.getHotEntries(category);
       if (seq !== listRenderSeq) return;
+      perfMark('network-end');
       if (shownFromCache && JSON.stringify(entries) === listSignature) {
         listLoadedAt = Date.now();
+        perfMark('done');
         return;
       }
       const scrollY = window.scrollY;
       applyLoadedEntries(entries);
       updateListView(shownFromCache ? (scrollY > 0 ? scrollY : null) : restoreScrollY);
+      afterPaint(() => perfMark('done'));
     } catch (err) {
       if (seq !== listRenderSeq) return;
+      perfMark('error');
       console.error(err);
       // 先出しした一覧が見えている間は消さない(オフライン等)
       if (!hasLoadedList) {
@@ -792,14 +801,32 @@
 
   let loadedRawEntries = [];
 
+  // 取得済みの一覧にミュート判定だけをやり直す(取得時刻・比較用の控えは変えない)。
+  function refilterLoadedEntries() {
+    baseEntries = loadedRawEntries.filter((item) => !Filters.isHidden(item));
+    hiddenByFilterCount = loadedRawEntries.length - baseEntries.length;
+  }
+
   function applyLoadedEntries(entries) {
     loadedRawEntries = entries;
-    const visible = entries.filter((item) => !Filters.isHidden(item));
-    hiddenByFilterCount = entries.length - visible.length;
-    baseEntries = visible;
+    refilterLoadedEntries();
     hasLoadedList = true;
     listLoadedAt = Date.now();
     listSignature = JSON.stringify(entries);
+  }
+
+  // 記事ページなどから同じカテゴリーの一覧へ戻った時用。renderListView(一覧を空にして
+  // Cache Storage とネットワークから読み直す)を通さず、メモリに残っている取得済みの一覧から
+  // 描き直す。以前は戻るたびに一覧データ(「全て」で約2.9MB)を取り直していて重かった。
+  // 記事ページで登録したミュートを反映するため、判定はやり直す。最新への追従は
+  // refreshListIfStale(5分以上経っていれば裏で取得し、変わった時だけ差し替える)に任せる。
+  function resumeListView(restoreScrollY) {
+    const perfMark = createListPerf('resume');
+    refilterLoadedEntries();
+    updateListView(restoreScrollY);
+    perfMark('rendered');
+    afterPaint(() => perfMark('done'));
+    refreshListIfStale();
   }
 
   // ---- 一覧の自動リフレッシュ ----
@@ -817,17 +844,21 @@
     refreshing = true;
     syncCheckingIndicator();
     const category = currentCategory;
+    const perfMark = createListPerf('refresh');
     try {
       const entries = await HatenaAPI.getHotEntries(category);
       // 取得中にカテゴリー切替や詳細ページへの遷移があった場合は捨てる(遷移側が読み込む)
       if (category !== currentCategory || listView.hidden) return;
+      perfMark('network-end');
       if (JSON.stringify(entries) === listSignature) {
         listLoadedAt = Date.now();
+        perfMark('done');
         return;
       }
       const scrollY = window.scrollY;
       applyLoadedEntries(entries);
       updateListView(scrollY > 0 ? scrollY : null);
+      afterPaint(() => perfMark('done'));
     } catch (err) {
       console.warn('[auto-refresh] failed', err);
     } finally {
@@ -1544,11 +1575,17 @@
   // (特にモバイルでフリックスクロール中にタップした場合)慣性スクロールが
   // まだ収束しておらず、1回のscrollTo(0, 0)だけでは慣性側の描画に上書きされて
   // 先頭に戻らないことがある。数フレームにわたって再度先頭へ戻すことで対抗する。
+  // 後続フレームの分は、その間に別の画面へ移っていたら何もしない(記事ページを開いてすぐ一覧へ
+  // 戻ると、復元したばかりの一覧のスクロール位置を先頭へ戻してしまうため)。
   function forceScrollTop() {
+    const hash = location.hash;
+    const again = () => {
+      if (location.hash === hash) window.scrollTo(0, 0);
+    };
     window.scrollTo(0, 0);
     requestAnimationFrame(() => {
-      window.scrollTo(0, 0);
-      requestAnimationFrame(() => window.scrollTo(0, 0));
+      again();
+      requestAnimationFrame(again);
     });
   }
 
@@ -1560,19 +1597,34 @@
   function afterPaint(cb) {
     requestAnimationFrame(() => requestAnimationFrame(cb));
   }
-  function createEntryPerf(url) {
+  // prefix: 区間名の頭(entry / list)。head: 表の先頭に出す識別用の値。finalMarks: 出力する区切りの名前。
+  function createPerf(prefix, head, finalMarks, onFinal) {
     const t0 = performance.now();
     const marks = {};
     return function mark(name) {
       const t = performance.now() - t0;
       marks[name] = Math.round(t);
       try {
-        performance.measure(`entry:${name}`, { start: t0, end: t0 + t });
+        performance.measure(`${prefix}:${name}`, { start: t0, end: t0 + t });
       } catch (e) { /* 計測失敗は無視 */ }
-      if (PERF_LOG && (name === 'comments-painted' || name === 'error')) {
-        console.table({ url, ...marks });
+      if (PERF_LOG && finalMarks.includes(name)) {
+        console.table({ ...head, ...marks });
+        if (onFinal) onFinal(marks);
       }
     };
+  }
+  function createEntryPerf(url) {
+    return createPerf('entry', { url }, ['comments-painted', 'error']);
+  }
+  // 一覧の計測。kind は load(起動・カテゴリー切替)/ resume(記事ページから戻る)/ refresh(自動リフレッシュ)。
+  // 実機ではコンソールを見られないので、perf=1 の時だけフッター直上にも結果(ms)を出す。
+  function createListPerf(kind) {
+    return createPerf('list', { kind, category: currentCategory }, ['done', 'error'], (marks) => {
+      const el = document.getElementById('perf-info');
+      if (!el) return;
+      const parts = Object.keys(marks).map((name) => `${name} ${marks[name]}`);
+      el.textContent = `${kind}: ${parts.join(' / ')} ms`;
+    });
   }
 
   // 取得前は一覧データ(listedItem)から、取得後はAPIの結果(info)からヘッダーを描く。
@@ -1724,8 +1776,9 @@
       schedulePrefetchNeighbors(url);
       // オフライン時などデータ取得に時間がかかった場合、その間に上記の慣性
       // スクロール対策が先に終わってしまっていることがあるため、コメント
-      // 描画後にもう一度先頭へ戻しておく。
-      forceScrollTop();
+      // 描画後にもう一度先頭へ戻しておく。取得を待つ間に一覧などへ戻っていた場合は、
+      // 戻り先のスクロール位置を動かさない。
+      if (!entryView.hidden && parseRoute().params.get('url') === url) forceScrollTop();
     } catch (err) {
       console.error(err);
       perfMark('error');
