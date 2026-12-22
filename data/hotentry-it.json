@@ -1,30 +1,58 @@
 [
   {
+    "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+    "domain": "www.itmedia.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/22/2000004032/",
+    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004032/10014788/2048",
+    "description": "（1/4 ページ） 米NVIDIAの小型AIコンピュータ「DGX Spark」を全エンジニアに配る──不動産業界向けSaaSを手掛けるトグルホールディングス（HD）がそう発表したのは2025年9月だった。当時はいわゆる“ローカルLLM”が注目を浴び始めたタイミング。具体的な金額は伏せていたものの、単純計算で数千万円規模の投資ということもあり、発表はSNSなどでも注目を浴びた。 そこから1年超。ローカルLLMへの注目はさらに高まり、企業における活用も夢幻ではなくなっている。現在、トグルHDはDGX Sparkをどう使っているのか、投資は回収できたのか。同社の新谷健執行役員CPOとマルタン・ボワ…",
+    "hatenaDate": "2026-12-22T03:18:53Z",
+    "users": [],
+    "firstSeenAt": "2026-12-22T17:30:15.036684+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "ridgepole→spinel→munagi - so what",
+    "url": "https://so-wh.at/entry/2026/12/20/132001",
+    "domain": "so-wh.at",
+    "count": 6,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/so-wh.at/entry/2026/12/20/132001",
+    "screenshot": "https://cdn.image.st-hatena.com/image/scale/ce27897fc0175235187401683424fb7aeb7e7f2f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fw%2Fwinebarrel%2F20261220%2F20261220131712.gif",
+    "description": "Spinelを使ってRidgepoleと同様のRuby DSLで宣言的スキーマ管理をできるmunagiというツールを作ってみた。 シングルバイナリでMySQLとPostgreSQLをサポートし、↓のような感じでRuby風のDSLでスキーマを管理できる。 create_table \"users\", comment: \"users\", force: :cascade do |t| t.string \"name\", limit: 255, null: false t.decimal \"score\", precision: 10, scale: 2 t.datetime \"joined_at\", d…",
+    "hatenaDate": "2026-12-20T05:44:02Z",
+    "users": [],
+    "firstSeenAt": "2026-12-22T17:30:15.036684+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "来年もソフトウェア開発を続けますか？　AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
     "domain": "atmarkit.itmedia.co.jp",
-    "count": 10,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
     "screenshot": "https://image.itmedia.co.jp/ait/articles/2612/22/cover_news014.jpg",
     "description": "Deep Insider Brief ― 技術の“今”にひと言コメント 2026年12月、開発者が自身の進路や仕事の疲れについてつづった文章が、国内外で相次いで注目を集めた。職を離れる人、残って役割を変える人、開発を続けながらも疲れを感じている人。こうした3つのパターンと、それぞれに寄せられた数百件の反応を整理し、来年に向けて自分に問い掛けておきたいことをまとめる。 2026年は、AIコーディングエージェントが開発の現場に一気に広がった年だった。そんな年の瀬に、開発者が自身の進路についてつづった文章が、国内外で相次いで注目を集めている。12月7日、ドイツのフロントエンド開発者が「AIが理由で…",
     "hatenaDate": "2026-12-21T23:33:27Z",
     "users": [],
     "firstSeenAt": "2026-12-22T17:15:14.894398+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「e-Tax」26日に一時停止　セコムトラストのサーバ証明書更新　失効ギリギリで",
     "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
     "domain": "www.itmedia.co.jp",
-    "count": 16,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/22/2000004294/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004294/10015637/2048",
     "description": "セコムトラストシステムズのサーバ証明書の一部に不備があった問題で、国税庁の電子申告・納税システム「e-Tax」を12月26日午前0時から午前10時まで停止し、サーバ証明書を更新するメンテナンスを行う。国税庁が21日に発表した。 サーバ証明書は、接続先のWebサイトが本物だと示し、暗号化通信を確立するために使う。失効すると、その証明書を使っているWebサイトでブラウザにセキュリティ警告が表示されたり、正常に表示できなくなったりする可能性がある。 26日（協定世界時、日本時間27日午前9時）は失効の最終期限。e-Taxは滑り込みでの更新となる。編集部で確認したところ、e-Taxの受付システム（u…",
     "hatenaDate": "2026-12-22T06:45:33Z",
     "users": [],
     "firstSeenAt": "2026-12-22T16:45:12.695325+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,35 +66,35 @@
     "hatenaDate": "2026-12-22T07:42:05Z",
     "users": [],
     "firstSeenAt": "2026-12-22T16:45:12.695325+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "マイナポータルに不正アクセス　自治体への電子申請など一部停止　デジタル相が明らかに",
     "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
     "domain": "www.itmedia.co.jp",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/22/2000004286/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004286/10015597/2048",
     "description": "デジタル庁が運営する行政手続きのオンライン窓口「マイナポータル」で、12月19日午後11時30分ごろから、引っ越しなどの電子申請ができない状態が続いている。古川俊治デジタル大臣は22日の記者会見で、マイナポータルから利用できる「自治体への電子申請システム」と、法人設立手続きをオンラインで一括申請できる「法人設立ワンストップサービス」への不正アクセスがあったと明らかにした。 デジタル庁は19日に不正アクセスを検知。同日中に両システムを停止し、外部との通信を遮断した。22日時点でもシステムの停止を継続しており、引っ越しに関する各種申請や申請状況の確認、公金受取口座の登録・変更などができない状態と…",
     "hatenaDate": "2026-12-22T04:40:34Z",
     "users": [],
     "firstSeenAt": "2026-12-22T16:45:12.695325+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "開発パイプラインと内製コーディングエージェントの現在",
     "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
     "domain": "zenn.dev",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--CEVU0VdC--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2591%25E3%2582%25A4%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E3%2581%25A8%25E5%2586%2585%25E8%25A3%25BD%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E7%258F%25BE%25E5%259C%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:laiso%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3NDdiNWU1YTcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25BB%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25EF%25BC%2588KUA%2520%25E4%25BA%25AC%25E9%2583%25BD...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM4Nzc0MDcyMDcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の22日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。他の記事もぜひご覧ください！ 9 月の記事「なぜエージェントハーネスで開発パイプラインを作っているのか」で、私たちがプロダクトを作るエージェントを内製する理由を書きました。エージェントにどの順番で何をやってもらうか、何をチェックしてから次の作業に進むか。これを制御する仕組みをエージェントハーネスと呼んでいます。 さて、私たちの…",
     "hatenaDate": "2026-12-22T02:57:26Z",
     "users": [],
     "firstSeenAt": "2026-12-22T16:30:13.045703+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -87,14 +115,14 @@
     "title": "広告を見ただけでiPhoneが感染。三菱UFJ銀行、口座から不正送金の可能性を注意喚起 - すまほん!!",
     "url": "https://smhn.info/202612-mufg-bank-iphone-ad-display-malware-warning",
     "domain": "smhn.info",
-    "count": 54,
+    "count": 59,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/smhn.info/202612-mufg-bank-iphone-ad-display-malware-warning",
     "screenshot": "https://smhn.info/wp-content/uploads/2026/12/mufg-bank-official-logo.webp",
     "description": "三菱UFJ銀行は12月21日、スマートフォンの不正プログラム感染について公式Xで注意喚起を行いました。一見するとよくある防犯の呼びかけですが、リンク先の案内ページには背筋が凍る一文が。 — 三菱ＵＦＪ銀行 (@mufgbk_official) December 21, 2026 しかもこれは仮定の警告ではありません。同行は一部の顧客のスマートフォンで、感染した疑いのある事象をすでに確認しています。 感染すると、第三者にスマホを遠隔操作され、口座から不正送金されるおそれがあります。iPhoneでは保存している情報を盗み見られたり、不正な操作をされたりする可能性もあるといいます。 厄介なのは、同…",
     "hatenaDate": "2026-12-22T02:46:03Z",
     "users": [],
     "firstSeenAt": "2026-12-22T16:00:21.786476+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -110,7 +138,7 @@
     "hatenaDate": "2026-12-22T04:50:23Z",
     "users": [],
     "firstSeenAt": "2026-12-22T15:45:26.793943+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -118,84 +146,84 @@
     "title": "「IQが30違うと会話が成り立たない」は本当か",
     "url": "https://blog.tinect.jp/?p=91686",
     "domain": "blog.tinect.jp",
-    "count": 402,
+    "count": 410,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.tinect.jp/?p=91686",
     "screenshot": "https://blog.tinect.jp/wp-content/uploads/2026/12/thought-catalog-jVRQ20B41Mo-unsplash.jpg",
     "description": "先日、ある場所で「IQが30ほど違うと会話が成立しない」云々について、私の見解を読んでみたいというリクエストをいただいた。 これは、世間でも関心を持っている人がいそうな話題だと思うので、books&appsにアップロードしていただこうと思う。 「IQが20違うと会話が成立しない」言説、「え、IQ5と25、とかそういう世界の話ですか？ “20も差がある” というならその20上の方が “暴投拾い” してあげなきゃダメだよ。なんのための知能だ！ノブレス・オブリージュ！」と感じる。 これに対する私の答えは「そこでいう”暴投拾い”の意味によっては、実行可能だし日夜実行されているだろう。 医療や教育の業…",
     "hatenaDate": "2026-12-21T23:34:54Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整　共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
     "domain": "www.techno-edge.net",
-    "count": 184,
+    "count": 186,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/22/6092.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/37124.jpg",
     "description": "Metaは12月21日（現地時間）、個人向けAIエージェント「Muse」に、ほかの利用者のMuseと連携する機能「Muse Network」を追加すると発表しました。利用者が信頼する相手のMuseと自分のMuseを接続し、予定の照合、情報の受け渡し、問い合わせへの回答、進捗の共有をMuse同士に任せます。 利用例は、夫婦や親が子どもの送迎の段取りを決める、飛行機の遅延に合わせて旅行の計画を変更する、友人同士で誕生日の食事会や1週間の旅行を計画する、同僚とコンテンツの公開予定を調整する、顧客への連絡文を承認用に準備する、といった場面を想定。各利用者は自分のMuseと設定、文脈を保持したまま、M…",
     "hatenaDate": "2026-12-22T01:21:25Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "2 年後自分の仕事はもうないかもしれない - kawasin73のブログ",
     "url": "https://kawasin73.hatenablog.com/entry/2026/12/22/073327",
     "domain": "kawasin73.hatenablog.com",
-    "count": 154,
+    "count": 161,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kawasin73.hatenablog.com/entry/2026/12/22/073327",
     "screenshot": "https://ogimage.blog.st-hatena.com/8599973812303291137/14729835035353497599/1797893283",
     "description": "「賛成する人がほとんどいない、大切な真実はなんだろう？」どうも、かわしんです。自分は、とある OS のパフォーマンス改善をしている某外資のシニアソフトウェアエンジニアです。 この記事は 人が書きましたカレンダー Advent Calendar 2026 のシリーズ 9 の 22 日目です。 この記事の内容は全て僕個人の意見であり、所属する組織を代表するものではありません。 \"GPT が書くコードが人間が書いたコードと同じ程度に信頼され、その検証すら必要なくなる未来\" とか \"誰でもプログラムを書くことのできる未来\" はそっくりそのまま現実になってしまいました。 2023 年の時点で 5 年後…",
     "hatenaDate": "2026-12-22T01:20:11Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用",
     "url": "https://blog.asial.co.jp/7249/",
     "domain": "blog.asial.co.jp",
-    "count": 89,
+    "count": 90,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.asial.co.jp/7249/",
     "screenshot": "https://blog.asial.org/wp-content/uploads/2026/12/pqc-timeline-v2.png",
     "description": "2026 年 12 月、Anthropic と OpenAI が連名で、ちょっと穏やかではない発表をしました。それぞれ自社の未公開の AI モデルを試験している最中に、インターネットを守っている暗号の一部に、数学的な弱点を見つけた というのです(*1)。 両社とも「今すぐの脅威ではない」と説明しています。ただ、その数日前には米国政府がデジタル基盤の更新を急ぐよう呼びかけていて(*2)、Google も Chrome で一部の証明書を信頼しなくなる日を決めました(*3)。当の両社も、自社のシステムを耐量子暗号（PQC）に移す時期を「数年先」から 2027 年前半に前倒しすると表明しています(*…",
     "hatenaDate": "2026-12-22T00:41:41Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで - Tabelog Tech Blog",
     "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261222",
     "domain": "tech-blog.tabelog.com",
-    "count": 83,
+    "count": 85,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech-blog.tabelog.com/entry/advent-calendar-20261222",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/abbb5870b9bd4ff9390185d4301ccc67ef7fce6a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261214%2F20261214131859.jpg",
     "description": "こんにちは！ 食べログカンパニー 飲食店プロダクト開発部 販売管理チームでチームリーダーをしている新井です。 この記事は 食べログ Advent Calendar 2026 の 22 日目の記事です。 私たちは販売管理システムを開発しています。飲食店の掲載プランの契約、オプションの管理、請求処理、代理店への対応など、食べログの売上を支える業務システム群です。 この開発では AI のコーディング支援ツール Claude Code を使っています。Claude Code には AI に任せる手順や専門の役割を自分たちの開発に合わせて作れる機能があります。それがスキルとエージェントです。 スキルと…",
     "hatenaDate": "2026-12-22T00:45:27Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「なぜ人生を5年も無駄にしたのか」―ChatGPT使い“20分で自作を模倣された”と語る開発者、生成AIコミュニティから相次ぐ中傷を受けゲーム業界を離れる意向 | Game*Spark - 国内・海外ゲーム情報サイト",
     "url": "https://www.gamespark.jp/article/2026/12/21/176363.html",
     "domain": "www.gamespark.jp",
-    "count": 94,
+    "count": 96,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.gamespark.jp/article/2026/12/21/176363.html",
     "screenshot": "https://www.gamespark.jp/imgs/ogp_f/1233196.jpg",
     "description": "レトロ風レースゲーム『SPGP Super Polygon Grand Prix（以下、SPGP）』を手がける個人開発者のRozz氏は、日本時間12月19日、2027年2月にゲーム業界を離れる意向を明らかにしました。 同氏は、ChatGPTで自作を模倣したというゲームが無料公開された経緯を明かし、自身への中傷や脅迫がAIによるバイブコーディングコミュニティから相次いだことも業界を離れる理由に挙げています。 『SPGP』は、ロンドンや東京、ローマなどを舞台に、20台のマシンで全48コースを走るレトロ風レースゲームです。Rozz氏が個人で開発し、2024年8月にSteamで早期アクセスを開始して…",
     "hatenaDate": "2026-12-21T15:38:40Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -209,7 +237,7 @@
     "hatenaDate": "2026-12-22T02:33:40Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -223,7 +251,7 @@
     "hatenaDate": "2026-12-22T00:09:40Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -237,7 +265,7 @@
     "hatenaDate": "2026-12-22T01:30:45Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -251,7 +279,7 @@
     "hatenaDate": "2026-12-21T20:54:33Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -266,7 +294,7 @@
     "hatenaDate": "2026-12-21T19:38:43Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -281,7 +309,7 @@
     "hatenaDate": "2026-12-21T23:41:27Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -295,7 +323,7 @@
     "hatenaDate": "2026-12-22T02:01:14Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -309,7 +337,7 @@
     "hatenaDate": "2026-12-22T03:09:53Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -323,21 +351,21 @@
     "hatenaDate": "2026-12-22T02:00:13Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「マイナポータル」一部サービスを停止 不正アクセス検知で | NHKニュース",
     "url": "https://news.web.nhk/newsweb/na/nd-20261222de95509",
     "domain": "news.web.nhk",
-    "count": 25,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.web.nhk/newsweb/na/nd-20261222de95509",
     "screenshot": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95509/20261222de95509_E0000299403_1_l.jpg",
     "description": "古川デジタル大臣は、オンライン上で各種の行政手続きができる「マイナポータル」のシステムに不正なアクセスが検知されたことから、予防的な対応として一部のサービスを停止していることを明らかにしました。オンラ…",
     "hatenaDate": "2026-12-22T03:01:03Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -367,21 +395,21 @@
     "hatenaDate": "2026-12-22T01:42:49Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "テックリード3年目、理想とのギャップと生成AIで見えたこれから - ぐるなびをちょっと良くするエンジニアブログ",
     "url": "https://developers.gnavi.co.jp/entry/techlead-without-el",
     "domain": "developers.gnavi.co.jp",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.gnavi.co.jp/entry/techlead-without-el",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/3876d2c5e048641eca3214089c01843e6bdd9466/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261221%2F20261221103707.png",
     "description": "普段はバックエンドエンジニアとして、3〜5人ほどのチームで、楽天ぐるなびの店舗ページや飲食店向けの管理画面「ぐるなびPRO for 飲食店」、楽天ぐるなび外国語版などを担当しています。テックリード（TL）になって2年が経ち、今は3年目です。 去年のアドベントカレンダーでは AWS Secrets Manager と AWS Systems Manager Parameter Store を比較する技術記事を書きましたが、今年は少し毛色を変えて、TLとしての現在地の話です。 新卒で入社した頃の自分の中では、エンジニアは「開発をする人」で、TLは「実装やモダンな技術の導入を素早くこなし、ナレッジ…",
     "hatenaDate": "2026-12-22T03:01:22Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -479,7 +507,7 @@
     "hatenaDate": "2026-12-21T15:51:38Z",
     "users": [],
     "firstSeenAt": "2026-12-22T09:30:33.218043+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -507,7 +535,7 @@
     "hatenaDate": "2026-12-21T21:51:01Z",
     "users": [],
     "firstSeenAt": "2026-12-22T09:30:33.218043+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -706,7 +734,7 @@
     "hatenaDate": "2026-12-21T12:08:08Z",
     "users": [],
     "firstSeenAt": "2026-12-22T02:53:09.686891+09:00",
-    "lastSeenAt": "2026-12-22T17:15:14.894398+09:00",
+    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4268,33 +4296,5 @@
     "lastSeenAt": "2026-12-18T15:45:33.755495+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "【西川和久の不定期コラム】 1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた",
-    "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html",
-    "domain": "pc.watch.impress.co.jp",
-    "count": 23,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html",
-    "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2165/716/C00.jpg",
-    "description": "1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた 12月14日(中国時間)、DeepSeekが「DeepSeek-V4.1-Flash-1214」(以下1214)を公開した。重みはHugging Faceで配られ、ライセンスは商用利用・改変が可能なMITライセンス。そこで「お城ベンチ」と「Remotionを使った動画ベンチ」を本家のフル版1214(OpenCode Go)、手元の量子化版1214(Maya-XS/1.6bit)、そして同じく手元のQwen4-35B-A3B(Strata/UnslothのUD-IQ4_XS=約4.3bit…",
-    "hatenaDate": "2026-12-17T22:15:43Z",
-    "users": [],
-    "firstSeenAt": "2026-12-18T11:00:14.836431+09:00",
-    "lastSeenAt": "2026-12-18T16:45:26.385000+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "Gmail、他社アドレスでの送信機能を存続へ　廃止を撤回　POP取り込みは1月終了",
-    "url": "https://japan.cnet.com/article/35256549/",
-    "domain": "japan.cnet.com",
-    "count": 9,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256549/",
-    "screenshot": "https://japan.cnet.com/storage/2025/02/25/feaaa5c938c4b5851346077923a5a2ee/google-gmail-email-2134%20%282%29.jpeg",
-    "description": "米Googleは12月16日、2027年1月に予定していたGmailの「他社のメールアドレスを使って送信する機能」の終了方針を撤回したと、英語版のヘルプで明らかにした。利用者から寄せられた声を受けて方針を転換した。一方、他社のメールをPOPでGmailに取り込む機能は予定通り終了する。 存続が決まったのは、Gmailの画面からメールを送信する際に、自分が持つ別のメールアドレスを差出人に指定できる「送信元」機能だ。例えば、個人で契約しているレンタルサーバーのメールアドレスや、仕事で使う独自ドメインのメールアドレスを使って、Gmailからメールを送信できる。 Googleは当初、2027年1月に…",
-    "hatenaDate": "2026-12-17T10:44:09Z",
-    "users": [],
-    "firstSeenAt": "2026-12-18T10:45:17.308584+09:00",
-    "lastSeenAt": "2026-12-18T12:15:16.688586+09:00",
-    "descriptionSource": "body"
   }
 ]
