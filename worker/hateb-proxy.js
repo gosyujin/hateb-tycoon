@@ -5,11 +5,15 @@
  *   GET  /bookmark?url=...   自分のそのURLのブックマーク(コメント・タグ)。無ければ { exists: false }
  *   POST /bookmark           ブックマークの追加・更新。JSON { url, comment, tags[] }(OAuth 1.0aで署名して転送)
  *   POST /stars              コメントのスター数。JSON { items: [{ eid, created }] }(最大50件)→ { stars: { <eid>: n } }
+ *   POST /entry-stars        記事ページ(他人を含む全員のコメント)のスター数。JSON { eid, items: [{ user, date }] }(最大50件。dateはyyyymmdd)→ { stars: { <user>: n } }
  *   GET  /check              設定の確認。一覧(HATENA_USER_ID)とOAuthのアカウントが同じか(idは返さない)
  *
  * /starsのスターAPI(s.hatena.ne.jp/entries.json)は、ブックマークのパーマリンク
  * https://b.hatena.ne.jp/{id}/{yyyymmdd}#bookmark-{eid} をURIとして引く。URIにはidが入るため、
  * ブラウザには組ませずWorkerが組む(ブラウザは記事のeidと日時だけ渡す=idが外に出ない)。
+ * /entry-starsは、スターAPIがはてな以外のオリジンにAccess-Control-Allow-Originを返さなくなり(2026-12確認)、
+ * 記事ページのスター数をブラウザから直接引けなくなったための中継。URIに入るのは記事ページに並ぶ各ユーザーのid
+ * (公開情報)で、HATENA_USER_IDは使わない。
  *
  * 一覧のアカウント(HATENA_USER_ID)と、投稿に使うOAuthのアカウント(許可した時にログインしていた人)は
  * 別々に設定する値で、食い違うと「一覧はAだが投稿はB」になる。そこでOAuthの持ち主を
@@ -285,6 +289,24 @@ function countStars(entry) {
   return total;
 }
 
+// スターAPIをまとめて引く。0件のURIは応答に含まれない。戻り値: { entries } か { error }。
+async function fetchStarEntries(uris) {
+  const query = uris.map((u) => `uri=${rfc3986(u)}`).join('&');
+  let upstream;
+  try {
+    upstream = await fetch(`${STAR_API}?${query}`, { headers: { Accept: 'application/json', 'User-Agent': USER_AGENT } });
+  } catch (e) {
+    return { error: 'upstream unreachable' };
+  }
+  if (!upstream.ok) return { error: `upstream status ${upstream.status}` };
+  try {
+    const data = await upstream.json();
+    return { entries: Array.isArray(data.entries) ? data.entries : [] };
+  } catch (e) {
+    return { error: 'upstream returned invalid json' };
+  }
+}
+
 async function getStars(request, env, cors) {
   if (!env.HATENA_USER_ID) return json({ error: 'worker is not configured' }, 500, cors);
   let body;
@@ -304,26 +326,50 @@ async function getStars(request, env, cors) {
     if (!/^\d{1,24}$/.test(eid) || !date) return json({ error: 'invalid item' }, 400, cors);
     uriToEid.set(`https://b.hatena.ne.jp/${env.HATENA_USER_ID}/${date}#bookmark-${eid}`, eid);
   }
-  const query = [...uriToEid.keys()].map((u) => `uri=${rfc3986(u)}`).join('&');
-  let upstream;
-  try {
-    upstream = await fetch(`${STAR_API}?${query}`, { headers: { Accept: 'application/json', 'User-Agent': USER_AGENT } });
-  } catch (e) {
-    return json({ error: 'upstream unreachable' }, 502, cors);
-  }
-  if (!upstream.ok) return json({ error: `upstream status ${upstream.status}` }, 502, cors);
-  let data;
-  try {
-    data = await upstream.json();
-  } catch (e) {
-    return json({ error: 'upstream returned invalid json' }, 502, cors);
-  }
+  const result = await fetchStarEntries([...uriToEid.keys()]);
+  if (result.error) return json({ error: result.error }, 502, cors);
   // 0件のURIは応答に含まれない。URI(=idを含む)は返さず、eid→件数だけ返す。
   const stars = {};
-  for (const e of Array.isArray(data.entries) ? data.entries : []) {
+  for (const e of result.entries) {
     const eid = uriToEid.get(e.uri);
     const n = countStars(e);
     if (eid && n > 0) stars[eid] = n;
+  }
+  return json({ stars }, 200, cors);
+}
+
+// ---- POST /entry-stars ---- 記事ページ用。1つの記事(eid)に付いた各ユーザーのコメントのスター数。
+// 1記事につき1ユーザー1ブックマークなので、応答のキーはユーザー名だけで足りる。
+async function getEntryStars(request, cors) {
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return json({ error: 'invalid json' }, 400, cors);
+  }
+  const eid = body && typeof body.eid === 'string' ? body.eid : '';
+  const items = body && Array.isArray(body.items) ? body.items : null;
+  if (!/^\d{1,24}$/.test(eid)) return json({ error: 'invalid eid' }, 400, cors);
+  if (!items || items.length === 0 || items.length > MAX_STAR_ITEMS) {
+    return json({ error: `invalid items (1..${MAX_STAR_ITEMS})` }, 400, cors);
+  }
+  const uriToUser = new Map();
+  for (const it of items) {
+    const user = it && typeof it.user === 'string' ? it.user : '';
+    const date = it && typeof it.date === 'string' ? it.date : '';
+    // はてなidの書式(英字始まり、英数字・-・_、3〜32文字)だけ通す。URIを組むので、それ以外の文字は入れない。
+    if (!/^[A-Za-z][A-Za-z0-9_-]{1,31}$/.test(user) || !/^\d{8}$/.test(date)) {
+      return json({ error: 'invalid item' }, 400, cors);
+    }
+    uriToUser.set(`https://b.hatena.ne.jp/${user}/${date}#bookmark-${eid}`, user);
+  }
+  const result = await fetchStarEntries([...uriToUser.keys()]);
+  if (result.error) return json({ error: result.error }, 502, cors);
+  const stars = {};
+  for (const e of result.entries) {
+    const user = uriToUser.get(e.uri);
+    const n = countStars(e);
+    if (user && n > 0) stars[user] = n;
   }
   return json({ stars }, 200, cors);
 }
@@ -369,6 +415,8 @@ export default {
         return postMyBookmark(request, env, cors);
       case 'POST /stars':
         return getStars(request, env, cors);
+      case 'POST /entry-stars':
+        return getEntryStars(request, cors);
       case 'GET /check':
         return checkConfig(env, cors);
       default:

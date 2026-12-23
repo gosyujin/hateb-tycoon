@@ -26,6 +26,7 @@
 - 取得対象のはてなidは`worker/`のWorker secret(`HATENA_USER_ID`)にだけ置く。コード・設定ファイル・ドキュメント・localStorage・URL・Workerのレスポンスにidを入れない(`user`オブジェクトや`profile.png`のアイコンURLにidが含まれるため、Workerは落として返し、richの画像は記事サムネイルにしている)。テストには公開アカウント(`hatenabookmark`)を使う。経緯は[decisions/my-bookmarks-worker-proxy.md](decisions/my-bookmarks-worker-proxy.md)。
 - ブックマーク投稿は上書き(POST=追加または更新。コメントもタグも置き換わる)のため、入力欄は既存の取得に成功するまで「B!」を押せない。この取得を外す/失敗時も送れるようにすると、知らずに既存コメントを消す。また、タグ入力欄が無くても**既存のタグを取得して送り直している**(`bookmarkTags`)。送らないとコメントの更新で既存のタグが消える。Worker応答には、はてなの生レスポンス(ユーザー情報=idを含む)を返さず`{comment,tags}`だけにしている。OAuthのシークレット・アクセストークンはWorker secretにだけ置く(経緯は[decisions/bookmark-post-via-worker.md](decisions/bookmark-post-via-worker.md))。
 - 「自分のブックマーク」のスター数(`POST /stars`)は、スターAPIのURIにはてなidが入るため、**ブラウザからスターAPIを直接引かずWorkerに組ませる**(idをブラウザの通信に出さない)。コメントビューのスター取得(`HatenaAPI.getStarCounts`)をそのまま流用しない。
+- 記事ページ・ストリームのスター数(`HatenaAPI.getStarCounts`)は、Workerの`POST /entry-stars`経由で引く。スターAPI(`s.hatena.ne.jp/entries.json`)は`Access-Control-Allow-Origin`をはてなのオリジン(`https://b.hatena.ne.jp`等)にしか返さなくなり(2026-12-23確認。以前は返していた)、ブラウザからの`fetch()`は必ずCORSで失敗する(JSONP・`s.hatena.com`も不可)。**ブラウザから直接引く形に戻さない**。`/entry-stars`のURIに入るのは記事ページに並ぶ各ユーザーのid(公開情報)で、`HATENA_USER_ID`は使わない。
 - 一覧(`HATENA_USER_ID`)と投稿(OAuthの持ち主=許可時にログインしていたアカウント)は別々の設定。食い違うと別人に書き込まれるため、Workerは不一致を409で拒否する(`accountMatch`。`applications/my.json`の`url_name`と比較。外すと、一覧と別のアカウントに投稿され得る)。経緯は[decisions/bookmark-post-via-worker.md](decisions/bookmark-post-via-worker.md)。
 - ローカル確認で`localhost:8000`に他プロジェクトの古いService Worker(scrapbox-tycoon等)が残っていると、JSが読み込めず`Cannot use import statement outside a module`のようなエラーになる。devtoolsでunregisterとCache Storage削除をしてから確認する。
 
@@ -34,6 +35,8 @@
 - **Service Workerの動作確認について**: サンドボックス化されたブラウザ環境(Claude Codeの検証用ブラウザ等)では`navigator.serviceWorker.register()`自体が原因不明のエラーで失敗し、動作確認ができません。Service Worker関連の変更を検証する際は、本番オリジン(https://gosyujin.com/hateb-tycoon/)に対して`caches.keys()` / `caches.open()` / `cache.match()`等をブラウザのコンソールから直接実行して確認してください。
 
 ## 未検証
+
+- 記事ページ・ストリームのスター数をWorker経由にした変更(2026-12-23)は、本番のWorker(`npx wrangler deploy`後)と実機での確認が未了。ローカルでは、Workerのコードを Node 上で動かしChromeから確認しただけ。Workerを再デプロイするまでは`/entry-stars`が404になり、スターは出ない(それ以外の動作は変わらない)。
 
 - 一覧へ戻る時に取得し直さない変更(2026-12-23)は、実機での体感と秒数の確認が未了(ローカルのChromeで、CPU 4倍遅延・一覧データはディスクから配信、という条件でのみ確認)。実機では`?perf=1`を付けて開き、フッター直上の`resume: ...`の値を見る。
 

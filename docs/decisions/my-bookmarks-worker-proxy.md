@@ -25,4 +25,5 @@
 - 記事ページへのリンクに`from=me`を付け、「一覧に戻る」で`#/me`へ戻す。
 - 取得失敗時は、成功した1ページ目をlocalStorageに保存した分を代わりに表示する。
 - richのスター数(2026-10-17): コメントビューのスター取得はブラウザから`s.hatena.ne.jp/entries.json`を直接引くが、そのURI(`https://b.hatena.ne.jp/{id}/{yyyymmdd}#bookmark-{eid}`)にidが入るため、一覧では**Workerの`POST /stars`が組む**。一覧APIの`location_id`がコメントビューの`eid`と同じ値で、日付は`created`(UTC)を日本時間にして使う(星付きの公開ブックマークで、一覧APIから組んだURIがコメントビュー側と同じ件数になることを確認)。ブラウザに渡すのはeidと日時だけで、応答もeid→件数だけ(URIを返さない)。
+- 記事ページ・ストリームのスター数(2026-12-23): スターAPIがはてな以外のオリジンに`Access-Control-Allow-Origin`を返さなくなり(`Origin: https://b.hatena.ne.jp`には返す。`https://gosyujin.com`・`localhost`・Origin無しには返さない。プリフライトも同じ)、ブラウザから直接引いていたコメントビューのスターが取れなくなった。`callback`のJSONPも`s.hatena.com`も使えないため、Workerに`POST /entry-stars`(`{ eid, items: [{ user, date }] }`→`{ stars: { <user>: n } }`、最大50件)を足して中継する。こちらのURIに入るのは記事ページに並ぶ各ユーザーのidで、`HATENA_USER_ID`は使わない。Worker未設定の時は取得しない(直接引いても必ず失敗するため通信もしない)。
 - このWorkerには後からブックマーク投稿(OAuth署名)も載せた([bookmark-post-via-worker.md](bookmark-post-via-worker.md))。ルートは `GET /bookmarks`(一覧)のほか `GET/POST /bookmark`。デプロイ手順(secretの一覧を含む)は同docの「導入手順」。一覧だけ使うなら `ACCESS_TOKEN` と `HATENA_USER_ID` のsecretだけで動く。

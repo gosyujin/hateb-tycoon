@@ -144,6 +144,23 @@
     return counts;
   }
 
+  // 記事ページ(全員のコメント)のスター数。はてなのスターAPIがはてな以外のオリジンにCORSを許可しなくなり、
+  // ブラウザから直接引けないためWorkerに中継させる。items: [{ user, date(yyyymmdd) }]。
+  // 戻り値: Map(user -> 数。0件は含まない)。1記事につき1ユーザー1ブックマークなのでキーはuserで足りる。
+  async function fetchEntryStars(eid, items) {
+    const batches = [];
+    for (let i = 0; i < items.length; i += STAR_BATCH_SIZE) batches.push(items.slice(i, i + STAR_BATCH_SIZE));
+    const settled = await Promise.allSettled(
+      batches.map((batch) => callWorker('entry-stars', { method: 'POST', body: { eid: String(eid), items: batch } }))
+    );
+    const counts = new Map();
+    for (const r of settled) {
+      if (r.status !== 'fulfilled' || !r.value || typeof r.value.stars !== 'object') continue;
+      for (const [user, n] of Object.entries(r.value.stars)) if (Number(n) > 0) counts.set(user, Number(n));
+    }
+    return counts;
+  }
+
   // 自分のそのURLのブックマーク。未ブックマークなら { exists: false }。
   async function getBookmark(url) {
     const data = await callWorker('bookmark', { query: { url } });
@@ -188,5 +205,5 @@
     }
   }
 
-  global.MyBookmarks = { getConfig, setConfig, isConfigured, fetchPage, fetchStars, getBookmark, postBookmark, checkConfig, saveCache, loadCache };
+  global.MyBookmarks = { getConfig, setConfig, isConfigured, fetchPage, fetchStars, fetchEntryStars, getBookmark, postBookmark, checkConfig, saveCache, loadCache };
 })(window);
