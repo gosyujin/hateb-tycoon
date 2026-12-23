@@ -1,5 +1,47 @@
 [
   {
+    "title": "AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担 - RAKUS Developers Blog | ラクス エンジニアブログ",
+    "url": "https://tech-blog.rakus.co.jp/entry/20261223/ai-blackbox-test",
+    "domain": "tech-blog.rakus.co.jp",
+    "count": 12,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/tech-blog.rakus.co.jp/entry/20261223/ai-blackbox-test",
+    "screenshot": "https://cdn.image.st-hatena.com/image/scale/ee966726e2ea247a72802e3655ce3703a68b3b63/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftech-rakus%2F20261221%2F20261221134451.png",
+    "description": "最近、楽楽販売では、Claude CodeとPlaywright CLIを使って、一部のブラックボックステストを自動化しました。 実際のプロジェクトで検証してみると、画面操作をAIに任せること自体はできても、テスト結果を人と同じように判定させることには難しさがありました。ただ、AIに任せる範囲と人に残す範囲を整理することで、実用的な仕組みに近づけることができました。 また、今回の検証を通じて、「テストの実施をAIに任せ、人は観測された結果の意味や対応を判断する」という分担であれば、AIによるテストには価値があると考えるようになりました。本記事では、自動化の仕組みと、実際の検証で直面した課題、…",
+    "hatenaDate": "2026-12-23T06:14:07Z",
+    "users": [],
+    "firstSeenAt": "2026-12-23T16:30:18.999847+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "「Claude」、別のプロジェクトに質問できるように　回答をその場で表示",
+    "url": "https://japan.cnet.com/article/35256819/",
+    "domain": "japan.cnet.com",
+    "count": 7,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256819/",
+    "screenshot": "https://japan.cnet.com/storage/2026/07/01/e76a923a485778d527811b3ab467a5a3/claude-3_1000x562.jpg",
+    "description": "米Anthropicは12月22日（現地時間）、AI「Claude」で自分の別のプロジェクトに質問し、作業中のチャットで回答を受け取れるようになったと発表した。個人向けの有料プラン「Pro」「Max」「Ultra」の利用者を対象に、Claudeアプリでベータ版を提供している。 同社が紹介したのは、ウェブサイトの公開準備とメールマガジンの制作を別々のプロジェクトで進める例だ。サイト公開用のチャットでClaudeに「メルマガのプロジェクトに1月号の配信日を聞いて」と頼むと、プロジェクトを切り替えずに「1月8日」との回答を確認できる。 あるプロジェクトから別のプロジェクトに初めてメッセージを送る際…",
+    "hatenaDate": "2026-12-23T00:05:03Z",
+    "users": [],
+    "firstSeenAt": "2026-12-23T16:30:18.999847+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
+    "domain": "www.itmedia.co.jp",
+    "count": 6,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/23/2000004332/",
+    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/23/2000004332/10015739/2048",
+    "description": "ゲーム開発・運営を手掛けるCygamesは12月23日、ゲーム「ウマ娘 プリティーダービー」のサービスを再開したと公式Xで発表した。同社はNHNテコラスが管理するサーバへの不正アクセスを受け、7日から緊急メンテナンスを実施しており、16日ぶりのサービス再開となった。 今回の不正アクセスは6日から7日にかけて発生した。Cygamesは7日から「ウマ娘」や「グランブルーファンタジー」など5タイトルのサービスを停止。10日には、早期復旧を優先するため5タイトルの運用環境を米Amazon Web Servicesが提供するクラウドサービス「AWS」に移行すると発表。「ウマ娘」については、23日のサー…",
+    "hatenaDate": "2026-12-23T05:55:48Z",
+    "users": [],
+    "firstSeenAt": "2026-12-23T16:30:18.999847+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "「えきねっと」で新たに2022人分の「JRE ID」流出　18日公表分とは異なる手口",
     "url": "https://japan.cnet.com/article/35256856/",
     "domain": "japan.cnet.com",
@@ -10,7 +52,7 @@
     "hatenaDate": "2026-12-23T05:19:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T16:15:17.092980+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -45,14 +87,14 @@
     "title": "打ち間違いもAIが補正！ 独自の小型AIモデルを採用した無料の日本語IME「shunti IME」／『よろしくおねぎあします』のような打ち間違いも正しく補正可能。Android版も【レビュー】",
     "url": "https://forest.watch.impress.co.jp/docs/review/2165465.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/review/2165465.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2165/465/shuntiIME-top.png",
     "description": "打ち間違いもAIが補正！ 独自の小型AIモデルを採用した無料の日本語IME「shunti IME」 『よろしくおねぎあします』のような打ち間違いも正しく補正可能。Android版も 「shunti IME」は、小型のAIモデルを利用した日本語入力システム。Windows/Linux/Android/HarmonyOSに対応しており、GitHubのプロジェクトページからダウンロードできる。前後の文脈を考慮したかな漢字変換に加えて、入力ミスの自動補正にも対応するのが特徴だ。現在は試用版が公開されており、無料で利用できる。 もともとは、HUAWEIの独自OS「HarmonyOS」向けに開発されたI…",
     "hatenaDate": "2026-12-22T23:21:40Z",
     "users": [],
     "firstSeenAt": "2026-12-23T15:30:19.095954+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -101,29 +143,31 @@
     "title": "もはや戸籍以外全部漏れてそうなので、話題の「treg.to」で自分のXとGmailを掘ってみた",
     "url": "https://zenn.dev/gemcook/articles/0b31c3cfee8d0c",
     "domain": "zenn.dev",
-    "count": 17,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/gemcook/articles/0b31c3cfee8d0c",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--PNBTHHs9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%2582%25E3%2581%25AF%25E3%2582%2584%25E6%2588%25B8%25E7%25B1%258D%25E4%25BB%25A5%25E5%25A4%2596%25E5%2585%25A8%25E9%2583%25A8%25E6%25BC%258F%25E3%2582%258C%25E3%2581%25A6%25E3%2581%259D%25E3%2581%2586%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E8%25A9%25B1%25E9%25A1%258C%25E3%2581%25AE%25E3%2580%258Ctreg.to%25E3%2580%258D%25E3%2581%25A7%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AEX%25E3%2581%25A8Gmail%25E3%2582%2592%25E6%258E%2598%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2582%2581%25E3%2581%2584%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyYzJiNzVlZTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Gemcook%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lLMlNlT0Jrb3VfMzZlVHMwaVY3dzYzU2pRWUlkWXROVVVGQl9oLVhZPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "2026年11月12月は、身近なサービスの情報漏洩ニュースが本当に止まらない月でした。 外部ツール「KARTE」の不正アクセスでは500社以上のデータに波及してあちこちから通知が飛んでくるし（しかも解約済み企業のデータまで残っていた）、無印良品（MUJIアプリ）は「数年前のカード番号全桁が会員情報と紐づいたまま社内システムに残っていました」という設計に驚かされるし、楽天証券にいたっては「テスト環境に本番顧客データ（しかも口座未開設者の分まで）が入っていて漏洩」という始末です。 とはいえ「どうせ漏れてるし」で諦めるのも悔しいので、実際のところ今、自分の個人情報が外からどこまで引ける状態なのか気…",
     "hatenaDate": "2026-12-22T21:12:23Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:45:15.462001+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI時代のキャリア戦略はスペシャリストかジェネラリストか｜u",
     "url": "https://note.com/usakurai/n/nd0c96e338cf8",
     "domain": "note.com",
-    "count": 17,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/usakurai/n/nd0c96e338cf8",
     "screenshot": "https://assets.st-note.com/production/uploads/images/354020529/rectangle_large_type_2_e373c22403f7592d1bce9bf16e4f3ce8.png?fit=bounds&quality=85&width=1280",
     "description": "AIを使えば専門性のない領域でもそれなりの仕事ができるようになってきました。改めて専門性とキャリアについて考えてみました。 この手の話を聞くたびに、「何に専門性を持つジェネラリストなのだろう…？」という疑問が浮かぶ。 専門性が浅いことがジェネラリストの特徴なのであれば、専門性を獲得する前の人はみんなジェネラリストということになってしまう。極論、新卒で入社したその日からジェネラリストである。 いろいろな仕事を経験していることと、いろいろな領域で価値を生み出せることは違うし、専門性を持たないことと専門性を横断的に持つこともまったく違う。 専門性の深さと広さは別の軸だ。一つの領域で深い専門性を持つ…",
     "hatenaDate": "2026-12-23T04:03:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:30:19.315902+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "ロシアの間接支配とハイブリッド戦略の限界 - 今日もAIと話している",
@@ -136,7 +180,7 @@
     "hatenaDate": "2026-12-23T04:18:56Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:30:19.315902+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -150,7 +194,7 @@
     "hatenaDate": "2026-12-23T03:49:33Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:15:27.536567+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -171,14 +215,14 @@
     "title": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く　因果関係は不明",
     "url": "https://japan.cnet.com/article/35256826/",
     "domain": "japan.cnet.com",
-    "count": 67,
+    "count": 76,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256826/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/23/4fdae80fad7288de3447c14d0bcdbe27/large.jpg",
     "description": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く 因果は断定できず 英イングランドの15歳を対象にした国際調査で、学校の課題文の要約にAIをほとんど使わないと答えた生徒は、ほぼ毎日使うと答えた生徒よりも読解力テストの平均点が60点高かった。 AIの用途と利用頻度別に見た読解力の平均点。右端が文章の要約。報告書の図3.6から（画像：英教育省、© Department for Education copyright 2026）。Contains public sector information licensed under the Open Governmen…",
     "hatenaDate": "2026-12-23T04:17:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -187,14 +231,14 @@
     "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
     "url": "https://note.com/ikora/n/n690011fc49a1",
     "domain": "note.com",
-    "count": 69,
+    "count": 77,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/ikora/n/n690011fc49a1",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/6ceea554bbc19a5188e37db2b12c92457c84047a.png",
     "description": "最近、CTOなどの経営レイヤーとも、実際の開発現場の人間とも話をしていて、肌感覚として確信したことがあります。 2022年当時のAIを振り返ると、コンテキスト長が小さすぎてPDF1枚すら投げられず、コードを書かせるなんて夢のまた夢。 そこからCursorやClaude Codeが登場し、フロントエンドのちょっとした修正を任せるようになり、気づけば今では私を含め、多くのエンジニアが「ほとんどコードを見ずに」プログラミングをしています。Rubyの生みの親であるMatzですら、その1人だと言います。 コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから…",
     "hatenaDate": "2026-12-23T03:43:39Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -203,14 +247,14 @@
     "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
     "domain": "www.itmedia.co.jp",
-    "count": 24,
+    "count": 25,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
     "screenshot": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/23/2000004311/10015684/2048",
     "description": "「本当にSQLが不要になった」――楽天グループ（以下、楽天）の大越拓氏（執行役員 AI＆Dataディビジョン AIサービス統括部 ディレクター）は米Databricksの日本法人が開催したイベントに登壇しこう述べた。 グループ内に約100あるデータウェアハウス（DWH）環境のデータを横断して使える基盤を整えた他、AIの活用で、従来は2～3週間かかっていた分析を数分で終えられるようになったという。同イベントにはみずほフィナンシャルグループ（以下、みずほFG）も登壇し、今後数千規模に増えると見込むAIエージェントを一元管理する取り組みを紹介した。 楽天は「楽天市場」をはじめ、国内外で約70のサー…",
     "hatenaDate": "2026-12-23T00:11:43Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:30:32.414153+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -224,7 +268,7 @@
     "hatenaDate": "2026-12-23T01:41:13Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:30:32.414153+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -238,7 +282,7 @@
     "hatenaDate": "2026-12-23T02:39:47Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:15:17.184142+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -252,7 +296,7 @@
     "hatenaDate": "2026-12-23T00:04:28Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:00:19.793267+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -266,7 +310,7 @@
     "hatenaDate": "2026-12-23T02:01:50Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:00:19.793267+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -323,7 +367,7 @@
     "hatenaDate": "2026-12-22T23:55:08Z",
     "users": [],
     "firstSeenAt": "2026-12-23T12:15:18.558785+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -337,7 +381,7 @@
     "hatenaDate": "2026-12-23T02:31:33Z",
     "users": [],
     "firstSeenAt": "2026-12-23T12:00:19.276715+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -360,14 +404,14 @@
     "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない - AUTOMATON",
     "url": "https://automaton-media.com/articles/newsjp/20261223-486541/",
     "domain": "automaton-media.com",
-    "count": 122,
+    "count": 125,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/automaton-media.com/articles/newsjp/20261223-486541/",
     "screenshot": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486541-header.jpg",
     "description": "あるゲーム開発者が、5年以上かけて開発してきたゲームを生成AIを利用して模倣されたと報告。さらに模倣作品の制作者から「AIで20分で作れるゲームに、なぜ人生の5年間を無駄にしたのか」といった罵りまで受けたという。同氏はほかにも誹謗中傷を受け、ゲーム業界から離れると表明している。 渦中のゲーム開発者はRozz Games氏だ。同氏の開発した『SPGP Super Polygon Grand Prix』（以下、SPGP）は、現在PC（Steam）向けに早期アクセス配信中。本作は90年代のアーケードゲームにインスパイアされたレースゲーム。ロンドン、東京、アルプスといった実在の地をテーマにしたサーキ…",
     "hatenaDate": "2026-12-22T23:47:57Z",
     "users": [],
     "firstSeenAt": "2026-12-23T11:45:18.156749+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -432,14 +476,14 @@
     "title": "年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた - piyolog",
     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
     "domain": "piyolog.hatenadiary.jp",
-    "count": 64,
+    "count": 66,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/piyolog.hatenadiary.jp/entry/2026/12/23/103620",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/5167ded1eb37a0c41b9d0aa63fbd9dfa813100ae/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261223%2F20261223102739.png",
     "description": "2026年11月以降、不正アクセスの防止などを理由に年末年始のサービスを停止する告知が国内の企業や大学、自治体などから相次いでいます。ここでは関連する情報をまとめます。 10月7日から9日にかけて、個人情報保護委員会、JPCERT/CC、国家サイバー統括室、IPAは国内組織で相次ぐ不正アクセスを受けた注意喚起などを公表(出典: 5, 6, 7, 8)。 このうちJPCERT/CCは業務上必要のないサービスや機能がインターネットに公開されている場合の公開停止を、国家サイバー統括室は利用していないシステムや機能の停止、削除を対策に挙げていた(出典: 6, 7)。国家サイバー統括室は11月5日にも…",
     "hatenaDate": "2026-12-23T01:43:18Z",
     "users": [],
     "firstSeenAt": "2026-12-23T11:15:17.186885+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -505,14 +549,14 @@
     "title": "QAの判断を全案件に届けるために。依頼ベースを抜け出し、ループエンジニアリングで自動テストのループをAIに回させた半年間 - Tabelog Tech Blog",
     "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261223",
     "domain": "tech-blog.tabelog.com",
-    "count": 38,
+    "count": 39,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech-blog.tabelog.com/entry/advent-calendar-20261223",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/4515dd46cd338e43f08e7cd2e2e87cbb96e09c71/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261221%2F20261221203028.png",
     "description": "こんにちは。食べログカンパニー 開発本部 品質管理部QAチームの中尾です。飲食店プロダクト領域で、E2Eテストの自動化とQA業務のAI化に取り組んでいます。 品質管理部のQAの目標は、食べログのビジネスへの影響が大きい本番障害を防ぎ、開発チームが作った価値を最短で確実にユーザーへ届けることです。そのために、これまでは大規模な戦略案件を中心に、テスト計画から実行までを担ってきました。 ただ、それだけでは本番障害をなくしきれていませんでした。QAがテスト対応した案件に限らず、開発本部全体の前期の本番障害を振り返ると、QAがあまり関われていなかった小〜中規模の案件でも障害が起きていました。原因とな…",
     "hatenaDate": "2026-12-23T00:32:44Z",
     "users": [],
     "firstSeenAt": "2026-12-23T10:45:17.485293+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -528,7 +572,7 @@
     "hatenaDate": "2026-12-22T17:25:57Z",
     "users": [],
     "firstSeenAt": "2026-12-23T10:45:17.485293+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -542,7 +586,7 @@
     "hatenaDate": "2026-12-22T22:47:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T10:30:16.420801+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -586,7 +630,7 @@
     "hatenaDate": "2026-12-23T00:20:24Z",
     "users": [],
     "firstSeenAt": "2026-12-23T09:45:16.678712+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -609,14 +653,14 @@
     "title": "究極のDocker代替コンテナ環境を求めて - Qiita",
     "url": "https://qiita.com/shibukawa/items/b11cd590952783b2b04a",
     "domain": "qiita.com",
-    "count": 65,
+    "count": 67,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/shibukawa/items/b11cd590952783b2b04a",
     "screenshot": null,
     "description": "PySpaアドベントカレンダー2026のエントリーです。1行でまとめると、起動時間も消費メモリもストレージ消費も既存のエンジンよりも1桁小さい、今時のメモリ/SSD値段高騰時代に合わせたコンテナ起動エンジン作りました、というお話です。 コンテナ便利ですよね？1コマンドで必要なミドルウェアが入ってテスト環境が整うメリットは大きいです。我々開発者の生活を一新させたツールといっても過言ではないです。 とはいえ、ずっと使っていると技術的にはもうちょっと頑張れるのではないか、富豪すぎるのでは、と思うことも多くなってきました。WindowsやmacではフルセットのLinuxを入れる必要があり、リソースの…",
     "hatenaDate": "2026-12-22T16:02:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T09:45:16.678712+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -662,7 +706,7 @@
     "hatenaDate": "2026-12-22T21:18:00Z",
     "users": [],
     "firstSeenAt": "2026-12-23T09:30:17.309868+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -779,7 +823,7 @@
     "hatenaDate": "2026-12-22T08:46:35Z",
     "users": [],
     "firstSeenAt": "2026-12-23T08:00:16.387506+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -793,21 +837,21 @@
     "hatenaDate": "2026-12-22T12:06:15Z",
     "users": [],
     "firstSeenAt": "2026-12-23T07:15:16.229093+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 - 公益社団法人 日本広告制作協会(OAC)",
     "url": "https://www.oac.or.jp/news/6116/",
     "domain": "www.oac.or.jp",
-    "count": 157,
+    "count": 159,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.oac.or.jp/news/6116/",
     "screenshot": "https://www.oac.or.jp/wp/wp-content/uploads/2025/01/OG_Image.png",
     "description": "組織のリスクを管理し、クライアントの期待を超える独創的なクリエイティブ創出のために！ AI時代は、クリエイティブに携わる全ての人にデザイン・クリエイティブの本質を問いかけています。生成AIの普及により誰もが「それなりのもの」を作れる時代に、皆さんはどう対応していきますか。またクライアントからAIで出力したものを提示され、「こんな感じで」と言われたらどう応えますか。それに迎合していては今後制作会社の価値はコモディティ化（同質化）し、どこにお願いしても同じような結果を生むとしたら、それこそ企業は自前で制作しだすかもしれません。 デザイン・クリエイティブの本質を再度見つめ直し、より多くの生活者の想…",
     "hatenaDate": "2026-12-22T06:48:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T07:00:20.679873+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body"
   },
   {
@@ -858,14 +902,14 @@
     "title": "情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構",
     "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
     "domain": "www.ipa.go.jp",
-    "count": 207,
+    "count": 208,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
     "screenshot": "https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg",
     "description": "2026年12月22日に、経済産業省において「情報処理の促進に関する法律施行規則の一部を改正する省令」等が公布されました。 経済産業省のプレスリリース「情報処理技術者試験の新たな試験区分体系などを公表しました」 新試験制度の試験区分体系、各試験区分の出題構成、出題範囲等は、試験要綱をご参照ください。 試験で使用する情報技術に関する用語・プログラム言語など（Ver.2.1.0）（後日掲載予定） 出題範囲の細目についてはシラバスを、出題イメージについてはサンプル問題をご参照ください。 なお、新試験のシラバスは、受験を検討されている方や関係者の皆様に早期に情報提供するために、「案」の段階から掲載し…",
     "hatenaDate": "2026-12-22T07:26:21Z",
     "users": [],
     "firstSeenAt": "2026-12-23T04:30:32.421306+09:00",
-    "lastSeenAt": "2026-12-23T16:15:17.092980+09:00",
+    "lastSeenAt": "2026-12-23T16:30:18.999847+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4259,49 +4303,5 @@
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え　株価は公開価格比87％高",
-    "url": "https://japan.cnet.com/article/35256632/",
-    "domain": "japan.cnet.com",
-    "count": 16,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256632/",
-    "screenshot": "https://japan.cnet.com/storage/2026/12/19/cb1f230f3ebf9af22d60d3638587aa3f/large-anthropic-ipo.jpg",
-    "description": "対話型AI「Claude」を開発する米Anthropicの時価総額が12月18日（現地時間）、終値ベースで初めて2兆ドルを超えた。米ナスダック市場で同社の株価は前日比12.8％高の155.07ドルで取引を終え、上場から約1カ月で公開価格を87％上回った。 ナスダックの取引開始を告げる式典に出席したAnthropicのダリオ・アモデイCEOとダニエラ・アモデイ社長。提供：Charly Triballeau / AFP via Getty Images Anthropicの目論見書に基づく上場後の発行済み株式数は約133億7000万株で、新規株式公開（IPO）の引受証券会社が追加取得した1億47…",
-    "hatenaDate": "2026-12-19T01:10:20Z",
-    "users": [],
-    "firstSeenAt": "2026-12-19T22:00:18.322381+09:00",
-    "lastSeenAt": "2026-12-20T11:00:26.023441+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
-    "url": "https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
-    "domain": "gigazine.net",
-    "count": 16,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/18/ai-discover-physics-fake-universes/00_m.png",
-    "description": "AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し、ClaudeやGPTなど16種類のAIに実験を通じて未知の物理法則を解明...",
-    "hatenaDate": "2026-12-18T06:34:11Z",
-    "users": [],
-    "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T09:00:19.006778+09:00",
-    "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
-  },
-  {
-    "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
-    "url": "https://gigazine.net/news/20261218-just-the-links/",
-    "domain": "gigazine.net",
-    "count": 13,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261218-just-the-links/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/18/just-the-links/00.png",
-    "description": "GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフォン版があります。 Just the Links: Giving You Control Over AI Overviews | Electronic Frontier Foun...",
-    "hatenaDate": "2026-12-18T12:02:43Z",
-    "users": [],
-    "firstSeenAt": "2026-12-19T20:45:17.605731+09:00",
-    "lastSeenAt": "2026-12-20T09:00:19.006778+09:00",
-    "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
   }
 ]
