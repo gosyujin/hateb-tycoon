@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-23T02:02:08Z",
     "users": [],
     "firstSeenAt": "2026-12-24T03:30:31.488578+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -25,7 +25,7 @@
     "hatenaDate": "2026-12-23T07:09:35Z",
     "users": [],
     "firstSeenAt": "2026-12-24T03:15:18.907186+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -33,14 +33,14 @@
     "title": "マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog",
     "url": "https://tech.smarthr.jp/entry/2026/12/22/160640",
     "domain": "tech.smarthr.jp",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.smarthr.jp/entry/2026/12/22/160640",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/4862f19961c64e7a34cacb6140df80524417e3a9/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261222%2F20261222160641.png",
     "description": "こんにちは、SmartHRでプロダクトエンジニアとして人事評価機能を開発しているKannooです。 実装後のマニュアルテストを、Claude Codeに任せる仕組みを作りました。この記事でいうマニュアルテストは、仕様に基づいて作ったテストケースを、人が画面を操作して確かめるテストを指しています。NotionでテストケースをまとめたテストスイートのURLを渡すと、Claude CodeがE2E（End-to-End）テストを書いて実行し、結果をNotionに記録します。E2Eテストは、ブラウザで画面を操作して、ユーザーの操作と同じ一連の動作を確かめるテストです。 この記事では、仕組みを作った背…",
     "hatenaDate": "2026-12-23T03:16:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T02:45:17.931285+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body"
   },
   {
@@ -54,7 +54,7 @@
     "hatenaDate": "2026-12-23T06:46:47Z",
     "users": [],
     "firstSeenAt": "2026-12-24T02:15:18.950282+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body"
   },
   {
@@ -82,7 +82,7 @@
     "hatenaDate": "2026-12-23T04:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body"
   },
   {
@@ -96,7 +96,7 @@
     "hatenaDate": "2026-12-23T07:01:06Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body"
   },
   {
@@ -153,7 +153,7 @@
     "hatenaDate": "2026-12-23T13:15:56Z",
     "users": [],
     "firstSeenAt": "2026-12-24T00:15:17.900896+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -168,7 +168,7 @@
     "hatenaDate": "2026-12-23T10:51:34Z",
     "users": [],
     "firstSeenAt": "2026-12-24T00:00:17.216931+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body"
   },
   {
@@ -182,7 +182,7 @@
     "hatenaDate": "2026-12-23T12:24:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:45:16.596409+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -198,7 +198,7 @@
     "hatenaDate": "2026-12-23T12:56:21Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:30:37.337993+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -236,14 +236,14 @@
     "title": "AI、正直つらいです",
     "url": "https://www.youtube.com/watch?v=OgRggyJ8aak",
     "domain": "www.youtube.com",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.youtube.com/watch?v=OgRggyJ8aak",
     "screenshot": "https://i.ytimg.com/vi/OgRggyJ8aak/hqdefault.jpg",
     "description": "今回は、AIを積極的に使って動画を作ってみようとする試みでした。 忌憚のないご意見、ご感想をコメント欄でお聞かせいただけると嬉しいです。 AIの性能が上がり、論文や研究成果が爆発的に増えても家賃や物価の問題は良くならない問題や、ではどうすればいいか……を語っています。 【目次】 0:00 AIの急激な進化に思うこ...",
     "hatenaDate": "2026-12-23T10:46:53Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "bodyStatus": "skip",
     "bodyReason": "no-text"
   },
@@ -265,14 +265,14 @@
     "title": "人間の脳はロボット製の「第3の親指」にほぼ瞬時に適応できることが判明",
     "url": "https://gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/",
     "domain": "gigazine.net",
-    "count": 21,
+    "count": 22,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/",
     "screenshot": "https://i.gzn.jp/img/2026/12/23/brain-adapts-to-robotic-third-thumb/00.png",
     "description": "人間の手に6本目の指として装着するロボット製の「第3の親指」を用いた実験で、人間の脳は人工的に追加された指から伝わる感覚をほぼ瞬時に理解できることがイギリスのケンブリッジ大学などの研究チームによって明らかになりました。 Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds | University...",
     "hatenaDate": "2026-12-23T13:05:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -301,7 +301,7 @@
     "hatenaDate": "2026-12-23T08:46:50Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:45:18.232002+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -346,7 +346,7 @@
     "hatenaDate": "2026-12-23T12:03:36Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:30:19.234042+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -420,7 +420,7 @@
     "hatenaDate": "2026-12-23T10:53:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -428,14 +428,14 @@
     "title": "ヨドバシ、公式メールに「公式ロゴマーク」　“本物”がひと目でわかる",
     "url": "https://www.watch.impress.co.jp/docs/news/2167470.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 55,
+    "count": 56,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2167470.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2167/470/yodobashi_01.jpg",
     "description": "ヨドバシカメラは、同社からの公式メールがひと目でわかる「公式ロゴマーク」の表示を12月24日に開始する。実在する企業を装って個人情報を盗み取ろうとする「なりすましメール(フィッシング詐欺)」の被害防止を図る。 ヨドバシカメラは同社のシステムにおいて不正アクセスの被害に遭い、一部利用者のメールアドレスが漏洩したことを、12月14日に発表している。この際、不審なリンク・添付ファイルが含まれるメールに注意するよう呼びかけるとともに、セキュリティ対策の導入を進めていることも公表していた。 公式ロゴマークは、メールを開く前の画面で「ヨドバシカメラグループからの本物のメール」であることがひと目でわかるよ…",
     "hatenaDate": "2026-12-23T11:25:10Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -465,7 +465,7 @@
     "hatenaDate": "2026-12-23T07:38:30Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body"
   },
   {
@@ -537,7 +537,7 @@
     "hatenaDate": "2026-12-23T12:09:16Z",
     "users": [],
     "firstSeenAt": "2026-12-23T21:30:22.740323+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -624,7 +624,7 @@
     "hatenaDate": "2026-12-23T09:52:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T20:15:17.179007+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body"
   },
   {
@@ -660,14 +660,14 @@
     "title": "インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ",
     "url": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
     "domain": "blogs.networld.co.jp",
-    "count": 105,
+    "count": 107,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blogs.networld.co.jp/entry/2026/12/22/162514",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7c45a73021be6b50923d39f1627f6433190c598f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnetworld-blog%2F20261222%2F20261222162557.png",
     "description": "サーバーや仮想化、AWS を中心に担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基づきます。 Cloudflare の提供状況・料金・画面・仕様は変更されることがあるため、最新の情報は公式ドキュメントをご確認ください。 Cloudflare というと、CDN や DNS の会社とい…",
     "hatenaDate": "2026-12-23T00:37:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T19:30:34.747783+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -676,14 +676,14 @@
     "title": "GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!",
     "url": "https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
     "domain": "smhn.info",
-    "count": 192,
+    "count": 193,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
     "screenshot": "https://smhn.info/wp-content/uploads/2026/12/gmo-internet-logo.webp",
     "description": "GMOインターネットが12月21日、「お名前.com」の「共用サーバーSDプラン」で第三者による不正アクセスを確認しました。該当するWebサーバーを停止し、利用者へメールで通知。その文面を、複数のXユーザーが公開しています。 同社は12月12日に検知した不正アクセスで、お名前.comのベーシック・RSプランやConoHa WINGが全停止したばかり。12月20日15時30分頃に全サーバーが再開したと発表し、定期報告も終えていました。その翌日に、今度は前回対象外だったSDプランで不正アクセスが確認された形です。 取られたおそれがあるのはコントロールパネル・FTP・メールの各パスワードなどで、暗…",
     "hatenaDate": "2026-12-23T06:25:16Z",
     "users": [],
     "firstSeenAt": "2026-12-23T19:15:18.117771+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -763,14 +763,14 @@
     "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
     "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 177,
+    "count": 178,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2167342.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2167/342/13.jpg",
     "description": "日本上陸から2カ月で、米MetaのAIエージェント「Muse」が利用者を急速に増やしている。Metaの日本法人Facebook Japanは12月23日、都内でMuseの説明会を開催。同社代表取締役の味澤将宏氏が、国内の利用状況と今後の戦略を明らかにした。同氏は、新たに7社のサービスとコネクタで連携するほか、B2Bのパートナー拡大とマーケティングの強化を図ると説明した。 Museは、利用者の目的を理解し、メールの送信や買い物、予定の調整といった作業を代行するパーソナルAIエージェント。日本では、北米に続く2番目の市場として10月23日に提供を開始。それ以降、Museはスマートフォンのアプリス…",
     "hatenaDate": "2026-12-23T07:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-23T18:00:20.818655+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -800,7 +800,7 @@
     "hatenaDate": "2026-12-23T02:40:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T17:45:19.763547+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -830,7 +830,7 @@
     "hatenaDate": "2026-12-23T06:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-23T17:00:19.532193+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -846,7 +846,7 @@
     "hatenaDate": "2026-12-23T05:30:24Z",
     "users": [],
     "firstSeenAt": "2026-12-23T16:45:18.799843+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -932,7 +932,7 @@
     "hatenaDate": "2026-12-23T05:08:17Z",
     "users": [],
     "firstSeenAt": "2026-12-23T16:15:17.092980+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1018,7 +1018,7 @@
     "hatenaDate": "2026-12-23T04:03:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:30:19.315902+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1076,7 +1076,7 @@
     "hatenaDate": "2026-12-23T04:17:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1085,14 +1085,14 @@
     "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
     "url": "https://note.com/ikora/n/n690011fc49a1",
     "domain": "note.com",
-    "count": 358,
+    "count": 359,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/ikora/n/n690011fc49a1",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/6ceea554bbc19a5188e37db2b12c92457c84047a.png",
     "description": "最近、CTOなどの経営レイヤーとも、実際の開発現場の人間とも話をしていて、肌感覚として確信したことがあります。 2022年当時のAIを振り返ると、コンテキスト長が小さすぎてPDF1枚すら投げられず、コードを書かせるなんて夢のまた夢。 そこからCursorやClaude Codeが登場し、フロントエンドのちょっとした修正を任せるようになり、気づけば今では私を含め、多くのエンジニアが「ほとんどコードを見ずに」プログラミングをしています。Rubyの生みの親であるMatzですら、その1人だと言います。 コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから…",
     "hatenaDate": "2026-12-23T03:43:39Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1265,7 +1265,7 @@
     "hatenaDate": "2026-12-22T23:47:57Z",
     "users": [],
     "firstSeenAt": "2026-12-23T11:45:18.156749+09:00",
-    "lastSeenAt": "2026-12-24T04:30:20.188281+09:00",
+    "lastSeenAt": "2026-12-24T04:45:16.558609+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
