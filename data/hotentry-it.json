@@ -1,16 +1,30 @@
 [
   {
+    "title": "マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog",
+    "url": "https://tech.smarthr.jp/entry/2026/12/22/160640",
+    "domain": "tech.smarthr.jp",
+    "count": 8,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.smarthr.jp/entry/2026/12/22/160640",
+    "screenshot": "https://cdn.image.st-hatena.com/image/scale/4862f19961c64e7a34cacb6140df80524417e3a9/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261222%2F20261222160641.png",
+    "description": "こんにちは、SmartHRでプロダクトエンジニアとして人事評価機能を開発しているKannooです。 実装後のマニュアルテストを、Claude Codeに任せる仕組みを作りました。この記事でいうマニュアルテストは、仕様に基づいて作ったテストケースを、人が画面を操作して確かめるテストを指しています。NotionでテストケースをまとめたテストスイートのURLを渡すと、Claude CodeがE2E（End-to-End）テストを書いて実行し、結果をNotionに記録します。E2Eテストは、ブラウザで画面を操作して、ユーザーの操作と同じ一連の動作を確かめるテストです。 この記事では、仕組みを作った背…",
+    "hatenaDate": "2026-12-23T03:16:33Z",
+    "users": [],
+    "firstSeenAt": "2026-12-24T02:45:17.931285+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Google Search Consoleが「MCP」対応　ChatGPTやClaudeで検索流入を分析可能に",
     "url": "https://japan.cnet.com/article/35256859/",
     "domain": "japan.cnet.com",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256859/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/23/8a9ca9e9294d7fe0fbfb2288eb90d365/large.jpg",
     "description": "米グーグルのサイト運営者向けツール「Google Search Console」が、AIと外部サービスをつなぐ共通規格「MCP」に対応したことが分かった。AIに自社サイトの検索流入の分析を任せられるようになる。 Google検索の生成AI機能に絞って検索実績を表示したSearch Consoleの画面例（画像：Google） CNET Japan編集部が12月23日、グーグルのMCPサーバー（https://searchconsole.googleapis.com/mcp）に接続したところ、実際に検索データを取得できた。数値はSearch Consoleの管理画面とも一致した。 MCPに対応…",
     "hatenaDate": "2026-12-23T06:46:47Z",
     "users": [],
     "firstSeenAt": "2026-12-24T02:15:18.950282+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +38,7 @@
     "hatenaDate": "2026-12-21T12:43:48Z",
     "users": [],
     "firstSeenAt": "2026-12-24T02:00:21.534041+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +52,7 @@
     "hatenaDate": "2026-12-23T04:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +66,7 @@
     "hatenaDate": "2026-12-23T07:01:06Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -109,7 +123,7 @@
     "hatenaDate": "2026-12-23T13:15:56Z",
     "users": [],
     "firstSeenAt": "2026-12-24T00:15:17.900896+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -124,7 +138,7 @@
     "hatenaDate": "2026-12-23T10:51:34Z",
     "users": [],
     "firstSeenAt": "2026-12-24T00:00:17.216931+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -138,7 +152,7 @@
     "hatenaDate": "2026-12-23T12:24:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:45:16.596409+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -154,7 +168,7 @@
     "hatenaDate": "2026-12-23T12:56:21Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:30:37.337993+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -199,7 +213,7 @@
     "hatenaDate": "2026-12-23T10:46:53Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "bodyStatus": "skip",
     "bodyReason": "no-text"
   },
@@ -214,7 +228,7 @@
     "hatenaDate": "2026-12-23T06:46:58Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -228,7 +242,7 @@
     "hatenaDate": "2026-12-23T13:05:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -257,7 +271,7 @@
     "hatenaDate": "2026-12-23T08:46:50Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:45:18.232002+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -302,7 +316,7 @@
     "hatenaDate": "2026-12-23T12:03:36Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:30:19.234042+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -376,7 +390,7 @@
     "hatenaDate": "2026-12-23T10:53:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -384,14 +398,14 @@
     "title": "ヨドバシ、公式メールに「公式ロゴマーク」　“本物”がひと目でわかる",
     "url": "https://www.watch.impress.co.jp/docs/news/2167470.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 48,
+    "count": 49,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2167470.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2167/470/yodobashi_01.jpg",
     "description": "ヨドバシカメラは、同社からの公式メールがひと目でわかる「公式ロゴマーク」の表示を12月24日に開始する。実在する企業を装って個人情報を盗み取ろうとする「なりすましメール(フィッシング詐欺)」の被害防止を図る。 ヨドバシカメラは同社のシステムにおいて不正アクセスの被害に遭い、一部利用者のメールアドレスが漏洩したことを、12月14日に発表している。この際、不審なリンク・添付ファイルが含まれるメールに注意するよう呼びかけるとともに、セキュリティ対策の導入を進めていることも公表していた。 公式ロゴマークは、メールを開く前の画面で「ヨドバシカメラグループからの本物のメール」であることがひと目でわかるよ…",
     "hatenaDate": "2026-12-23T11:25:10Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -421,7 +435,7 @@
     "hatenaDate": "2026-12-23T07:38:30Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -493,7 +507,7 @@
     "hatenaDate": "2026-12-23T12:09:16Z",
     "users": [],
     "firstSeenAt": "2026-12-23T21:30:22.740323+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -580,7 +594,7 @@
     "hatenaDate": "2026-12-23T09:52:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T20:15:17.179007+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body"
   },
   {
@@ -623,7 +637,7 @@
     "hatenaDate": "2026-12-23T00:37:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T19:30:34.747783+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -639,7 +653,7 @@
     "hatenaDate": "2026-12-23T06:25:16Z",
     "users": [],
     "firstSeenAt": "2026-12-23T19:15:18.117771+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -719,14 +733,14 @@
     "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
     "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 169,
+    "count": 170,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2167342.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2167/342/13.jpg",
     "description": "日本上陸から2カ月で、米MetaのAIエージェント「Muse」が利用者を急速に増やしている。Metaの日本法人Facebook Japanは12月23日、都内でMuseの説明会を開催。同社代表取締役の味澤将宏氏が、国内の利用状況と今後の戦略を明らかにした。同氏は、新たに7社のサービスとコネクタで連携するほか、B2Bのパートナー拡大とマーケティングの強化を図ると説明した。 Museは、利用者の目的を理解し、メールの送信や買い物、予定の調整といった作業を代行するパーソナルAIエージェント。日本では、北米に続く2番目の市場として10月23日に提供を開始。それ以降、Museはスマートフォンのアプリス…",
     "hatenaDate": "2026-12-23T07:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-23T18:00:20.818655+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -756,7 +770,7 @@
     "hatenaDate": "2026-12-23T02:40:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T17:45:19.763547+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -786,7 +800,7 @@
     "hatenaDate": "2026-12-23T06:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-23T17:00:19.532193+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -802,7 +816,7 @@
     "hatenaDate": "2026-12-23T05:30:24Z",
     "users": [],
     "firstSeenAt": "2026-12-23T16:45:18.799843+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -888,7 +902,7 @@
     "hatenaDate": "2026-12-23T05:08:17Z",
     "users": [],
     "firstSeenAt": "2026-12-23T16:15:17.092980+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -974,7 +988,7 @@
     "hatenaDate": "2026-12-23T04:03:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:30:19.315902+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1032,7 +1046,7 @@
     "hatenaDate": "2026-12-23T04:17:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1048,7 +1062,7 @@
     "hatenaDate": "2026-12-23T03:43:39Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1221,7 +1235,7 @@
     "hatenaDate": "2026-12-22T23:47:57Z",
     "users": [],
     "firstSeenAt": "2026-12-23T11:45:18.156749+09:00",
-    "lastSeenAt": "2026-12-24T02:30:20.959864+09:00",
+    "lastSeenAt": "2026-12-24T02:45:17.931285+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4307,20 +4321,6 @@
     "users": [],
     "firstSeenAt": "2026-12-20T23:30:32.855142+09:00",
     "lastSeenAt": "2026-12-21T07:20:25.302535+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "AIバブルは終わり4つのデフレを残す　世界恐慌が伝える悲劇の始まり - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXZQOUB167880W6A211C2000000/",
-    "domain": "www.nikkei.com",
-    "count": 22,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUB167880W6A211C2000000/",
-    "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4041593016122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=25df10dd0887d3592828086dd3640262",
-    "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 技術革新による生産性上昇への過信が深刻なデフレを招くという世界大恐慌の亡霊が徘徊（はいかい）している。悲劇の始まりは人工知能（AI）による人類支配ではない。AIを手にした人類の万能感なのだと亡霊は伝えている。 米国企業を中心に来年はAI投資に伴う2つのリスクが表面化するだろう。一つは減価償却費の増加、もう一つは設備の減損や保有株式の評価損だ。 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。",
-    "hatenaDate": "2026-12-20T03:44:59Z",
-    "users": [],
-    "firstSeenAt": "2026-12-20T23:30:32.855142+09:00",
-    "lastSeenAt": "2026-12-21T10:33:28.824104+09:00",
     "descriptionSource": "body"
   }
 ]
