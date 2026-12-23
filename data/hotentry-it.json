@@ -1,5 +1,20 @@
 [
   {
+    "title": "ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能",
+    "url": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+    "domain": "gigazine.net",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+    "screenshot": "https://i.gzn.jp/img/2026/12/23/bionic-lm-studio-iphone/00.jpg",
+    "description": "Bionicはオープンウェイトモデルをローカルで実行してエージェントとして活用できるアプリです。新たにBionicのiOSアプリ版が登場しました。 Introducing Bionic for iOS | LM Studio Blog | LM Studio https://lmstudio.ai/blog/bionic-ios Bionic by LM Studioアプリ - App Store https://apps.apple.com/jp/app/bioni...",
+    "hatenaDate": "2026-12-23T07:09:35Z",
+    "users": [],
+    "firstSeenAt": "2026-12-24T03:15:18.907186+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
+    "bodyTries": 1,
+    "bodyReason": "crawl-delay-too-long"
+  },
+  {
     "title": "マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog",
     "url": "https://tech.smarthr.jp/entry/2026/12/22/160640",
     "domain": "tech.smarthr.jp",
@@ -24,7 +39,7 @@
     "hatenaDate": "2026-12-23T06:46:47Z",
     "users": [],
     "firstSeenAt": "2026-12-24T02:15:18.950282+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +53,7 @@
     "hatenaDate": "2026-12-21T12:43:48Z",
     "users": [],
     "firstSeenAt": "2026-12-24T02:00:21.534041+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +67,7 @@
     "hatenaDate": "2026-12-23T04:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +81,7 @@
     "hatenaDate": "2026-12-23T07:01:06Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -123,7 +138,7 @@
     "hatenaDate": "2026-12-23T13:15:56Z",
     "users": [],
     "firstSeenAt": "2026-12-24T00:15:17.900896+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -138,7 +153,7 @@
     "hatenaDate": "2026-12-23T10:51:34Z",
     "users": [],
     "firstSeenAt": "2026-12-24T00:00:17.216931+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -152,7 +167,7 @@
     "hatenaDate": "2026-12-23T12:24:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:45:16.596409+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -161,14 +176,14 @@
     "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ　METRが指摘",
     "url": "https://japan.cnet.com/article/35256899/",
     "domain": "japan.cnet.com",
-    "count": 28,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256899/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/23/113a2b9e05a782b82f54959dc8ff26a1/large.jpg",
     "description": "米Anthropicの社内監視システムを使った模擬テストで、監視役のAIが不審と判断した事例の94％が社員に伝わらなかった。報告書の作成もAIが担っており、社員に知らせる事例を絞り込む過程で大半が抜け落ちた。 Anthropicが社内でAIの不正を防ぐ仕組み。上段は実行前のチェック、下段は作業記録の分析から社員への報告までの流れ（画像：METR、CC BY） METRは2月の予備調査でも、Anthropicの監視体制に弱点を見つけていた。当時はAIにその弱点を突くほどの能力はないとみていたが、今回は、すでに人に気付かれずに監視をかわせる可能性があると指摘した。 Anthropicでは、社員が…",
     "hatenaDate": "2026-12-23T12:56:21Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:30:37.337993+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -213,7 +228,7 @@
     "hatenaDate": "2026-12-23T10:46:53Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "bodyStatus": "skip",
     "bodyReason": "no-text"
   },
@@ -228,7 +243,7 @@
     "hatenaDate": "2026-12-23T06:46:58Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -242,7 +257,7 @@
     "hatenaDate": "2026-12-23T13:05:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -264,14 +279,14 @@
     "title": "「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応",
     "url": "https://forest.watch.impress.co.jp/docs/news/2166753.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 34,
+    "count": 36,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2166753.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2166/753/image1.png",
     "description": "「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加 フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応 （株）オージス総研は12月15日、業務フロー図作成ツール「ADDT」（Activity Diagram Drawing Tool）の最新版v7.0を公開した。新たにBPMN版が追加されたほか、ユーザーインターフェイスの改善やフロー図の自動生成機能の強化などが図られている。 「ADDT」は、「Microsoft Excel」に業務フロー図の作成機能を追加するアドイン。図形描画パレットから図形を選び、担当ご…",
     "hatenaDate": "2026-12-23T08:46:50Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:45:18.232002+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -316,7 +331,7 @@
     "hatenaDate": "2026-12-23T12:03:36Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:30:19.234042+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -390,7 +405,7 @@
     "hatenaDate": "2026-12-23T10:53:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -398,14 +413,14 @@
     "title": "ヨドバシ、公式メールに「公式ロゴマーク」　“本物”がひと目でわかる",
     "url": "https://www.watch.impress.co.jp/docs/news/2167470.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 51,
+    "count": 52,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2167470.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2167/470/yodobashi_01.jpg",
     "description": "ヨドバシカメラは、同社からの公式メールがひと目でわかる「公式ロゴマーク」の表示を12月24日に開始する。実在する企業を装って個人情報を盗み取ろうとする「なりすましメール(フィッシング詐欺)」の被害防止を図る。 ヨドバシカメラは同社のシステムにおいて不正アクセスの被害に遭い、一部利用者のメールアドレスが漏洩したことを、12月14日に発表している。この際、不審なリンク・添付ファイルが含まれるメールに注意するよう呼びかけるとともに、セキュリティ対策の導入を進めていることも公表していた。 公式ロゴマークは、メールを開く前の画面で「ヨドバシカメラグループからの本物のメール」であることがひと目でわかるよ…",
     "hatenaDate": "2026-12-23T11:25:10Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -435,7 +450,7 @@
     "hatenaDate": "2026-12-23T07:38:30Z",
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -500,14 +515,14 @@
     "title": "【速報】ジャックスで免許証やマイナカード画像流出",
     "url": "https://www.47news.jp/15423359.html",
     "domain": "www.47news.jp",
-    "count": 52,
+    "count": 53,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.47news.jp/15423359.html",
     "screenshot": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
     "description": "信販会社大手ジャックスは23日、業務委託先が不正アクセスを受け、顧客らの運転免許証画像8件やマイナンバーカードの表側の画像2件を含む個人情報計3万2千件超が流出したと発表した。 国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。 東北電力など、不正アクセスで個人情報流出の可能性、「ｍｙフロンティア」の最大337アカウント 神戸市、大型ごみのネット受け付け停止 不正アクセス原因、復旧のめど未定 電話やファクスは利用可能 【速報】那覇市で認可園の入園受付が一部確認できず 今月18、19日の申請者に再申し込み呼びかけ マイナ不正アクセスの影響 【速…",
     "hatenaDate": "2026-12-23T12:09:16Z",
     "users": [],
     "firstSeenAt": "2026-12-23T21:30:22.740323+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -594,7 +609,7 @@
     "hatenaDate": "2026-12-23T09:52:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T20:15:17.179007+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body"
   },
   {
@@ -630,14 +645,14 @@
     "title": "インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ",
     "url": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
     "domain": "blogs.networld.co.jp",
-    "count": 98,
+    "count": 100,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blogs.networld.co.jp/entry/2026/12/22/162514",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/7c45a73021be6b50923d39f1627f6433190c598f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnetworld-blog%2F20261222%2F20261222162557.png",
     "description": "サーバーや仮想化、AWS を中心に担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環境で検証・確認した内容なのかが分かるように記載していきます。 また、本記事は2026年12月22日時点の情報に基づきます。 Cloudflare の提供状況・料金・画面・仕様は変更されることがあるため、最新の情報は公式ドキュメントをご確認ください。 Cloudflare というと、CDN や DNS の会社とい…",
     "hatenaDate": "2026-12-23T00:37:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T19:30:34.747783+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -646,14 +661,14 @@
     "title": "GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!",
     "url": "https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
     "domain": "smhn.info",
-    "count": 180,
+    "count": 183,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
     "screenshot": "https://smhn.info/wp-content/uploads/2026/12/gmo-internet-logo.webp",
     "description": "GMOインターネットが12月21日、「お名前.com」の「共用サーバーSDプラン」で第三者による不正アクセスを確認しました。該当するWebサーバーを停止し、利用者へメールで通知。その文面を、複数のXユーザーが公開しています。 同社は12月12日に検知した不正アクセスで、お名前.comのベーシック・RSプランやConoHa WINGが全停止したばかり。12月20日15時30分頃に全サーバーが再開したと発表し、定期報告も終えていました。その翌日に、今度は前回対象外だったSDプランで不正アクセスが確認された形です。 取られたおそれがあるのはコントロールパネル・FTP・メールの各パスワードなどで、暗…",
     "hatenaDate": "2026-12-23T06:25:16Z",
     "users": [],
     "firstSeenAt": "2026-12-23T19:15:18.117771+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -733,14 +748,14 @@
     "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
     "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
     "domain": "pc.watch.impress.co.jp",
-    "count": 171,
+    "count": 172,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pc.watch.impress.co.jp/docs/news/2167342.html",
     "screenshot": "https://pc.watch.impress.co.jp/img/pcw/list/2167/342/13.jpg",
     "description": "日本上陸から2カ月で、米MetaのAIエージェント「Muse」が利用者を急速に増やしている。Metaの日本法人Facebook Japanは12月23日、都内でMuseの説明会を開催。同社代表取締役の味澤将宏氏が、国内の利用状況と今後の戦略を明らかにした。同氏は、新たに7社のサービスとコネクタで連携するほか、B2Bのパートナー拡大とマーケティングの強化を図ると説明した。 Museは、利用者の目的を理解し、メールの送信や買い物、予定の調整といった作業を代行するパーソナルAIエージェント。日本では、北米に続く2番目の市場として10月23日に提供を開始。それ以降、Museはスマートフォンのアプリス…",
     "hatenaDate": "2026-12-23T07:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-23T18:00:20.818655+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -770,7 +785,7 @@
     "hatenaDate": "2026-12-23T02:40:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T17:45:19.763547+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -800,7 +815,7 @@
     "hatenaDate": "2026-12-23T06:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-23T17:00:19.532193+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -816,7 +831,7 @@
     "hatenaDate": "2026-12-23T05:30:24Z",
     "users": [],
     "firstSeenAt": "2026-12-23T16:45:18.799843+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -902,7 +917,7 @@
     "hatenaDate": "2026-12-23T05:08:17Z",
     "users": [],
     "firstSeenAt": "2026-12-23T16:15:17.092980+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -988,7 +1003,7 @@
     "hatenaDate": "2026-12-23T04:03:34Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:30:19.315902+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1039,14 +1054,14 @@
     "title": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く　因果は断定できず",
     "url": "https://japan.cnet.com/article/35256826/",
     "domain": "japan.cnet.com",
-    "count": 183,
+    "count": 184,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256826/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/23/4fdae80fad7288de3447c14d0bcdbe27/large.jpg",
     "description": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く 因果は断定できず 英イングランドの15歳を対象にした国際調査で、学校の課題文の要約にAIをほとんど使わないと答えた生徒は、ほぼ毎日使うと答えた生徒よりも読解力テストの平均点が60点高かった。 AIの用途と利用頻度別に見た読解力の平均点。右端が文章の要約。報告書の図3.6から（画像：英教育省、© Department for Education copyright 2026）。Contains public sector information licensed under the Open Governmen…",
     "hatenaDate": "2026-12-23T04:17:55Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1062,7 +1077,7 @@
     "hatenaDate": "2026-12-23T03:43:39Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1235,7 +1250,7 @@
     "hatenaDate": "2026-12-22T23:47:57Z",
     "users": [],
     "firstSeenAt": "2026-12-23T11:45:18.156749+09:00",
-    "lastSeenAt": "2026-12-24T03:00:15.982632+09:00",
+    "lastSeenAt": "2026-12-24T03:15:18.907186+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4304,20 +4319,6 @@
     "screenshot": "https://hack.nikkei.com/images/ogp/advent20261220.png",
     "description": "Nikkei Advent Calendar 2026 の 20 日目を担当する、セキュリティチームの鶴田です。 Terraform のシークレットの置き場所というと、まず state が思い浮かびます。 しかし実際には、plan ファイル、ジョブのログ、ジョブに渡す Secrets やトークン、OIDC の信頼設定にも散らばっています。 これらを把握していないと、漏えいが疑われたときに、何をローテートし、何を調べればよいかが決まりません。 HashiCorp のセキュリティアドバイザリ HCSEC-2026-64 をきっかけに、これを公式ドキュメントで確かめながら整理しました。 アドバイザ…",
     "hatenaDate": "2026-12-20T06:12:15Z",
-    "users": [],
-    "firstSeenAt": "2026-12-20T23:30:32.855142+09:00",
-    "lastSeenAt": "2026-12-21T07:20:25.302535+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "日本の「分断」狙う中国の認知戦　標的は沖縄、中国製AIもリスクに：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVCW2TZ4VCWULFA023M.html",
-    "domain": "www.asahi.com",
-    "count": 32,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVCW2TZ4VCWULFA023M.html",
-    "screenshot": "https://imgopt.asahi.com/ogp/AS20261127003630_comm.jpg",
-    "description": "偽情報の拡散や世論の誘導で他国の社会を揺さぶる「認知戦」。生成AI（人工知能）の進化で、その手法はより巧妙になりつつあります。カナダ外務省国際デジタル政策センターでアナリストを務めたス・フォン・リーさんは、中国が仕掛ける認知戦やハイブリッド攻撃を研究する立場から、その矛先は日本にも向けられていると指摘します。特に沖縄が標的となっている現状と、AI時代の新たな脅威について聞きました。 中国は軍事、経済、外交、情報などを複合的に組み合わせ、他国に圧力をかけています。別々に行うのではなく、相互に連動させているのです。 手法も一変しました。従来のように中国に有利な宣伝を一方的に流すのでなく、相手国に…",
-    "hatenaDate": "2026-12-20T01:56:59Z",
     "users": [],
     "firstSeenAt": "2026-12-20T23:30:32.855142+09:00",
     "lastSeenAt": "2026-12-21T07:20:25.302535+09:00",
