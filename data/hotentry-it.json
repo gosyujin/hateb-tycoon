@@ -1,16 +1,30 @@
 [
   {
+    "title": "お知らせ",
+    "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
+    "domain": "www.bekkoame.jp",
+    "count": 15,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.bekkoame.jp/support/oshirase_20261223.html",
+    "screenshot": null,
+    "description": "平素よりBEKKOAME/INTERNETをご利用いただき、誠にありがとうございます。 このたび、弊社が提供しておりますBEKKOAME/INTERNETにつきまして、サービス提供に使用している設備の老朽化や、今後の安定的なサービス提供の維持が困難であることから、2027年3月31日（水）23:59をもちまして、BEKKOAME/INTERNETのインターネット接続サービスおよび現在提供しているすべての関連サービスの提供を終了いたします。 すべての接続プランの提供を終了し、BEKKOAME/INTERNETでのインターネット接続ができなくなります。 BEKKOAME/INTERNETで提供し…",
+    "hatenaDate": "2026-12-24T10:17:12Z",
+    "users": [],
+    "firstSeenAt": "2026-12-25T00:15:15.778213+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "E2E テストのカバレッジ指標に「ページ網羅率」と「RPC(API) 網羅率」を導入する",
     "url": "https://zenn.dev/knowledgework/articles/e2e-coverage",
     "domain": "zenn.dev",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/knowledgework/articles/e2e-coverage",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--hkXvqOZR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%2520%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AE%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B8%25E6%258C%2587%25E6%25A8%2599%25E3%2581%25AB%25E3%2580%258C%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E7%25B6%25B2%25E7%25BE%2585%25E7%258E%2587%25E3%2580%258D%25E3%2581%25A8%25E3%2580%258CRPC%2528API%2529%2520%25E7%25B6%25B2%25E7%25BE%2585%25E7%258E%2587%25E3%2580%258D%25E3%2582%2592%25E5%25B0%258E%25E5%2585%25A5%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:jinjor%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E4MWZhOWNhZmYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2583%258A%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B8%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmlkRGtHbDRhdzRzczVEeGxsOXlmWWtvNjhLeHpVaTg5X04tQTZLWkY4QWdBPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "Playwright で実施している E2E テストに新しいカバレッジ指標「ページ網羅率」と「RPC 網羅率」を導入したので紹介します！ ナレッジワークでは、プロダクトの継続的な品質保証のために E2E テストがどこにどれだけ書かれているかを管理しています。また、カバレッジを次のように定義して追ってきました。 E2E テストのカバレッジ = 書かれているテストケースの数 / 書くべきテストケースの数 「書くべきテストケース」の一覧を手で管理する必要があり、更新が漏れると最新の状態と乖離する ナレッジワークでは同じ E2E テストの基盤を複数の開発チームで共有していますが、運用は各チームに委ね…",
     "hatenaDate": "2026-06-30T14:50:37Z",
     "users": [],
     "firstSeenAt": "2026-12-25T00:00:22.381207+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +38,7 @@
     "hatenaDate": "2026-12-24T12:08:26Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:30:20.463526+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +52,7 @@
     "hatenaDate": "2026-12-24T09:52:24Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:30:20.463526+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +66,7 @@
     "hatenaDate": "2026-12-24T12:02:29Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:00:30.731597+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -73,14 +87,14 @@
     "title": "設計の重要性、むしろ高まっていませんか？ - Qiita",
     "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
     "domain": "qiita.com",
-    "count": 20,
+    "count": 22,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGNDY5MzIlMkZwcm9maWxlLWltYWdlcyUyRjE0NzM2OTA4MTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWQ5M2YyNzJkNTFiNjcyZGQ3MzEzYjllZTIxYzNjYjdl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3cd3cfffddf3f310cf658df966d90a01?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JUE4JUFEJUU4JUE4JTg4JUUzJTgxJUFFJUU5JTg3JThEJUU4JUE2JTgxJUU2JTgwJUE3JUUzJTgwJTgxJUUzJTgyJTgwJUUzJTgxJTk3JUUzJTgyJThEJUU5JUFCJTk4JUUzJTgxJUJFJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUJFJUUzJTgxJTlCJUUzJTgyJTkzJUUzJTgxJThCJUVGJUJDJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDRlZGE1MDY3OTJhZmM4NjIzMzlmZTUzYWQwY2U0MmI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBJc2hpdGFUYWtlc2hpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MGEyMTMwNjFiMzUxNmFjMzUzOTAyNGU0NjVlMTVkNTc&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=c9e8e6f7f8780b2d69f2c7c4cf26a703",
     "description": "この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 AIエージェントがコードを書くようになってから、やや時間が経ちました。最近は減ったようですが、「AIがコードを書いてくれるなら、もはや細かい設計は不要なのではないか」「気に入らなければ丸ごと作り直せばよいのではないか」という意見もいくらか目にすることがありました。 少なくとも継続的に運用・改善を行うシステムや、大規模なシステムの開発において、私はこの「設計不要論」は明確な誤りだと考えています。 「エージェントがコードを書いてくれること」と「ソフトウェアを開発できること」は全く別で…",
     "hatenaDate": "2026-12-24T08:56:38Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:30:26.848503+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -96,7 +110,7 @@
     "hatenaDate": "2026-12-24T05:07:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:30:26.848503+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -124,7 +138,7 @@
     "hatenaDate": "2026-12-24T11:02:15Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:15:11.318722+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -138,21 +152,21 @@
     "hatenaDate": "2026-12-24T05:31:52Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:45:16.238448+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
     "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
     "domain": "tubone-project24.xyz",
-    "count": 44,
+    "count": 49,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
     "screenshot": "https://tubone-project24.xyz/og/2026/12/23/back-from-parental-leave-ai-coding.png",
     "description": "どうも。2025年の9月から半年ほど育休を取って、2026年の4月に復帰しました。 この1年ちょっとは気持ちの上がり下がりがほんとにジェットコースターだったので、先にモチベーショングラフを置いておきます。 育休に入る頃にはAIはもう現場にけっこう入ってきてて、Claude Sonnet 4やClaude Opus 4.1あたりでいろいろやってた記憶があります。 調べものをさせたり公式ドキュメントを漁って仕様を確かめさせたり、エラーログを読ませたりは普通にやってました。 で、さすがに何もせずに復帰するのは怖すぎるじゃん？ ということで育休中はClaude CodeでSottoMeというアプリを…",
     "hatenaDate": "2026-12-24T11:09:55Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:45:16.238448+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -175,14 +189,14 @@
     "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 36,
+    "count": 41,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167794.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/794/01.jpg",
     "description": "気象庁は24日、アップルの子会社であるiTunesと、米マイクロソフトに対し、天気予報を行うための「予報業務許可」を出した。気象庁のWebサイトに掲載されている「予報業務許可事業者の一覧」に、両社の名称が追加されている。 日本では気象業務法により、気象庁以外の企業や個人が独自に天気を予想して発表する場合、気象庁の許可が必要とされている。普段スマートフォンやパソコンで目にする天気アプリやWebサービスでも、独自の予想を行う場合はこのルールが適用される。なお、気象庁や許可事業者が発表した予報をそのまま表示するだけの場合は、許可が不要となる。 今回の2社をめぐっては、これまで許可がない状態で天気予…",
     "hatenaDate": "2026-12-24T10:01:21Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:30:29.975192+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -191,14 +205,14 @@
     "title": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
     "url": "https://www.onamae.com/news/article/11744/",
     "domain": "www.onamae.com",
-    "count": 39,
+    "count": 41,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.onamae.com/news/article/11744/",
     "screenshot": "https://www.onamae.com/common/images/og.jpg",
     "description": "（掲載開始日：2026/12/24） お客様に多大なるご迷惑とご心配をおかけしておりますこと、あらためて深くお詫び申しあげます。 「お名前.com デスクトップクラウド」のサービスを終了することといたしました。 サービスの再開をお待ちいただいていたお客様のご期待にお応えすることができず、誠に申し訳ございません。 お名前.comの会員契約の削除をご希望のお客様は、以下のガイドに記載の手順にてお手続きをお願いいたします。 本サービスの代替サービスの利用をご希望されるお客様に向けて、お乗り換えをご案内しております。 第4報：https://www.onamae.com/news/article/1…",
     "hatenaDate": "2026-12-24T10:53:59Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:30:29.975192+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -228,7 +242,7 @@
     "hatenaDate": "2026-12-24T10:34:27Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:15:34.344667+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -242,7 +256,7 @@
     "hatenaDate": "2026-12-24T09:44:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -257,7 +271,7 @@
     "hatenaDate": "2026-12-24T11:02:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -331,7 +345,7 @@
     "hatenaDate": "2026-12-24T07:55:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -360,21 +374,21 @@
     "hatenaDate": "2026-12-24T06:07:11Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:15:18.014436+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 188,
+    "count": 196,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167704.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/704/01.jpg",
     "description": "古いバージョンのiOSを使い続けるiPhoneで、リンクをタップせず広告を表示しただけで不正プログラムに感染する手口が確認されている。2026年、Googleや複数のセキュリティ企業が、こうした攻撃の仕組みや悪用されている脆弱性攻撃ツール群の調査結果を相次いで公表した。 国内でも全国銀行協会（全銀協）が21日付の案内で、スマートフォンの不正プログラム感染やフィッシング詐欺への注意を促す中、iPhoneで広告を介して感染する可能性にも触れている。全銀協の案内がどの手口を指しているかや、広告を表示しただけで感染した実被害が国内で確認されているかについては、公表情報からは確認できていない。それでも…",
     "hatenaDate": "2026-12-24T07:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-24T19:15:17.336231+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -426,14 +440,14 @@
     "title": "密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開",
     "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html",
     "domain": "av.watch.impress.co.jp",
-    "count": 19,
+    "count": 20,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/av.watch.impress.co.jp/docs/topic/pb2026/2167147.html",
     "screenshot": "https://av.watch.impress.co.jp/img/avw/list/2167/147/02.jpg",
     "description": "これはわりと自信があるのだが、私は、少なくとも日本のライターの中では、一番「ヘッドマウントディスプレイ(HMD)を使って3D映画を観ている」人間だと思っている。 実は最近、Meta Quest 3/3S向けDisney+アプリが3D映画の再生に対応した。来年春発売の「Meta VR Glasses」に向けた準備、というところだろう。 筆者は購入以来Apple Vision Proを2年以上に渡り、海外出張時には常に持っていった。太平洋も20回以上往復しているし、計算上、地球5周は軽く超えている。世界的にも「一番移動量の多いVision Pro」の1つだと思う。 Vision Pro。写真は購…",
     "hatenaDate": "2026-12-24T03:56:43Z",
     "users": [],
     "firstSeenAt": "2026-12-24T18:15:11.945065+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -489,7 +503,7 @@
     "hatenaDate": "2026-12-24T03:01:59Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:45:17.975528+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -533,7 +547,7 @@
     "hatenaDate": "2026-12-24T05:37:45Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:15:14.272679+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -590,7 +604,7 @@
     "hatenaDate": "2026-12-24T05:06:03Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:00:18.253824+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -648,7 +662,7 @@
     "hatenaDate": "2026-12-24T04:10:20Z",
     "users": [],
     "firstSeenAt": "2026-12-24T15:15:23.623330+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -736,7 +750,7 @@
     "hatenaDate": "2026-12-23T21:30:56Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:00:29.141529+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -760,14 +774,14 @@
     "title": "なぜ正本という表現は好ましくないか",
     "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
     "domain": "zenn.dev",
-    "count": 118,
+    "count": 119,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--Dm_m4plh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25AA%25E3%2581%259C%25E6%25AD%25A3%25E6%259C%25AC%25E3%2581%25A8%25E3%2581%2584%25E3%2581%2586%25E8%25A1%25A8%25E7%258F%25BE%25E3%2581%25AF%25E5%25A5%25BD%25E3%2581%25BE%25E3%2581%2597%25E3%2581%258F%25E3%2581%25AA%25E3%2581%2584%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Atsushi%2520Nakamura%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2kxcWVVUGV3Z1lrYXhhaE1uWW1rQnRRT0RVLWtNemJiMEhfTHo4MkE9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えています。 これは単なる言葉の好みの問題ではなく、開発現場のコミュニケーションと設計の解像度を落とす実害があります。 もっとも直接的な問題は、本来使うべき固有の名称が「正本」という代名詞に置き換わってしまうことです。 AIはよく「正本によると〜」「正本を修正します」「正本と乖離しています」といった文章を書きます。 こう書かれた瞬間、そこで指している対象が「要件」なのか、「仕…",
     "hatenaDate": "2026-12-24T00:27:42Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:30:19.326650+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -814,7 +828,7 @@
     "hatenaDate": "2026-12-24T02:40:41Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:00:18.988699+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -858,7 +872,7 @@
     "hatenaDate": "2026-12-24T00:15:06Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:45:16.360597+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -895,14 +909,14 @@
     "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
     "url": "https://levtech.jp/media/detail_999/",
     "domain": "levtech.jp",
-    "count": 236,
+    "count": 239,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/levtech.jp/media/detail_999/",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/c9bb660a3b84d4d2fd0109e3601acaa0ac5afc7c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F6802418398571665203%2F14729835035358294794",
     "description": "トップ > フォーカス > 「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDiskInfo」（2008年）などをオープンソースで開発・公開。2014年よりMicrosoft MVP（C++）を連続受賞。20…",
     "hatenaDate": "2026-12-24T01:22:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:15:16.333250+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -946,7 +960,7 @@
     "hatenaDate": "2026-12-24T01:47:51Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:00:21.102916+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body"
   },
   {
@@ -991,7 +1005,7 @@
     "hatenaDate": "2026-12-23T22:45:05Z",
     "users": [],
     "firstSeenAt": "2026-12-24T10:30:18.666627+09:00",
-    "lastSeenAt": "2026-12-25T00:00:22.381207+09:00",
+    "lastSeenAt": "2026-12-25T00:15:15.778213+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4345,20 +4359,6 @@
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
     "lastSeenAt": "2026-12-22T15:45:26.793943+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "Apple、「iOS 27.3.1」「iPadOS 27.3.1」～標的型攻撃に悪用されたとみられる脆弱性3件を修正／「macOS」や「watchOS」、「Safari」などにも一斉セキュリティアップデート",
-    "url": "https://forest.watch.impress.co.jp/docs/news/2166739.html",
-    "domain": "forest.watch.impress.co.jp",
-    "count": 10,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2166739.html",
-    "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2166/739/image_top.png",
-    "description": "Apple、「iOS 27.3.1」「iPadOS 27.3.1」～標的型攻撃に悪用されたとみられる脆弱性3件を修正 「macOS」や「watchOS」、「Safari」などにも一斉セキュリティアップデート 米Appleは12月21日（現地時間）、「iOS 27.3.1」および「iPadOS 27.3.1」をリリースした。CVE番号ベースで3件の脆弱性を修正するセキュリティアップデートで、悪用された可能性のあるものも含まれている。内容は以下のとおり。 boringssl（CVE-2026-114015）：証明書の検証に問題があり、ネットワーク上の特権的な位置にいる攻撃者に通信を傍受されるおそ…",
-    "hatenaDate": "2026-12-22T02:25:55Z",
-    "users": [],
-    "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T16:15:17.635681+09:00",
     "descriptionSource": "body"
   }
 ]
