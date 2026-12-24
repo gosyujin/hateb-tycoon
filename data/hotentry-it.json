@@ -1,5 +1,34 @@
 [
   {
+    "title": "3Dモデリングの用語と手法",
+    "url": "https://kotokata.makery.co.jp/modeling",
+    "domain": "kotokata.makery.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/kotokata.makery.co.jp/modeling",
+    "screenshot": "https://kotokata.makery.co.jp/og/modeling.png",
+    "description": "基礎どの手法にも出てくる、形の部品と状態を表す言葉。 頂点・辺・面Vertex / Edge / FaceエッジループとエッジリングEdge Loop / Edge RingプリミティブPrimitive法線Normal四角形ポリゴンとNゴンQuads & N-gonsポリゴン数Polygon Count (Low Poly / High Poly)多様体（閉じたメッシュ）Manifold / Watertightブロック...",
+    "hatenaDate": "2026-12-24T00:54:30Z",
+    "users": [],
+    "firstSeenAt": "2026-12-25T04:00:20.700968+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
+    "title": "2026年末、AI コーディング環境の現在地",
+    "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+    "domain": "zenn.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/route06/articles/ada3490bde22a4",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--I1k04RRt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%25E6%259C%25AB%25E3%2580%2581AI%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E7%2592%25B0%25E5%25A2%2583%25E3%2581%25AE%25E7%258F%25BE%25E5%259C%25A8%25E5%259C%25B0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2582%25B6%25E3%2582%25B6%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:ROUTE06%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。 Rex は本当に細かなところまで UI/UX が磨き込まれています。使っていて楽しい！スマホアプリもあってリモートのセッシ…",
+    "hatenaDate": "2026-12-24T10:07:04Z",
+    "users": [],
+    "firstSeenAt": "2026-12-25T04:00:20.700968+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
     "url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
     "domain": "zenn.dev",
@@ -10,7 +39,7 @@
     "hatenaDate": "2026-12-22T11:22:04Z",
     "users": [],
     "firstSeenAt": "2026-12-25T03:00:21.750053+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +53,7 @@
     "hatenaDate": "2026-11-12T20:36:25Z",
     "users": [],
     "firstSeenAt": "2026-12-25T02:45:20.805378+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +67,7 @@
     "hatenaDate": "2026-12-23T23:16:57Z",
     "users": [],
     "firstSeenAt": "2026-12-25T01:45:17.739128+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,21 +81,21 @@
     "hatenaDate": "2026-12-24T11:15:01Z",
     "users": [],
     "firstSeenAt": "2026-12-25T01:30:19.888339+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "お知らせ",
     "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
     "domain": "www.bekkoame.jp",
-    "count": 47,
+    "count": 49,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.bekkoame.jp/support/oshirase_20261223.html",
     "screenshot": null,
     "description": "平素よりBEKKOAME/INTERNETをご利用いただき、誠にありがとうございます。 このたび、弊社が提供しておりますBEKKOAME/INTERNETにつきまして、サービス提供に使用している設備の老朽化や、今後の安定的なサービス提供の維持が困難であることから、2027年3月31日（水）23:59をもちまして、BEKKOAME/INTERNETのインターネット接続サービスおよび現在提供しているすべての関連サービスの提供を終了いたします。 すべての接続プランの提供を終了し、BEKKOAME/INTERNETでのインターネット接続ができなくなります。 BEKKOAME/INTERNETで提供し…",
     "hatenaDate": "2026-12-24T10:17:12Z",
     "users": [],
     "firstSeenAt": "2026-12-25T00:15:15.778213+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,7 +109,7 @@
     "hatenaDate": "2026-06-30T14:50:37Z",
     "users": [],
     "firstSeenAt": "2026-12-25T00:00:22.381207+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -94,7 +123,7 @@
     "hatenaDate": "2026-12-24T12:08:26Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:30:20.463526+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,7 +137,7 @@
     "hatenaDate": "2026-12-24T09:52:24Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:30:20.463526+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -122,7 +151,7 @@
     "hatenaDate": "2026-12-24T12:02:29Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:00:30.731597+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -150,7 +179,7 @@
     "hatenaDate": "2026-12-24T08:56:38Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:30:26.848503+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -166,7 +195,7 @@
     "hatenaDate": "2026-12-24T05:07:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:30:26.848503+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -187,14 +216,14 @@
     "title": "【重要】Keychron Launcherで配布されたソフトウェアの改ざんに関するお知らせ - KOPEK JAPAN",
     "url": "https://kopek.jp/keychron-launcher-security-incident/",
     "domain": "kopek.jp",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kopek.jp/keychron-launcher-security-incident/",
     "screenshot": "https://kopek.jp/wp-content/uploads/2026/12/Keychronthumbnail.png",
     "description": "Keychron社は、同社のWebアプリ「Keychron Launcher」のサーバーが外部から不正アクセスを受け、配布していた「Keychron Assist」と「QMK Toolbox」のダウンロードファイルが改ざんされていたと発表しました。 2026年12月5日から9日までの間に、Keychron Launcherからこれらのソフトウェアをダウンロードされたお客様は、下記「お客様へのお願い」の対応を速やかに実施してください。 お客様には多大なるご心配とご迷惑をおかけしますことを、日本国内の代理店として深くお詫び申し上げます。 Keychron Launcherのサーバーへの不正アクセ…",
     "hatenaDate": "2026-12-24T11:02:15Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:15:11.318722+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -208,21 +237,21 @@
     "hatenaDate": "2026-12-24T05:31:52Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:45:16.238448+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
     "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
     "domain": "tubone-project24.xyz",
-    "count": 108,
+    "count": 111,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
     "screenshot": "https://tubone-project24.xyz/og/2026/12/23/back-from-parental-leave-ai-coding.png",
     "description": "どうも。2025年の9月から半年ほど育休を取って、2026年の4月に復帰しました。 この1年ちょっとは気持ちの上がり下がりがほんとにジェットコースターだったので、先にモチベーショングラフを置いておきます。 育休に入る頃にはAIはもう現場にけっこう入ってきてて、Claude Sonnet 4やClaude Opus 4.1あたりでいろいろやってた記憶があります。 調べものをさせたり公式ドキュメントを漁って仕様を確かめさせたり、エラーログを読ませたりは普通にやってました。 で、さすがに何もせずに復帰するのは怖すぎるじゃん？ ということで育休中はClaude CodeでSottoMeというアプリを…",
     "hatenaDate": "2026-12-24T11:09:55Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:45:16.238448+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -245,14 +274,14 @@
     "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 53,
+    "count": 54,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167794.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/794/01.jpg",
     "description": "気象庁は24日、アップルの子会社であるiTunesと、米マイクロソフトに対し、天気予報を行うための「予報業務許可」を出した。気象庁のWebサイトに掲載されている「予報業務許可事業者の一覧」に、両社の名称が追加されている。 日本では気象業務法により、気象庁以外の企業や個人が独自に天気を予想して発表する場合、気象庁の許可が必要とされている。普段スマートフォンやパソコンで目にする天気アプリやWebサービスでも、独自の予想を行う場合はこのルールが適用される。なお、気象庁や許可事業者が発表した予報をそのまま表示するだけの場合は、許可が不要となる。 今回の2社をめぐっては、これまで許可がない状態で天気予…",
     "hatenaDate": "2026-12-24T10:01:21Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:30:29.975192+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -261,14 +290,14 @@
     "title": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
     "url": "https://www.onamae.com/news/article/11744/",
     "domain": "www.onamae.com",
-    "count": 55,
+    "count": 56,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.onamae.com/news/article/11744/",
     "screenshot": "https://www.onamae.com/common/images/og.jpg",
     "description": "（掲載開始日：2026/12/24） お客様に多大なるご迷惑とご心配をおかけしておりますこと、あらためて深くお詫び申しあげます。 「お名前.com デスクトップクラウド」のサービスを終了することといたしました。 サービスの再開をお待ちいただいていたお客様のご期待にお応えすることができず、誠に申し訳ございません。 お名前.comの会員契約の削除をご希望のお客様は、以下のガイドに記載の手順にてお手続きをお願いいたします。 本サービスの代替サービスの利用をご希望されるお客様に向けて、お乗り換えをご案内しております。 第4報：https://www.onamae.com/news/article/1…",
     "hatenaDate": "2026-12-24T10:53:59Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:30:29.975192+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -291,14 +320,14 @@
     "title": "GMO、不正アクセス受けたクラウドサービス終了　データは返却せず：朝日新聞",
     "url": "https://www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
     "domain": "www.asahi.com",
-    "count": 27,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
     "screenshot": "https://imgopt.asahi.com/ogp/AS20261224003618_comm.jpg",
     "description": "GMOインターネットグループ傘下のGMOインターネットは24日、大規模な不正アクセスを受けて10月から停止していたクラウドサービス「お名前.comデスクトップクラウド」を同日付で終了したと発表した。利用者のデータ保存領域に不正なプログラムが置かれていた形跡があり、サーバー内に保存していたデータは原則、返却できないという。 このサービスは、インターネット上に「自分専用のパソコン」を持てるもので、手元のパソコンの電源を切っていてもプログラムを動かし続けられる。外国為替証拠金取引（FX）の自動売買などに使われていた。10月に大規模な不正アクセスが発覚し、最大約2万7千台の仮想パソコンが被害を受けた…",
     "hatenaDate": "2026-12-24T10:34:27Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:15:34.344667+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -312,7 +341,7 @@
     "hatenaDate": "2026-12-24T09:44:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -327,7 +356,7 @@
     "hatenaDate": "2026-12-24T11:02:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -342,7 +371,7 @@
     "hatenaDate": "2026-12-24T08:06:02Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -401,7 +430,7 @@
     "hatenaDate": "2026-12-24T07:55:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -430,21 +459,21 @@
     "hatenaDate": "2026-12-24T06:07:11Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:15:18.014436+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 250,
+    "count": 251,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167704.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/704/01.jpg",
     "description": "古いバージョンのiOSを使い続けるiPhoneで、リンクをタップせず広告を表示しただけで不正プログラムに感染する手口が確認されている。2026年、Googleや複数のセキュリティ企業が、こうした攻撃の仕組みや悪用されている脆弱性攻撃ツール群の調査結果を相次いで公表した。 国内でも全国銀行協会（全銀協）が21日付の案内で、スマートフォンの不正プログラム感染やフィッシング詐欺への注意を促す中、iPhoneで広告を介して感染する可能性にも触れている。全銀協の案内がどの手口を指しているかや、広告を表示しただけで感染した実被害が国内で確認されているかについては、公表情報からは確認できていない。それでも…",
     "hatenaDate": "2026-12-24T07:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-24T19:15:17.336231+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -603,7 +632,7 @@
     "hatenaDate": "2026-12-24T05:37:45Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:15:14.272679+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body"
   },
   {
@@ -660,7 +689,7 @@
     "hatenaDate": "2026-12-24T05:06:03Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:00:18.253824+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -806,7 +835,7 @@
     "hatenaDate": "2026-12-23T21:30:56Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:00:29.141529+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -837,7 +866,7 @@
     "hatenaDate": "2026-12-24T00:27:42Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:30:19.326650+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -972,7 +1001,7 @@
     "hatenaDate": "2026-12-24T01:22:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:15:16.333250+09:00",
-    "lastSeenAt": "2026-12-25T03:45:16.780907+09:00",
+    "lastSeenAt": "2026-12-25T04:00:20.700968+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4332,33 +4361,5 @@
     "lastSeenAt": "2026-12-22T17:00:16.660552+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
-  },
-  {
-    "title": "三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
-    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
-    "domain": "www.itmedia.co.jp",
-    "count": 37,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/22/2000004274/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004274/10015559/2048",
-    "description": "三菱UFJ銀行は12月21日、スマートフォンのOSを常に最新のバージョンにアップデートするようXで呼び掛けた。特にiPhone利用者に対して、最新版への更新を強くすすめている。 一部の顧客で、スマホが不正プログラムに感染した疑いがある事象を確認したという。感染した場合、スマホを第三者に遠隔操作され、顧客の口座から不正送金されるおそれがある。 古いiOSの脆弱性を狙った端末乗っ取り事案をめぐっては、三井住友銀行が21日、対策として銀行アプリのサポート対象をiOS 15.2以上からiOS 18以上に引き上げると発表。全国銀行協会もスマホの不正プログラム感染に注意喚起するなど、銀行業界で対応が広が…",
-    "hatenaDate": "2026-12-22T01:42:49Z",
-    "users": [],
-    "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T18:00:19.676724+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "テックリード3年目、理想とのギャップと生成AIで見えたこれから - ぐるなびをちょっと良くするエンジニアブログ",
-    "url": "https://developers.gnavi.co.jp/entry/techlead-without-el",
-    "domain": "developers.gnavi.co.jp",
-    "count": 17,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.gnavi.co.jp/entry/techlead-without-el",
-    "screenshot": "https://cdn.image.st-hatena.com/image/scale/3876d2c5e048641eca3214089c01843e6bdd9466/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261221%2F20261221103707.png",
-    "description": "普段はバックエンドエンジニアとして、3〜5人ほどのチームで、楽天ぐるなびの店舗ページや飲食店向けの管理画面「ぐるなびPRO for 飲食店」、楽天ぐるなび外国語版などを担当しています。テックリード（TL）になって2年が経ち、今は3年目です。 去年のアドベントカレンダーでは AWS Secrets Manager と AWS Systems Manager Parameter Store を比較する技術記事を書きましたが、今年は少し毛色を変えて、TLとしての現在地の話です。 新卒で入社した頃の自分の中では、エンジニアは「開発をする人」で、TLは「実装やモダンな技術の導入を素早くこなし、ナレッジ…",
-    "hatenaDate": "2026-12-22T03:01:22Z",
-    "users": [],
-    "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
-    "descriptionSource": "body"
   }
 ]
