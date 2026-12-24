@@ -1,5 +1,19 @@
 [
   {
+    "title": "golang.tokyo #45 で「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました - Nature Engineering Blog",
+    "url": "https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data",
+    "domain": "engineering.nature.global",
+    "count": 7,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/engineering.nature.global/entry/2026/12/go-ast-reflect-master-data",
+    "screenshot": "https://cdn.image.st-hatena.com/image/scale/037dab63cd3ebdc5c57c8e604edc4bc632080e4d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkenkaton%2F20261224%2F20261224144524.png",
+    "description": "2026 年 12 月 9 日の golang.tokyo #45 で、「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました。Go のコードとして書いた電気料金の表を、AI エージェントに更新させた話です。本記事は発表の内容をまとめたものです。 同じ回には Nature から長田も登壇しています。登壇前に書いたアナウンス記事はこちら。 Nature Remo E のアプリでは、家の電力使用量のデータをもとに電気料金を計算して表示しています。電気料金の計算に使う電力各社の料金プランの表は、Go のコードに struct のリテラ…",
+    "hatenaDate": "2026-12-24T09:33:54Z",
+    "users": [],
+    "firstSeenAt": "2026-12-24T20:45:37.276098+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
     "url": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
     "domain": "gigazine.net",
@@ -10,9 +24,9 @@
     "hatenaDate": "2026-12-24T05:50:42Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
@@ -25,22 +39,22 @@
     "hatenaDate": "2026-12-24T03:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "「メルカリモバイル」サービス終了へ",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 4,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167771.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/771/cont0.jpg",
     "description": "メルカリは24日、MVNOサービス「メルカリモバイル」を2027年6月30日をもって終了すると発表した。新規契約受付はすでに終了している。 サービス提供終了日までに他社への転出手続き（MNP）が済んでいない場合、契約は自動的に解約される。携帯番号は利用できなくなるため、同社は2027年5月31日まで転出手続きを終えるよう案内している。 他社への乗り換えを検討するユーザーへ同社は、インターネットイニシアティブ（IIJ）のMVNOサービス「IIJmio」への乗り換えを案内している。メルカリからの案内でIIJmioへ乗り換えると、初期事務手数料が無料になるほか、月額料金も3カ月無料で利用できる。…",
     "hatenaDate": "2026-12-24T07:55:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -55,7 +69,7 @@
     "users": [],
     "firstSeenAt": "2026-12-24T20:30:20.071279+09:00",
     "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "bodyTries": 1,
+    "bodyTries": 2,
     "bodyReason": "crawl-delay-too-long"
   },
   {
@@ -76,14 +90,14 @@
     "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
     "domain": "k-tai.watch.impress.co.jp",
-    "count": 58,
+    "count": 65,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167704.html",
     "screenshot": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/704/01.jpg",
     "description": "古いバージョンのiOSを使い続けるiPhoneで、リンクをタップせず広告を表示しただけで不正プログラムに感染する手口が確認されている。2026年、Googleや複数のセキュリティ企業が、こうした攻撃の仕組みや悪用されている脆弱性攻撃ツール群の調査結果を相次いで公表した。 国内でも全国銀行協会（全銀協）が21日付の案内で、スマートフォンの不正プログラム感染やフィッシング詐欺への注意を促す中、iPhoneで広告を介して感染する可能性にも触れている。全銀協の案内がどの手口を指しているかや、広告を表示しただけで感染した実被害が国内で確認されているかについては、公表情報からは確認できていない。それでも…",
     "hatenaDate": "2026-12-24T07:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-24T19:15:17.336231+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -107,14 +121,14 @@
     "title": "アンソロピック、AIの「大群」が業務実行　外部調査で実態判明 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOGN23D6R0T21C26A2000000/",
     "domain": "www.nikkei.com",
-    "count": 15,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOGN23D6R0T21C26A2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4082383024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=23df28d450c8420c3b08cec93d04aca4",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 【シリコンバレー=山田遼太郎】人工知能（AI）開発の米アンソロピックで業務の多くをAIエージェントが担う実態が外部機関の報告で22日、明らかになった。社員の背後で数十万のAIの「大群」が稼働し、AI用掲示板で指示を出し合っているという。 AIの安全性を評価する米NPOのMETR（メーター）が同日、アンソロピック社内におよそ2カ月常駐して開発体制などを調べたリポートを公表した。メーターの調査員はア… 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。",
     "hatenaDate": "2026-12-24T03:24:23Z",
     "users": [],
     "firstSeenAt": "2026-12-24T18:45:28.295701+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -128,7 +142,7 @@
     "hatenaDate": "2026-12-24T00:26:00Z",
     "users": [],
     "firstSeenAt": "2026-12-24T18:30:29.400415+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -142,7 +156,7 @@
     "hatenaDate": "2026-12-24T03:56:43Z",
     "users": [],
     "firstSeenAt": "2026-12-24T18:15:11.945065+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -163,14 +177,14 @@
     "title": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも - AUTOMATON",
     "url": "https://automaton-media.com/articles/newsjp/20261224-486873/",
     "domain": "automaton-media.com",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/automaton-media.com/articles/newsjp/20261224-486873/",
     "screenshot": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486873-header.jpg",
     "description": "NVIDIAが提供する「NVIDIA アプリ」には、ゲームプレイの録画やスクリーンショットの撮影、FPSなどのパフォーマンス指標の表示に対応する「NVIDIA Overlay」機能がある。この機能に関して、起動するたびにSSDに大量のデータが書き込まれる不具合が生じている可能性があると、ユーザーから報告されている。海外メディアTom’s Hardwareなどが報じている。 NVIDIAの公式フォーラムに寄せられたユーザーJohnB1911氏の報告によると、同氏の環境では、PCの起動時やスリープからの復帰時など、NVIDIA Overlayが起動するたびに、AppData内のNVIDIA Ov…",
     "hatenaDate": "2026-12-24T05:23:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T18:00:16.373040+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -198,7 +212,7 @@
     "hatenaDate": "2026-12-24T03:01:59Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:45:17.975528+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -206,14 +220,14 @@
     "title": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
     "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
     "domain": "gigazine.net",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261224-hover-holo-4-pc-using/",
     "screenshot": "https://i.gzn.jp/img/2026/12/24/hover-holo-4-pc-using/00.png",
     "description": "フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 Meet (Holo) Hover: our latest open source project that reminds us that humans are not made to click on mice | H https://hcompany.ai/blog/hover HoverはMacの画面に表示されている内容を認識してマウス操作や文字入力を...",
     "hatenaDate": "2026-12-24T03:32:06Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:45:17.975528+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -221,28 +235,28 @@
     "title": "「全身の若返り」目指す薬、早ければ2027年に臨床試験も　AIの助けもあり「予測より40年先行」　ハーバード大教授",
     "url": "https://japan.cnet.com/article/35256919/",
     "domain": "japan.cnet.com",
-    "count": 24,
+    "count": 25,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35256919/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/24/480b05ad770b0160eb87b03f210a55af/large.jpg",
     "description": "米ハーバード大学医学部のデビッド・シンクレア教授は、全身の若返りを目指す薬の臨床試験を早ければ2027年にも始められるとの見通しを示した。必要な研究資金を確保し、残る1つの動物実験を終えることが条件という。 シンクレア氏は12月7日、アラブ首長国連邦（UAE）のドバイで開かれた「GITEX Summit」で講演した。主催者が22日に講演動画を公開した。 臨床試験では、マウスの実験で使った複数の薬剤を同じ組み合わせでヒトに投与する考えだ。広く使えるようになる時期については「すべてが順調に進めば、おそらく4～5年後」と語った。 研究を始めた当初、老化を逆転させる技術が実現するのは子どもたちの世代…",
     "hatenaDate": "2026-12-24T01:11:21Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:15:14.272679+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ドスパラ、727万人超の情報漏えいのおそれ　じゃんぱらも78万件",
     "url": "https://www.watch.impress.co.jp/docs/news/2167689.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 26,
+    "count": 27,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2167689.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2167/689/ds01.jpg",
     "description": "「ドスパラ」を運営するサードウェーブは23日、外部からの不正アクセスにより、727万5,328件の個人情報が漏えいした可能性があると発表した。同日、じゃんぱらも業務委託先を経由した不正アクセスにより、780,673件の個人情報が漏えいしたと発表した。 サードウェーブでは、12月18日～19日に第三者による不正アクセスが発生。21日～23日に不正アクセスの痕跡を発見し、対象システムを外部から遮断した。調査の結果、同システムで管理する情報が閲覧された形跡を確認した。 対象は、2000年6月16日から2026年12月19日までのドスパラ会員や、商品の購入・見積もり、中古買取、各種サービスの利用者、…",
     "hatenaDate": "2026-12-24T05:37:45Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:15:14.272679+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -284,7 +298,7 @@
     "hatenaDate": "2026-12-24T03:02:35Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:45:14.598589+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -299,7 +313,7 @@
     "hatenaDate": "2026-12-24T05:06:03Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:00:18.253824+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -314,7 +328,7 @@
     "hatenaDate": "2026-12-24T04:56:04Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:00:18.253824+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -357,7 +371,7 @@
     "hatenaDate": "2026-12-24T04:10:20Z",
     "users": [],
     "firstSeenAt": "2026-12-24T15:15:23.623330+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -438,14 +452,14 @@
     "title": "三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在",
     "url": "https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover",
     "domain": "security-community.jp",
-    "count": 77,
+    "count": 80,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover",
     "screenshot": "https://security-community.jp/ogp/smbc-ios18-cutoff-coruna-iphone-takeover.png",
     "description": "三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引時の本人の意思確認がどこまで別のものかを考えます。 三井住友銀行不正送金iOSiPhoneCorunaDarkSword端末乗っ取り本人認証SMBCセーフティパス 三井住友銀行は2026年12月21日、銀行アプリのサポート対象を従来のiOS 15.2以上からiOS 18以上に引き上げると発表した。 その2日前には、三井住友銀行アプリを巡る不正送金被害が報じられている。兵庫県警が確認した同様の…",
     "hatenaDate": "2026-12-23T21:30:56Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:00:29.141529+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -469,14 +483,14 @@
     "title": "なぜ正本という表現は好ましくないか",
     "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
     "domain": "zenn.dev",
-    "count": 100,
+    "count": 101,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--Dm_m4plh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25AA%25E3%2581%259C%25E6%25AD%25A3%25E6%259C%25AC%25E3%2581%25A8%25E3%2581%2584%25E3%2581%2586%25E8%25A1%25A8%25E7%258F%25BE%25E3%2581%25AF%25E5%25A5%25BD%25E3%2581%25BE%25E3%2581%2597%25E3%2581%258F%25E3%2581%25AA%25E3%2581%2584%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Atsushi%2520Nakamura%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2kxcWVVUGV3Z1lrYXhhaE1uWW1rQnRRT0RVLWtNemJiMEhfTHo4MkE9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えています。 これは単なる言葉の好みの問題ではなく、開発現場のコミュニケーションと設計の解像度を落とす実害があります。 もっとも直接的な問題は、本来使うべき固有の名称が「正本」という代名詞に置き換わってしまうことです。 AIはよく「正本によると〜」「正本を修正します」「正本と乖離しています」といった文章を書きます。 こう書かれた瞬間、そこで指している対象が「要件」なのか、「仕…",
     "hatenaDate": "2026-12-24T00:27:42Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:30:19.326650+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -492,7 +506,7 @@
     "hatenaDate": "2026-12-24T00:56:58Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:30:19.326650+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -523,7 +537,7 @@
     "hatenaDate": "2026-12-24T02:40:41Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:00:18.988699+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -560,14 +574,14 @@
     "title": "負荷試験って何やればいいの？ - freee Developers Hub",
     "url": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
     "domain": "developers.freee.co.jp",
-    "count": 69,
+    "count": 73,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.freee.co.jp/entry/what-to-do-for-load-testing",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/d15e7ebbb4cfdec38e3bad9323f4c78890c8286e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F4298643%2F1645418964512170",
     "description": "この記事は freee Developers Advent Calendar 2026 の 24 日目の記事です。 はじめまして。権限管理基盤チームでエンジニアをしている sei です。クリスマスイブですが、今日は負荷試験の話をします。 初めて負荷試験を担当したとき、私はまさにこの状態でした。「目的を決める」「シナリオを設計する」と言われても、自分が担当しているシステムで具体的に何をすればいいのかが分かりませんでした。 この記事では、私が担当した負荷試験を例に、準備から結果の評価に至るまで、特に重要だと思ったことについて書きます。全体を 6 つの段階に分けて、進めた順に書いていきます。 私の…",
     "hatenaDate": "2026-12-24T00:15:06Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:45:16.360597+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -604,14 +618,14 @@
     "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
     "url": "https://levtech.jp/media/detail_999/",
     "domain": "levtech.jp",
-    "count": 203,
+    "count": 204,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/levtech.jp/media/detail_999/",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/c9bb660a3b84d4d2fd0109e3601acaa0ac5afc7c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F6802418398571665203%2F14729835035358294794",
     "description": "トップ > フォーカス > 「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDiskInfo」（2008年）などをオープンソースで開発・公開。2014年よりMicrosoft MVP（C++）を連続受賞。20…",
     "hatenaDate": "2026-12-24T01:22:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:15:16.333250+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -648,14 +662,14 @@
     "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
     "url": "https://tech.iimon.co.jp/entry/2026/12/24",
     "domain": "tech.iimon.co.jp",
-    "count": 133,
+    "count": 135,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tech.iimon.co.jp/entry/2026/12/24",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/63e19dff51e67876a900f47c7bff56429396eb08/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmarumaruo0501%2F20261221%2F20261221175010.png",
     "description": "本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ 突然ですが、私は産休と育休で約3年間、開発の現場を離れていました。今年の夏に復帰して最初に驚いたのは、開発の進め方そのものが変わっていたことです。 なんと、AIがコーディングしているではありませんか！！！まさに浦島太郎状態でした🐢 今回は、この問いについて、復帰してから考えてきたことを書きます。途中で、昔からあるソフトウェア工学の考え方にも助けてもらいます。最後に、明日から開発に取り入れられる3つの手法も紹介します。 AIを使い始めて最初に感じたのは、書く作業の速さでした。一方で、AIを使っても軽…",
     "hatenaDate": "2026-12-24T01:47:51Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:00:21.102916+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -700,7 +714,7 @@
     "hatenaDate": "2026-12-23T22:45:05Z",
     "users": [],
     "firstSeenAt": "2026-12-24T10:30:18.666627+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -744,7 +758,7 @@
     "hatenaDate": "2026-12-24T01:01:12Z",
     "users": [],
     "firstSeenAt": "2026-12-24T10:15:18.682935+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -960,7 +974,7 @@
     "hatenaDate": "2026-12-23T08:19:35Z",
     "users": [],
     "firstSeenAt": "2026-12-24T08:00:19.979595+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -1034,21 +1048,21 @@
     "hatenaDate": "2026-12-23T11:46:40Z",
     "users": [],
     "firstSeenAt": "2026-12-24T07:00:17.836880+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog",
     "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
     "domain": "engineers.ntt-west.co.jp",
-    "count": 261,
+    "count": 262,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/engineers.ntt-west.co.jp/entry/2026/12/23/093000",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/0c05cd4eeb766b69870f47b48563afb88553aa5a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftakumi142857%2F20261129%2F20261129150649.png",
     "description": "この記事はNTTWEST Engineer's Blogアドベントカレンダー2026、23日目の記事です。 AWSでは、セキュリティグループ（SG）のアウトバウンドルールで許可する宛先をVPCエンドポイントなどに限定することで、インスタンスからインターネットへの外向き経路を制限できます。これによりインスタンスが侵害されても、情報を外部へ送られたり外部から操作されたりするリスクを低減できます。 例えば、依存パッケージに悪意のあるコードが混入するソフトウェアサプライチェーン攻撃に対しても、窃取した情報のHTTPSによる送信や追加のコードの取得、リバースシェルといった攻撃者が一般的に用いる手段の多…",
     "hatenaDate": "2026-12-23T14:14:57Z",
     "users": [],
     "firstSeenAt": "2026-12-24T06:30:14.645970+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -1062,7 +1076,7 @@
     "hatenaDate": "2026-12-23T14:40:29Z",
     "users": [],
     "firstSeenAt": "2026-12-24T05:45:16.254764+09:00",
-    "lastSeenAt": "2026-12-24T20:30:20.071279+09:00",
+    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4334,20 +4348,6 @@
     "screenshot": "https://assets.st-note.com/production/uploads/images/352351034/rectangle_large_type_2_b09d12a9e00b66b506af6a3340db9026.png?fit=bounds&quality=85&width=1280",
     "description": "【初心者優先枠】情シスSlack #2 Advent Calendar 2026 の3日目が空いてたので、最近気になっているセキュリティ周りの話を書きました。 IDとパスワードはいつか漏れる前提で考えるもので、MFAをちゃんと設定しないと安全ではない。こうした認識は、情シスはもちろん多くのユーザーの方にも広がってきていると思います。 ところがSaaSを始めとしたAPIキーになると話が変わります。環境変数に入れたAPIキー1本だけで世界中どこからでも叩ける状態のまま運用してしまっているケースが多いのではないでしょうか。 最近、環境変数やローカル端末からキーやトークンを抜き取られる事件を立て続け…",
     "hatenaDate": "2026-12-20T15:28:56Z",
-    "users": [],
-    "firstSeenAt": "2026-12-22T02:53:09.686891+09:00",
-    "lastSeenAt": "2026-12-22T09:30:33.218043+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "三井住友信託銀、最大３７７万人分情報漏えいの疑い…うち８５０件はキャッシュカード暗証番号含む",
-    "url": "https://www.yomiuri.co.jp/economy/20261221-GYT1T00283/",
-    "domain": "www.yomiuri.co.jp",
-    "count": 76,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.yomiuri.co.jp/economy/20261221-GYT1T00283/",
-    "screenshot": "https://www.yomiuri.co.jp/media/2026/12/20261221-GYT1I00284-1.jpg?type=ogp",
-    "description": "三井住友信託銀行は２１日、確定拠出年金の残高確認などのために使用するウェブサイト「三井住友信託ライフガイド」のシステムが不正アクセスを受け、加入者情報最大約３７７万人分が漏えいした疑いがあると発表した。うち８５０件についてはキャッシュカードの暗証番号が含まれているという。現時点で不正利用は確認されていない。 漏えいした疑いがあるのは確定拠出年金と積立預金の加入者情報。確定拠出年金には氏名や口座番号、積立預金にはキャッシュカードの暗証番号のほかに、氏名や積立額などの個人情報が含まれている。不正アクセスが確認された１８日以降、サービスを停止している。 8731238 0 経済 2026/12/2…",
-    "hatenaDate": "2026-12-21T10:02:39Z",
     "users": [],
     "firstSeenAt": "2026-12-22T02:53:09.686891+09:00",
     "lastSeenAt": "2026-12-22T09:30:33.218043+09:00",
