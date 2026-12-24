@@ -1,16 +1,30 @@
 [
   {
+    "title": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
+    "url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
+    "domain": "zenn.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/mixi/articles/claude-scheduled-task-board",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--ru6QtHvg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E5%25AE%259A%25E6%259C%259F%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25AB%25E3%2582%25BF%25E3%2582%25B9%25E3%2582%25AF%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%258B%25E3%2582%2589%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25BE%25E3%2581%25A7%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%25A6%25E3%2580%2581%25E4%25BA%25BA%25E3%2581%25AF%25E5%2588%25A4%25E6%2596%25AD%25E3%2581%25A0%25E3%2581%2591%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kotapjp%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UzY2IwNWVmMTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:MIXI%2520DEVELOPERS%2520Tech...%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2ODM3YmEwYTYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "AI に実装を任せて、エージェントを何本も並行で走らせている。なのに、なぜか仕事が楽にならない。むしろ、何がどこまで進んでいて、自分が何を決めればよいのかが分からなくなっていく。そんな経験はないでしょうか。 代わりに追われるようになったのは、タスクの整理と順番決め、企画やクライアントエンジニアとのやりとり、開発と並行して詳しくなっていく仕様への追従です。チケットは Jira、仕様書は Confluence です。実装を AI に任せるほど、こうした「回すこと」の比重が増えていきました。 そこで、Claude Code を 5 分ごとに定期実行し、タスク管理と実行まで任せることにしました。Cl…",
+    "hatenaDate": "2026-12-22T11:22:04Z",
+    "users": [],
+    "firstSeenAt": "2026-12-25T03:00:21.750053+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "AWS ハンズオン研修 2026",
     "url": "https://speakerdeck.com/cyberagentdevelopers/2026-public",
     "domain": "speakerdeck.com",
-    "count": 5,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/speakerdeck.com/cyberagentdevelopers/2026-public",
     "screenshot": "https://files.speakerdeck.com/presentations/e99d34207b4342fa97fc6bdb9968a155/slide_0.jpg?41300831",
     "description": "株式会社サイバーエージェント 茨木 啓瑚（いばらき けいご） 1. 講師紹介 2. 本日の流れ・目的 3. セットアップ 4. AWS リソースに触れる 5. 茨木 啓瑚（いばらき けいご） • 所属 ◦ 株式会社 WinTicket • 業務内容 ◦ メディアアセット管理× ML 促進基盤の構築 • 横軸 ◦ AWS Community Builder 2026 AI Engineer @oyasumi_pants 4 本日の目標 • チーム開発のインフラ構築を “スムーズに” 行えるようにする • AWS リソースに対する知識的な “インデックス” を張る ※ 実際の開発で様々な AWS…",
     "hatenaDate": "2026-11-12T20:36:25Z",
     "users": [],
     "firstSeenAt": "2026-12-25T02:45:20.805378+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +38,7 @@
     "hatenaDate": "2026-12-23T23:16:57Z",
     "users": [],
     "firstSeenAt": "2026-12-25T01:45:17.739128+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,21 +52,21 @@
     "hatenaDate": "2026-12-24T11:15:01Z",
     "users": [],
     "firstSeenAt": "2026-12-25T01:30:19.888339+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "お知らせ",
     "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
     "domain": "www.bekkoame.jp",
-    "count": 40,
+    "count": 41,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.bekkoame.jp/support/oshirase_20261223.html",
     "screenshot": null,
     "description": "平素よりBEKKOAME/INTERNETをご利用いただき、誠にありがとうございます。 このたび、弊社が提供しておりますBEKKOAME/INTERNETにつきまして、サービス提供に使用している設備の老朽化や、今後の安定的なサービス提供の維持が困難であることから、2027年3月31日（水）23:59をもちまして、BEKKOAME/INTERNETのインターネット接続サービスおよび現在提供しているすべての関連サービスの提供を終了いたします。 すべての接続プランの提供を終了し、BEKKOAME/INTERNETでのインターネット接続ができなくなります。 BEKKOAME/INTERNETで提供し…",
     "hatenaDate": "2026-12-24T10:17:12Z",
     "users": [],
     "firstSeenAt": "2026-12-25T00:15:15.778213+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +80,7 @@
     "hatenaDate": "2026-06-30T14:50:37Z",
     "users": [],
     "firstSeenAt": "2026-12-25T00:00:22.381207+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,21 +94,21 @@
     "hatenaDate": "2026-12-24T12:08:26Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:30:20.463526+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
     "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
     "domain": "zenn.dev",
-    "count": 17,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--Sq9hdrv_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25A7%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AF%25E4%25BB%2595%25E6%25A7%2598%25E3%2583%25BB%25E5%25AE%259F%25E8%25A3%2585%25E3%2583%25BB%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E5%259E%2582%25E7%259B%25B4%25E7%25B5%25B1%25E5%2590%2588%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E5%2593%2581%25E8%25B3%25AA%25E3%2581%25A8%25E3%2582%25B9%25E3%2583%2594%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E4%25B8%25A1%25E7%25AB%258B%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E9%2596%258B%25E7%2599%25BA%25E4%25BD%2593%25E5%2588%25B6%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yasuo.anahara%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM4MDY0MmJiMDcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_40%2Cl_default:og-publication-connect-mark-v1_hx1oxd%2Cw_40%2Cx_214%2Cy_155/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:SOMPO%2520Digital%2520Lab%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSURRZHRpbzNEUkVNeWlMa0dCTTMtZHF4bV82czZfNnZmdjFER1ZiTENJUWdlSXJBPXMyNTAtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを作るエンジニアも増えてきました。この記事ではそうなるまでの経緯と変わったこと、そのうえで明らかになった課題を書きます。 私たちが開発しているのはSJ-Rの中核を担う基幹的なシステムです。損保ジャパン内での重要性と注目度が高く、連携対象も多いので野放図な開発はできません。ど…",
     "hatenaDate": "2026-12-24T09:52:24Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:30:20.463526+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,7 +122,7 @@
     "hatenaDate": "2026-12-24T12:02:29Z",
     "users": [],
     "firstSeenAt": "2026-12-24T23:00:30.731597+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -136,7 +150,7 @@
     "hatenaDate": "2026-12-24T08:56:38Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:30:26.848503+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -152,7 +166,7 @@
     "hatenaDate": "2026-12-24T05:07:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:30:26.848503+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -180,7 +194,7 @@
     "hatenaDate": "2026-12-24T11:02:15Z",
     "users": [],
     "firstSeenAt": "2026-12-24T22:15:11.318722+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -194,21 +208,21 @@
     "hatenaDate": "2026-12-24T05:31:52Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:45:16.238448+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
     "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
     "domain": "tubone-project24.xyz",
-    "count": 98,
+    "count": 100,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
     "screenshot": "https://tubone-project24.xyz/og/2026/12/23/back-from-parental-leave-ai-coding.png",
     "description": "どうも。2025年の9月から半年ほど育休を取って、2026年の4月に復帰しました。 この1年ちょっとは気持ちの上がり下がりがほんとにジェットコースターだったので、先にモチベーショングラフを置いておきます。 育休に入る頃にはAIはもう現場にけっこう入ってきてて、Claude Sonnet 4やClaude Opus 4.1あたりでいろいろやってた記憶があります。 調べものをさせたり公式ドキュメントを漁って仕様を確かめさせたり、エラーログを読ませたりは普通にやってました。 で、さすがに何もせずに復帰するのは怖すぎるじゃん？ ということで育休中はClaude CodeでSottoMeというアプリを…",
     "hatenaDate": "2026-12-24T11:09:55Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:45:16.238448+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -238,7 +252,7 @@
     "hatenaDate": "2026-12-24T10:01:21Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:30:29.975192+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -247,14 +261,14 @@
     "title": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
     "url": "https://www.onamae.com/news/article/11744/",
     "domain": "www.onamae.com",
-    "count": 54,
+    "count": 55,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.onamae.com/news/article/11744/",
     "screenshot": "https://www.onamae.com/common/images/og.jpg",
     "description": "（掲載開始日：2026/12/24） お客様に多大なるご迷惑とご心配をおかけしておりますこと、あらためて深くお詫び申しあげます。 「お名前.com デスクトップクラウド」のサービスを終了することといたしました。 サービスの再開をお待ちいただいていたお客様のご期待にお応えすることができず、誠に申し訳ございません。 お名前.comの会員契約の削除をご希望のお客様は、以下のガイドに記載の手順にてお手続きをお願いいたします。 本サービスの代替サービスの利用をご希望されるお客様に向けて、お乗り換えをご案内しております。 第4報：https://www.onamae.com/news/article/1…",
     "hatenaDate": "2026-12-24T10:53:59Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:30:29.975192+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -270,7 +284,7 @@
     "hatenaDate": "2026-12-24T01:00:08Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:30:29.975192+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -284,7 +298,7 @@
     "hatenaDate": "2026-12-24T10:34:27Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:15:34.344667+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -298,7 +312,7 @@
     "hatenaDate": "2026-12-24T09:44:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -306,14 +320,14 @@
     "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
     "url": "https://gigazine.net/news/20261224-blood-language/",
     "domain": "gigazine.net",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261224-blood-language/",
     "screenshot": "https://i.gzn.jp/img/2026/12/24/blood-language/00.png",
     "description": "高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されています。Bloodはコードの変更チェックやテストを高速に実行できるほか、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。 Blood: a stupidly fast language for building anything http...",
     "hatenaDate": "2026-12-24T11:02:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -328,7 +342,7 @@
     "hatenaDate": "2026-12-24T08:06:02Z",
     "users": [],
     "firstSeenAt": "2026-12-24T21:00:20.399762+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -387,7 +401,7 @@
     "hatenaDate": "2026-12-24T07:55:22Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:30:20.071279+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -416,7 +430,7 @@
     "hatenaDate": "2026-12-24T06:07:11Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:15:18.014436+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -430,7 +444,7 @@
     "hatenaDate": "2026-12-24T07:45:23Z",
     "users": [],
     "firstSeenAt": "2026-12-24T19:15:17.336231+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -545,7 +559,7 @@
     "hatenaDate": "2026-12-24T03:01:59Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:45:17.975528+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -589,7 +603,7 @@
     "hatenaDate": "2026-12-24T05:37:45Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:15:14.272679+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body"
   },
   {
@@ -646,7 +660,7 @@
     "hatenaDate": "2026-12-24T05:06:03Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:00:18.253824+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -792,7 +806,7 @@
     "hatenaDate": "2026-12-23T21:30:56Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:00:29.141529+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -823,7 +837,7 @@
     "hatenaDate": "2026-12-24T00:27:42Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:30:19.326650+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -951,14 +965,14 @@
     "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
     "url": "https://levtech.jp/media/detail_999/",
     "domain": "levtech.jp",
-    "count": 245,
+    "count": 246,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/levtech.jp/media/detail_999/",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/c9bb660a3b84d4d2fd0109e3601acaa0ac5afc7c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F6802418398571665203%2F14729835035358294794",
     "description": "トップ > フォーカス > 「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「CrystalDiskInfo」（2008年）などをオープンソースで開発・公開。2014年よりMicrosoft MVP（C++）を連続受賞。20…",
     "hatenaDate": "2026-12-24T01:22:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T11:15:16.333250+09:00",
-    "lastSeenAt": "2026-12-25T02:45:20.805378+09:00",
+    "lastSeenAt": "2026-12-25T03:00:21.750053+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4345,20 +4359,6 @@
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
     "lastSeenAt": "2026-12-22T17:30:15.036684+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
-    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
-    "domain": "www.itmedia.co.jp",
-    "count": 14,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/22/2000004269/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004269/10015540/2048",
-    "description": "米OpenAIは12月21日（現地時間）、新たなAIモデル「GPT-Ada」を発表した。同日発表した最先端AIモデルの先行提供プログラム「OpenAI Voyager」の第1弾となるモデルだ。現行の最上位モデル「GPT-6.3 Astra」を複数の専門分野で上回り、半導体設計やソフトウェア開発、ロボット制御、科学研究などで従来のAIモデルでは困難だった課題に取り組めるという。 モデル名は、計算機が将来は音楽を作曲することも可能になると考えた19世紀の数学者、エイダ・ラブレスにちなんだものだ。 半導体設計の評価では、仕様書を基に高性能な64ビットRISC-V CPUコアをゼロから設計させた。要…",
-    "hatenaDate": "2026-12-21T23:59:07Z",
-    "users": [],
-    "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-22T16:45:12.695325+09:00",
     "descriptionSource": "body"
   }
 ]
