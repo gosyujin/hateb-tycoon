@@ -1,17 +1,33 @@
 [
   {
+    "title": "クソなアーキテクチャ「クソーンアーキテクチャ」を作ってみた - Qiita",
+    "url": "https://qiita.com/0ts_st/items/b363e7402b06f697fdfc",
+    "domain": "qiita.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/0ts_st/items/b363e7402b06f697fdfc",
+    "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjIxNDc5NDQ3OSUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zNWMwNTkyY2FkMDE3MDdiNmI5ZjVhYTU1ZWFhYmNiYQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4dcfcdb8617bdb286b4475153ad70558?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUFGJUUzJTgyJUJEJUUzJTgxJUFBJUUzJTgyJUEyJUUzJTgzJUJDJUUzJTgyJUFEJUUzJTgzJTg2JUUzJTgyJUFGJUUzJTgzJTgxJUUzJTgzJUEzJUUzJTgwJThDJUUzJTgyJUFGJUUzJTgyJUJEJUUzJTgzJUJDJUUzJTgzJUIzJUUzJTgyJUEyJUUzJTgzJUJDJUUzJTgyJUFEJUUzJTgzJTg2JUUzJTgyJUFGJUUzJTgzJTgxJUUzJTgzJUEzJUUzJTgwJThEJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NWFlZGIwNDYwMTYzZGRlOWM0Nzk4OWUwMGQ3ZjM1Mzc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDAwdHNfc3QmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1iZTdlOTJkYjQ1NDhiNmEyNGYwODk4NGUyZDM0NGVkOQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=dbf6dee844c506939bfa759182fab800",
+    "description": "その技術的負債、どう向き合っていますか？ by MESCIUS Advent Calendar 2026 ソフトウェアの設計について調べていると、クリーンアーキテクチャや関心の分離、依存性逆転の原則など、さまざまな考え方に出会います。 そこで今回は、クリーンアーキテクチャを復習しながら、クソな方向へ発展させた設計手法を考えてみました。 この記事は、ソフトウェア設計の考え方をもとにしたジョークです。クソーンアーキテクチャは架空の設計手法であり、図やコードは説明のための例です。 ソフトウェアアーキテクチャは、ざっくり言うと、システムをどんな要素に分け、それらをどう組み合わせるかという構造と、その…",
+    "hatenaDate": "2026-12-24T14:26:42Z",
+    "users": [],
+    "firstSeenAt": "2026-12-27T20:45:18.963598+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "ping はもう setuid されていないし、raw socket も使ってない",
     "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
     "domain": "zenn.dev",
-    "count": 4,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--TvGYJdCU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ping%2520%25E3%2581%25AF%25E3%2582%2582%25E3%2581%2586%2520setuid%2520%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E3%2581%2597%25E3%2580%2581raw%2520socket%2520%25E3%2582%2582%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258B%25E3%2582%258A%25E3%2582%2584%25E3%2581%25BF%25E3%2581%25A4%25E3%2582%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvay5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability[1] の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、ある時 AlmaLinux の ping にはどちらも付いていないことに気付いてしまった。 なお、確認には WSL2 の Ubuntu 26.04 と AlmaLinux 9 を使用している。…",
     "hatenaDate": "2026-12-27T09:26:20Z",
     "users": [],
     "firstSeenAt": "2026-12-27T20:30:33.368733+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "いますぐAmazonでポイント還元Meta glassを買ってビックカメラで度付きレンズを入れて使い倒せ｜マシーナリーとも子",
@@ -24,7 +40,7 @@
     "hatenaDate": "2026-12-26T22:34:06Z",
     "users": [],
     "firstSeenAt": "2026-12-27T20:30:33.368733+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,21 +54,21 @@
     "hatenaDate": "2026-12-27T00:49:28Z",
     "users": [],
     "firstSeenAt": "2026-12-27T19:30:19.629222+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
     "url": "https://togetter.com/li/2790548",
     "domain": "togetter.com",
-    "count": 37,
+    "count": 45,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790548",
     "screenshot": "https://s.tgstc.com/ogp3/7cbe0c2d5a01fbfdae9727d8c8e8d57f-1200x630.jpeg",
     "description": "みんなMuseやってる… ジェミニとかチャッピーとなんか違うの？ と言うか自分が徐々にIT乗り遅れ中年みたいになってる 21年末に株を始めるも才能が無かった為漫画を描き始める。ケアマネ兼漫画家。投稿している漫画は過去の体験を基に創作したフィクションです。コミックスはこちらamazon.co.jp/dp/4046851708 @LBomOmzwA7p8hba Museはあんまり詳しくないから違いは言い切れないけど、新しいAIが次々出てきて追いつけなくなる感じはすごく分かるw 全部は試せないから、まずは自分が使いやすいものを1つ決めておけば十分な気がする。乗り遅れてるって思えてる時点で、ちゃんと…",
     "hatenaDate": "2026-12-27T08:02:05Z",
     "users": [],
     "firstSeenAt": "2026-12-27T19:12:37.909635+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -68,35 +84,37 @@
     "hatenaDate": "2026-12-26T15:32:18Z",
     "users": [],
     "firstSeenAt": "2026-12-27T19:12:37.909635+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "米銀行、AIの台頭で直面する「時間との戦い」　サイバー攻撃の高速化から預金守る",
     "url": "https://www.cnn.co.jp/tech/35257074.html",
     "domain": "www.cnn.co.jp",
-    "count": 13,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cnn.co.jp/tech/35257074.html",
     "screenshot": "https://www.cnn.co.jp/storage/2026/12/27/cddeb365a165e65779182880246fa2fa/gettyimages-1452836663.jpg",
     "description": "長らくサイバー攻撃の標的にされてきた銀行業界は、それに対抗するためのリソースを備えている/Kilito Chan/Moment RF/Getty Images ニューヨーク（CNN） 米国の銀行口座を守る「デジタル上の鍵」が、ここへ来て二重の脅威にさらされている。一つは人工知能（AI）を駆使したサイバー攻撃、もう一つは銀行システムを保護する暗号技術を根底から揺るがしかねない数学上の画期的な発見だ。 銀行幹部らがCNNに語ったところによると、当面の最大の課題は、AIの登場によってハッカーと銀行側の「いたちごっこ」が激化し、攻撃がより巧妙かつ高速化しているという点だという。 米当局者や専門家、銀…",
     "hatenaDate": "2026-12-27T08:31:59Z",
     "users": [],
     "firstSeenAt": "2026-12-27T19:00:17.869310+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
-    "descriptionSource": "body"
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "DFDガイドライン",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
     "domain": "future-architect.github.io",
-    "count": 31,
+    "count": 34,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
     "screenshot": null,
     "description": "本ガイドラインは、データフローダイアグラム（DFD）を作成する際の記法をまとめる。 システムは、データを受け取って加工し、データを出力するプロセスの集まりに分割できる。あるプロセスの出力が別のプロセスの入力になっていれば、2つのプロセスには依存がある。この依存を一覧にすると、次のことが明確になる。 システムのクリティカルパスと、必要な情報がそろってシステムが動作可能になるポイント DFDは業務フローや、既存システムの解析結果をもとに作成する。DFDとERDや機能一覧を横に並べて互いの情報を突き合わせると、設計の精度が上がる。例えば、同時に変更されるべきトランザクションはDFDを描くと見えてく…",
     "hatenaDate": "2026-12-27T05:13:26Z",
     "users": [],
     "firstSeenAt": "2026-12-27T18:45:18.172305+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -105,28 +123,28 @@
     "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
     "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
     "domain": "note.com",
-    "count": 69,
+    "count": 84,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/shu_yamaguchi/n/n8af5bcd56855",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7e2d964c4766a0f6ab80eb127a0408e1bfeed7c2.png",
     "description": "あらためて今年を振り返ってみると、2026年は、本当に「AIについて何か話をして欲しい」と頼まれる機会の多い一年でした。 僕は特にAIの専門家というわけでもないのですが、なぜなのかな？ということを考えるに、濁流のような勢いになっている「AIの社会実装で未来は大きく変わる」という声に対して、カウンターとなる意見を言ってくれそうだから、という期待を持たれているからなのかなと思うのですが、さてどうなんでしょう。 これは「人生の経営戦略」でも書いたことですが、その時代において大きく叫ばれていることを識者と同じように重ねて指摘するのはゲーム理論的にはスジが悪い。ということで、そういうイベントに呼ばれる…",
     "hatenaDate": "2026-12-27T05:32:27Z",
     "users": [],
     "firstSeenAt": "2026-12-27T18:45:18.172305+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
     "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
     "domain": "www.yomiuri.co.jp",
-    "count": 26,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.yomiuri.co.jp/national/20261227-GYT1T00013/",
     "screenshot": "https://www.yomiuri.co.jp/media/2026/12/20261227-GYT1I00014-1.jpg?type=ogp",
     "description": "人間に代わって自律的に作業をこなす「ＡＩ（人工知能）エージェント」が、利用者の想定していない行動に出てトラブルとなる事例が報告され始めている。利用者の指示した意図が正確に伝わっていないことなどが原因だ。日常生活での活用も進む中、専門家は、エージェントの特性を理解した上での利用を呼びかける。（広瀬航太郎） 大阪府豊中市の会社役員男性（５３）は１１月、仕事の打ち合わせで当日に使う貸会議室を探すようＡＩエージェントに指示した。 探していたのは２人部屋だったが、エージェントは「空室がない」として、より高額な６人部屋を提案。さらに男性の承認なく予約まで済ませた。キャンセルできず、男性はやむを得ず６人部…",
     "hatenaDate": "2026-12-27T07:24:24Z",
     "users": [],
     "firstSeenAt": "2026-12-27T17:45:15.367365+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -135,28 +153,28 @@
     "title": "マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明",
     "url": "https://news.mynavi.jp/article/20261226-5605184/",
     "domain": "news.mynavi.jp",
-    "count": 38,
+    "count": 42,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.mynavi.jp/article/20261226-5605184/",
     "screenshot": "https://news.mynavi.jp/article/20261226-5605184/ogp_images/ogp.jpg",
     "description": "デジタル庁は25日、マイナポータルと連携する電子申請システム（ぴったりサービス）と法人設立等ワンストップサービスに不正アクセスがあり、利用者の個人情報約30万人分が漏えいした可能性があると発表した。氏名や住所といった基本4情報に加えて、約9,000人分のマイナンバーや1.1万人分の口座番号も漏えいした可能性がある。同庁では関連するサービスを停止して対策を実施するとともに、漏えいした可能性のある情報について精査し、来年1月の早期にサービス再開したい考えだ。 ぴったりサービスは、自治体の様々な行政手続きを検索し、電子申請が行える機能で、引っ越し手続きやパスポートの申請、運転免許証の本籍変更、児童…",
     "hatenaDate": "2026-12-26T04:06:18Z",
     "users": [],
     "firstSeenAt": "2026-12-27T17:15:18.334016+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "デザイナーとエンジニアは筋トレをしなさい",
     "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
     "domain": "zenn.dev",
-    "count": 54,
+    "count": 58,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/appleworld/articles/53a1b755ef810c",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--66V193EB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B6%25E3%2582%25A4%25E3%2583%258A%25E3%2583%25BC%25E3%2581%25A8%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AF%25E7%25AD%258B%25E3%2583%2588%25E3%2583%25AC%25E3%2582%2592%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2595%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2582%258A%25E3%2582%2593%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQwZGMyYTQ1NTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%25AB%25E3%2583%25AF%25E3%2583%25BC%25E3%2583%25AB%25E3%2583%2589%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzUzZjVjM2IyMTUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 筋トレを始めたきっかけは、「ガタイを良くしたい」「何か続く趣味が欲しい」の2つでした。それが4年続けてみたら、一番変わったのは仕事への向き合い方でした。 座りっぱなしは、デスクワークの人みんなに言えることです。でも、デザイナーとエンジニアは特に危ないと思っています。 まず、没頭しやすい。デザインの調整やバグの原…",
     "hatenaDate": "2026-12-26T11:30:48Z",
     "users": [],
     "firstSeenAt": "2026-12-27T17:00:29.887599+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -165,14 +183,14 @@
     "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす） - Qiita",
     "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe",
     "domain": "qiita.com",
-    "count": 55,
+    "count": 56,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/twsnmp/items/65af2c578f4828eaedfe",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSldxWmVuSTJBUFRIVkZiYV8wWDc5dFpEUDMxeVV1dDhPMlpmalpZWVlkWlJTS3Z3cyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz05ZGUwM2QxNjYyMDk4ZjYzZTU5NTMxMTM3ZWM3NWMzMA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D6d3e7b86ce673642f7f4b85f60f4ba87?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9MTUlRTUlODglODYlRTMlODElQTclRTclQTQlQkUlRTUlODYlODUlRTMlODMlOEQlRTMlODMlODMlRTMlODMlODglRTMlODMlQUYlRTMlODMlQkMlRTMlODIlQUYlRTYlQTclOEIlRTYlODglOTAlRTUlOUIlQjMlRTMlODIlOTIlRTglODclQUElRTUlOEIlOTUlRTclOTQlOUYlRTYlODglOTAlRTMlODElOTklRTMlODIlOEIlRTYlODklOEIlRTklQTAlODYlRUYlQkMlODglRTMlODAlOEMlRTglODclQUElRTUlOEIlOTUlRTclOTklQkElRTglQTYlOEIlRTMlODAlOEQlRTMlODElQTglRTMlODMlODglRTMlODMlOUQlRTMlODMlQUQlRTMlODIlQjglRTMlODMlQkMlRTYlOEUlQTIlRTclQjQlQTIlRTMlODIlOTIlRTQlQkQlQkYlRTMlODElODQlRTMlODElOTMlRTMlODElQUElRTMlODElOTklRUYlQkMlODkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0xM2I4ZGNhMDIxOTgxM2FjODUxZmVhMjM3M2NlMTE1OQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0d3NubXAmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hZmMzNmRkZDhjNTM0ODJjZDg2MzRmOTk2OGNmMWNjYg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a83676ed53f0a55dfe36ae64191f3646",
     "description": "前任者から引き継いだ構成図はなく、Excel台帳は何年も前に更新が止まったまま。 社内にどんな機器がぶら下がっているのか、実は自分でも全体像を把握できていない——そんな状態、ひとり情シス・兼任情シスの現場では珍しくありません。 この記事では、連載『ひとり情シスのためのTWSNMP FK / NEO 実践入門』の第2回として、デスクトップ版 「TWSNMP FK」 を使い、昼休みの15分で社内ネットワーク構成図と資産台帳のたたき台を自動生成する手順を紹介します。 前回（第1回）：『ネットが遅い』に根拠ゼロで謝る日々を終わらせる。ひとり情シスがまずPCにTWSNMP FKを入れるべき3つの理由…",
     "hatenaDate": "2026-12-26T12:28:16Z",
     "users": [],
     "firstSeenAt": "2026-12-27T16:45:19.030285+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -188,21 +206,21 @@
     "hatenaDate": "2026-12-24T10:34:46Z",
     "users": [],
     "firstSeenAt": "2026-12-27T16:30:17.736318+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 | Touch Lab - タッチ ラボ",
     "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
     "domain": "touchlab.jp",
-    "count": 60,
+    "count": 65,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/touchlab.jp/2026/12/3coins-sub-monitor-weather/",
     "screenshot": "https://touchlab.jp/wp-content/uploads/2026/12/3coins_weather_monitor_eyecatch.jpg",
     "description": "3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、天気予報を表示する「お天気モニター」にしてみました。 通称「スリコモニター」の、自撮り以外の使い道を探すシリーズの第6回。今回は定番中の定番、天気予報です。 きっかけは、AppleがiPhoneの「天気」で気象庁の許可を取得したという話題。日本では独自に天気を予想して発表し続ける場合、会社や個人・有料無料に関わらず気象庁の許可が必要です。 Appleの子会社iTunes株式会社が、iPhoneの「天気」アプリなどで提供する天気予報について、気象庁から予報業務の許可を受けました。許可を受けたのは「iTunes株式会社」許可…",
     "hatenaDate": "2026-12-26T16:07:34Z",
     "users": [],
     "firstSeenAt": "2026-12-27T15:15:18.105145+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -218,7 +236,7 @@
     "hatenaDate": "2026-11-17T02:06:39Z",
     "users": [],
     "firstSeenAt": "2026-12-27T14:15:18.307242+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -233,7 +251,7 @@
     "hatenaDate": "2026-12-26T01:05:53Z",
     "users": [],
     "firstSeenAt": "2026-12-27T14:15:18.307242+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -247,21 +265,21 @@
     "hatenaDate": "2026-12-27T01:28:11Z",
     "users": [],
     "firstSeenAt": "2026-12-27T13:15:17.589471+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "人知超えるAI、迫る「知能爆発」　思考・判断を明け渡すな - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
     "domain": "www.nikkei.com",
-    "count": 77,
+    "count": 81,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4070250022122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.72&fp-y=0.51&h=630&w=1200&s=a56c9681701dbbb1bf551121c7998d5e",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 数学最大の難問とされ、人類が約170年間解けなかった「リーマン予想」や、同じく難問の「ABC予想」。12月にかけて米アンソロピックや米オープンAIの研究者が人工知能（AI）で証明したとの発表が相次いだ。AIが人知を超えるシンギュラリティーの足音が聞こえてくる。 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 世界と日本は2027年にどこへ向かうのか。国際政治や財政、テックなど各分野の専門記者が変化のシグナル（きざし）を捉え、その先を読み解き…",
     "hatenaDate": "2026-12-26T23:37:14Z",
     "users": [],
     "firstSeenAt": "2026-12-27T12:30:17.728116+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -270,14 +288,14 @@
     "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
     "url": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
     "domain": "smhn.info",
-    "count": 132,
+    "count": 134,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
     "screenshot": "https://smhn.info/wp-content/uploads/2026/12/windows-11-bloom-keyvisual.webp",
     "description": "Microsoftは、NVMe SSDに直接命令を送る新しいドライバー（ネイティブNVMe）を、一般のパソコン向けWindowsにも導入する計画を明らかにしました。8月の業界イベント「FMS 2026」での講演の動画が12月に入って公開され、米Tom’s Hardwareなどの報道で広まっています。 NVMe SSDは、いまのパソコンで広く使われている高速なSSDですが、これまでのWindowsは記憶装置をすべて、ハードディスク時代からの規格「SCSI」の機器として扱ってきました。 NVMe SSDへの命令も、いったんSCSIコマンドとして扱い、NVMeコマンドに変換してから送っていたのです…",
     "hatenaDate": "2026-12-26T01:25:00Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:30:16.154476+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -291,7 +309,7 @@
     "hatenaDate": "2026-12-26T10:58:36Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:15:15.037213+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -305,7 +323,7 @@
     "hatenaDate": "2026-12-25T11:12:19Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:00:19.049159+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -319,7 +337,7 @@
     "hatenaDate": "2026-12-25T02:33:27Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:00:19.049159+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -333,7 +351,7 @@
     "hatenaDate": "2026-12-26T11:23:09Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:45:17.884186+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -347,7 +365,7 @@
     "hatenaDate": "2026-12-25T15:04:02Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:15:12.076747+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -363,7 +381,7 @@
     "hatenaDate": "2026-12-26T10:11:30Z",
     "users": [],
     "firstSeenAt": "2026-12-27T06:30:29.549136+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -377,7 +395,7 @@
     "hatenaDate": "2026-12-26T10:29:39Z",
     "users": [],
     "firstSeenAt": "2026-12-27T03:45:19.048233+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -391,7 +409,7 @@
     "hatenaDate": "2026-12-25T18:09:02Z",
     "users": [],
     "firstSeenAt": "2026-12-27T03:45:19.048233+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -405,7 +423,7 @@
     "hatenaDate": "2026-12-24T22:07:15Z",
     "users": [],
     "firstSeenAt": "2026-12-27T01:45:17.409529+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body"
   },
   {
@@ -464,7 +482,7 @@
     "hatenaDate": "2026-12-26T02:14:05Z",
     "users": [],
     "firstSeenAt": "2026-12-26T21:45:15.268004+09:00",
-    "lastSeenAt": "2026-12-27T20:30:33.368733+09:00",
+    "lastSeenAt": "2026-12-27T20:45:18.963598+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4374,21 +4392,6 @@
     "users": [],
     "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
     "lastSeenAt": "2026-12-23T23:15:15.455395+09:00",
-    "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
-  },
-  {
-    "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
-    "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
-    "domain": "gigazine.net",
-    "count": 20,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/23/iranian-drones-nvidia-chips/00_m.jpg",
-    "description": "中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。 U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times https://www.nytimes.com/2026/...",
-    "hatenaDate": "2026-12-23T10:53:34Z",
-    "users": [],
-    "firstSeenAt": "2026-12-23T22:15:19.673492+09:00",
-    "lastSeenAt": "2026-12-24T08:30:12.662595+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   }
