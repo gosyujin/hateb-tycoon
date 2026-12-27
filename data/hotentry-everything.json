@@ -1,5 +1,47 @@
 [
   {
+    "title": "中国からやってきた「道徳資産論」で、女性の不可解な言動は説明できる｜めるめる",
+    "url": "https://note.com/merumeru99/n/n87aadaa936f0",
+    "domain": "note.com",
+    "count": 7,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/merumeru99/n/n87aadaa936f0",
+    "screenshot": "https://assets.st-note.com/production/uploads/images/356003928/rectangle_large_type_2_a0676fcc4448c973aea4b65fd6fd4aac.png?fit=bounds&quality=85&width=1280",
+    "description": "2026年3月末、イーロン・マスクによりXに自動翻訳機能が実装されました。さながら「バベルの塔」の逸話です。以来、Xでは言語の壁を越えて様々な文化交流が行われるようになりました。 アメリカ人に本場のバーベキューを見せてもらったり、日本人が笑うときに「草」と言う理由を海外に教えたり、世界各国の愛猫家たちが互いに飼い猫を自慢し合ったり。 どうやら、中国のインターネット上で女性向けの小説を分析する中で生まれた理論のようなのですが、その中に、男性向けの小説と女性向けの小説における主人公の恩人の扱いの違いについての指摘がありました。 主人公がまだ何者でもなかった頃に、周りの人間が主人公を馬鹿にする中、…",
+    "hatenaDate": "2026-12-26T07:55:15Z",
+    "users": [],
+    "firstSeenAt": "2026-12-27T11:30:16.154476+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
+    "url": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+    "domain": "smhn.info",
+    "count": 9,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+    "screenshot": "https://smhn.info/wp-content/uploads/2026/12/windows-11-bloom-keyvisual.webp",
+    "description": "Microsoftは、NVMe SSDに直接命令を送る新しいドライバー（ネイティブNVMe）を、一般のパソコン向けWindowsにも導入する計画を明らかにしました。8月の業界イベント「FMS 2026」での講演の動画が12月に入って公開され、米Tom’s Hardwareなどの報道で広まっています。 NVMe SSDは、いまのパソコンで広く使われている高速なSSDですが、これまでのWindowsは記憶装置をすべて、ハードディスク時代からの規格「SCSI」の機器として扱ってきました。 NVMe SSDへの命令も、いったんSCSIコマンドとして扱い、NVMeコマンドに変換してから送っていたのです…",
+    "hatenaDate": "2026-12-26T01:25:00Z",
+    "users": [],
+    "firstSeenAt": "2026-12-27T11:30:16.154476+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "クリスマスに推しのオルクセン王国史コミュから追放された話",
+    "url": "https://anond.hatelabo.jp/20261226211448",
+    "domain": "anond.hatelabo.jp",
+    "count": 18,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261226211448",
+    "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
+    "description": "結論から書くと「クリスマスに推しの「オルクセン王国史」コミュから「我が王に仇なすアンチ第五列工作員」認定され、和気あいあいだったはずの仲間たちに集団リンチされて追放された」というような内容になるのだが、ちょっとした愚痴として吐き出したい。 自分は年齢層が高めな人が多いし、自身もオッサンなのでハマっているという理由で「オルクセン王国史」というラノベのファンだ。ファン同士Xで結構濃密なコミュを形成していて居心地がいいというのもある。 数日前、Xのコミュから「我が王に仇なすアンチ陣営の第五列工作員」と意味の分からないことを言われて界隈から追放された。 正直、オタク含むネットやってて20年くらいにな…",
+    "hatenaDate": "2026-12-26T12:25:09Z",
+    "users": [],
+    "firstSeenAt": "2026-12-27T11:30:16.154476+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める - Timee Product Team Blog",
     "url": "https://tech.timee.co.jp/entry/2026/12/26/163047",
     "domain": "tech.timee.co.jp",
@@ -10,7 +52,7 @@
     "hatenaDate": "2026-12-26T10:58:36Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:15:15.037213+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -32,14 +74,14 @@
     "title": "CI/CD をコツコツ改善したら、半分の時間になった",
     "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
     "domain": "zenn.dev",
-    "count": 9,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/my_vision/articles/2026-ci-improvement",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--GvS9cILG--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:CI%252FCD%2520%25E3%2582%2592%25E3%2582%25B3%25E3%2583%2584%25E3%2582%25B3%25E3%2583%2584%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E5%258D%258A%25E5%2588%2586%25E3%2581%25AE%25E6%2599%2582%25E9%2596%2593%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:necocoa%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2YwNWJhY2I0OTQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:MyVision%25E6%258A%2580%25E8%25A1%2593%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5ZmE0OTIyMzIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "MyVision で EM をしている@_necocoaです。日々ゴリゴリ開発しています。 ちょうど CI/CD のフラストレーションがたまってきたので、それらを改善した成果発表です！ https://zenn.dev/my_vision/articles/my-vision-system 最近は Claude Code の Projects を使い、いったん動くものまで PR ベースで作らせて動画や差分を GitHub で見るコードレビュー形式として開発することが多いです。 私が 2026 年に作った PR は 1,165 件で、うち Merge 874 件 Close 258 件でした（…",
     "hatenaDate": "2026-12-25T11:12:19Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:00:19.049159+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -60,42 +102,42 @@
     "title": "U-NEXTと円谷プロが包括的提携、ウルトラマン60周年に150タイトル以上を配信「特撮」ジャンル新設 | オタク総研",
     "url": "https://0115765.com/archives/219492",
     "domain": "0115765.com",
-    "count": 8,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/0115765.com/archives/219492",
     "screenshot": "https://0115765.com/wp-content/uploads/2026/11/20261031-fpiwth0i.jpg",
     "description": "U-NEXTは25日、円谷プロダクションとのパートナーシップ連携を発表した。ウルトラマンシリーズをはじめとする同社作品を順次追加し、計150タイトル以上を配信するほか、2027年1月には新たに「特撮」ジャンルを開設する。 1966年の『ウルトラQ』『ウルトラマン』から始まったウルトラマンシリーズは、2026年に60周年を迎えた。親子三世代にわたって親しまれてきた同シリーズについて、U-NEXTは円谷プロダクションとの連携を通じ、昭和の名作から最新作までを長期的に楽しめる配信環境の整備を進める。 U-NEXTではこれまで、『ウルトラマンティガ』（1996年）の30周年を記念したイベントの独占生…",
     "hatenaDate": "2026-12-26T13:41:44Z",
     "users": [],
     "firstSeenAt": "2026-12-27T10:45:20.154225+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "今年買ってよかったもの 2026 - ゆーすけべー日記",
     "url": "https://yusukebe.com/posts/2026/best-buy-2026/",
     "domain": "yusukebe.com",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/yusukebe.com/posts/2026/best-buy-2026/",
     "screenshot": "https://ss.yusukebe.com/2bd5e4ee816c06375e72ca616e5d2926b2e980e837c072ace8bc8c35ec26882c.png",
     "description": "今年買ってよかったものやってみる。一位は車なんだけど、参考になりにくいので、他にも書きました。 今年1番買ってよかったもの。去年、イベントごとが終わってひと段落したある日。以前から YouTube ショートを見てて気になってたロードスター見に行くかーと、家のすぐ裏にあるマツダに行ったら、翌週に MSR の注文が始まるとのことでポチった。今年の4月納車。軽くて速くてかっこいい！ MAZDA SPIRIT RACING ROADSTER｜マツダ www.mazda.co.jp 新しい掛け布団が欲しいなと思った時に評判を聞いたので、思い切って購入。すごいよかった。あったかくて、軽くて、肌触りが気持…",
     "hatenaDate": "2026-12-26T14:22:50Z",
     "users": [],
     "firstSeenAt": "2026-12-27T10:30:15.793888+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "知らなかったなら無能､知っていたなら大嘘…自衛官の死をめぐる高市首相の説明に官邸OBが抱く違和感",
     "url": "https://president.jp/articles/-/125669",
     "domain": "president.jp",
-    "count": 34,
+    "count": 42,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/president.jp/articles/-/125669",
     "screenshot": "https://president.ismcdn.jp/mwimgs/0/2/1200wm/img_02944c3b4280ddc90d6b0582af027a47521648.jpg",
     "description": "歴史的な圧勝で得た巨大与党の数の力で、従来の自民党政権ではできないような政策、皇室典範の改正、国旗の損壊等の処罰に関する法律の制定、そして悲願の消費税減税、更には、衆院議員定数の大幅削減も実現した。「日本列島を、強く豊かに。」というスローガンのもと、積極的な財政運営も進め、安保関連3文書の改定と防衛費の大幅増額も達成した。 「選挙で公約したことを実現する」を最大の正統性の拠り所として、野党の批判はもちろんのこと自民党内の異論や不満も封じこめた。国会審議や記者会見も避け続けて、「強く華麗な女性宰相」のイメージ作りにも成功した。1年間、徐々に下り坂にはあるとはいえ、依然、50％から60％近い内閣…",
     "hatenaDate": "2026-12-26T22:46:18Z",
     "users": [],
     "firstSeenAt": "2026-12-27T10:30:15.793888+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -109,49 +151,49 @@
     "hatenaDate": "2026-12-26T05:29:54Z",
     "users": [],
     "firstSeenAt": "2026-12-27T10:30:15.793888+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「破産した。もう無理だ。貯蓄がなくなった。今後困った。もう終わりだ」クリスマスに帰宅した旦那が一言…そこからずっと情緒がおかしくて困惑する妻を心配する声が集まる",
     "url": "https://togetter.com/li/2790271",
     "domain": "togetter.com",
-    "count": 44,
+    "count": 47,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790271",
     "screenshot": "https://s.tgstc.com/ogp3/ec83eb02b3e6e2d9b583b39c0ff8f738-1200x630.jpeg",
     "description": "旦那さんは 唐揚げを揚げてくれます。油は危ないからだそうです。 結婚式の準備を全くしません。気持ちの整理がつかないからだそうです。 えーーー、旦那が帰宅するなり「破産した。もう無理だ。貯蓄がなくなった。今後困った。もう終わりだ」といって布団に横になって動きません。話聞くと伝えても「いい」なんかできることある？お金の見直しや生活費の分配変えようか？と伝えても「いい、できることない。ほっといて」クリスマスなのに🥺 不機嫌な妻 無関心な夫 うまくいっている夫婦の話し方 (五百田達成の話し方シリーズ) 五百田 達成 【1冊100円】一気読みしたい漫画5作品 ジョジョのみ40巻まで100円 全巻100…",
     "hatenaDate": "2026-12-26T17:07:24Z",
     "users": [],
     "firstSeenAt": "2026-12-27T09:30:21.327058+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤがあるので眼科へ行ったら、医師から怖すぎる診断が",
     "url": "https://togetter.com/li/2790272",
     "domain": "togetter.com",
-    "count": 55,
+    "count": 56,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790272",
     "screenshot": "https://s.tgstc.com/ogp3/193a1627244a8d869e51b8fd896ea889-1200x630.jpeg",
     "description": "大掃除しててお風呂洗ってたら天井のカビキラーが右目にストライク！ 目がぁ！目があああ！とムスカ状態になって流水15分やったけど視界に白いモヤがあって目がイガイガするからとりあえず眼科へ… 角膜を保護してる部分が全部溶けてますって言われた… しばらく点眼生活_(┐「ε:)_ @hina_guraburu お大事に😓 ほんと危険物は取り扱い注意ですね… 不注意で何が起こるか分かりませんし [山本光学] 保護ゴーグル YG-5090HFN 無気孔タイプ メガネの上からかけられる くもり止め 感染 飛沫対策 クリア 日本製 JIS規格品 紫外線カット 男女兼用 【1冊100円】一気読みしたい漫画5作…",
     "hatenaDate": "2026-12-26T18:23:34Z",
     "users": [],
     "firstSeenAt": "2026-12-27T09:15:16.954741+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "黒字の群馬ロックハート城「ロマンが先、算盤はあと」赤字ジャングリアとの違い",
     "url": "https://gendai.media/articles/-/174282",
     "domain": "gendai.media",
-    "count": 25,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gendai.media/articles/-/174282",
     "screenshot": "https://cdn.kds.ltd/gendai/uhjxiynqoa0xhdngojiyszqx/_/c_fill,g_faces,w_1200,h_630",
     "description": "黒字が続く群馬のロックハート城「ロマンが先、ソロバンはあと」…赤字のジャングリア沖縄、続々閉園した地方テーマパークとの違い 群馬県高山村の山中に佇む、日本で唯一の英国古城「ロックハート城」。俳優の津川雅彦さんが北海道での移築を断念し、行き場を失ったこの城を譲り受けたのが、石材会社サンポウ創業者の平井良明さんだった。 自身もフランスで古城購入をめぐる詐欺に遭っていた平井さんは、石材を見ず、契約書も交わさずに即決する。だが、待っていたのは厳冬の難工事と家族、社員の猛反対だった。 中編記事〈津川雅彦が北海道で挫折「サンタ愛ランド」のその後…長女誘拐で人生観が変わった名優は英国の古城移築を諦めなかっ…",
     "hatenaDate": "2026-12-25T08:41:40Z",
     "users": [],
     "firstSeenAt": "2026-12-27T09:00:16.508694+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -165,21 +207,21 @@
     "hatenaDate": "2026-12-25T19:48:50Z",
     "users": [],
     "firstSeenAt": "2026-12-27T09:00:16.508694+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ベネッセ、全てのデジタルサービス停止　不正アクセスを受け詳細調査 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
     "domain": "www.nikkei.com",
-    "count": 30,
+    "count": 34,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4094933026122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=7568cda98fbdd9688e1cc4a886f670f6",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 ベネッセコーポレーションは一部の会員サイトで不正アクセスを検知したと発表した。安全性の確認のため、24日に個人向けおよび学校向けの全てのデジタルサービスを停止した。 同社のデジタルサービスは通信教育「進研ゼミ」のタブレット学習や小中学校向けの学習ソフト「ミライシード」、保護者向けのアプリなど多岐にわたる。 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 【企業一覧】個人情報の漏洩・恐れを公表した企業など 随時更新（26日 22:45 更新）",
     "hatenaDate": "2026-12-26T11:23:09Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:45:17.884186+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -193,7 +235,7 @@
     "hatenaDate": "2026-12-26T07:46:16Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:45:17.884186+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -214,14 +256,14 @@
     "title": "「白紙委任」法案が高市政権下で増加中　制度の詳細は後回し　識者「権力の無制限な拡大」：北海道新聞デジタル",
     "url": "https://www.hokkaido-np.co.jp/article/1433869/",
     "domain": "www.hokkaido-np.co.jp",
-    "count": 31,
+    "count": 32,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.hokkaido-np.co.jp/article/1433869/",
     "screenshot": "https://static.hokkaido-np.co.jp/image/article/size1/d/e/8/3/de83596911237937d4a8537f7c8293f0_1.webp?20261227100015",
     "description": "「白紙委任」法案が高市政権下で増加中 制度の詳細は後回し 識者「権力の無制限な拡大」 政府・与党が、制度の詳細を省令や政令に委ねる「白紙委任」の法律を通す例が目立っている。23日に閉会した臨時国会では、所得連動型の現金給付制度「就業者負担軽減支援金」の具体策が法案に明記されず、議論が深まらない一因となった。識者は「権力の無制限な拡大を招く」と警鐘を鳴らしている。 「全くもって白紙委任。立法府の矜持（きょうじ）として、このような丸投げ法案を絶対に許すべきではない」。支援金関連法が与党などの賛成多数で成立した14日の参院本会議。立憲民主党の高木真理氏がこう訴えると、野党席から「そうだ」と同調する…",
     "hatenaDate": "2026-12-26T08:16:29Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:38:56.509881+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -235,35 +277,35 @@
     "hatenaDate": "2026-12-25T15:04:02Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:30:22.927235+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "政府、「陰謀論者」の動画公開　有名俳優、放送作家を起用：時事ドットコム",
     "url": "https://www.jiji.com/jc/article?k=2026122600042&g=pol",
     "domain": "www.jiji.com",
-    "count": 28,
+    "count": 31,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.jiji.com/jc/article?k=2026122600042&g=pol",
     "screenshot": "https://www.jiji.com/news2/kiji_photos/202612/20261226at01S_o.jpg",
     "description": "政府は２５日、陰謀論や都市伝説を扱うユーチューバー「ナオキマン」さんをナビゲーターに起用した動画を、安全保障政策に関する公式広報サイトで公開した。俳優の観月ありささんや矢田亜希子さんが出演し、放送作家の鈴木おさむさんが企画・脚本を担当。「世界を消した主婦」と題された３０分程度のドラマで、国際的な物流が止まり日常生活に影響していく様子を描く。 動画は若年層向け。ナオキマンさんの起用には与野党から強い疑問が呈されているが、木原稔官房長官は２５日の記者会見で「有用なコンテンツだ」と強調した。",
     "hatenaDate": "2026-12-26T02:12:52Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:30:22.927235+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
     "url": "https://www.yomiuri.co.jp/national/20261226-GYT1T00316/",
     "domain": "www.yomiuri.co.jp",
-    "count": 83,
+    "count": 91,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.yomiuri.co.jp/national/20261226-GYT1T00316/",
     "screenshot": "https://www.yomiuri.co.jp/media/2026/12/20261226-GYT1I00318-1.jpg?type=ogp",
     "description": "自治体が少子化対策として掲げてきた合計特殊出生率の目標設定を取りやめる動きが広がっている。読売新聞が４７都道府県を対象に今月行った調査では、出生率に関する目標を掲げていた３８道府県のうち、３割強の１３県が取り下げていた。出生率は、子どものいない未婚の女性が転出する地域ほど高くなる傾向があり、若い世代が流出する地方を中心に、深刻な少子化の実態を適切に反映していないといった実情があるためだ。 調査によると、３８道府県では出生率を「２０３０年までに１・８」などと目標に掲げていた。このうち秋田、山形、群馬、埼玉、新潟、富山、静岡、三重、滋賀、奈良、和歌山、鳥取、高知の１３県が出生率に関する目標設定を…",
     "hatenaDate": "2026-12-26T20:07:40Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:30:22.927235+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -284,14 +326,14 @@
     "title": "今年の目標を「何事も一旦断らない」にしたせいで自分に起きた悲劇一覧｜西田似",
     "url": "https://note.com/ch_geevy/n/ne25e939d7dfa",
     "domain": "note.com",
-    "count": 82,
+    "count": 88,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/ch_geevy/n/ne25e939d7dfa",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/bce2c9979414336c4ad9c408f81e77ee9130b9a1.png",
     "description": "例年「毎週本を読む」「家計簿をつける」程度の緩やかなものでしたが、なんとなく今年は「何事も一旦断らない」にしよう、と決めました。 刺激的な体験、成長、そこから広がった縁も確かにあって、おおむね間違いでなかったと思っています。 比較的若めのバイト店員たちがやりたい放題しているという話をたびたび聞かされていた。 つまみ食いは当たり前に、喫煙や勤務中の勝手な飲酒、ダンス動画の撮影や空気マットレスを持ち込んでの仮眠までされていたそうだ。 一部の従業員からの報告はあったものの、なかなかうまいことやっている上にそれを罰するような慣例や規則を設けていなかったという。 それを自分が目撃して、周りが引くほど怒…",
     "hatenaDate": "2026-12-26T11:44:12Z",
     "users": [],
     "firstSeenAt": "2026-12-27T08:00:25.035831+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -300,28 +342,28 @@
     "title": "小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア..",
     "url": "https://anond.hatelabo.jp/20261225162104",
     "domain": "anond.hatelabo.jp",
-    "count": 47,
+    "count": 50,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261225162104",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "< anond:20261225161948 | anond:20261225121745 > 小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、アマノのCLOUZAとKING OF TIMEを試してみた。 特にKING OF TIMEは、無料体験をするだけなのに、会社の情報をあれこれ入力させられ、挙げ句の果てには「経費精算サービスの導入を見直していますか？」とか、関係のないアンケートまで始まる。 こっちはタイムカードを使いたいだけなのに、なんで会社の経営状況や他の業務システムの導入意向まで聞かれなきゃならんのか。 しかも電話番号はハイフン必須、郵便番号はハイフン不要。入力す…",
     "hatenaDate": "2026-12-25T07:21:57Z",
     "users": [],
     "firstSeenAt": "2026-12-27T07:45:16.104692+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "三大「電車でギリやっていいこと」 ・化粧 ・編み物 ・電車タバコ あと一つ..",
     "url": "https://anond.hatelabo.jp/20261226235610",
     "domain": "anond.hatelabo.jp",
-    "count": 64,
+    "count": 69,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261226235610",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "三大「電車でギリやっていいこと」 ・化粧 ・編み物 ・電車タバコ あと一つは？",
     "hatenaDate": "2026-12-26T14:56:24Z",
     "users": [],
     "firstSeenAt": "2026-12-27T07:45:16.104692+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -329,28 +371,28 @@
     "title": "「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許さず、しかもパイプ椅子」スクールデイズのクリスマスライブの運営がお粗末過ぎて返金レベル",
     "url": "https://togetter.com/li/2790283",
     "domain": "togetter.com",
-    "count": 103,
+    "count": 108,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790283",
     "screenshot": "https://s.tgstc.com/ogp3/b85084ae38ec90e3762690c3f84f10c3-1200x630.jpeg",
     "description": "そして❗ 明日12/26は、スクールデイズクリスマスライブ2026 ですよ🎄 0verflow.com/sdcl2026/ School Days Christmas LIVE 2026 2026年12月26日（土）、CREAM LIVE ASAKUSA にて開催。School Days 20周年記念リアルライブ。 映画パンフレット スクールデイズ 森谷健太郎・監督 森山未來 田辺誠一 忍成修吾 市川由衣 水川あさみ 山本太郎 【残り1日】【全巻半額】小学館のあらゆる漫画が対象！ あなたの読みたかった作品がきっと対象に 週末セールでお買い得 『School Days Christmas LI…",
     "hatenaDate": "2026-12-26T20:59:45Z",
     "users": [],
     "firstSeenAt": "2026-12-27T07:45:16.104692+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ホラー漫画家の日野日出志さん死去　80歳",
     "url": "https://www.oricon.co.jp/news/2502743/full/",
     "domain": "www.oricon.co.jp",
-    "count": 62,
+    "count": 65,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.oricon.co.jp/news/2502743/full/",
     "screenshot": "https://contents.oricon.co.jp/upimg/news/2503000/2502743/20261226_204433_p_o_15226822.jpg",
     "description": "漫画家の日野日出志さんが12月21日に亡くなった。80歳。公式Xにて26日に発表された。 公式Xでは書面にて「日野日出志は令和8年12月21日 享年80歳にて愛する妻の元へと旅立ちました」と報告。 続けて「葬儀は故人の遺志により家族葬として執り行いましたため、ご報告が遅れましたこと何卒ご容赦賜りますようお願い申し上げます」とし、「なお誠に勝手ながら香典 弔問はご辞退申し上げております。生前父に寄せられた皆様のご厚情に心より御礼申し上げます」とつづっている。 最後に「今後、著作権に関するお問い合わせは日野プロダクションではなく私あてにお願いいたします。略儀ながら書面にて謹んでご通知申し上げます…",
     "hatenaDate": "2026-12-26T12:30:55Z",
     "users": [],
     "firstSeenAt": "2026-12-27T07:00:15.747483+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -378,21 +420,21 @@
     "hatenaDate": "2026-12-26T10:11:30Z",
     "users": [],
     "firstSeenAt": "2026-12-27T06:30:29.549136+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "未知の天体から18分おきに強力な電波、正体は謎　22年研究",
     "url": "https://www.cnn.co.jp/fringe/35257059.html",
     "domain": "www.cnn.co.jp",
-    "count": 67,
+    "count": 68,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cnn.co.jp/fringe/35257059.html",
     "screenshot": "https://www.cnn.co.jp/storage/2026/12/26/14c68dee7106aed5761f3cc61ec44d57/220126123914-01-unknown-space-object-icrar.jpg",
     "description": "MWA望遠鏡でとらえた銀河。星形の印が点滅を繰り返す謎の天体の位置を示す/Dr Natasha Hurley-Walker/ICRAR/Curtin/GLEAM （CNN） 宇宙の電波を観測していた天文学者が偶然、強力なエネルギーを発する天体を発見した――。英科学誌ネイチャーに2022年、そんな研究結果が発表された。 これによると、18年３月、1時間に3回の放射を行う回転する天体が見つかった。発見当時は地球から見える最も明るい電波源となり、宇宙の灯台のようだった。 研究者はこの天体が高密度の中性子星や白色矮星（わいせい）など、強力な磁場を持つ終末を迎えた星の残骸だろうと推測するが、まったく違…",
     "hatenaDate": "2026-12-26T12:48:28Z",
     "users": [],
     "firstSeenAt": "2026-12-27T06:15:15.694318+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -413,28 +455,28 @@
     "title": "一枝一年 — 果樹の剪定ゲーム",
     "url": "https://pruning-sim.synaverse.workers.dev/",
     "domain": "pruning-sim.synaverse.workers.dev",
-    "count": 73,
+    "count": 75,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/pruning-sim.synaverse.workers.dev/",
     "screenshot": "https://pruning-sim.synaverse.workers.dev/assets/app/og.jpg",
     "description": "切りたい所をたたいて、もう一度たたくと切れる。付け根なら間引き、途中なら切り返し。一年が過ぎると、木が応える。五回の冬で五年の評。数値は果樹の生理をもとにした教育用シミュレーションの結果で、実際の園地の収量を保証するものではありません。 「共有する」を押すと、文も一緒にコピーされます。インスタでは貼り付けてください。「X で書く」は、画像や動画を保存してから X の投稿画面を開きます。保存したものを添えてください。",
     "hatenaDate": "2026-12-26T10:20:58Z",
     "users": [],
     "firstSeenAt": "2026-12-27T05:30:16.041055+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "徴収金の不足４６００万円を校長らが自費で穴埋め、「学校任せ」の市教委に市民や議会から疑問の声",
     "url": "https://www.yomiuri.co.jp/national/20261225-GYT1T00412/",
     "domain": "www.yomiuri.co.jp",
-    "count": 57,
+    "count": 58,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.yomiuri.co.jp/national/20261225-GYT1T00412/",
     "screenshot": "https://www.yomiuri.co.jp/media/2026/12/20261225-GYT1I00414-1.jpg?type=ogp",
     "description": "京都府木津川市の市立小学校で保護者からの徴収金が不足し、担当の事務職員と校長が自費で計約４６００万円の穴埋めをしていた問題は、市教育委員会の公表から間もなく２か月となる。市教委が長年、学校任せにしてきた状況が次第に明らかになり、市民や議会からも疑問の声があがっている。（布施勇如） １１月２日の公表から今月２５日までに、市教委には８９件の意見がメールや電話で寄せられた。「自費で 補填（ほてん） させるのはいかがなものか」「市教委にも管理監督責任があるのでは」。こうした内容が大半を占め、今月１６日に閉会した市議会でも、市教委の責任を追及する発言が相次いだ。 市教委によると、問題が発覚した学校は２…",
     "hatenaDate": "2026-12-26T06:14:50Z",
     "users": [],
     "firstSeenAt": "2026-12-27T05:30:16.041055+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -455,28 +497,28 @@
     "title": "なんとなくイメージしがちなペリーが日本に来た航路と、実際に辿ってきた航路の違い「そりゃ“開国してくださいよ”連呼したくもなるわ」",
     "url": "https://togetter.com/li/2790231",
     "domain": "togetter.com",
-    "count": 96,
+    "count": 98,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790231",
     "screenshot": "https://s.tgstc.com/ogp3/b71e31fffa87d9de082c3e6514065c03-1200x630.jpeg",
     "description": "←なんとなくイメージしがちなペリーが日本に来た航路 →実際にペリーが日本に来た航路 pic.x.com/FSsRldq986 ペリー提督日本遠征記 上 (角川ソフィア文庫) M・C・ペリー,F・L・ホークス,宮崎 壽子 【1冊100円】一気読みしたい漫画5作品 ジョジョのみ40巻まで100円 全巻100円でお得に！ @Yukkuri_mond 実は江戸幕府もオランダ経由の情報でペリーが日本に向かっている情報をかなり正確に察知していたとか ペリー来航 | テーマ解説 | 中高生のための幕末・明治の日本の歴史事典 国際子ども図書館所蔵の児童書を含む国立国会図書館の蔵書の魅力を、幕末・明治の日本の…",
     "hatenaDate": "2026-12-26T15:15:36Z",
     "users": [],
     "firstSeenAt": "2026-12-27T05:00:20.630380+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "【速報】年明けから全国の駐屯地や基地訪問と防衛相",
     "url": "https://www.47news.jp/15434649.html",
     "domain": "www.47news.jp",
-    "count": 40,
+    "count": 41,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.47news.jp/15434649.html",
     "screenshot": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
     "description": "小泉進次郎防衛相は記者会見で、再発防止への取り組みに関し「年明けから全国の駐屯地や基地に足を運び、隊員や家族の皆さんに直接説明する」と表明した。「現場の声に耳を傾け、必要な改革を断行し、国民の信頼を取り戻す」と述べた。 国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。 松山千春、クリスマス公演で“私的訓練”に私見 自らの公演引き合いに「問題が起こったら、その責任は全て私にあります」 幅広い知識と技術で、顧客の省エネを支え続ける 最前線で奮闘するKenesの社員たち 幅広い分野の革新的で優れたサービスを募集 第6回日本サービス大賞エントリー受…",
     "hatenaDate": "2026-12-25T09:04:23Z",
     "users": [],
     "firstSeenAt": "2026-12-27T04:45:17.349628+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -498,14 +540,14 @@
     "title": "さよならローカルCLI、Claude Projectsへようこそ",
     "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
     "domain": "zenn.dev",
-    "count": 262,
+    "count": 273,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/0ef44d8437e7b7",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--dPXIzhO0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%2595%25E3%2582%2588%25E3%2581%25AA%25E3%2582%2589%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABCLI%25E3%2580%2581Claude%2520Projects%25E3%2581%25B8%25E3%2582%2588%25E3%2581%2586%25E3%2581%2593%25E3%2581%259D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "https://x.com/bcherny/status/2135821781680509089?M5=n0jzGkVLJyxWJ4Y6jHU&s=20 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 エンジニアが扱う抽象レベルが、個々のエージェントを手元で制御する段階から、クラウド上でプロジェクト全体のエージェント群をマネジメントする段階へ1段上がった このBoris氏の投稿をきっかけに、私もProjectsを使い始めたのですがかなり使…",
     "hatenaDate": "2026-12-26T10:29:39Z",
     "users": [],
     "firstSeenAt": "2026-12-27T03:45:19.048233+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -519,21 +561,21 @@
     "hatenaDate": "2026-12-25T18:09:02Z",
     "users": [],
     "firstSeenAt": "2026-12-27T03:45:19.048233+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "新NISAは、国民を「不都合な真実」に目覚めさせてしまった｜台田レイジ",
     "url": "https://note.com/taida_reizi/n/nc206f65e1f75",
     "domain": "note.com",
-    "count": 173,
+    "count": 181,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/taida_reizi/n/nc206f65e1f75",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/f840d424ff813694130bd3003f6d4bfb98da5cbc.png",
     "description": "日本という国は、そういう特権階級の人たちが楽しく、幸せに暮らせるように、あなたたち凡人が、安い給料で働き、高い税金を払うことで成り立っているんです。 世の中の仕組みや不公平なんかに気付かずTVや漫画でもぼうっと見て、何も考えず、会社に入ったら上司の言うこと大人しく聞いて、戦争が始まったら真っ先に危険なところへ行って戦ってくればいいの。 2005年に放送された『女王の教室』というドラマの第1話で、阿久津真矢という鬼教師が、小学6年生の教室で言い放ったセリフである。 このドラマが放送されてから約20年の間、凡人たちはわりとおとなしく眠っていた。ところが最近になって、その凡人たちを叩き起こして回っ…",
     "hatenaDate": "2026-12-26T07:21:42Z",
     "users": [],
     "firstSeenAt": "2026-12-27T03:30:17.434771+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -568,14 +610,14 @@
     "title": "私はMuseと生きていく",
     "url": "https://zenn.dev/k1ch/articles/muse-life-2026",
     "domain": "zenn.dev",
-    "count": 70,
+    "count": 75,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/k1ch/articles/muse-life-2026",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--zQOuoPKO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A7%2581%25E3%2581%25AFMuse%25E3%2581%25A8%25E7%2594%259F%25E3%2581%258D%25E3%2581%25A6%25E3%2581%2584%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BC%25E3%2581%2584%25E3%2581%25A9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E0ZWJlMjEyMWIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "豆腐アドカレ2026老害板 24日目の記事です。すばる君からご指名があったので書きました。 ちなみに、この記事の枠を取ったのも自分ではありません。12月20日に蔵王温泉を歩いていたとき、普段使っているAIに「アドカレ空いてるとこ入れといて、カレンダーにも入れといて」と投げたら、12月24日に「何か書きます（仮）」で登録されていました。せっかくなので、そのAIと暮らし始めて2ヶ月くらい経った話を書きます。 10月末から Muse というパーソナルAIエージェントのアプリを使い始めて、名前は「むぎ」にしました。 普通のチャットAIは質問に答えて終わりですが、Museはクラウド上に専用のブラウザや…",
     "hatenaDate": "2026-12-24T22:07:15Z",
     "users": [],
     "firstSeenAt": "2026-12-27T01:45:17.409529+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -596,14 +638,14 @@
     "title": "【オルグ腐女子の末路】腐女子さん「クリスマスにメリークリスマス！だけしか言わない絵をあげる絵描き見てマジで殴りたくなった」",
     "url": "https://posfie.com/@Acg3C2/p/7bevgRX",
     "domain": "posfie.com",
-    "count": 61,
+    "count": 64,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/posfie.com/@Acg3C2/p/7bevgRX",
     "screenshot": "https://s.tgstc.com/ogp3/dff1cc9136db753e0b89b1bfd3090295-1200x630.jpeg",
     "description": "な〜んもせずに「メリークリスマス✨」だけ言ってる絵描き見てまじでグーが出る〜と思った 20↑｜全ての戦争に反対、差別も論外｜創作も版権も｜BL中心3L｜転載･使用･AI学習厳禁。※Do not re-upload.｜サブ▶@beniwaka2｜🔗lit.link/beniwaka｜アイコンは一次創作｜🏳️‍🌈🏳️‍⚧️💜💛🖤 なんかもう主権者意識のない絵描きの絵とか見たくね〜んだけどになってるよ〜別垢があるとか知らんよその絵を載せてるアカウントで見えんならわからんもん 思想の内容関係無く、シンプルに生きづらそうな方だなあ…と。 くまモンやいらすとやが視界に入ったら死ぬゲームを思い出すなど。…",
     "hatenaDate": "2026-12-26T05:59:07Z",
     "users": [],
     "firstSeenAt": "2026-12-27T01:30:18.357840+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -687,7 +729,7 @@
     "hatenaDate": "2026-12-26T11:48:10Z",
     "users": [],
     "firstSeenAt": "2026-12-27T00:00:29.204651+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -744,7 +786,7 @@
     "hatenaDate": "2026-12-26T13:37:22Z",
     "users": [],
     "firstSeenAt": "2026-12-26T23:45:17.431405+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -880,14 +922,14 @@
     "title": "習慣化おたくが2026年に取り入れてよかった9の習慣｜ゆい（庄子ゆい）",
     "url": "https://note.com/yuitabi1990/n/nb84684963009",
     "domain": "note.com",
-    "count": 223,
+    "count": 226,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/yuitabi1990/n/nb84684963009",
     "screenshot": "https://assets.st-note.com/production/uploads/images/355817308/rectangle_large_type_2_5c0a5ecf9ee6899650a9a1ebb4d99c6b.jpg?fit=bounds&quality=85&width=1280",
     "description": "隠していたわけではないのだが、私は年季の入った習慣化おたくだ。自分の意志のよわさには高校生のころから気づいており、さまざまな習慣化の方法を試してきた。その成果の一例が、10年のジム通いと年間500冊ほどの読書である。 2026年は例年以上に習慣を見直した1年だった。仕事が盛り上がっていたうえに、本を書くというチャレンジもあったからだ。 仕事も本づくりも楽しみつつ、元気に機嫌よく暮らしたい。そんな私が今年取り入れてよかった習慣をまとめてみる。去年書こうとして挫折したnoteの2026年バージョンだ。 「今年取り入れてよかった習慣」note、挫折したのでせめてＸに貼る pic.twitter.c…",
     "hatenaDate": "2026-12-26T02:52:07Z",
     "users": [],
     "firstSeenAt": "2026-12-26T22:30:13.908919+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -943,7 +985,7 @@
     "hatenaDate": "2026-12-26T04:54:27Z",
     "users": [],
     "firstSeenAt": "2026-12-26T21:15:14.768138+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -1078,14 +1120,14 @@
     "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
     "url": "https://forbesjapan.com/articles/detail/109990",
     "domain": "forbesjapan.com",
-    "count": 443,
+    "count": 444,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forbesjapan.com/articles/detail/109990",
     "screenshot": "https://images.forbesjapan.com/media/article/109990/images/main_image_cb17e1103c8bf597a8c0a8f41e04b95a7e755bb4.jpg",
     "description": "【Forbes JAPAN 2027年2月号】最新号の取材裏話「メモしまくり」の村上隆ワールドをお届け ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 顧客のAIエージェントに選ばれる企業へ EY Studio+が描く2035年の「Permission Economy」 「右向け左」の戦略──Amazing JIROが常識を疑い、未踏の表現を拓き続ける理由 〜フロンティア精神の体現者たち〜 寝そべって聴くオーケストラが10万人動員を達成――マーケティング支援…",
     "hatenaDate": "2026-12-26T07:39:03Z",
     "users": [],
     "firstSeenAt": "2026-12-26T19:15:10.940489+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4203,87 +4245,31 @@
     "descriptionSource": "body"
   },
   {
-    "title": "【速報】ウィシュマさん訴訟で国が控訴",
-    "url": "https://www.47news.jp/15428288.html",
-    "domain": "www.47news.jp",
-    "count": 135,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.47news.jp/15428288.html",
-    "screenshot": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
-    "description": "2021年、入管施設収容中に死亡したスリランカ人女性ウィシュマ・サンダマリさんの遺族が国に損害賠償を求めた訴訟で、国は24日、入管側の責任を認め、計約2600万円の支払いを命じた名古屋地裁判決を不服として控訴した。 国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。 【速報】自衛官死亡事件で松本駐屯地が回答 記者会見開催の再申し入れに「応じられない」 ［新潟県の天気・気象情報］26〜27日ごろと31日ごろから大雪の恐れ…冬型の気圧配置強まる 新潟地方気象台発表 幅広い知識と技術で、顧客の省エネを支え続ける 最前線で奮闘するKenesの社員たち…",
-    "hatenaDate": "2026-12-24T08:54:26Z",
-    "users": [],
-    "firstSeenAt": "2026-12-24T19:00:17.555301+09:00",
-    "lastSeenAt": "2026-12-25T07:15:18.728153+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "猫に手作りの猫ちぐらをプレゼントしてみたら、必死に入ろうとする猫に謝ることになった「何が何でも入ろうとするの健気でかわいい」",
-    "url": "https://togetter.com/li/2788721",
-    "domain": "togetter.com",
-    "count": 33,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2788721",
-    "screenshot": "https://s.tgstc.com/ogp3/93ddcff49b0a2df72610cda985c7ef4c-1200x630.jpeg",
-    "description": "なんか…ごめんて… 大きく作り直すって… pic.x.com/0H8gNBOwFe 次女がインフル🧚のため 仕事1週間お休みに😭 猫ちぐら作ってみた笑 小さかったみたいで最初入ってくれなかったー笑 ハンバーガーカラー🍔 🟧🟥🟩🟧 pic.x.com/BEuq5hXBkM キャティーマン (CattyMan) ネコ用 にゃんこのちぐらシリーズ まーるいつぼ 夢 直径38.5*高さ24cm 猫用ちぐら 手編み 28%OFF 講談社88円セール 冬のビッグセール！人気シリーズ多数対象 講談社年末88円セール 可愛い🫠🫠 籠が倒れる所も可愛いし、 ちょっと頑張りましたが、何がどうやっても入れませんで…",
-    "hatenaDate": "2026-12-24T07:40:13Z",
-    "users": [],
-    "firstSeenAt": "2026-12-24T19:00:17.555301+09:00",
-    "lastSeenAt": "2026-12-24T20:45:37.276098+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "ラジオ局がフリーランスに違法行為、公取委が勧告　会長は堀江貴文氏：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDS0TM3VDSTIPE00YM.html",
-    "domain": "www.asahi.com",
-    "count": 130,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDS0TM3VDSTIPE00YM.html",
-    "screenshot": "https://imgopt.asahi.com/ogp/AS20261224002465_comm.jpg",
-    "description": "2026年12月24日 15時31分（2026年12月24日 16時56分更新） フリーランスへの報酬を一方的に下げたなどとして、公正取引委員会九州事務所は24日、福岡県を放送エリアとするラジオ局「CROSS FM（クロスエフエム）」（本社・北九州市）についてフリーランス法違反を認定し、再発防止を求める勧告を出した。 クロスエフエムは1993年に開局。登記簿などによれば実業家の堀江貴文氏が2023年から代表取締役会長を務めている。 公取委によると違反内容は、フリーランス法が施行された24年11月から25年9月30日までの間、業務委託したフリーランス32人に、報酬の額や支払日などの取引条件を文…",
-    "hatenaDate": "2026-12-24T06:50:02Z",
-    "users": [],
-    "firstSeenAt": "2026-12-24T19:00:17.555301+09:00",
-    "lastSeenAt": "2026-12-25T06:32:48.647359+09:00",
-    "descriptionSource": "body"
-  },
-  {
     "title": "病院でMRIを撮ることになり、体内に金属はあるかと問われて答えたら先生半笑い、看護師さんその場に崩れ落ちる",
     "url": "https://togetter.com/li/2790294",
     "domain": "togetter.com",
-    "count": 4,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790294",
     "screenshot": "https://s.tgstc.com/ogp3/4aa722686b251413955556b65baade08-1200x630.jpeg",
     "description": "今婦人科でMRIを撮ることに 先生「体に金属とか入ってます？」 私「プレートみたいなのがおでこに入ってるのこの前分かりまして」 先生「この前？！」 先生半笑い、看護師さんその場に崩れ落ちる 「ご両親(プレートのこと)教えてくれなかったの？」 「5人もいるからしっちゃかめっちゃかで忘れてたかと」 先生・看護師さん、沈没 @yamasan_yorozu おでこにプレート…もしやフランキーのようなサイボーグ? MRI一問一答: 撮像法選択と読影に“必ず”役立つ基礎知識 (Gakken KEYBOOK Beginners) 平井俊範,工藤與亮,堀 正明 @yamasan_yorozu 「金属が入って…",
     "hatenaDate": "2026-12-26T20:59:56Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:15:15.037213+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "クリスマスに推しのオルクセン王国史コミュから追放された話",
-    "url": "https://anond.hatelabo.jp/20261226211448",
-    "domain": "anond.hatelabo.jp",
-    "count": 12,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261226211448",
-    "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
-    "description": "結論から書くと「クリスマスに推しの「オルクセン王国史」コミュから「我が王に仇なすアンチ第五列工作員」認定され、和気あいあいだったはずの仲間たちに集団リンチされて追放された」というような内容になるのだが、ちょっとした愚痴として吐き出したい。 自分は年齢層が高めな人が多いし、自身もオッサンなのでハマっているという理由で「オルクセン王国史」というラノベのファンだ。ファン同士Xで結構濃密なコミュを形成していて居心地がいいというのもある。 数日前、Xのコミュから「我が王に仇なすアンチ陣営の第五列工作員」と意味の分からないことを言われて界隈から追放された。 正直、オタク含むネットやってて20年くらいにな…",
-    "hatenaDate": "2026-12-26T12:25:09Z",
-    "users": [],
-    "firstSeenAt": "2026-12-27T11:00:19.049159+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "江戸川コナンくんは戸籍も住民票もないのにどうやって小学校に通ってるんですか？→書類を偽造している？無戸籍でも義務教育は受けられる？人物設定に矛盾がないか議論に",
     "url": "https://togetter.com/li/2790348",
     "domain": "togetter.com",
-    "count": 10,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790348",
     "screenshot": "https://s.tgstc.com/ogp3/171b7aaf71502469d7c6ef365deb6e18-1200x630.jpeg",
     "description": "コナン原作未履修なんですけど、江戸川コナンくんは戸籍も住民票もないのにどうやって小学校に通ってるんですか？保険証もないだろうし病院にかかることだってあるのでは…と、アニメのオープニングを見ながら不意に気になってしまいました 名探偵コナン｜読売テレビ アニメ 名探偵コナン 読売テレビ・日本テレビ系 毎週土曜よる6:00放送！。 江戸川コナン 江戸川 コナン（えどがわ コナン）は、『週刊少年サンデー』で連載されている青山剛昌原作の漫画作品『名探偵コナン』、メディアミックス作品に登場する架空の人物であり、同作の主人公。本名は工藤 新一（くど… @_sen_kiritori 戸籍なくても通えるよ……",
     "hatenaDate": "2026-12-27T00:57:08Z",
     "users": [],
     "firstSeenAt": "2026-12-27T11:00:19.049159+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4297,7 +4283,7 @@
     "hatenaDate": "2026-12-24T12:12:56Z",
     "users": [],
     "firstSeenAt": "2026-12-27T09:45:18.277897+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -5634,6 +5620,38 @@
     "descriptionSource": "body"
   },
   {
+    "title": "【速報】ウィシュマさん訴訟で国が控訴",
+    "url": "https://www.47news.jp/15428288.html",
+    "domain": "www.47news.jp",
+    "count": 141,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.47news.jp/15428288.html",
+    "screenshot": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
+    "description": "2021年、入管施設収容中に死亡したスリランカ人女性ウィシュマ・サンダマリさんの遺族が国に損害賠償を求めた訴訟で、国は24日、入管側の責任を認め、計約2600万円の支払いを命じた名古屋地裁判決を不服として控訴した。 国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。 【速報】自衛官死亡事件で松本駐屯地が回答 記者会見開催の再申し入れに「応じられない」 幅広い知識と技術で、顧客の省エネを支え続ける 最前線で奮闘するKenesの社員たち 幅広い分野の革新的で優れたサービスを募集 第6回日本サービス大賞エントリー受付開始 人の営みがよみがえり、願い…",
+    "hatenaDate": "2026-12-24T08:54:26Z",
+    "users": [],
+    "firstSeenAt": "2026-12-24T18:30:29.400415+09:00",
+    "lastSeenAt": "2026-12-25T08:15:33.648013+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
+    "title": "ラジオ局がフリーランスに違法行為、公取委が勧告　会長は堀江貴文氏：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVDS0TM3VDSTIPE00YM.html",
+    "domain": "www.asahi.com",
+    "count": 135,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDS0TM3VDSTIPE00YM.html",
+    "screenshot": "https://imgopt.asahi.com/ogp/AS20261224002465_comm.jpg",
+    "description": "2026年12月24日 15時31分（2026年12月24日 16時56分更新） フリーランスへの報酬を一方的に下げたなどとして、公正取引委員会九州事務所は24日、福岡県を放送エリアとするラジオ局「CROSS FM（クロスエフエム）」（本社・北九州市）についてフリーランス法違反を認定し、再発防止を求める勧告を出した。 クロスエフエムは1993年に開局。登記簿などによれば実業家の堀江貴文氏が2023年から代表取締役会長を務めている。 公取委によると違反内容は、フリーランス法が施行された24年11月から25年9月30日までの間、業務委託したフリーランス32人に、報酬の額や支払日などの取引条件を文…",
+    "hatenaDate": "2026-12-24T06:50:02Z",
+    "users": [],
+    "firstSeenAt": "2026-12-24T18:15:11.945065+09:00",
+    "lastSeenAt": "2026-12-25T08:15:33.648013+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
     "title": "コンサルはギュられるのかマッキンゼーとチュアの友人に聞いてみた結果｜納豆🔩@Z世代上京上昇エリサラの憂鬱",
     "url": "https://note.com/natto1919/n/n9f153758a223",
     "domain": "note.com",
@@ -5919,31 +5937,17 @@
     "bodyReason": "not-longer"
   },
   {
-    "title": "「重大なコンプライアンス違反」を理由に契約解除となった河合郁人さん、その内容が報道され、Xでは批判が多数寄せられる",
-    "url": "https://togetter.com/li/2788650",
-    "domain": "togetter.com",
-    "count": 35,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2788650",
-    "screenshot": "https://s.tgstc.com/ogp3/94cf3371d5b66e28c42982c647203e0c-1200x630.jpeg",
-    "description": "STARTO ENTERTAINMENT A.B.C-Z 芸能 女性セブン 不祥事 河合郁人 ニュース 【スクープ続報】河合郁人「重大コンプラ違反」真相「ここでしたいから、服を脱いで」女性2人に密室で要求した性的行為と動画撮影《衝撃告白》 j7p.jp/189401 #河合郁人 #女性セブン #女性セブンプラス 【スクープ続報】河合郁人「重大コンプラ違反」真相「ここでしたいから、服を脱いで」女性2人に密室で要求した性的行為と動画撮影《衝撃告白》 (1/2)| 女性セブンプラス 《弊社契約タレントである河合郁人に重大なコンプライアンス違反が確認されたため、本年12月16日付で専属契約を解除した…",
-    "hatenaDate": "2026-12-24T03:53:00Z",
-    "users": [],
-    "firstSeenAt": "2026-12-24T14:45:16.628986+09:00",
-    "lastSeenAt": "2026-12-24T19:15:17.336231+09:00",
-    "descriptionSource": "body"
-  },
-  {
     "title": "虐待被害の英女性、買い物中に無言のハンドサインで助け求める　SNSで得た知識を窮地で活用",
     "url": "https://www.cnn.co.jp/world/35257048.html",
     "domain": "www.cnn.co.jp",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cnn.co.jp/world/35257048.html",
     "screenshot": "https://www.cnn.co.jp/storage/2026/12/26/b992f9da8e0ee33a7b870aee63605e29/t/379/675/d/signal.jpg",
     "description": "交際相手から虐待を受けていた女性が買い物中、無言のハンドサインで助けを求めた/CROWN PROSECUTION SERVICE MEDIA （CNN） 英イングランドで、交際相手から虐待を受けていた女性が買い物中に無言で助けを求め、気付いたほかの客の通報で保護される出来事があった。捜査当局によると、女性の命を救ったのは、SNSを通じて知ったというハンドサインだった。 保護された20代の女性は今年、虐待を加えていた男と買い物に出かけた。直接助けを求めることはできなかったため、危険な状態にあることを周囲に知らせる無言のハンドサインを送った。 買い物客の1人がこれに気付き、警察に通報。警察は2人…",
     "hatenaDate": "2026-12-26T02:46:25Z",
     "users": [],
     "firstSeenAt": "2026-12-26T23:15:15.865330+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -5957,7 +5961,7 @@
     "hatenaDate": "2021-05-28T12:04:26Z",
     "users": [],
     "firstSeenAt": "2026-12-26T22:45:15.656859+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -5971,7 +5975,7 @@
     "hatenaDate": "2026-12-26T08:21:02Z",
     "users": [],
     "firstSeenAt": "2026-12-26T21:00:20.875754+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -6013,7 +6017,7 @@
     "hatenaDate": "2026-12-26T09:16:58Z",
     "users": [],
     "firstSeenAt": "2026-12-26T20:45:15.397035+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -6041,7 +6045,7 @@
     "hatenaDate": "2026-12-26T05:55:57Z",
     "users": [],
     "firstSeenAt": "2026-12-26T18:45:20.669170+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -7001,6 +7005,22 @@
     "users": [],
     "firstSeenAt": "2026-12-24T13:45:14.741850+09:00",
     "lastSeenAt": "2026-12-25T07:15:18.728153+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
+    "title": "「重大なコンプライアンス違反」を理由に契約解除となった河合郁人さん、その内容が報道され、Xでは批判が多数寄せられる",
+    "url": "https://togetter.com/li/2788650",
+    "domain": "togetter.com",
+    "count": 37,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2788650",
+    "screenshot": "https://s.tgstc.com/ogp3/94cf3371d5b66e28c42982c647203e0c-1200x630.jpeg",
+    "description": "河合郁人 不祥事 STARTO ENTERTAINMENT 芸能 ニュース 女性セブン A.B.C-Z 【スクープ続報】河合郁人「重大コンプラ違反」真相「ここでしたいから、服を脱いで」女性2人に密室で要求した性的行為と動画撮影《衝撃告白》 j7p.jp/189401 #河合郁人 #女性セブン #女性セブンプラス 【スクープ続報】河合郁人「重大コンプラ違反」真相「ここでしたいから、服を脱いで」女性2人に密室で要求した性的行為と動画撮影《衝撃告白》 (1/2)| 女性セブンプラス 《弊社契約タレントである河合郁人に重大なコンプライアンス違反が確認されたため、本年12月16日付で専属契約を解除した…",
+    "hatenaDate": "2026-12-24T03:53:00Z",
+    "users": [],
+    "firstSeenAt": "2026-12-24T13:45:14.741850+09:00",
+    "lastSeenAt": "2026-12-25T01:15:18.206429+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -8501,7 +8521,7 @@
     "hatenaDate": "2026-12-24T23:59:59Z",
     "users": [],
     "firstSeenAt": "2026-12-25T22:15:18.744593+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -11953,7 +11973,7 @@
     "hatenaDate": "2026-12-26T03:28:25Z",
     "users": [],
     "firstSeenAt": "2026-12-26T17:15:13.894754+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15383,7 +15403,7 @@
     "hatenaDate": "2026-12-23T01:08:23Z",
     "users": [],
     "firstSeenAt": "2026-12-25T19:00:22.594936+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15397,7 +15417,7 @@
     "hatenaDate": "2026-12-24T01:11:53Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:30:19.353747+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15413,7 +15433,7 @@
     "hatenaDate": "2026-12-23T09:58:52Z",
     "users": [],
     "firstSeenAt": "2026-12-23T21:00:23.786091+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15429,7 +15449,7 @@
     "hatenaDate": "2026-12-22T23:17:51Z",
     "users": [],
     "firstSeenAt": "2026-12-23T15:00:21.797340+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15445,7 +15465,7 @@
     "hatenaDate": "2026-12-23T01:54:22Z",
     "users": [],
     "firstSeenAt": "2026-12-23T12:45:16.997675+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15461,7 +15481,7 @@
     "hatenaDate": "2026-12-22T12:26:49Z",
     "users": [],
     "firstSeenAt": "2026-12-23T12:15:18.558785+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15477,7 +15497,7 @@
     "hatenaDate": "2026-12-22T11:47:43Z",
     "users": [],
     "firstSeenAt": "2026-12-23T07:15:16.229093+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15491,7 +15511,7 @@
     "hatenaDate": "2026-12-22T04:48:27Z",
     "users": [],
     "firstSeenAt": "2026-12-23T04:00:15.901662+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15505,7 +15525,7 @@
     "hatenaDate": "2026-12-22T04:48:07Z",
     "users": [],
     "firstSeenAt": "2026-12-23T02:45:19.747905+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15521,7 +15541,7 @@
     "hatenaDate": "2026-12-22T12:25:15Z",
     "users": [],
     "firstSeenAt": "2026-12-22T21:45:18.698778+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15537,7 +15557,7 @@
     "hatenaDate": "2026-12-22T06:13:42Z",
     "users": [],
     "firstSeenAt": "2026-12-22T20:15:22.308152+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15551,7 +15571,7 @@
     "hatenaDate": "2026-12-22T02:30:36Z",
     "users": [],
     "firstSeenAt": "2026-12-22T18:30:18.099613+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15567,7 +15587,7 @@
     "hatenaDate": "2026-12-22T05:48:40Z",
     "users": [],
     "firstSeenAt": "2026-12-22T17:45:25.965431+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15581,7 +15601,7 @@
     "hatenaDate": "2026-06-24T11:53:31Z",
     "users": [],
     "firstSeenAt": "2026-12-22T17:15:14.894398+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "bodyReason": "robots-unavailable",
     "bodyTries": 3
   },
@@ -15640,7 +15660,7 @@
     "hatenaDate": "2026-12-21T14:16:03Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17430,14 +17450,14 @@
     "title": "「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い",
     "url": "https://togetter.com/li/2789920",
     "domain": "togetter.com",
-    "count": 48,
+    "count": 49,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2789920",
     "screenshot": "https://s.tgstc.com/ogp3/7a1f19613a653f38f33412fb67438c04-1200x630.jpeg",
     "description": "夜、雑にOpus5.6に「おっぱいの物理演算したいからFEMするよ」って投げてたら、雑な解析してくれてた。クオリティ足りないよ！ ​それは良いんだけど、アウトプット読んでたら 「歩きのずれ：胸を1000cm³まで大きくしても2.8cmで、実測に届きません。」 だって。 ​ちょっ！待って！ 『実測』だと…… pic.x.com/nucswpYTXK おっぱい物理 FEM解析その1 「モデル化について」 ​「乳房を胸郭から独立した可動質量としてモデル化し、質量・弾性係数・減衰係数・衣服による拘束条件を設定することで、身体の加速度に応じた自然な揺動と、それに伴う全身重心の変位を再現できます」 ​こ…",
     "hatenaDate": "2026-12-26T07:19:38Z",
     "users": [],
     "firstSeenAt": "2026-12-26T20:30:20.745509+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17451,7 +17471,7 @@
     "hatenaDate": "2026-12-25T17:45:05Z",
     "users": [],
     "firstSeenAt": "2026-12-26T20:15:11.542239+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -17459,14 +17479,14 @@
     "title": "Googleフォトは使いにくい──ありがたいけどね。",
     "url": "https://ascii.jp/elem/000/004/464/4464599/",
     "domain": "ascii.jp",
-    "count": 33,
+    "count": 34,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ascii.jp/elem/000/004/464/4464599/",
     "screenshot": "https://ascii.jp/img/2026/12/25/4571219/xl/45670c4600c8c00d.png?20200122",
     "description": "Googleフォトというのは、実に有り難いサービスである。ところが、そこにある写真を使って何か仕事をしようとすると、これが意外なほど使いにくいことがある。 Googleフォトの写真一覧から、写真を直接ドラッグ＆ドロップしてXに投稿したい。noteの原稿に貼り込みたい。そんなことが、すんなりとはできない。拡大表示して画像をコピーしてXでペースすればできるが、ちょっと手間である。 仕事に関係する写真をひとまとめにしておこうと思っても、アルバムという大げさな機能を使うことになる。かといって、ローカルのパソコン上にわざわざダウンロードして写真を扱うことが、それほど便利かというとそうでもない。 大変に…",
     "hatenaDate": "2026-12-26T00:25:17Z",
     "users": [],
     "firstSeenAt": "2026-12-26T20:00:16.288366+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17480,7 +17500,7 @@
     "hatenaDate": "2026-12-25T13:00:22Z",
     "users": [],
     "firstSeenAt": "2026-12-26T20:00:16.288366+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17508,7 +17528,7 @@
     "hatenaDate": "2026-12-24T02:04:45Z",
     "users": [],
     "firstSeenAt": "2026-12-26T19:00:23.560196+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17522,7 +17542,7 @@
     "hatenaDate": "2026-12-23T08:26:24Z",
     "users": [],
     "firstSeenAt": "2026-12-26T18:15:20.493419+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17550,7 +17570,7 @@
     "hatenaDate": "2026-12-25T10:01:07Z",
     "users": [],
     "firstSeenAt": "2026-12-26T18:15:20.493419+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17593,7 +17613,7 @@
     "hatenaDate": "2026-12-25T01:29:21Z",
     "users": [],
     "firstSeenAt": "2026-12-26T16:15:15.657428+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20718,20 +20738,6 @@
     "bodyReason": "not-longer"
   },
   {
-    "title": "ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
-    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-    "domain": "www.itmedia.co.jp",
-    "count": 4,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/23/2000004320/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/23/2000004320/10015708/2048",
-    "description": "アパレルブランドを運営するユナイテッドアローズは12月22日、オンラインストアの管理システムと分析システムそれぞれが不正アクセスを受け、計約542万人の個人情報が漏えいしたと発表した。 第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。 管理システムからは、氏名、住所、電話番号、メールアドレス、生年月日、性別、ハッシュ化したパスワード、保有マイル数、同社従業員ID、注文時のクレジットカード情報の一部（名義、カード番号の先頭6桁と末尾2桁、有効期限）が漏えいした。 クレジットカード番号の全桁とセキュリティコードは同社が保有してお…",
-    "hatenaDate": "2026-12-23T00:06:30Z",
-    "users": [],
-    "firstSeenAt": "2026-12-23T19:15:18.117771+09:00",
-    "lastSeenAt": "2026-12-23T19:45:16.273253+09:00",
-    "descriptionSource": "body"
-  },
-  {
     "title": "「クリスマスケーキのデコレーション失敗した…」手作りケーキの失敗に嘆く人に大反響「これ以上の成功はない」「素晴らしいケーキ」",
     "url": "https://togetter.com/li/2789491",
     "domain": "togetter.com",
@@ -20742,7 +20748,7 @@
     "hatenaDate": "2026-12-25T10:38:57Z",
     "users": [],
     "firstSeenAt": "2026-12-25T23:00:21.532454+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20756,7 +20762,7 @@
     "hatenaDate": "2026-12-25T06:02:36Z",
     "users": [],
     "firstSeenAt": "2026-12-25T17:58:13.287506+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -20771,7 +20777,7 @@
     "hatenaDate": "2026-12-23T14:06:53Z",
     "users": [],
     "firstSeenAt": "2026-12-25T17:15:16.811190+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20785,7 +20791,7 @@
     "hatenaDate": "2026-12-25T03:58:57Z",
     "users": [],
     "firstSeenAt": "2026-12-25T14:30:18.461563+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20799,8 +20805,24 @@
     "hatenaDate": "2026-12-24T09:50:46Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:00:10.545599+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
+  },
+  {
+    "title": "猫に手作りの猫ちぐらをプレゼントしてみたら、必死に入ろうとする猫に謝ることになった「何が何でも入ろうとするの健気でかわいい」",
+    "url": "https://togetter.com/li/2788721",
+    "domain": "togetter.com",
+    "count": 58,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2788721",
+    "screenshot": "https://s.tgstc.com/ogp3/93ddcff49b0a2df72610cda985c7ef4c-1200x630.jpeg",
+    "description": "なんか…ごめんて… 大きく作り直すって… pic.x.com/0H8gNBOwFe 次女がインフル🧚のため 仕事1週間お休みに😭 猫ちぐら作ってみた笑 小さかったみたいで最初入ってくれなかったー笑 ハンバーガーカラー🍔 🟧🟥🟩🟧 pic.x.com/BEuq5hXBkM キャティーマン (CattyMan) ネコ用 にゃんこのちぐらシリーズ まーるいつぼ 夢 直径38.5*高さ24cm 猫用ちぐら 手編み 28%OFF 【あと12時間】Kindleクリスマスポイントフェア 婚活の必読書や話題映画の原作も対象 実質半額セール 可愛い🫠🫠 籠が倒れる所も可愛いし、 ちょっと頑張りましたが、何がど…",
+    "hatenaDate": "2026-12-24T07:40:13Z",
+    "users": [],
+    "firstSeenAt": "2026-12-24T17:30:12.693825+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "旦那が職場で同僚に「辞めたい」と愚痴、同僚がそれを上に話し、上司から呼び出されて「辞めるなら年内に期日を決めて」とのこと…相談なしに勝手に退職日を決めてきた",
@@ -20813,7 +20835,7 @@
     "hatenaDate": "2026-12-24T06:33:42Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:45:14.598589+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20829,7 +20851,7 @@
     "hatenaDate": "2026-12-24T02:11:07Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:45:14.741850+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20843,7 +20865,7 @@
     "hatenaDate": "2026-12-24T02:18:13Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:30:19.353747+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20857,7 +20879,7 @@
     "hatenaDate": "2026-12-23T16:58:53Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:30:19.326650+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20873,7 +20895,7 @@
     "hatenaDate": "2026-12-23T15:23:41Z",
     "users": [],
     "firstSeenAt": "2026-12-24T10:30:18.666627+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20887,7 +20909,7 @@
     "hatenaDate": "2026-12-23T18:37:31Z",
     "users": [],
     "firstSeenAt": "2026-12-24T06:45:19.897931+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20901,7 +20923,7 @@
     "hatenaDate": "2026-12-23T09:57:55Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20917,7 +20939,7 @@
     "hatenaDate": "2026-12-23T03:31:33Z",
     "users": [],
     "firstSeenAt": "2026-12-24T01:30:19.183734+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20931,7 +20953,7 @@
     "hatenaDate": "2026-12-23T02:29:26Z",
     "users": [],
     "firstSeenAt": "2026-12-24T00:00:17.216931+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20945,7 +20967,7 @@
     "hatenaDate": "2026-12-23T03:27:18Z",
     "users": [],
     "firstSeenAt": "2026-12-23T14:15:27.536567+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20959,7 +20981,7 @@
     "hatenaDate": "2026-12-23T02:19:41Z",
     "users": [],
     "firstSeenAt": "2026-12-23T13:45:18.218198+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20975,7 +20997,7 @@
     "hatenaDate": "2026-12-22T12:48:01Z",
     "users": [],
     "firstSeenAt": "2026-12-23T01:15:18.132952+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20989,7 +21011,7 @@
     "hatenaDate": "2026-12-22T06:37:13Z",
     "users": [],
     "firstSeenAt": "2026-12-22T22:00:34.103844+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21003,7 +21025,7 @@
     "hatenaDate": "2026-12-22T08:23:08Z",
     "users": [],
     "firstSeenAt": "2026-12-22T21:15:34.530370+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -21018,7 +21040,7 @@
     "hatenaDate": "2026-12-22T02:20:24Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21032,7 +21054,7 @@
     "hatenaDate": "2026-12-22T02:54:18Z",
     "users": [],
     "firstSeenAt": "2026-12-22T14:53:54.959302+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -21048,7 +21070,7 @@
     "hatenaDate": "2026-12-21T08:13:17Z",
     "users": [],
     "firstSeenAt": "2026-12-22T02:53:09.686891+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -22155,7 +22177,7 @@
     "hatenaDate": "2026-12-24T02:33:26Z",
     "users": [],
     "firstSeenAt": "2026-12-25T15:30:18.791388+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24914,7 +24936,7 @@
     "hatenaDate": "2026-12-26T15:01:02Z",
     "users": [],
     "firstSeenAt": "2026-12-27T01:30:18.357840+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24928,7 +24950,7 @@
     "hatenaDate": "2026-12-11T03:04:59Z",
     "users": [],
     "firstSeenAt": "2026-12-27T00:15:21.372226+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24942,7 +24964,7 @@
     "hatenaDate": "2026-12-26T04:18:43Z",
     "users": [],
     "firstSeenAt": "2026-12-26T23:30:21.411168+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "bodyStatus": "skip",
     "bodyReason": "http-405"
   },
@@ -24957,7 +24979,7 @@
     "hatenaDate": "2026-12-19T03:36:08Z",
     "users": [],
     "firstSeenAt": "2026-12-26T15:30:17.911108+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24971,7 +24993,7 @@
     "hatenaDate": "2026-11-28T08:57:54Z",
     "users": [],
     "firstSeenAt": "2026-12-26T15:00:22.592906+09:00",
-    "lastSeenAt": "2026-12-27T11:15:15.037213+09:00",
+    "lastSeenAt": "2026-12-27T11:30:16.154476+09:00",
     "descriptionSource": "body"
   },
   {
