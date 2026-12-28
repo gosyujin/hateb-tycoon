@@ -1,16 +1,30 @@
 [
   {
+    "title": "Raspberry Pi 5でmacOS 27をネイティブに動かす「アップルパイ」化に成功。オープンソースの「Project Malum」「Pectin」が1コマンドで導入可能に | テクノエッジ TechnoEdge",
+    "url": "https://www.techno-edge.net/article/2026/12/28/6191.html",
+    "domain": "www.techno-edge.net",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/28/6191.html",
+    "screenshot": "https://www.techno-edge.net/imgs/ogp_f/37481.jpg",
+    "description": "macOSを仮想マシンを使わずにRaspberry Pi 5上で動かすオープンソースプロジェクト「Project Malum」と姉妹プロジェクトの「Pectin」が、Raspberry Pi 5上にmacOS 27.2.1をインストール、動作させることに成功しました。 両プロジェクトは仮想化やエミュレーションを使わず、カスタムのMetalドライバーとカーネルキャッシュの変換によって、「macOS 27 Golden Gate」のデスクトップ環境をシングルボードコンピューター上でネイティブ動作させます。 使用するハードウェアは産業用の小型PCモジュール「Raspberry Pi Compute…",
+    "hatenaDate": "2026-12-28T07:47:19Z",
+    "users": [],
+    "firstSeenAt": "2026-12-28T22:15:19.328583+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
     "url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2168356.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2168/356/ruby.jpg",
     "description": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に 「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も スクリプト言語「Ruby」の最新版「Ruby 4.1.0」が、12月25日に正式公開された。「Ruby」は毎年クリスマスに新しいバージョンをリリースするのが恒例で、昨年の「Ruby 4.0」からちょうど1年ぶりのアップデートとなる。 「Ruby 4.1」の目玉は、次世代JITコンパイラー「ZJIT」の強化だ。「Ruby 4.0」で導入された当初は本番環境での利用が推奨されていなかったが、小さなメソッ…",
     "hatenaDate": "2026-12-28T09:27:11Z",
     "users": [],
     "firstSeenAt": "2026-12-28T22:00:19.480980+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,21 +38,21 @@
     "hatenaDate": "2026-12-28T03:38:36Z",
     "users": [],
     "firstSeenAt": "2026-12-28T22:00:19.480980+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
     "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer",
     "domain": "qiita.com",
-    "count": 9,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0Mjk0NzUyJTJGN2QwNDAyNGE2YWUzZjFkYzJiYzJjNjZhZGZlMjAzMjU0Y2JjMzIyZiUyRnhfbGFyZ2UucG5nJTNGMTc2NTMzNzUyMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODRkMjMyYWI1OWIwNWI2OGNhZDBjMmZhYWVhMjRkNGM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D631477ec2ba9ac3ca6da01e96a925f27?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUJGJUUzJTgyJTkzJUUzJTgxJUFBJUU0JUJEJTk1JUUzJTgxJThCJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgyJThCJUUzJTgxJTkxJUUzJTgxJUE5JUUzJTgwJTgxJUU4JUFBJUIwJUUzJTgyJTgyJUU0JUJEJTk1JUUzJTgyJTgyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgwJTkwJUU1JTgwJThCJUU0JUJBJUJBJUU5JTk2JThCJUU3JTk5JUJBJUUzJTgwJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZjI2OTg1NzQ3ODk3YzgwYjZjOWE4YTFmNDMxYjU1OTI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW5nb24mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03YzllZGMzNGQ4MmQ4ZDZiZGUyOGEzMmI1ZmMzMWE1MA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=7a691de5ad7b9ff4e0cc822846b3eb6b",
     "description": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と記事を書く。 返ってくるのは、他の個人開発者からの儀礼的な「いいね」が数件と、その後の圧倒的な静寂だ。翌日アクセス解析を開いても、アクティブユーザーは自分ひとり。皮肉なことに、アプリ本体を紹介した記事よりも「そのアプリを3時間で作らせたプロンプトと設定ファイル解説」のほ…",
     "hatenaDate": "2026-12-28T08:11:31Z",
     "users": [],
     "firstSeenAt": "2026-12-28T21:45:14.551953+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,21 +66,21 @@
     "hatenaDate": "2026-12-28T03:11:53Z",
     "users": [],
     "firstSeenAt": "2026-12-28T21:30:21.127888+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
     "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
     "domain": "www.itmedia.co.jp",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/28/2000004469/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004469/10016169/2048",
     "description": "アプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。神戸新聞は12月19日、三井住友銀行アプリの利用者が遭った不正送金の被害を報じた。同紙によると、同様の被害は複数あり、端末はいずれもiOS 16のiPhoneだったという。 技術的な調査結果の公表がなく、この事案の原因は断定できないものの、古いiOSを狙う攻撃の標的は一般の利用者にも広がっている。「AIや攻撃ツールの普及により、古い脆弱（ぜいじゃく）性も広く狙われ得る時代」と警鐘を鳴らすのは、セキュリティ企業ラック（東京都千代田区）で次世代マネージドセキュリティ部の部長を務める仲上竜太氏だ。 銀行…",
     "hatenaDate": "2026-12-28T11:04:37Z",
     "users": [],
     "firstSeenAt": "2026-12-28T21:30:21.127888+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,21 +94,21 @@
     "hatenaDate": "2026-12-28T04:05:16Z",
     "users": [],
     "firstSeenAt": "2026-12-28T21:30:21.127888+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "デザインシステム・ガイドライン集 2026",
     "url": "https://zenn.dev/15/articles/1899635124a266",
     "domain": "zenn.dev",
-    "count": 16,
+    "count": 20,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/15/articles/1899635124a266",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--ac5e8GyX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B6%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2583%25BB%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E9%259B%2586%25202026%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:15%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lCd2p5Q0htOUYzcmF6SW9SNU1jcXVidDc1cFdBUzdlQlRJYnpiYWc9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "逆にデザインシステムが有名でも会社自体の知名度が日本で低いものは入れてないです。 デンソーとか Francfranc とか、IT 企業でないものは入れるか迷い中。 https://developer.apple.com/jp/design/human-interface-guidelines/ [英語] USWDS: The United States Web Design System https://sparkle-design.goodpatch.com/sparkle-design https://ui.one-design-system.sansan.com/ https://ww…",
     "hatenaDate": "2026-12-28T08:20:14Z",
     "users": [],
     "firstSeenAt": "2026-12-28T21:15:21.549206+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -108,7 +122,7 @@
     "hatenaDate": "2026-12-28T03:18:16Z",
     "users": [],
     "firstSeenAt": "2026-12-28T21:15:21.549206+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -130,14 +144,14 @@
     "title": "IMEの状態を確認するのに画面右下を見る必要なし！　地味に便利な「IMEステータス」／マウスポインターの近くにIMEの状態を示すインジケーターを表示【レビュー】",
     "url": "https://forest.watch.impress.co.jp/docs/review/2167852.html",
     "domain": "forest.watch.impress.co.jp",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/review/2167852.html",
     "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2167/852/imestatus-top.png",
     "description": "IMEの状態を確認するのに画面右下を見る必要なし！ 地味に便利な「IMEステータス」 マウスポインターの近くに表示されるアイコンで日本語入力のON/OFFを確認できる「IMEステータス」 日本語を入力するつもりが、アルファベットが並んでしまった……。パソコン作業では、ままあることだ。タスクバーに表示される『あ』や『A』を見ればIMEの状態はわかるのだが、4Kの大型ディスプレイを使っていると、いちいち画面右下に視線を移すのも負担になる。 4Kの大型ディスプレイでは、画面右下に視線を移してIMEの状態を確認するのも煩わしい そんな日常の小さなストレスを解消してくれるのが「IMEステータス」だ。マ…",
     "hatenaDate": "2026-12-28T10:26:06Z",
     "users": [],
     "firstSeenAt": "2026-12-28T19:45:16.488650+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -159,14 +173,14 @@
     "title": "264億パラメーターのAI、MacBook Airで動作する約4.8GBに圧縮、個人利用は無料",
     "url": "https://japan.cnet.com/article/35257079/",
     "domain": "japan.cnet.com",
-    "count": 9,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35257079/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/28/51e61ae7dc4e989733d68de15f63137c/large.jpg",
     "description": "AIモデルの軽量化を手がけるFermion Researchは12月23日、264億のパラメーターを持つ生成AIを約4.8GBに圧縮し、クラウドを介さずパソコン上で利用できるモデル「Neutrino-2」を公開した。同社の実験では、メモリー16GBの「M5 MacBook Air」で追加の予測機能を使ってリストや表などを生成した際、毎秒102.1トークンに達したという。 M5 MacBook Airでのテキスト生成速度の比較。追加の予測機能を使ったリストや表などの生成では毎秒102.1トークンに達した（画像：Fermion Research） ベースとなるのはThinking Machine…",
     "hatenaDate": "2026-12-28T03:51:10Z",
     "users": [],
     "firstSeenAt": "2026-12-28T19:45:16.488650+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -187,14 +201,14 @@
     "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
     "url": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
     "domain": "gigazine.net",
-    "count": 28,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
     "screenshot": "https://i.gzn.jp/img/2026/12/28/tailremote-webrtc-remote-desktop/00_m.png",
     "description": "無料のオープンソースソフト「TailRemote」はWindows版のインストーラーのファイルサイズがわずか約0.5MBながら、WebRTCを利用した最大120fpsの映像配信に対応したツールで、スマートフォンやタブレットのウェブブラウザからPCを遠隔操作できます。 LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native h...",
     "hatenaDate": "2026-12-28T07:53:29Z",
     "users": [],
     "firstSeenAt": "2026-12-28T19:15:17.591315+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -202,14 +216,14 @@
     "title": "あらゆるものを Go にする - Route54",
     "url": "https://goccy54.hatenablog.com/entry/2026/12/28/153631",
     "domain": "goccy54.hatenablog.com",
-    "count": 33,
+    "count": 36,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/goccy54.hatenablog.com/entry/2026/12/28/153631",
     "screenshot": "https://ogimage.blog.st-hatena.com/11696248318757568416/14729835035356700254/1798439791",
     "description": "自分は昔から、一般にプログラミング言語の限界と言われているような境界の外側に興味があるタイプで、 「例えば Go だから X ができない」とか、「Perl だから Y ができない」みたいな設計上・構造上の問題として語られていた壁をどうにか突破できないかと考えるのが好きだった。そういうこともあり、FFI (Foreign Function Interface) には昔から興味があった。 FFI は他の言語で書かれた資産を再利用する仕組みで、とりわけ C言語 で書かれた資産を C ABI を利用して呼び出す仕組みとして語られることが多いように思う。Go なら cgo が該当する。cgo 自体は…",
     "hatenaDate": "2026-12-28T07:18:35Z",
     "users": [],
     "firstSeenAt": "2026-12-28T19:00:21.430982+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -269,7 +283,7 @@
     "hatenaDate": "2026-12-28T02:20:36Z",
     "users": [],
     "firstSeenAt": "2026-12-28T18:45:17.688363+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -312,7 +326,7 @@
     "hatenaDate": "2026-12-28T06:01:57Z",
     "users": [],
     "firstSeenAt": "2026-12-28T18:00:21.583084+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -383,7 +397,7 @@
     "hatenaDate": "2026-12-28T07:27:21Z",
     "users": [],
     "firstSeenAt": "2026-12-28T17:00:21.554638+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -418,14 +432,14 @@
     "title": "長期アクセスキーからaws ssoへ。設定ファイルの書き方と守り方 - プログラマでありたい",
     "url": "https://blog.takuros.net/entry/2026/12/28/101151",
     "domain": "blog.takuros.net",
-    "count": 30,
+    "count": 32,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.takuros.net/entry/2026/12/28/101151",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/3d91a2b8770e27ede4d2d1664bd7327f76e162f1/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fd%2Fdkfj%2F20261228%2F20261228000003.png",
     "description": "これまで、AWS CLIの入門記事の多くは、アクセスキーを発行し、aws configureで貼り付ける手順から始まっていました。今は、長期アクセスキーの代わりに、サインインして期限つきの一時クレデンシャルを受け取る形が推奨されています。組織でIAM Identity Centerを使っているなら、aws sso loginです。この記事では、~/.awsの設定ファイルがどう変わるのかを見比べて、何をどう守ればいいのかを図で整理します。 aws configureでアクセスキーを貼り付けると、2つのファイルに保存されます。 # ~/.aws/credentials [default] aws…",
     "hatenaDate": "2026-12-28T05:38:53Z",
     "users": [],
     "firstSeenAt": "2026-12-28T16:15:18.458361+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -453,7 +467,7 @@
     "hatenaDate": "2026-12-28T03:21:10Z",
     "users": [],
     "firstSeenAt": "2026-12-28T15:15:17.645672+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -497,7 +511,7 @@
     "hatenaDate": "2026-12-28T05:07:08Z",
     "users": [],
     "firstSeenAt": "2026-12-28T15:00:19.110452+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -589,14 +603,14 @@
     "title": "年末年始にAIの勉強はいかが？　無料の資料・教材まとめ【2026年版】",
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
     "domain": "www.itmedia.co.jp",
-    "count": 146,
+    "count": 151,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
     "screenshot": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004409/10016025/2048",
     "description": "（1/2 ページ） 2026年も残すところあとわずかとなった。年末年始をゆっくり過ごすのも良いが、まとまった時間を使って、日々進化するAI技術や活用法を学んでみるのはいかがだろうか。 本記事では、26年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。 東京大学の松尾・岩澤研究室は、LLMの概要や学習手法を解説した講義資料を期間限定で無料公開している。25年10～11月にかけて開催した講義「大規模言語モデル（LLM）講座 2025 基礎編」で使ったもの。なお、公開終了日は明らかにしていない。 さくらインターネットも、AIの基…",
     "hatenaDate": "2026-12-28T01:07:43Z",
     "users": [],
     "firstSeenAt": "2026-12-28T13:45:25.268146+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -633,14 +647,14 @@
     "title": "2026年「はてなブックマーク年間ランキング」トップ100 - はてなニュース",
     "url": "https://hatenanews.com/articles/hatenabookmark2026",
     "domain": "hatenanews.com",
-    "count": 231,
+    "count": 236,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hatenanews.com/articles/hatenabookmark2026",
     "screenshot": "https://ogimage.blog.st-hatena.com/10328749687177674465/14729835035353365521/1798426819",
     "description": "80億分の1（1in8b 公式）· 人生シミュレーションゲーム · ランダムに生まれ、一度きりの人生を生きる Claude Codeで「AI部下10人」を作ったら、勝手にバグ直して「違反は切腹」ルールを追加してきて、オレは適当にしゃべるだけになった 国立がん研究センターのがんになったら手にとるガイド：[国立がん研究センター がん情報サービス 一般の方へ] 「そもそも生成AIでやるべきでない問い」に、企業が挑んでしまう問題｜深津 貴之 (fladdict) 「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になって…",
     "hatenaDate": "2026-12-28T03:28:07Z",
     "users": [],
     "firstSeenAt": "2026-12-28T13:00:12.922476+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -705,14 +719,14 @@
     "title": "レビューがボトルネックならマージ後に修復すればいいじゃない：自動バグ修正のPRを月2000本作らせてみた",
     "url": "https://blog.starley.co.jp/repair-after-merge",
     "domain": "blog.starley.co.jp",
-    "count": 81,
+    "count": 82,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.starley.co.jp/repair-after-merge",
     "screenshot": "https://blog.starley.co.jp/api/og?title=%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%8C%E3%83%9C%E3%83%88%E3%83%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%81%AA%E3%82%89%E3%83%9E%E3%83%BC%E3%82%B8%E5%BE%8C%E3%81%AB%E4%BF%AE%E5%BE%A9%E3%81%99%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%EF%BC%9A%E8%87%AA%E5%8B%95%E3%83%90%E3%82%B0%E4%BF%AE%E6%AD%A3%E3%81%AEPR%E3%82%92%E6%9C%882000%E6%9C%AC%E4%BD%9C%E3%82%89%E3%81%9B%E3%81%A6%E3%81%BF%E3%81%9F&category=tech&author=%E8%97%A4%E5%90%BE%E9%83%8E%EF%BC%88gfx%EF%BC%89&date=2026.12.25&readTime=4%E5%88%86%E3%81%A7%E8%AA%AD%E3%82%81%E3%82%8B",
     "description": "2026年12月、私のエージェントが作り、マージされたPRは4,000本を超えました。2025年12月は約200本だったので、20倍程度の増加です。直近30日では、エージェントが自分でマージしたバグ修正のPRだけで2,000本を超えています。 スタートアップでは、ブレーキを踏まずにアクセルだけを踏みたい。それでもシステムを破綻させないのが、VPoTとしての私の挑戦であり、責務です。本エントリでは、そのために作った「あとから直す」仕組みを2つ紹介します。 2025年12月〜2026年12月・マージ月別（エージェントが作ったものを含む）。2026年12月は25日正午まで 最初に増えたのは3月で、…",
     "hatenaDate": "2026-12-28T02:01:46Z",
     "users": [],
     "firstSeenAt": "2026-12-28T12:15:17.063809+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -763,14 +777,14 @@
     "title": "偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと - レバテックLAB",
     "url": "https://levtech.jp/media/detail_1005/",
     "domain": "levtech.jp",
-    "count": 138,
+    "count": 140,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/levtech.jp/media/detail_1005/",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/e81729850c84504117e9465dc6592013ac36dd30/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F6802418398571665203%2F14729835035360178829",
     "description": "トップ > フォーカス > 偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと 偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと 横浜国立大学大学院環境情報学府にて博士（工学）を取得。同大学サイバーセキュリティ実践教育研究センター（SPIRAL）にて、サイバーセキュリティ研究実践ラボ（CyRaP Lab）のラボ長を務める。IoT機器への攻撃を観測するハニーポット「IoTPOT」の研究開発をはじめ、ダークネットやSNS上のサイバー犯罪活動の観測・分析、サイバー脅威インテリジェンス（CTI）、AIシステムのセキュリティ…",
     "hatenaDate": "2026-12-28T01:22:42Z",
     "users": [],
     "firstSeenAt": "2026-12-28T11:15:25.697253+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -791,14 +805,14 @@
     "title": "型落ちのiPhone/iPadでLinuxがネイティブ動作する事実 | bunkei +ech",
     "url": "https://bunkei.tech/pcs-computing-20261227-440/",
     "domain": "bunkei.tech",
-    "count": 200,
+    "count": 201,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/bunkei.tech/pcs-computing-20261227-440/",
     "screenshot": "https://bunkei.tech/wp-content/uploads/2026/12/eyecatch-1.jpg",
     "description": "いろいろやってたんだけど、この記事の結論だけ言うと、iPad Pro 10.5インチ（2017）で、Orchard Linux/Omarchy Aが普通に動かせるようになりました。つまりLinuxがネイティブに動いているってこと。 意味のわからない人向け説明：iPhoneとかiPadがさ、WindowsとかMacみたいに標準的なワークステーション/サーバ機能を持ったパソコンみたく動かせるってこと。iOSやiPadOS以外で動くってこと。 つまりね、こないだ作った、マンガミーヤにインスパイアな漫画読むソフトがあったじゃないすか。地味にバージョンアップを重ねて、今やKindleにも対応してるんで…",
     "hatenaDate": "2026-12-27T22:57:39Z",
     "users": [],
     "firstSeenAt": "2026-12-28T11:00:19.784876+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -814,21 +828,21 @@
     "hatenaDate": "2026-12-28T00:17:52Z",
     "users": [],
     "firstSeenAt": "2026-12-28T10:42:13.496684+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
     "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 297,
+    "count": 299,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/series/nishida/2168417.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2168/417/m01.jpg",
     "description": "日本でもパートナー拡大の発表のほか、12月23日から27日まで、東京・六本木でポップアップイベントを開催した。 Museの認知拡大を目指したイベントだが、公式キャラクター「Jolly」グッズの人気もあってか、来場者は想定以上に多いようだ。 本連載ではMuseを何度か取り上げてきたが、日本でもマスのものになりそうな印象を受ける。 MetaのパーソナルAI「Muse」日本上陸 iPhone Duoと相性抜群な次の”競争軸” では、なぜMuseは「個人向けのAIエージェント」としてここまで急速に利用者数を伸ばすことができたのだろうか? Museの急成長は、来年に向け、IT業界全体にどのような影響を…",
     "hatenaDate": "2026-12-27T23:54:58Z",
     "users": [],
     "firstSeenAt": "2026-12-28T10:15:26.581142+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -902,7 +916,7 @@
     "hatenaDate": "2026-12-27T17:54:38Z",
     "users": [],
     "firstSeenAt": "2026-12-28T10:00:18.258441+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -930,7 +944,7 @@
     "hatenaDate": "2026-12-27T22:26:50Z",
     "users": [],
     "firstSeenAt": "2026-12-28T10:00:18.258441+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -975,7 +989,7 @@
     "hatenaDate": "2026-12-26T16:44:59Z",
     "users": [],
     "firstSeenAt": "2026-12-28T07:30:26.211370+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -989,7 +1003,7 @@
     "hatenaDate": "2026-12-27T10:02:57Z",
     "users": [],
     "firstSeenAt": "2026-12-28T07:00:17.831617+09:00",
-    "lastSeenAt": "2026-12-28T22:00:19.480980+09:00",
+    "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4370,20 +4384,6 @@
     "users": [],
     "firstSeenAt": "2026-12-24T18:00:16.373040+09:00",
     "lastSeenAt": "2026-12-24T23:15:16.936733+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
-    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-    "domain": "www.itmedia.co.jp",
-    "count": 4,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/24/2000004373/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004373/10015872/2048",
-    "description": "中古のPCやスマートフォンの売買を手掛けるじゃんぱらは12月23日、Webサイト制作委託先の開発環境を経由してじゃんぱらのサーバが不正アクセスを受け、会員情報と過去の取引情報の一部など計約78万件が漏えいしたと発表した。 対象の会員情報は69万642件で、氏名、住所、メールアドレス、ハッシュ化パスワードが漏えいした。買取会員は生年月日、職業なども含む。15日に全会員のパスワードを無効化し、変更を必須にした。 また、2002年10月～17年3月までに無料査定を利用した顧客7万2969件の氏名、メールアドレス、電話番号も漏えいした。 同期間に「おまかせ宅配買取」を申し込んだ顧客3304件は住所、…",
-    "hatenaDate": "2026-12-24T04:06:27Z",
-    "users": [],
-    "firstSeenAt": "2026-12-24T17:48:26.013616+09:00",
-    "lastSeenAt": "2026-12-24T18:15:11.945065+09:00",
     "descriptionSource": "body"
   }
 ]
