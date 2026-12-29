@@ -1,16 +1,30 @@
 [
   {
+    "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+    "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+    "domain": "zenn.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/izm/articles/c3be71d879f65e",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--iAovl_S4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2594%259F%25E6%2588%2590AI%25E3%2581%258C%25E7%2599%25BA%25E5%25B1%2595%25E3%2581%2597%25E3%2581%259F%25E7%258F%25BE%25E5%259C%25A8%25E3%2581%25AB5%25E5%25B9%25B4%25E5%2589%258D%25E3%2581%25AE%25E8%2587%25AA%25E5%2588%2586%25E3%2581%258C%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2597%25E3%2581%2597%25E3%2581%259F%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AB%25E6%2595%2599%25E3%2581%2588%25E3%2581%259F%25E3%2581%2584%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:izm%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI1NWJlMjU1YWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大体変わらないんだけど、大事なのはその部下は3人あわせて月10万円で雇える上に、領域によっては自分より賢いって感じです。すごいね…人件費のデフレですね。 そうなると、どうコードを書くかっていうことに対してあまり頑張って考えなくてもよくなりそうだよね （後述します…",
+    "hatenaDate": "2026-12-29T12:47:13Z",
+    "users": [],
+    "firstSeenAt": "2026-12-30T01:45:18.441833+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "Unauthorized exfiltration from a testing environment",
     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "domain": "blog.google",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "screenshot": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
     "description": "Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security...",
     "hatenaDate": "2026-12-29T14:54:12Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:45:17.964862+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -18,14 +32,14 @@
     "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
     "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
     "domain": "gigazine.net",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261229-tools-for-a-golden-library/",
     "screenshot": "https://i.gzn.jp/img/2026/12/29/tools-for-a-golden-library/00.jpg",
     "description": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラ...",
     "hatenaDate": "2026-12-29T09:18:36Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:45:17.964862+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -33,14 +47,14 @@
     "title": "GitHub - Raphire/Win11Debloat: A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for bot",
     "url": "https://github.com/raphire/win11debloat",
     "domain": "github.com",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/raphire/win11debloat",
     "screenshot": "https://repository-images.githubusercontent.com/307843105/73d2a8af-40d3-4fce-b9a3-3cfd1a24112a",
     "description": "Win11Debloat is a lightweight, easy to use PowerShell script that allows you to quickly declutter and customize your Windows experience. It can remove pre-installed bloatware apps, disable telemetry, remove intrusive interface elements and much more. No need to painstakingly go through all the se...",
     "hatenaDate": "2026-05-05T04:24:06Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:30:20.781410+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -55,21 +69,21 @@
     "hatenaDate": "2026-12-29T13:40:46Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:15:20.857958+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "MacもXcodeも不要、スマホでiPhoneアプリを試作・テスト　ChatGPT Codex CloudがiOSプレビュー対応 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/29/6196.html",
     "domain": "www.techno-edge.net",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/29/6196.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/37523.jpg",
     "description": "OpenAIが、クラウドAI支援開発環境「Codex Cloud」に、iPhone・iPadアプリをその場で操作して試せるライブプレビューを追加しました。 作りたいアプリを言葉で説明すると、チャットの横に動くプレビューが現れ、触って確かめながら修正を指示できます。 Xcodeのセットアップは不要。iPhoneだけでもiPhoneアプリを試作してテストできるようになりました。 Ulanzi AU05 Vibekey AI音声入力キーボード 左手デバイス マイク内蔵 【長押しで話すだけ文字入力・多機能ダイヤル搭載】 | パソコン用キーボード 片手キーボード マクロ 3物理キー＋ダイヤル搭載 専用…",
     "hatenaDate": "2026-12-29T03:04:51Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:00:22.302809+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -83,7 +97,7 @@
     "hatenaDate": "2026-12-28T01:06:30Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:00:22.302809+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -97,7 +111,7 @@
     "hatenaDate": "2026-12-29T07:36:18Z",
     "users": [],
     "firstSeenAt": "2026-12-29T23:45:19.161487+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,7 +125,7 @@
     "hatenaDate": "2026-12-29T09:20:39Z",
     "users": [],
     "firstSeenAt": "2026-12-29T23:30:26.174025+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -125,7 +139,7 @@
     "hatenaDate": "2026-12-29T09:31:36Z",
     "users": [],
     "firstSeenAt": "2026-12-29T22:30:30.352332+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -146,14 +160,14 @@
     "title": "pstackを導入するとClaude Codeのワークフローはどう変わるのか",
     "url": "https://blog.lai.so/pstack/",
     "domain": "blog.lai.so",
-    "count": 54,
+    "count": 57,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.lai.so/pstack/",
     "screenshot": "https://storage.ghost.io/c/56/fe/56fe3d7d-496d-4589-b45d-1a480143aeda/content/images/2026/12/ChatGPT-Image-Dec-26--2026--06_41_58-PM.png",
     "description": "最近、筆者の周りでpstack（Poteto Mode）を使う人が増えてきました。Matt Pocockのスキル集やSuperpowersも、複数の開発タスクをこなすためのプロンプト集です。今回はpstackを取り上げ、スキルの中で実際に何が起きているのかを調べてみました。 プロンプトとプログラムの内訳を知るために、3つのスキル集の中身を調べ、指示や参照用のMarkdownファイル、補助スクリプト、テストなどに分けて行数を集計してみました。 ※pstackだけ突出して行数が多いのですが、その約83%は、形式検証の結果を状態遷移図などに可視化するStatechartというスキルに関連するファイ…",
     "hatenaDate": "2026-12-26T12:09:25Z",
     "users": [],
     "firstSeenAt": "2026-12-29T22:15:35.410726+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -162,14 +176,14 @@
     "title": "大チェッカーのサービス停止の報告と閲覧専用でのサービス再開のおしらせ - はてラボ 開発者ブログ",
     "url": "https://labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce",
     "domain": "labo.hatenastaff.com",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/labo.hatenastaff.com/entry/2026/12/daichkr-maintainance-announce",
     "screenshot": "https://ogimage.blog.st-hatena.com/12921228815717857932/14729835035362198066/1798524238",
     "description": "ラボサービス「大チェッカー」について、サービストップでお知らせしていたとおり、12/10よりシステムメンテナンスのためにサービスを停止しておりました。また、12/8の日中にも同様のシステムメンテナンスのために停止していました。 これらのメンテナンスは大チェッカーを安全に提供するための予防的な処置であり、大チェッカーに実際の侵害や漏洩が発生していた事実は確認されていません。 先ほど 12/29 15:00 をもって、大チェッカーのサービス内容のうち閲覧機能のみを再開しました。購読していたフィードを確認したりOPMLエクスポート機能によりエクスポートすることは可能ですが、閲覧以外の機能は引き続き…",
     "hatenaDate": "2026-12-29T10:26:44Z",
     "users": [],
     "firstSeenAt": "2026-12-29T22:15:35.410726+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -183,7 +197,7 @@
     "hatenaDate": "2026-12-29T06:13:42Z",
     "users": [],
     "firstSeenAt": "2026-12-29T21:15:16.778323+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -198,7 +212,7 @@
     "hatenaDate": "2026-12-29T00:03:27Z",
     "users": [],
     "firstSeenAt": "2026-12-29T21:00:24.029840+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -256,7 +270,7 @@
     "hatenaDate": "2026-12-29T04:29:56Z",
     "users": [],
     "firstSeenAt": "2026-12-29T19:00:27.459988+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -265,14 +279,14 @@
     "title": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
     "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
     "domain": "www.itmedia.co.jp",
-    "count": 62,
+    "count": 63,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
     "screenshot": "https://image.itmedia.co.jp/pcuser/articles/2612/29/cover_news027.jpg",
     "description": "2026年のアキバ（前編）（1/4 ページ） 1年を通して最も値上がりが激しかったのは、間違いなくグラフィックスカードだ。年明けからしばらくは60万円以下のモデルも見られたGeForce RTX 5090カードは、年の瀬には最安クラスが120万円切りで、高級モデルは150万円を超えるようになった。 RTX 5090カードは60万円前後から「120万円でも安い方」へ――値上がりが続くグラフィックスカード RTX 5060 Ti（16GB）搭載カードも、8万円台前半から選べた状況から一転し、15万円切りで安いといわれる状況になっている。 11月13日に同店で撮影。100万円切りのRTX 5090…",
     "hatenaDate": "2026-12-29T06:17:23Z",
     "users": [],
     "firstSeenAt": "2026-12-29T19:00:27.459988+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -302,7 +316,7 @@
     "hatenaDate": "2026-12-29T05:01:47Z",
     "users": [],
     "firstSeenAt": "2026-12-29T18:15:18.153173+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -316,7 +330,7 @@
     "hatenaDate": "2026-12-29T07:30:29Z",
     "users": [],
     "firstSeenAt": "2026-12-29T18:00:22.466644+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -330,7 +344,7 @@
     "hatenaDate": "2026-12-05T15:43:10Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:45:16.681035+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -344,7 +358,7 @@
     "hatenaDate": "2026-12-29T03:34:12Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:30:19.345992+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -358,7 +372,7 @@
     "hatenaDate": "2026-12-29T05:17:47Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:30:19.345992+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -367,14 +381,14 @@
     "title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
     "url": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
     "domain": "nyaruru.hatenablog.com",
-    "count": 134,
+    "count": 135,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nyaruru.hatenablog.com/entry/2026/12/28/181923",
     "screenshot": "https://ogimage.blog.st-hatena.com/12704591929890835234/14729835035362127178/1798462238",
     "description": "自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも ... という気持ちのができてしまった。 ATOK から mozc ベースのオレオレに切り替えてみた。mozc のできが良すぎる。 あとは予測変換と打ち間違えの対応か。これが積まれればもう困ることなさそう。快適で辛い。 もう完全に期待値を満たした IME ができてしまい辛い。部分変換も自分の期待通りの挙動になった。 推論エンジンの高速化と打ち間違い周りを改善。変換の選択も自分が望む方式にしたので、自分だけが使いやすい IME ができてしまった。 さようなら ATOK 今まで長い間ありがとう。…",
     "hatenaDate": "2026-12-29T06:40:17Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:15:17.795455+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -418,21 +432,21 @@
     "hatenaDate": "2026-12-29T01:46:16Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:00:24.274466+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "mise がすごい進化していた",
     "url": "https://tellme.tokyo/post/2026/12/28/mise-evolution/",
     "domain": "tellme.tokyo",
-    "count": 105,
+    "count": 106,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tellme.tokyo/post/2026/12/28/mise-evolution/",
     "screenshot": "https://tellme.tokyo/og.png",
     "description": "top 5 software releases this year: 1. mise bootstrap (replace ansible, homebrew, setup scripts) 2. mise dot (replace chezmoi/stow) 3. mise x --flake (replace nix) 4. mise deps upgrade (replace renovate/dependabot) 5. arbitre (replace actionlint/zizmor/act) 5つ目の arbitre は別のツールで、残りの4つは全部 mise の機能。それぞ…",
     "hatenaDate": "2026-12-29T05:27:10Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:00:24.274466+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -476,7 +490,7 @@
     "hatenaDate": "2026-12-28T21:17:24Z",
     "users": [],
     "firstSeenAt": "2026-12-29T16:30:32.345041+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -485,14 +499,14 @@
     "title": "AI駆動開発を行うためのタスク管理方針",
     "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
     "domain": "zenn.dev",
-    "count": 34,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/matsunaopen/articles/ai-agent-task-management",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--MVD3gyCe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2582%2592%25E8%25A1%258C%25E3%2581%2586%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E3%2582%25BF%25E3%2582%25B9%25E3%2582%25AF%25E7%25AE%25A1%25E7%2590%2586%25E6%2596%25B9%25E9%2587%259D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:MatsuNaoPen%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyYWM3ZmI2YjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AIコーディングエージェントのセッションを複数立ち上げれば、別々のタスクを並行して進められます。個人で進めている3Dモデルの開発でも、Claude Codeのセッションを複数開き、あるいは別のAIエージェントを立ち上げて、次の作業を同時に任せています。 ところがセッションが増えると、どのタスクが今動いていて、どれとどれが同じファイルを触るのかを人の頭で追い切れなくなります。要件だけを書いたissueを渡しても、AIはほかのセッションが何を変えているのかを知りません。 AIに並行してタスクを任せるには、要件に加えて触る範囲と依存をissueに書き、4つの状態で管理する必要があります。着手の順番…",
     "hatenaDate": "2026-12-28T22:06:59Z",
     "users": [],
     "firstSeenAt": "2026-12-29T16:30:32.345041+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body"
   },
   {
@@ -541,14 +555,14 @@
     "title": "転職をしました｜chihiroxx",
     "url": "https://sizu.me/chihiroxx/posts/798dnhadk4fb",
     "domain": "sizu.me",
-    "count": 88,
+    "count": 89,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/sizu.me/chihiroxx/posts/798dnhadk4fb",
     "screenshot": "https://sizu.me/api/og-image/86a5e3286fa6?avatarUrl=https%3A%2F%2Fr2.sizu.me%2Fusers%2F12957%2Favatar.jpeg%3Fv%3D1704285584940&theme=user&username=chihiroxx",
     "description": "一方で、リファラルで声をかけてくださった方やエージェントさんのサポートなど、人の温かさを感じたところもありました。お気遣いをしていただいたみなさん、本当にありがとうございました。 前職では実質的に通勤圏内に住んでいる必要があったので、長野に転居する前月に退職しました。 退職のタイミングよりも前に次の職を決めたかったのですが、賃貸の更新タイミングもあり、残念ながら間に合わず・・・ あまり転職市場の状況を知らずに転職活動を始めましたが、どうやら自分の知らないうちにエンジニアの転職市場に氷河期が来ていたようです。 AIの影響なのかどうかはわかりませんが、少なくとも自分が前回転職活動をしたときとは随…",
     "hatenaDate": "2026-12-29T04:19:00Z",
     "users": [],
     "firstSeenAt": "2026-12-29T14:45:19.106370+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -564,7 +578,7 @@
     "hatenaDate": "2026-12-28T23:57:59Z",
     "users": [],
     "firstSeenAt": "2026-12-29T14:15:35.973673+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -615,14 +629,14 @@
     "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
     "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
     "domain": "www.itmedia.co.jp",
-    "count": 208,
+    "count": 209,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/29/2000004472/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/29/2000004472/10016189/2048",
     "description": "米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社は公式サポートページで経緯を説明し、収集したデータの削除を進めていると発表した。 発端は、12月27日に中国のソフトウェア開発者「Wild Variable」（Xアカウント名は@WildVariable01）が公開した調査結果だ。Wild VariableがWindows版の「Claude…",
     "hatenaDate": "2026-12-29T03:07:07Z",
     "users": [],
     "firstSeenAt": "2026-12-29T12:41:13.824019+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -796,7 +810,7 @@
     "hatenaDate": "2026-12-28T05:58:10Z",
     "users": [],
     "firstSeenAt": "2026-12-29T08:45:16.006310+09:00",
-    "lastSeenAt": "2026-12-30T01:30:20.830106+09:00",
+    "lastSeenAt": "2026-12-30T01:45:18.441833+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -4377,19 +4391,5 @@
     "lastSeenAt": "2026-12-25T18:30:17.824172+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
-  },
-  {
-    "title": "ニトリ、半固体モバイルバッテリー3タイプ発売。5000mAhで1990円から　ガジェットの新シリーズ「life+one」第1弾",
-    "url": "https://internet.watch.impress.co.jp/docs/news/2167808.html",
-    "domain": "internet.watch.impress.co.jp",
-    "count": 12,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/news/2167808.html",
-    "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2167/808/01.png",
-    "description": "株式会社ニトリは12月24日、ガジェットの新シリーズ「life+one」の展開を開始した。シリーズ第1弾は、燃えにくい半固体電池を採用したモバイルバッテリー3種類とケーブル、チャージャーを発売する。全国のニトリ店舗およびニトリネットで購入可能。 モバイルバッテリー3タイプは、全て半固体電池を採用している。電池の中で電気を運ぶ電解質をゲル状にしたもので、一般的なリチウムイオン電池に比べて過熱や発火といったトラブルを起こしにくい性質を持つ。製品の主な特徴は以下の通り。 3タイプの中でも基本的なスタンダードモデルで、販売価格は1990円。容量は5000mAh。USB Type-Cポート×1、USB…",
-    "hatenaDate": "2026-12-24T23:06:52Z",
-    "users": [],
-    "firstSeenAt": "2026-12-25T12:30:17.744889+09:00",
-    "lastSeenAt": "2026-12-25T14:15:17.749683+09:00",
-    "descriptionSource": "body"
   }
 ]
