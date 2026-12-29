@@ -3,14 +3,14 @@
     "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
     "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
     "domain": "zenn.dev",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/bpf/articles/85034f5e11c30e",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--jPAHxNdP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RTX%25203060%252012GB%2520%25E3%2581%25AE%2520Muse%2520Glimmer%25201.5%252030B%25EF%25BC%259A%25E5%2585%25AC%25E5%25BC%258FGGUF%25E3%2581%25A7%25E7%25B4%258421%25E5%2588%2586%25E5%258D%258A%25E3%2581%25AE%25E8%25BF%2594%25E4%25BA%258B%25E3%2581%258C%252C%25202b...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BpF_BitespotFactor...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRmNGFlZjkzZmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく, 毎回すべての重みを使う作りなので, VRAM に載りきるかどうかが速さに直結します. 公式の GGUF は 4bit で 14.61 GiB. 12GB には載りません. そこで, 次の版を比べました. 2bit（IQ2_XS）: 10.23 GiB. 研究グループ ISTA-DASLab が, 部品ごとに細かさを変えて小さくした版. 平均 2.50bit（単語の表を除く） 3bit（IQ3_XXS）: 11.76 Gi…",
     "hatenaDate": "2026-12-29T06:20:10Z",
     "users": [],
     "firstSeenAt": "2026-12-30T02:15:17.729333+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,21 +24,21 @@
     "hatenaDate": "2026-12-29T12:47:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T01:45:18.441833+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Unauthorized exfiltration from a testing environment",
     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "domain": "blog.google",
-    "count": 11,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "screenshot": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
     "description": "Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security...",
     "hatenaDate": "2026-12-29T14:54:12Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:45:17.964862+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -46,16 +46,16 @@
     "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
     "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
     "domain": "gigazine.net",
-    "count": 9,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261229-tools-for-a-golden-library/",
     "screenshot": "https://i.gzn.jp/img/2026/12/29/tools-for-a-golden-library/00.jpg",
     "description": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラ...",
     "hatenaDate": "2026-12-29T09:18:36Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:45:17.964862+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
+    "bodyTries": 4
   },
   {
     "title": "GitHub - Raphire/Win11Debloat: A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for bot",
@@ -68,7 +68,7 @@
     "hatenaDate": "2026-05-05T04:24:06Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:30:20.781410+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -83,7 +83,7 @@
     "hatenaDate": "2026-12-29T13:40:46Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:15:20.857958+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -97,7 +97,7 @@
     "hatenaDate": "2026-12-29T03:04:51Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:00:22.302809+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,21 +111,21 @@
     "hatenaDate": "2026-12-28T01:06:30Z",
     "users": [],
     "firstSeenAt": "2026-12-30T00:00:22.302809+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "2026年のLinuxを振り返る | gihyo.jp",
     "url": "https://gihyo.jp/article/2026/12/daily-linux-261229",
     "domain": "gihyo.jp",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gihyo.jp/article/2026/12/daily-linux-261229",
     "screenshot": "https://gihyo.jp/assets/images/ICON/2022/1897_linux_daily_new.png",
     "description": "「個人的に注目しているのが、Linux/オープンソース開発におけるAIの統合だ。先日、Firefoxの新CEOがFirefoxへのAI機能実装を宣言したところ、少なくない数のユーザから強い批判を受けたことは記憶に新しいが、おそらくLinuxカーネルやディストリビューションにおいても今後、同様のトピックが議論される機会が増えることが予想されるだけに、動向を注視していきたい」 2025年のLinux界隈をまとめた記事の最後をこう締めくくってから1年が経過した。2026年はあらゆるシーンでAIが広く深く普及した1年となったが、Linuxカーネル開発もその例に漏れない。AIはLinuxやオープンソー…",
     "hatenaDate": "2026-12-29T07:36:18Z",
     "users": [],
     "firstSeenAt": "2026-12-29T23:45:19.161487+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -139,7 +139,7 @@
     "hatenaDate": "2026-12-29T09:20:39Z",
     "users": [],
     "firstSeenAt": "2026-12-29T23:30:26.174025+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -153,7 +153,7 @@
     "hatenaDate": "2026-12-29T09:31:36Z",
     "users": [],
     "firstSeenAt": "2026-12-29T22:30:30.352332+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -174,14 +174,14 @@
     "title": "pstackを導入するとClaude Codeのワークフローはどう変わるのか",
     "url": "https://blog.lai.so/pstack/",
     "domain": "blog.lai.so",
-    "count": 65,
+    "count": 68,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.lai.so/pstack/",
     "screenshot": "https://storage.ghost.io/c/56/fe/56fe3d7d-496d-4589-b45d-1a480143aeda/content/images/2026/12/ChatGPT-Image-Dec-26--2026--06_41_58-PM.png",
     "description": "最近、筆者の周りでpstack（Poteto Mode）を使う人が増えてきました。Matt Pocockのスキル集やSuperpowersも、複数の開発タスクをこなすためのプロンプト集です。今回はpstackを取り上げ、スキルの中で実際に何が起きているのかを調べてみました。 プロンプトとプログラムの内訳を知るために、3つのスキル集の中身を調べ、指示や参照用のMarkdownファイル、補助スクリプト、テストなどに分けて行数を集計してみました。 ※pstackだけ突出して行数が多いのですが、その約83%は、形式検証の結果を状態遷移図などに可視化するStatechartというスキルに関連するファイ…",
     "hatenaDate": "2026-12-26T12:09:25Z",
     "users": [],
     "firstSeenAt": "2026-12-29T22:15:35.410726+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -197,21 +197,21 @@
     "hatenaDate": "2026-12-29T10:26:44Z",
     "users": [],
     "firstSeenAt": "2026-12-29T22:15:35.410726+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
     "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
     "domain": "gigazine.net",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261229-codex-iphone-app/",
     "screenshot": "https://i.gzn.jp/img/2026/12/29/codex-iphone-app/00.png",
     "description": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right a...",
     "hatenaDate": "2026-12-29T06:13:42Z",
     "users": [],
     "firstSeenAt": "2026-12-29T21:15:16.778323+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -226,7 +226,7 @@
     "hatenaDate": "2026-12-29T00:03:27Z",
     "users": [],
     "firstSeenAt": "2026-12-29T21:00:24.029840+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -277,14 +277,14 @@
     "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
     "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
     "domain": "zenn.dev",
-    "count": 37,
+    "count": 38,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/myatti/articles/155b888b556ff0",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--qJ3Mb15W--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%2520WAF%25E3%2581%25AE%25E5%259B%25BD%25E5%25A4%2596%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E3%2581%258B%25E3%2582%2589%25E6%25A4%259C%25E7%25B4%25A2%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25B3%25E3%2581%25AE%25E3%2582%25AF%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25BC%25E3%2582%2592Bot%2520Control%25E3%2581%25A7%25E9%2599%25A4%25E5%25A4%2596%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25BF%25E3%2582%2583%25E3%2581%25A3%25E3%2581%25A1%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE0ZGJmNGM4ZjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "2026年の秋は、サイバー攻撃による個人情報の漏えいが相次ぎ、対応に追われた企業も多かったと思います。JPCERT/CCも10月に注意喚起を出し、対策の1つとして次の項目を挙げています。 出典：直近で相次いでいる国内組織における不正アクセスに関する注意喚起（JPCERT/CC） ユーザーが日本国内に限られるサイトなら、国外からのアクセスをブロックして、不正なリクエストの絶対数を減らすのが1つの方法です。 ただ、Googlebotなどの検索エンジンのクローラーは国外から来ることが多いので、一緒にブロックされ、サイトが検索結果に出なくなることがあります。 AWS re:Postにも、インド以外か…",
     "hatenaDate": "2026-12-29T04:29:56Z",
     "users": [],
     "firstSeenAt": "2026-12-29T19:00:27.459988+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -293,14 +293,14 @@
     "title": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
     "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
     "domain": "www.itmedia.co.jp",
-    "count": 65,
+    "count": 66,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
     "screenshot": "https://image.itmedia.co.jp/pcuser/articles/2612/29/cover_news027.jpg",
     "description": "2026年のアキバ（前編）（1/4 ページ） 1年を通して最も値上がりが激しかったのは、間違いなくグラフィックスカードだ。年明けからしばらくは60万円以下のモデルも見られたGeForce RTX 5090カードは、年の瀬には最安クラスが120万円切りで、高級モデルは150万円を超えるようになった。 RTX 5090カードは60万円前後から「120万円でも安い方」へ――値上がりが続くグラフィックスカード RTX 5060 Ti（16GB）搭載カードも、8万円台前半から選べた状況から一転し、15万円切りで安いといわれる状況になっている。 11月13日に同店で撮影。100万円切りのRTX 5090…",
     "hatenaDate": "2026-12-29T06:17:23Z",
     "users": [],
     "firstSeenAt": "2026-12-29T19:00:27.459988+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -330,7 +330,7 @@
     "hatenaDate": "2026-12-29T05:01:47Z",
     "users": [],
     "firstSeenAt": "2026-12-29T18:15:18.153173+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -344,7 +344,7 @@
     "hatenaDate": "2026-12-29T07:30:29Z",
     "users": [],
     "firstSeenAt": "2026-12-29T18:00:22.466644+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -358,7 +358,7 @@
     "hatenaDate": "2026-12-05T15:43:10Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:45:16.681035+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -372,7 +372,7 @@
     "hatenaDate": "2026-12-29T03:34:12Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:30:19.345992+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -386,7 +386,7 @@
     "hatenaDate": "2026-12-29T05:17:47Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:30:19.345992+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -402,7 +402,7 @@
     "hatenaDate": "2026-12-29T06:40:17Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:15:17.795455+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -446,7 +446,7 @@
     "hatenaDate": "2026-12-29T01:46:16Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:00:24.274466+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -460,7 +460,7 @@
     "hatenaDate": "2026-12-29T05:27:10Z",
     "users": [],
     "firstSeenAt": "2026-12-29T17:00:24.274466+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -497,14 +497,14 @@
     "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した - Qiita",
     "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
     "domain": "qiita.com",
-    "count": 63,
+    "count": 64,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/poruruba/items/8c5c90881d557707a49f",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMjYxODI2JTJGcHJvZmlsZS1pbWFnZXMlMkYxNTMxOTE1NDc0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1kOGZlMGIzODZkNThiOTVkZTA3ODhjZjIyMzVhMTEzMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Db913e6e6edbf289883892a21349680a2?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JUFFJTlGJUU1JTlDJUE4JUUzJTgxJUFFJUU2JTk3JUE1JUU2JTlDJUFDJUUzJTgxJUFFJUU3JTk0JUJBJUUzJTgyJTkyJUU4JUJCJThBJUUzJTgxJUE3JUU4JUI1JUIwJUUzJTgyJThDJUUzJTgyJThCJUUzJTgzJTk2JUUzJTgzJUE5JUUzJTgyJUE2JUUzJTgyJUI2JUUzJTgyJUIyJUUzJTgzJUJDJUUzJTgzJUEwJUUzJTgyJTkyQ2xhdWRlJTIwQ29kZSVFMyU4MSVBOCVFNCVCQyU5QSVFOCVBOSVCMSVFMyU4MSU5NyVFMyU4MSVBQSVFMyU4MSU4QyVFMyU4MiU4OSVFNiU5NCVCOSVFOSU4MCVBMCVFMyU4MSU5NyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTkxZGZiODBmZWRhMDQ4ODJiM2I5NzM2ZDUxNjk2ODAw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBwb3J1cnViYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWMxZTc1NGQ3MjYzNTA5YmQ2NWJmMWQwNjE3ZTRjNjNj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1f3e27d912e44bad15eb4daaed05f9c6",
     "description": "そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい） このひな型を元に、好きな場所の町を走れるドライブゲームに改造しました。改造は、AIコーディングツールの Claude Code に日本語でお願いしながら進めています。 元にしたのは github30/fable52-gta6 です。大阪の町を舞台にした、TypeScript + Vite 製のゲームです。作者の方に確認したところ、MIT License を付けていただきました。ありがとうございます。 GitHub Pages で公開しているので、ブラウザで開くだけで遊べます。地図は…",
     "hatenaDate": "2026-12-28T21:17:24Z",
     "users": [],
     "firstSeenAt": "2026-12-29T16:30:32.345041+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -520,7 +520,7 @@
     "hatenaDate": "2026-12-28T22:06:59Z",
     "users": [],
     "firstSeenAt": "2026-12-29T16:30:32.345041+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body"
   },
   {
@@ -576,7 +576,7 @@
     "hatenaDate": "2026-12-29T04:19:00Z",
     "users": [],
     "firstSeenAt": "2026-12-29T14:45:19.106370+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -592,7 +592,7 @@
     "hatenaDate": "2026-12-28T23:57:59Z",
     "users": [],
     "firstSeenAt": "2026-12-29T14:15:35.973673+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -650,7 +650,7 @@
     "hatenaDate": "2026-12-29T03:07:07Z",
     "users": [],
     "firstSeenAt": "2026-12-29T12:41:13.824019+09:00",
-    "lastSeenAt": "2026-12-30T03:00:22.246445+09:00",
+    "lastSeenAt": "2026-12-30T03:15:20.255380+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
