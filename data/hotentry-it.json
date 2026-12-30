@@ -1,16 +1,31 @@
 [
   {
+    "title": "NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU",
+    "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
+    "domain": "wccftech.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
+    "screenshot": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPUCC-Feature.jpg",
+    "description": "NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU The open-source gpucc project harnesses NVIDIA's CUDA cores to accelerate C code compilation, achieving up to 61x faster compilation than a conventional CPU-based compile...",
+    "hatenaDate": "2026-12-30T07:44:54Z",
+    "users": [],
+    "firstSeenAt": "2026-12-30T20:15:19.155766+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
     "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性　報告当日に修正",
     "url": "https://japan.cnet.com/article/35257133/",
     "domain": "japan.cnet.com",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35257133/",
     "screenshot": "https://japan.cnet.com/storage/2026/12/29/6df35ed009c62656f9499e22ac753828/large.jpg",
     "description": "オーストリアのウィーン工科大学は12月27日、同大学の学生2人が米SpaceXの衛星通信サービス「Starlink」の利用者向けアンテナ端末に触れず、その制御を完全に奪える脆弱性を発見したと発表した。脆弱性は2026年3月にStarlink側へ報告され、同じ日に修正されたという。 Starlinkのアンテナ端末と研究に取り組んだ学生2人（画像：CySec TU Wien） 対象は利用者が屋根などに設置するアンテナ端末だ。従来の攻撃には機器に直接触れる必要があったが、今回は端末が接続されているローカルネットワークにアクセスできれば、端末に触れずに制御を奪えたという。2人はこの研究成果を27日に…",
     "hatenaDate": "2026-12-29T23:48:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:00:21.774635+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,7 +39,7 @@
     "hatenaDate": "2026-12-30T01:39:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:45:13.369353+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -38,7 +53,7 @@
     "hatenaDate": "2026-12-30T08:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:30:17.615748+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +67,7 @@
     "hatenaDate": "2026-12-27T08:16:50Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:15:17.801964+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -67,7 +82,7 @@
     "hatenaDate": "2026-12-29T09:50:43Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:00:20.882395+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -81,7 +96,7 @@
     "hatenaDate": "2026-12-29T13:46:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:30:19.423878+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -95,35 +110,35 @@
     "hatenaDate": "2026-12-30T00:20:19Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "振る舞いを保証するテストツールの比較",
     "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
     "domain": "zenn.dev",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/muit_techblog/articles/82dab5bd68875c",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--yvm6ZaTk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258C%25AF%25E3%2582%258B%25E8%2588%259E%25E3%2581%2584%25E3%2582%2592%25E4%25BF%259D%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258B%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AE%25E6%25AF%2594%25E8%25BC%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:shoudai%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIxZGYyYTRkNjIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E4%25B8%2589%25E8%258F%25B1UFJ%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25A1%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25AF%25E3%2583%258E%25E3%2583%25AD%25E3%2582%25B8%25E3%2583%25BC%25E3%2583%2586...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk1Y2EzMDlhY2IuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "三菱UFJインフォメーションテクノロジーテックブログPublicationへの投稿 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 テストの前提や期待する結果、テストパターンをコードから把握しやすい点が、Spockの魅力だと感じています。 ただ、Spock以外に同じ目的で使えるツールは、ほとんど触ったことがありませんでした。調べたところ、CucumberとConcordionが、仕様や条件、パターンを明確にするという点でSpockと同じ用途のツールだと分かりました。 テストを書いたプロジェクトで使用したJavaとGradleの…",
     "hatenaDate": "2026-12-30T03:00:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..",
     "url": "https://anond.hatelabo.jp/20261230144428",
     "domain": "anond.hatelabo.jp",
-    "count": 23,
+    "count": 24,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261230144428",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "アルファベット（カップ容量）と数字（アンダーバスト）による、精密な二次元マトリクスだ。 わずか5cm刻みのアンダーと数センチ刻みのトップの差で人類の胸囲を極限まで細分化して受け止めようとするアパレル界の狂気じみたエンジニアリングがそこにある。 人類の半分を占める男という生き物の体型を、たった3段階の雑な一次元で処理している。 たとえば、Mを着ると肩幅がキツくてつっぱり、腕を上げた瞬間に背中の縫い目が悲鳴を上げる。 仕方がないのでLを手に取ると、今度は急に着丈が長くなりすぎて、まるで親戚のおじさんからのお下がりを着ているようなシルエットになる。袖も余る。 肩幅はL、着丈はM、袖丈はSみたいな人…",
     "hatenaDate": "2026-12-30T05:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -137,7 +152,7 @@
     "hatenaDate": "2026-12-30T05:21:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:45:17.602719+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -151,7 +166,7 @@
     "hatenaDate": "2026-12-29T22:53:44Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -165,7 +180,7 @@
     "hatenaDate": "2026-12-26T06:44:52Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -179,21 +194,21 @@
     "hatenaDate": "2026-12-29T09:16:21Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:30:16.767155+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "FFT のアルゴリズムを数学的に改善した話",
     "url": "https://zenn.dev/genf740/articles/ef51af57052140",
     "domain": "zenn.dev",
-    "count": 28,
+    "count": 29,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/genf740/articles/ef51af57052140",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--WEH9N0ys--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:FFT%2520%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25B4%25E3%2583%25AA%25E3%2582%25BA%25E3%2583%25A0%25E3%2582%2592%25E6%2595%25B0%25E5%25AD%25A6%25E7%259A%2584%25E3%2581%25AB%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gen740%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pNOGJfSGVlRHJhclh6YllqWnBrQjBWUVZtcExib3ZzRE42WEFoYjdVPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer & Feig (1993) の 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジトリ → https://g…",
     "hatenaDate": "2026-12-29T18:02:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -209,7 +224,7 @@
     "hatenaDate": "2026-12-29T21:16:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -252,21 +267,21 @@
     "hatenaDate": "2026-12-30T02:37:32Z",
     "users": [],
     "firstSeenAt": "2026-12-30T15:45:29.948578+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub - poteto/noodle: Orchestrate agents using skills",
     "url": "https://github.com/poteto/noodle",
     "domain": "github.com",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/poteto/noodle",
     "screenshot": "https://opengraph.githubassets.com/8a0f4c1966160c9f9fb9367f29f8a611bb9e121e3840a20b741d78948e507076/poteto/noodle",
     "description": "Skill-based agent orchestration. Built in Go. Install Noodle and set up this project. Follow the instructions at https://raw.githubusercontent.com/poteto/noodle/main/INSTALL.md Or follow the getting started guide to set up manually. Full documentation lives at noodle-run.github.io/noodle. pnpm buil…",
     "hatenaDate": "2026-04-01T19:04:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T15:15:26.678999+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -287,14 +302,14 @@
     "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
     "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "domain": "www.itmedia.co.jp",
-    "count": 172,
+    "count": 180,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004475/10016204/2048",
     "description": "（1/2 ページ） AIアニメの進化が止まらない。12月中旬、中国の動画サービス大手・快手（Kuaishou）が動画生成AI「Kling 4.5 Preview」を公開すると、Xには日本風のアニメ映像が次々に投稿された。米国のAIサービス「Higgsfield」が投稿したデモ映像には1万2000件の「いいね」が付き、「カメラワークがやばい」「AIアニメもここまで来たか」といった声が上がっている。 そのデモ映像で筆者が注目しているのは、動きのリズムだ。日本のアニメは、動き出す前に力をためる「タメ」や、絵の間隔を詰めて緩急をつける「ツメ」によって、限られた枚数の絵に独特のテンポを与えてきた。今回…",
     "hatenaDate": "2026-12-30T04:01:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:30:27.968461+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -331,14 +346,14 @@
     "title": "Critを導入したらコーディングAIへのフィードバックがとても楽になった",
     "url": "https://zenn.dev/tenkei/articles/5ba5c993dfb8d6",
     "domain": "zenn.dev",
-    "count": 34,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/tenkei/articles/5ba5c993dfb8d6",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--IQhtacmt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Crit%25E3%2582%2592%25E5%25B0%258E%25E5%2585%25A5%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0AI%25E3%2581%25B8%25E3%2581%25AE%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25BC%25E3%2583%2589%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2581%258C%25E3%2581%25A8%25E3%2581%25A6%25E3%2582%2582%25E6%25A5%25BD%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Takashi%2520Yoneyama%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjOGQ2ZDA5MjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "ざっくり言うと、AI が作ったコード差分や画面に対して、GitHub PR のようにコメントを付けられるツール です。 crit # 現在の Git 差分をレビュー crit http://localhost:3000 # 起動中のローカルアプリをレビュー crit landing.html # 静的 HTML をレビュー AI が作ったコードをいきなりマージするのではなく、ローカルでちゃんとレビューして、気になる行にコメントを付けて、AI に直してもらう。 Claude Code や Codex を使っていると、修正指示をチャットに書くことが多いと思います。 チャットだけだと、どの関数なの…",
     "hatenaDate": "2026-07-13T22:25:33Z",
     "users": [],
     "firstSeenAt": "2026-12-30T12:15:21.724075+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -366,7 +381,7 @@
     "hatenaDate": "2026-12-29T08:02:40Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:15:19.778312+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -374,14 +389,14 @@
     "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
     "url": "https://togetter.com/li/2791883",
     "domain": "togetter.com",
-    "count": 101,
+    "count": 102,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2791883",
     "screenshot": "https://s.tgstc.com/ogp3/26840cada59af2bb85d0a301a4552625-1200x630.jpeg",
     "description": "Adobe Illustrator 印刷会社 イラストレーター Photoshop AI 印刷業界 入稿 イラレ まあそんなことより、印刷会社としては Adobe Illustrator（アドビ イラストレーター）で制作されたデータを扱うことがほとんどなため、 「入稿データはAIで作ってますけど大丈夫ですか？」 という質問に、 「AIってイラレのことですよね？」 という確認が必要になったのが非常に面倒くさい(笑) Illustratorとは？アイコンから大判ポスターまで自由にデザイン ポスターやチラシ、販促POP、ロゴのデザイン、地図やグラフ、インフォグラフィックの作成ができるデザイン・レイ…",
     "hatenaDate": "2026-12-30T01:21:16Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:00:11.524796+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -397,7 +412,7 @@
     "hatenaDate": "2026-12-29T16:32:43Z",
     "users": [],
     "firstSeenAt": "2026-12-30T10:45:22.811413+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -455,7 +470,7 @@
     "hatenaDate": "2026-12-29T03:07:05Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:45:30.379733+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -464,28 +479,28 @@
     "title": "2026年 AIハーネスの学びをまとめてみた",
     "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
     "domain": "zenn.dev",
-    "count": 250,
+    "count": 252,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--lIV9GzWv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%2520AI%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AE%25E5%25AD%25A6%25E3%2581%25B3%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kamo%2520Tomoki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0Y0RMNG9mZXNjSXc0TVFoelYyVEN4a3phNkhpbHc5cVg0UkpYSXV3RUJRV0pvPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 https://code.claude.com/docs/ja/best-practices ただし公式ドキュメントによると、ガードレールとしては役立つものの、完全な防御とは考えないほうがよいそうです。 すると AI は、変数を消さずに、警告を隠すコメントを足して済ませることがあります。 // biome-ignore lint/correctness/noUnusedVariables: あとで使う const total = 0 lint を黙らせるコメントは追加できません。使っていない変数は削除してくださ…",
     "hatenaDate": "2026-12-29T21:06:24Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:30:19.521048+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
     "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
     "domain": "zenn.dev",
-    "count": 261,
+    "count": 264,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/tenkei/articles/f38419c42e18ab",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--ILDHX6R7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E5%2589%258D%25E6%258F%2590%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E3%2581%258C%25E8%25BE%259B%25E3%2581%2599%25E3%2581%258E%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E7%2594%259F%25E3%2581%258D%25E6%25AE%258B%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E8%2589%25B2%25E3%2580%2585%25E3%2581%25A8%25E5%25B7%25A5%25E5%25A4%25AB%25E3%2581%2597%25E3%2581%259F2026%25E5%25B9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Takashi%2520Yoneyama%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjOGQ2ZDA5MjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯のプランにも加入し、2つを併用していた。 が、まずはCodexのプランをやめた。秋頃に出たOpus5.5が賢すぎて、これ1本でやっていけそうだなと思った しかしClaude Proプランにも限界が来た。5時間制限…",
     "hatenaDate": "2026-12-29T11:59:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:15:17.983558+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -499,7 +514,7 @@
     "hatenaDate": "2026-12-29T21:20:30Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:00:15.492746+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -513,7 +528,7 @@
     "hatenaDate": "2026-12-29T22:57:22Z",
     "users": [],
     "firstSeenAt": "2026-12-30T08:45:25.257730+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -550,28 +565,28 @@
     "title": "24時間止まらないハーネスの始まりは2行の手順書｜おーたに",
     "url": "https://note.com/lirispp/n/n3459cb7298d4",
     "domain": "note.com",
-    "count": 159,
+    "count": 161,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/lirispp/n/n3459cb7298d4",
     "screenshot": "https://assets.st-note.com/production/uploads/images/357668456/rectangle_large_type_2_d2cd40dcf6cc0ca796ffbb84dbbce4d5.png?fit=bounds&quality=85&width=1280",
     "description": "Jotteoの開発を始めて３ヶ月ぐらいになります。開発環境はこの３ヶ月で、何もないところから24時間動き続けるハーネスに成長しました。成果物だけを見ると全てが揃っていたように見えますが、０から少しずつ、ただし急速に変化してきました。ハーネスは常に反省と改善のフィードバックループに依存します。つい先日の変更もすぐに陳腐化します。モデルの進化で構築した仕組みはそもそも必要としないどころか、モデルの性能の足枷にさえなりえることもあります。常に変化にさらされ、その変化を楽しむことがハーネスを構築する上での最も重要なことだと思います。 さて、Jotteoを開発するきっかけは、かなり前に入手したSurf…",
     "hatenaDate": "2026-12-29T07:37:02Z",
     "users": [],
     "firstSeenAt": "2026-12-30T07:15:28.882755+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
     "domain": "www.nikkei.com",
-    "count": 194,
+    "count": 195,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101651029122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.94&fp-y=0.67&h=630&w=1200&s=ad4eae70e9ed6a8c10182b80ffe0dbd4",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。従業員の認証情報に関わる脆弱性を悪用されたという。 英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。 グーグルの発表によると、攻撃者は24〜25日、ジェミニの試験用に設けたクラウド環境に侵入し… 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 手口…",
     "hatenaDate": "2026-12-29T16:55:56Z",
     "users": [],
     "firstSeenAt": "2026-12-30T06:30:14.357704+09:00",
-    "lastSeenAt": "2026-12-30T20:00:21.774635+09:00",
+    "lastSeenAt": "2026-12-30T20:15:19.155766+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4368,20 +4383,5 @@
     "firstSeenAt": "2026-12-25T22:00:34.368441+09:00",
     "lastSeenAt": "2026-12-25T23:00:21.532454+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
-    "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
-    "domain": "gigazine.net",
-    "count": 5,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/25/what-agentic-attackers-conversations-reveal/00_m.jpg",
-    "description": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 Behind the prompts: What agen...",
-    "hatenaDate": "2026-12-25T04:27:45Z",
-    "users": [],
-    "firstSeenAt": "2026-12-25T22:00:34.368441+09:00",
-    "lastSeenAt": "2026-12-25T22:15:18.744593+09:00",
-    "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
   }
 ]
