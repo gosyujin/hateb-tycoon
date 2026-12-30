@@ -3,14 +3,14 @@
     "title": "GitHub - gitkb/meta: Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.",
     "url": "https://github.com/gitkb/meta",
     "domain": "github.com",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/gitkb/meta",
     "screenshot": "https://opengraph.githubassets.com/5819ee5d9affc4372287ad92f908a24fd19c4e7e7d99eda8bb48cfc627afceb6/gitkb/meta",
     "description": "Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos. Keep your repositories independent (their own git history, CI, ownership boundaries), but operate on them as a cohesive unit. Most multi-repo tools solve the cloning problem. Meta solves the working prob...",
     "hatenaDate": "2026-12-08T06:10:40Z",
     "users": [],
     "firstSeenAt": "2026-12-31T05:45:17.730688+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -25,21 +25,21 @@
     "hatenaDate": "2026-12-30T14:08:28Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog",
     "url": "https://developers.cyberagent.co.jp/blog/archives/68357/",
     "domain": "developers.cyberagent.co.jp",
-    "count": 20,
+    "count": 24,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.cyberagent.co.jp/blog/archives/68357/",
     "screenshot": "https://developers.cyberagent.co.jp/blog/wp-content/uploads/2026/12/46c1be93188ab298b342d1ae4ccd960f-1.png",
     "description": "この記事は CyberAgent Developers Advent Calendar 2026 15日目の記事です。 サイバーエージェントでは全社として2028年の「開発プロセス完全自動化」を掲げ、各開発組織のAI活用レベルを可視化する「エンジニア版AI番付」の枠組みを通じて、個人の生産性向上から開発プロセスの再設計へと取り組みを進めています。私が所属する事業部の開発組織でもこの枠組みの中で運用を見直し、直近のエンジニア版AI番付では「大関」の評価を得ました。 その取り組みの中心となったのが、AIが実装を担う前提でプルリクエスト（PR）を人間が読む工程を段階的に外していく、コードレビューの…",
     "hatenaDate": "2026-12-15T09:45:03Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -48,14 +48,14 @@
     "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
     "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "domain": "zenn.dev",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--sxJThjku--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABE2E%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E4%25B8%258D%25E5%2585%25B7%25E5%2590%2588%25E3%2582%2592%25E8%25A6%258B%25E9%2580%2583%25E3%2581%2599%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%252020%25E4%25BD%2593%25E5%2588%2586%25E3%2581%25AE%25E4%25BE%259D%25E9%25A0%25BC%25E3%2581%25A7Playwright%25E3%2581%25A8e2e%25E3%2582%2592%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2581%2590%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNV9sLTN2WWxhaGRBMlJ6X2luM0oyOEYtWngyLXkxcS1rMVVyRU9DUT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所を選…",
     "hatenaDate": "2026-12-30T12:35:21Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:30:19.595238+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -71,7 +71,7 @@
     "hatenaDate": "2026-12-30T03:31:48Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:00:21.551477+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -86,7 +86,7 @@
     "hatenaDate": "2026-12-30T06:09:35Z",
     "users": [],
     "firstSeenAt": "2026-12-31T00:00:21.360976+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -100,21 +100,21 @@
     "hatenaDate": "2026-12-29T13:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T22:30:17.152757+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "2026 年の Web を振り返る | blog.jxck.io",
     "url": "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
     "domain": "blog.jxck.io",
-    "count": 88,
+    "count": 90,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
     "screenshot": "https://blog.jxck.io/assets/img/jxck.600x600.png",
     "description": "mozaic.fm という Podcast では毎月、Platform と Ecosystem という 2 つのくくりで、一ヶ月の振り返りを収録している。 12 月はその 1 年を振り返り、Yearly Platform と Yearly Ecosystem という、5 時間近いまとめエピソードを 2 本、有給を取って収録した。 現場にいるそれぞれが「感じたこと」を残すのが目的なので、ファクトチェックなどは各自で勝手にやって欲しい。 Yearly Ecosystem -> Yearly Platform の順に見ていく。 今年の Web Ecosystem を振り返る回を、4 人で膝をつき合…",
     "hatenaDate": "2026-12-30T10:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -130,7 +130,7 @@
     "hatenaDate": "2013-04-02T01:56:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -144,7 +144,7 @@
     "hatenaDate": "2026-12-30T03:27:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -158,7 +158,7 @@
     "hatenaDate": "2026-12-30T05:49:10Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -172,21 +172,21 @@
     "hatenaDate": "2026-12-30T07:48:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "私の AGENTS.md を紹介します - Qiita",
     "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "domain": "qiita.com",
-    "count": 161,
+    "count": 165,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMzgyNDQlMkZwcm9maWxlLWltYWdlcyUyRjE1MDYwOTE4MTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWI0M2NmNzY0NGU0ZWFjZGU3MzljYzY5NjNlOWM4OTNl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D35a0b24d324c4d772d218dd7b8774152?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUE3JTgxJUUzJTgxJUFFJTIwQUdFTlRTLm1kJTIwJUUzJTgyJTkyJUU3JUI0JUI5JUU0JUJCJThCJUUzJTgxJTk3JUUzJTgxJUJFJUUzJTgxJTk5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGVhZWU2NjM3MjEyZTg5OWVkNzk0NGU5Y2M1Yzc3YjY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYWdpY2FudCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWUyYWZiYTQwZDcwY2ZjN2FlN2E5NTFlYmEyZDRlNjJl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ff25845e7d6aa9fe6061bbaf14379ea4",
     "description": "レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介します。1 (記載の内容は 2026 年 12 月 30 日時点のものです。最新の AGENTS.md とは異なる可能性があります。私の AGENTS.md は英語で書いてある部分がありますが、この記事内での引用は日本語に直してあります。) エージェントは、プロンプトに書いてあることが全てだとみなして作業を始めがちです。しか…",
     "hatenaDate": "2026-12-30T07:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -202,7 +202,7 @@
     "hatenaDate": "2026-12-30T10:47:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -210,14 +210,14 @@
     "title": "Mac を買い替えたときのメモ 2026 - 大西ブログ",
     "url": "https://onishi.hatenablog.com/entry/2026/12/30/075137",
     "domain": "onishi.hatenablog.com",
-    "count": 71,
+    "count": 75,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/onishi.hatenablog.com/entry/2026/12/30/075137",
     "screenshot": "https://ogimage.blog.st-hatena.com/22028375421881573/14729835035353819369/1798584697",
     "description": "M1 Max → M4 Pro 。今年買ったのに M5 Pro じゃないの？と思われる向きもあるかもしれないが、半導体高騰の折、M5 Pro が相当高くなるのでは？と警戒し発表直前に敢えて M4 Pro を買ったのだった。結果としては待てば良かったわけだが。 環境移行時に不要なアプリを断捨離したり、設定も見直すタイミングにするため、移行アシスタントを使わず、毎回まっさらな状態から手動で設定している。本記事はそれの記録のための自分用メモである。 Spotlight の起動キーを Shift + Control + Space にする（デフォルトだと誤爆しがちなので） https://suppo…",
     "hatenaDate": "2026-12-29T22:52:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:45:29.143580+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -233,7 +233,7 @@
     "hatenaDate": "2026-12-30T07:44:54Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:15:19.155766+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -248,7 +248,7 @@
     "hatenaDate": "2026-12-29T23:48:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:00:21.774635+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -262,7 +262,7 @@
     "hatenaDate": "2026-12-30T01:39:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:45:13.369353+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -276,7 +276,7 @@
     "hatenaDate": "2026-12-30T08:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:30:17.615748+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -290,7 +290,7 @@
     "hatenaDate": "2026-12-27T08:16:50Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:15:17.801964+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -319,7 +319,7 @@
     "hatenaDate": "2026-12-29T13:46:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:30:19.423878+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -333,21 +333,21 @@
     "hatenaDate": "2026-12-30T00:20:19Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "振る舞いを保証するテストツールの比較",
     "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
     "domain": "zenn.dev",
-    "count": 27,
+    "count": 28,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/muit_techblog/articles/82dab5bd68875c",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--yvm6ZaTk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258C%25AF%25E3%2582%258B%25E8%2588%259E%25E3%2581%2584%25E3%2582%2592%25E4%25BF%259D%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258B%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AE%25E6%25AF%2594%25E8%25BC%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:shoudai%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIxZGYyYTRkNjIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E4%25B8%2589%25E8%258F%25B1UFJ%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25A1%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25AF%25E3%2583%258E%25E3%2583%25AD%25E3%2582%25B8%25E3%2583%25BC%25E3%2583%2586...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk1Y2EzMDlhY2IuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "三菱UFJインフォメーションテクノロジーテックブログPublicationへの投稿 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 テストの前提や期待する結果、テストパターンをコードから把握しやすい点が、Spockの魅力だと感じています。 ただ、Spock以外に同じ目的で使えるツールは、ほとんど触ったことがありませんでした。調べたところ、CucumberとConcordionが、仕様や条件、パターンを明確にするという点でSpockと同じ用途のツールだと分かりました。 テストを書いたプロジェクトで使用したJavaとGradleの…",
     "hatenaDate": "2026-12-30T03:00:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -361,7 +361,7 @@
     "hatenaDate": "2026-12-30T05:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -403,7 +403,7 @@
     "hatenaDate": "2026-12-26T06:44:52Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -424,14 +424,14 @@
     "title": "FFT のアルゴリズムを数学的に改善した話",
     "url": "https://zenn.dev/genf740/articles/ef51af57052140",
     "domain": "zenn.dev",
-    "count": 73,
+    "count": 74,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/genf740/articles/ef51af57052140",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--WEH9N0ys--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:FFT%2520%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25B4%25E3%2583%25AA%25E3%2582%25BA%25E3%2583%25A0%25E3%2582%2592%25E6%2595%25B0%25E5%25AD%25A6%25E7%259A%2584%25E3%2581%25AB%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gen740%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pNOGJfSGVlRHJhclh6YllqWnBrQjBWUVZtcExib3ZzRE42WEFoYjdVPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer & Feig (1993) の 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジトリ → https://g…",
     "hatenaDate": "2026-12-29T18:02:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -532,7 +532,7 @@
     "hatenaDate": "2026-12-30T04:01:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:30:27.968461+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -619,7 +619,7 @@
     "hatenaDate": "2026-12-30T01:21:16Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:00:11.524796+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -709,7 +709,7 @@
     "hatenaDate": "2026-12-29T21:06:24Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:30:19.521048+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
@@ -737,7 +737,7 @@
     "hatenaDate": "2026-12-29T21:20:30Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:00:15.492746+09:00",
-    "lastSeenAt": "2026-12-31T06:45:18.808130+09:00",
+    "lastSeenAt": "2026-12-31T07:00:19.055808+09:00",
     "descriptionSource": "body"
   },
   {
