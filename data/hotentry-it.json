@@ -1,5 +1,19 @@
 [
   {
+    "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
+    "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+    "domain": "zenn.dev",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--sxJThjku--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABE2E%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E4%25B8%258D%25E5%2585%25B7%25E5%2590%2588%25E3%2582%2592%25E8%25A6%258B%25E9%2580%2583%25E3%2581%2599%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%252020%25E4%25BD%2593%25E5%2588%2586%25E3%2581%25AE%25E4%25BE%259D%25E9%25A0%25BC%25E3%2581%25A7Playwright%25E3%2581%25A8e2e%25E3%2582%2592%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2581%2590%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNV9sLTN2WWxhaGRBMlJ6X2luM0oyOEYtWngyLXkxcS1rMVVyRU9DUT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所を選…",
+    "hatenaDate": "2026-12-30T12:35:21Z",
+    "users": [],
+    "firstSeenAt": "2026-12-31T01:30:19.595238+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.",
     "url": "https://github.com/Cloto-dev/CPersona",
     "domain": "github.com",
@@ -10,7 +24,7 @@
     "hatenaDate": "2026-12-30T03:31:48Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:00:21.551477+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -25,7 +39,7 @@
     "hatenaDate": "2026-12-30T06:09:35Z",
     "users": [],
     "firstSeenAt": "2026-12-31T00:00:21.360976+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -39,7 +53,7 @@
     "hatenaDate": "2026-12-29T13:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T22:30:17.152757+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -53,7 +67,7 @@
     "hatenaDate": "2026-12-30T10:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -62,14 +76,14 @@
     "title": "SSLストア — 自動更新対応のSSLサーバ証明書格安販売。低価格でSSLサーバ証明書をご提供。",
     "url": "https://www.ssl-store.jp/",
     "domain": "www.ssl-store.jp",
-    "count": 16,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.ssl-store.jp/",
     "screenshot": null,
     "description": "2007年から19年間、累計300,000枚・17,206社のSSL運用を支えてきた専門店です。 国内最安級のFujiSSLから、グローバルエンタープライズ向けのDigiCertまで、貴社のサイトに最適な一枚をご提案します。 セコムトラストシステムズ社のCAインシデント（2026年12月12日）について ― FujiSSL発行の証明書は影響を受けません 2026年12月12日に公表されたセコムトラストシステムズ社の認証局（CA）インシデント（対象証明書の失効・再発行）について、お問い合わせをいただいております。現在FujiSSLが発行しているSSL/TLS証明書は、本インシデントの対象ではあ…",
     "hatenaDate": "2013-04-02T01:56:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -83,7 +97,7 @@
     "hatenaDate": "2026-12-30T03:27:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -97,7 +111,7 @@
     "hatenaDate": "2026-12-30T05:49:10Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -111,21 +125,21 @@
     "hatenaDate": "2026-12-30T07:48:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "私の AGENTS.md を紹介します - Qiita",
     "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "domain": "qiita.com",
-    "count": 106,
+    "count": 112,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMzgyNDQlMkZwcm9maWxlLWltYWdlcyUyRjE1MDYwOTE4MTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWI0M2NmNzY0NGU0ZWFjZGU3MzljYzY5NjNlOWM4OTNl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D35a0b24d324c4d772d218dd7b8774152?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUE3JTgxJUUzJTgxJUFFJTIwQUdFTlRTLm1kJTIwJUUzJTgyJTkyJUU3JUI0JUI5JUU0JUJCJThCJUUzJTgxJTk3JUUzJTgxJUJFJUUzJTgxJTk5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGVhZWU2NjM3MjEyZTg5OWVkNzk0NGU5Y2M1Yzc3YjY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYWdpY2FudCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWUyYWZiYTQwZDcwY2ZjN2FlN2E5NTFlYmEyZDRlNjJl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ff25845e7d6aa9fe6061bbaf14379ea4",
     "description": "レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介します。1 (記載の内容は 2026 年 12 月 30 日時点のものです。最新の AGENTS.md とは異なる可能性があります。私の AGENTS.md は英語で書いてある部分がありますが、この記事内での引用は日本語に直してあります。) エージェントは、プロンプトに書いてあることが全てだとみなして作業を始めがちです。しか…",
     "hatenaDate": "2026-12-30T07:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -141,7 +155,7 @@
     "hatenaDate": "2026-12-30T10:47:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -149,14 +163,14 @@
     "title": "Mac を買い替えたときのメモ 2026 - 大西ブログ",
     "url": "https://onishi.hatenablog.com/entry/2026/12/30/075137",
     "domain": "onishi.hatenablog.com",
-    "count": 47,
+    "count": 52,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/onishi.hatenablog.com/entry/2026/12/30/075137",
     "screenshot": "https://ogimage.blog.st-hatena.com/22028375421881573/14729835035353819369/1798584697",
     "description": "M1 Max → M4 Pro 。今年買ったのに M5 Pro じゃないの？と思われる向きもあるかもしれないが、半導体高騰の折、M5 Pro が相当高くなるのでは？と警戒し発表直前に敢えて M4 Pro を買ったのだった。結果としては待てば良かったわけだが。 環境移行時に不要なアプリを断捨離したり、設定も見直すタイミングにするため、移行アシスタントを使わず、毎回まっさらな状態から手動で設定している。本記事はそれの記録のための自分用メモである。 Spotlight の起動キーを Shift + Control + Space にする（デフォルトだと誤爆しがちなので） https://suppo…",
     "hatenaDate": "2026-12-29T22:52:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:45:29.143580+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -172,7 +186,7 @@
     "hatenaDate": "2026-12-30T07:44:54Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:15:19.155766+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -187,21 +201,21 @@
     "hatenaDate": "2026-12-29T23:48:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:00:21.774635+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIが進化しても残る難題　「リアルタイム翻訳」は会話に合う訳し方を選べるか",
     "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
     "domain": "www.itmedia.co.jp",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004456/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004456/10016194/2048",
     "description": "（1/3 ページ） 自動翻訳と呼ばれるものは以前から存在したが、ここ数年のAIの進化により、言葉の壁もだいぶ低くなってきた印象だ。 例えば「X」では、2026年3月に「Grok」による自動翻訳が日本語にも展開され、外国語の投稿も翻訳済みの状態で表示されるようになった。これまで国別、あるいは言語別に閉じていたネットの社会が、次第につながりを持ち始めている。外国人も意外に同じことを思っているとか、その国特有の常識といった情報に触れる機会が増え、ただ垣間見るだけでなく、コミュニケーションも成立するようになったのは大きな成果である。 外国語のサイトであっても、Webブラウザで利用できる翻訳拡張機能が…",
     "hatenaDate": "2026-12-30T01:39:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:45:13.369353+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -215,21 +229,21 @@
     "hatenaDate": "2026-12-30T08:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:30:17.615748+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ ｜株式会社SHIFT",
     "url": "https://www.shiftinc.jp/news/20261225/",
     "domain": "www.shiftinc.jp",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.shiftinc.jp/news/20261225/",
     "screenshot": "https://www.cdn.shiftinc.jp/assets/img/OGP_shift2019.png",
     "description": "当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ このたび、当社および当社グループ会社の一部ウェブサイトに設置しているお問い合わせ・お申込みフォームの情報を管理するシステムが、第三者による不正アクセスを受けたことを確認いたし...",
     "hatenaDate": "2026-12-27T08:16:50Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:15:17.801964+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -258,7 +272,7 @@
     "hatenaDate": "2026-12-29T13:46:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:30:19.423878+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -279,14 +293,14 @@
     "title": "振る舞いを保証するテストツールの比較",
     "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
     "domain": "zenn.dev",
-    "count": 23,
+    "count": 24,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/muit_techblog/articles/82dab5bd68875c",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--yvm6ZaTk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258C%25AF%25E3%2582%258B%25E8%2588%259E%25E3%2581%2584%25E3%2582%2592%25E4%25BF%259D%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258B%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AE%25E6%25AF%2594%25E8%25BC%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:shoudai%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIxZGYyYTRkNjIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E4%25B8%2589%25E8%258F%25B1UFJ%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25A1%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25AF%25E3%2583%258E%25E3%2583%25AD%25E3%2582%25B8%25E3%2583%25BC%25E3%2583%2586...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk1Y2EzMDlhY2IuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "三菱UFJインフォメーションテクノロジーテックブログPublicationへの投稿 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 テストの前提や期待する結果、テストパターンをコードから把握しやすい点が、Spockの魅力だと感じています。 ただ、Spock以外に同じ目的で使えるツールは、ほとんど触ったことがありませんでした。調べたところ、CucumberとConcordionが、仕様や条件、パターンを明確にするという点でSpockと同じ用途のツールだと分かりました。 テストを書いたプロジェクトで使用したJavaとGradleの…",
     "hatenaDate": "2026-12-30T03:00:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -300,7 +314,7 @@
     "hatenaDate": "2026-12-30T05:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -328,7 +342,7 @@
     "hatenaDate": "2026-12-29T22:53:44Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -342,7 +356,7 @@
     "hatenaDate": "2026-12-26T06:44:52Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -363,14 +377,14 @@
     "title": "FFT のアルゴリズムを数学的に改善した話",
     "url": "https://zenn.dev/genf740/articles/ef51af57052140",
     "domain": "zenn.dev",
-    "count": 66,
+    "count": 68,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/genf740/articles/ef51af57052140",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--WEH9N0ys--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:FFT%2520%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25B4%25E3%2583%25AA%25E3%2582%25BA%25E3%2583%25A0%25E3%2582%2592%25E6%2595%25B0%25E5%25AD%25A6%25E7%259A%2584%25E3%2581%25AB%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gen740%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pNOGJfSGVlRHJhclh6YllqWnBrQjBWUVZtcExib3ZzRE42WEFoYjdVPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer & Feig (1993) の 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジトリ → https://g…",
     "hatenaDate": "2026-12-29T18:02:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -464,14 +478,14 @@
     "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
     "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "domain": "www.itmedia.co.jp",
-    "count": 251,
+    "count": 254,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004475/10016204/2048",
     "description": "（1/2 ページ） AIアニメの進化が止まらない。12月中旬、中国の動画サービス大手・快手（Kuaishou）が動画生成AI「Kling 4.5 Preview」を公開すると、Xには日本風のアニメ映像が次々に投稿された。米国のAIサービス「Higgsfield」が投稿したデモ映像には1万2000件の「いいね」が付き、「カメラワークがやばい」「AIアニメもここまで来たか」といった声が上がっている。 そのデモ映像で筆者が注目しているのは、動きのリズムだ。日本のアニメは、動き出す前に力をためる「タメ」や、絵の間隔を詰めて緩急をつける「ツメ」によって、限られた枚数の絵に独特のテンポを与えてきた。今回…",
     "hatenaDate": "2026-12-30T04:01:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:30:27.968461+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -543,7 +557,7 @@
     "hatenaDate": "2026-12-29T08:02:40Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:15:19.778312+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -558,7 +572,7 @@
     "hatenaDate": "2026-12-30T01:21:16Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:00:11.524796+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -641,14 +655,14 @@
     "title": "2026年 AIハーネスの学びをまとめてみた",
     "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
     "domain": "zenn.dev",
-    "count": 310,
+    "count": 313,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--lIV9GzWv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%2520AI%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AE%25E5%25AD%25A6%25E3%2581%25B3%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kamo%2520Tomoki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0Y0RMNG9mZXNjSXc0TVFoelYyVEN4a3phNkhpbHc5cVg0UkpYSXV3RUJRV0pvPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 https://code.claude.com/docs/ja/best-practices ただし公式ドキュメントによると、ガードレールとしては役立つものの、完全な防御とは考えないほうがよいそうです。 すると AI は、変数を消さずに、警告を隠すコメントを足して済ませることがあります。 // biome-ignore lint/correctness/noUnusedVariables: あとで使う const total = 0 lint を黙らせるコメントは追加できません。使っていない変数は削除してくださ…",
     "hatenaDate": "2026-12-29T21:06:24Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:30:19.521048+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -662,7 +676,7 @@
     "hatenaDate": "2026-12-29T11:59:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:15:17.983558+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -676,7 +690,7 @@
     "hatenaDate": "2026-12-29T21:20:30Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:00:15.492746+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -727,14 +741,14 @@
     "title": "24時間止まらないハーネスの始まりは2行の手順書｜おーたに",
     "url": "https://note.com/lirispp/n/n3459cb7298d4",
     "domain": "note.com",
-    "count": 178,
+    "count": 179,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/lirispp/n/n3459cb7298d4",
     "screenshot": "https://assets.st-note.com/production/uploads/images/357668456/rectangle_large_type_2_d2cd40dcf6cc0ca796ffbb84dbbce4d5.png?fit=bounds&quality=85&width=1280",
     "description": "Jotteoの開発を始めて３ヶ月ぐらいになります。開発環境はこの３ヶ月で、何もないところから24時間動き続けるハーネスに成長しました。成果物だけを見ると全てが揃っていたように見えますが、０から少しずつ、ただし急速に変化してきました。ハーネスは常に反省と改善のフィードバックループに依存します。つい先日の変更もすぐに陳腐化します。モデルの進化で構築した仕組みはそもそも必要としないどころか、モデルの性能の足枷にさえなりえることもあります。常に変化にさらされ、その変化を楽しむことがハーネスを構築する上での最も重要なことだと思います。 さて、Jotteoを開発するきっかけは、かなり前に入手したSurf…",
     "hatenaDate": "2026-12-29T07:37:02Z",
     "users": [],
     "firstSeenAt": "2026-12-30T07:15:28.882755+09:00",
-    "lastSeenAt": "2026-12-31T01:15:19.162251+09:00",
+    "lastSeenAt": "2026-12-31T01:30:19.595238+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4368,21 +4382,5 @@
     "firstSeenAt": "2026-12-25T23:45:28.841049+09:00",
     "lastSeenAt": "2026-12-26T18:00:33.010711+09:00",
     "descriptionSource": "body"
-  },
-  {
-    "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
-    "url": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
-    "domain": "forest.watch.impress.co.jp",
-    "count": 157,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2168153.html",
-    "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2168/153/image1.png",
-    "description": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案 かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応 無償の日本語入力システム（IME）「Exner日本語入力」が12月23日（日本時間）、公式サイト「exner.jp」でリリースされた。64bit版のWindows 10/11、macOS 13以降（Apple Silicon）、「Ubuntu」や「Debian」などのLinux（IBus、64bit）に対応しており、ライセンスは「MIT」。変換モデルは「Hugging Face」で公開済みだが、本体の…",
-    "hatenaDate": "2026-12-25T10:38:44Z",
-    "users": [],
-    "firstSeenAt": "2026-12-25T23:30:21.629760+09:00",
-    "lastSeenAt": "2026-12-26T19:30:17.582089+09:00",
-    "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
   }
 ]
