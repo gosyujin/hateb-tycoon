@@ -3,14 +3,14 @@
     "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
     "domain": "news.yahoo.co.jp",
-    "count": 8,
+    "count": 9,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-35257154-cnn-000-1-view.jpg?exp=10800",
     "description": "（CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるために侮蔑的な言葉を用いたという。 メタの最高AI責任者（CAO）を務めるアレクサンドル・ワン氏は、X（旧ツイッター）への投稿で、自身の発言について「完全に愚かで間違っていた」と認めた。これに先立ち、米紙ニューヨーク・タイムズは、この夏にシリコンバレーのスタートアップ創業者向けに開かれたイベントにおいて、ワン氏が人間を「愚か（stupid）」や「知的障害者（retards）」といった言葉で呼んでいる音声を入手したと報じていた…",
     "hatenaDate": "2026-12-30T14:08:28Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,21 +24,21 @@
     "hatenaDate": "2026-12-15T09:45:03Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
     "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "domain": "zenn.dev",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--sxJThjku--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABE2E%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E4%25B8%258D%25E5%2585%25B7%25E5%2590%2588%25E3%2582%2592%25E8%25A6%258B%25E9%2580%2583%25E3%2581%2599%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%252020%25E4%25BD%2593%25E5%2588%2586%25E3%2581%25AE%25E4%25BE%259D%25E9%25A0%25BC%25E3%2581%25A7Playwright%25E3%2581%25A8e2e%25E3%2582%2592%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2581%2590%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNV9sLTN2WWxhaGRBMlJ6X2luM0oyOEYtWngyLXkxcS1rMVVyRU9DUT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所を選…",
     "hatenaDate": "2026-12-30T12:35:21Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:30:19.595238+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -52,7 +52,7 @@
     "hatenaDate": "2026-12-30T03:31:48Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:00:21.551477+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -67,7 +67,7 @@
     "hatenaDate": "2026-12-30T06:09:35Z",
     "users": [],
     "firstSeenAt": "2026-12-31T00:00:21.360976+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -81,7 +81,7 @@
     "hatenaDate": "2026-12-29T13:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T22:30:17.152757+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -95,7 +95,7 @@
     "hatenaDate": "2026-12-30T10:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -111,7 +111,7 @@
     "hatenaDate": "2013-04-02T01:56:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -125,21 +125,21 @@
     "hatenaDate": "2026-12-30T03:27:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "2026年末のご挨拶とCrawlHack(SEOゲーム)公開／辻正浩 - Web > SEO",
     "url": "https://webweb.hatenablog.com/blog/other/2026-end",
     "domain": "webweb.hatenablog.com",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/webweb.hatenablog.com/blog/other/2026-end",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/f74afd79875141d78eaf0215915998bd3811ea08/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ft-w-o%2F20261230%2F20261230134829.png",
     "description": "今年も色々な形で関わってくださった皆さまのおかげで、充実した一年を過ごすことができました。 お仕事を任せてくださっているお客さまやご一緒した方々、また勉強会やソーシャルメディアなどで交流してくださった皆さま、本当にありがとうございました。 会社は12月26日から1月5日まで休業ですが、私は例年通りの年末年始を送っています。 少し前のことになりますが、15年前に作ってからほぼ手を入れていなかった個人プロフィールサイト「webweb.jp」をGeminiに手伝ってもらって作り直しました。 スマートフォン対応すらしていなかった古い作りを改めて、写真や経歴も現在のものに更新しています。 ただ、普通に…",
     "hatenaDate": "2026-12-30T05:49:10Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -153,21 +153,21 @@
     "hatenaDate": "2026-12-30T07:48:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "私の AGENTS.md を紹介します - Qiita",
     "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "domain": "qiita.com",
-    "count": 134,
+    "count": 137,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMzgyNDQlMkZwcm9maWxlLWltYWdlcyUyRjE1MDYwOTE4MTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWI0M2NmNzY0NGU0ZWFjZGU3MzljYzY5NjNlOWM4OTNl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D35a0b24d324c4d772d218dd7b8774152?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUE3JTgxJUUzJTgxJUFFJTIwQUdFTlRTLm1kJTIwJUUzJTgyJTkyJUU3JUI0JUI5JUU0JUJCJThCJUUzJTgxJTk3JUUzJTgxJUJFJUUzJTgxJTk5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGVhZWU2NjM3MjEyZTg5OWVkNzk0NGU5Y2M1Yzc3YjY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYWdpY2FudCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWUyYWZiYTQwZDcwY2ZjN2FlN2E5NTFlYmEyZDRlNjJl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ff25845e7d6aa9fe6061bbaf14379ea4",
     "description": "レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介します。1 (記載の内容は 2026 年 12 月 30 日時点のものです。最新の AGENTS.md とは異なる可能性があります。私の AGENTS.md は英語で書いてある部分がありますが、この記事内での引用は日本語に直してあります。) エージェントは、プロンプトに書いてあることが全てだとみなして作業を始めがちです。しか…",
     "hatenaDate": "2026-12-30T07:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -176,14 +176,14 @@
     "title": "古本買取のVALUE BOOKS",
     "url": "https://www.valuebooks.jp/notice/20261230",
     "domain": "www.valuebooks.jp",
-    "count": 17,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.valuebooks.jp/notice/20261230",
     "screenshot": "https://www.valuebooks.jp/assets/images/ogp/valuebooks.jpg",
     "description": "【お詫び】販売管理に関わる業務システムへの 不正アクセスによるお客さま情報の漏えいについて 2026年12月30日 株式会社バリューブックス 平素よりバリューブックスをご利用いただき、誠にありがとうございます。 このたび、当社が運用する販売管理に関わる業務システムにおいて、第三者による不正アクセスが発生し、お...",
     "hatenaDate": "2026-12-30T10:47:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -198,7 +198,7 @@
     "hatenaDate": "2026-12-29T22:52:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:45:29.143580+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -214,7 +214,7 @@
     "hatenaDate": "2026-12-30T07:44:54Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:15:19.155766+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -229,7 +229,7 @@
     "hatenaDate": "2026-12-29T23:48:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:00:21.774635+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -243,7 +243,7 @@
     "hatenaDate": "2026-12-30T01:39:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:45:13.369353+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -257,7 +257,7 @@
     "hatenaDate": "2026-12-30T08:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:30:17.615748+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -271,7 +271,7 @@
     "hatenaDate": "2026-12-27T08:16:50Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:15:17.801964+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -293,14 +293,14 @@
     "title": "表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった",
     "url": "https://anond.hatelabo.jp/20261229224136",
     "domain": "anond.hatelabo.jp",
-    "count": 25,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261229224136",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "< anond:20261224194637 | anond:20261229215757 > ATOKに不満があって、LLMの力を借りて自分専用のIMEを作ってしまったという。 じゃ、日本語フリックは？携帯電話式で打ちたいんですけど。と言ったら「ちょっとまって」と言われた数分後、フリックと記号キーボードが付けたよと返事が来た。 が、開いたら説明文が画面いっぱいで、しかもスクロールができずボタンに届かずで、何もできなかった。 「え、説明文でスクロールもできないからIME有効化もキーボード切り替えもできねーよ」と言ったら、「あ。ごめんごめん」みたいな感じでまた改修がはいった。 その後も、携帯打…",
     "hatenaDate": "2026-12-29T13:46:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:30:19.423878+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -328,7 +328,7 @@
     "hatenaDate": "2026-12-30T03:00:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -342,7 +342,7 @@
     "hatenaDate": "2026-12-30T05:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -370,7 +370,7 @@
     "hatenaDate": "2026-12-29T22:53:44Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -384,7 +384,7 @@
     "hatenaDate": "2026-12-26T06:44:52Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -412,7 +412,7 @@
     "hatenaDate": "2026-12-29T18:02:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -513,7 +513,7 @@
     "hatenaDate": "2026-12-30T04:01:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:30:27.968461+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -600,7 +600,7 @@
     "hatenaDate": "2026-12-30T01:21:16Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:00:11.524796+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -690,21 +690,21 @@
     "hatenaDate": "2026-12-29T21:06:24Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:30:19.521048+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
     "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
     "domain": "zenn.dev",
-    "count": 304,
+    "count": 307,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/tenkei/articles/f38419c42e18ab",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--ILDHX6R7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E5%2589%258D%25E6%258F%2590%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E3%2581%258C%25E8%25BE%259B%25E3%2581%2599%25E3%2581%258E%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25A7%25E3%2580%2581%25E7%2594%259F%25E3%2581%258D%25E6%25AE%258B%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E8%2589%25B2%25E3%2580%2585%25E3%2581%25A8%25E5%25B7%25A5%25E5%25A4%25AB%25E3%2581%2597%25E3%2581%259F2026%25E5%25B9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Takashi%2520Yoneyama%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjOGQ2ZDA5MjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯のプランにも加入し、2つを併用していた。 が、まずはCodexのプランをやめた。秋頃に出たOpus5.5が賢すぎて、これ1本でやっていけそうだなと思った しかしClaude Proプランにも限界が来た。5時間制限…",
     "hatenaDate": "2026-12-29T11:59:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:15:17.983558+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
@@ -718,7 +718,7 @@
     "hatenaDate": "2026-12-29T21:20:30Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:00:15.492746+09:00",
-    "lastSeenAt": "2026-12-31T04:00:23.305585+09:00",
+    "lastSeenAt": "2026-12-31T04:15:18.364290+09:00",
     "descriptionSource": "body"
   },
   {
