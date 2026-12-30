@@ -1,44 +1,58 @@
 [
   {
+    "title": "FFT のアルゴリズムを数学的に改善した話",
+    "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+    "domain": "zenn.dev",
+    "count": 16,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/genf740/articles/ef51af57052140",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--WEH9N0ys--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:FFT%2520%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25B4%25E3%2583%25AA%25E3%2582%25BA%25E3%2583%25A0%25E3%2582%2592%25E6%2595%25B0%25E5%25AD%25A6%25E7%259A%2584%25E3%2581%25AB%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gen740%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pNOGJfSGVlRHJhclh6YllqWnBrQjBWUVZtcExib3ZzRE42WEFoYjdVPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer & Feig (1993) の 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジトリ → https://g…",
+    "hatenaDate": "2026-12-29T18:02:41Z",
+    "users": [],
+    "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "【分析】キューバ攻撃は中国へのメッセージでもあるのか、台湾問題で微妙な発言繰り返すトランプ氏",
     "url": "https://www.cnn.co.jp/world/35257151.html",
     "domain": "www.cnn.co.jp",
-    "count": 10,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cnn.co.jp/world/35257151.html",
     "screenshot": "https://www.cnn.co.jp/storage/2026/12/30/197e92517084c075232fd4ada46bacec/gettyimages-2299471268.jpg",
     "description": "10月10日、台湾・台北で行われた国慶節の様子。迷彩服姿の軍関係者が手前で隊列を組む。背景には総統府庁舎の中央塔がそびえ立つ/Cheng Chia Huang/Getty Images 北京（CNN） キューバへの軍事攻撃を命じる前日、米国のトランプ大統領は別の重要な、それでいてさりげない地政学上の動きを見せた。台湾を中国の一部であるかのように示唆したのだ。 トランプ氏は自身のソーシャルメディア「トゥルース・ソーシャル」への投稿で、世界の半導体産業における台湾の極めて重要な役割に触れ、「忘れてはならないが、半導体のほとんどは中国（台湾！）で作られている」と述べた。 同氏が長年維持されてきた米…",
     "hatenaDate": "2026-12-30T07:18:50Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "イスラム教は日本への売り込み方を間違えたのではという分析…キリスト教はクリスマスなど、信者じゃなくても盛り上がるイベントがあり、お祭り好きの日本人にハマった",
     "url": "https://togetter.com/li/2792070",
     "domain": "togetter.com",
-    "count": 35,
+    "count": 46,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2792070",
     "screenshot": "https://s.tgstc.com/ogp3/159b171788a4924f2fb25b090695063e-1200x630.jpeg",
     "description": "正直、イスラム教は日本への売り込み方を間違えたんだよなと思う。 キリストはクリスマスやらハロウィンやらそういう親しみやすいものを、信者じゃなくても一緒に祝おう！ってしてくれた。 お祭り大好き日本人め……。 イスラムも信者じゃなくても一緒に良いことをしようってもちかけてたら違ったかも あと、キリスト教は日本人がなんか変な解釈して妙なクリスマスやハロウィンになっても文句を大勢で言わなかった。 ラマダン明けのイードや喜捨、食事の分かち合いを一緒に楽しもうよってしてたら、日本人ももしかしたら「断食お疲れ様～！日本料理も食えー！！」ってなってたかもしれない。 ここ数日で本当にアプローチが下手くそだとい…",
     "hatenaDate": "2026-12-30T08:00:33Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:30:16.767155+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "日本のSteamユーザー、英語圏よりも「じっくり遊んでからレビューしてる」との調査結果。投稿傾向から探る、“厳しめ評価”の理由 - AUTOMATON",
     "url": "https://automaton-media.com/articles/newsjp/20261230-487797/",
     "domain": "automaton-media.com",
-    "count": 6,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/automaton-media.com/articles/newsjp/20261230-487797/",
     "screenshot": "https://automaton-media.com/wp-content/uploads/2026/12/20261230-487797-header.jpg",
     "description": "Steamが言語別レビュースコアを導入してから1年以上が経過した。レビューの総評を言語別に確認できるようになり、自身の使用言語における作品の評価を把握しやすくなった（関連記事）。その一方で、言語によって評価傾向に大きな差があることも浮き彫りになった。特に日本語を含む東アジア系言語では、世界平均よりもネガティブなレビューの割合が高い傾向が指摘されている。その背景には、欧米との文化差だけではなく、日本語レビュー特有の事情も関係しているのかもしれない。 昨年9月に弊誌はXにて「高評価レビュー」に関するアンケートをおこなった（関連記事）。「Steamでプレイして気に入ったゲームに高評価レビューをつけ…",
     "hatenaDate": "2026-12-30T02:09:06Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:30:16.767155+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -47,14 +61,14 @@
     "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
     "url": "https://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html",
     "domain": "www.asahi.com",
-    "count": 17,
+    "count": 18,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html",
     "screenshot": "https://imgopt.asahi.com/ogp/AS20261230002260_comm.jpg",
     "description": "おいしい「瓶入り」にこだわって全国各地の牛乳を取りそろえ、親しまれてきたJR秋葉原駅ホーム上のミルクスタンドが、30日、70年超の歴史に終止符を打った。事前の告知をせずに営業を終えた背景には、共に働いてきたスタッフたちに対する社長の思いがあった。 最終日の30日、総武線ホームにあるミルクスタンドは、SNSに流れた営業終了の情報を聞きつけて牛乳を求める人たちが長い行列を作り、混み合った。新宿行きホームの店は昼にシャッターを下ろし、千葉行きホームの店も午後1時半頃にはすべての商品が売り切れた。 「ありがとうございました、これで終わりです」。最後の瓶を客に渡した女性店員が頭を下げると、店の前で見守…",
     "hatenaDate": "2026-12-30T07:42:54Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:30:16.767155+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -68,63 +82,63 @@
     "hatenaDate": "2026-12-29T22:23:39Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:15:18.346058+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "人参の千切りにカラムーチョ混ぜたやつを食卓に出すと、子どもたちがすごい勢いでベジファーストする「野菜にカリカリの炭水化物足すとメチャ美味しくなるのなんだろ」",
     "url": "https://togetter.com/li/2792033",
     "domain": "togetter.com",
-    "count": 92,
+    "count": 97,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2792033",
     "screenshot": "https://s.tgstc.com/ogp3/ecc3ba58477d855ebab2b807d6148feb-1200x630.jpeg",
     "description": "【残り2日】【1冊100円】一気読みしたい漫画5作品 ジョジョのみ40巻まで100円 全巻100円でお得に！ @matsu110310 私は大根の千切りです 人参のほうが水分少なめでパンチあるかも これ出すとお子たちがすごい勢いでベジファーストするのウケる pic.x.com/gRUiEoVRMs x.com/matsu110310/st… もう何度作ったかわからない「人参カラムーチョ」。 ローソンの「人参ミックスサラダ」使えば秒。マヨで和えてカラムーチョ足してざっくり混ぜる。仕上げにレモン汁、黒胡椒。サクサクシャキシャキで辛うま。酒も箸も止まらなくなるやつ。 pic.x.com/Z2Hfz…",
     "hatenaDate": "2026-12-30T05:16:57Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:15:25.816434+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "白銀の魔女は星のない夜を駆ける。 - エネワルド / 第1話 生きていてほしい | ゼノンプラス",
     "url": "https://comic-zenon.com/episode/12207421984694153924",
     "domain": "comic-zenon.com",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/comic-zenon.com/episode/12207421984694153924",
     "screenshot": "https://cdn-img.comic-zenon.com/public/series-thumbnail/12207421984668865422-3085d929f1d93c072928c95b7bd80047?1798104131",
     "description": "16世紀初頭、魔女狩りが横行するヨーロッパ。神聖ローマ帝国西部の街で暮らす少女マリーには、誰にも言えない秘密があった。それは、アルビノで生まれた妹イルマの存在。妹を魔女狩りの手から守るため世間から隠して暮らしていたマリーだったが、異端審問官にその存在を嗅ぎつけられてしまい……。 妹がありのままで生きられる場所を見つける──。幼い姉妹は狂信が支配する街を背に、安住の地「エデン」を探す命がけの逃避行へ旅立つ！",
     "hatenaDate": "2026-12-29T22:53:01Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:15:25.816434+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "『ファイアーエムブレム 万紫千紅』が終わらない。178時間遊んでようやく気づいた、あまりにも「やり直したくなる」ゲームの異常性について",
     "url": "https://news.denfaminicogamer.jp/kikakuthetower/261229b",
     "domain": "news.denfaminicogamer.jp",
-    "count": 17,
+    "count": 20,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.denfaminicogamer.jp/kikakuthetower/261229b",
     "screenshot": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image20-12.jpg",
     "description": "完全新作『パラノマサイト FILE444』いきなり無料で配信開始！襟尾すばる…!? なる刑事が令和の変死事件を追う物語で、Webサイトの閲覧やネット検索も重要要素に 【無料】「最大4人」で漂着した島を“サル”と生き抜くサバイバルクラフトゲーム『The Survivalists』が無料配布中。12月31日1時までの24時間限定 【無料】マンガ『ラーメン発見伝』全話無料キャンペーンが本日限定で開催中！“ラーメンハゲ”こと芹沢が誕生した人気作 『ファイアーエムブレム 万紫千紅』が終わらない。178時間遊んでようやく気づいた、あまりにも「やり直したくなる」ゲームの異常性について 178時間なんてたい…",
     "hatenaDate": "2026-12-29T03:28:00Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:15:25.816434+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "秋葉原・牛乳の聖地「酪」が無期限休業へ　廃業の可能性も | 毎日新聞",
     "url": "https://mainichi.jp/articles/20261230/k00/00m/040/126000c",
     "domain": "mainichi.jp",
-    "count": 86,
+    "count": 91,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/mainichi.jp/articles/20261230/k00/00m/040/126000c",
     "screenshot": "https://cdn.mainichi.jp/vol1/2026/12/30/20261230k0000m040129000p/0c10.jpg?1",
     "description": "毎日新聞 2026/12/30 14:22（最終更新 12/30 15:48） 996文字 全国から選び抜いた瓶牛乳が並び「牛乳の聖地」として親しまれてきた東京・秋葉原のミルクスタンド「酪」が30日、今年最後の営業を終えた。 31日以降は休業に入るが、年明け以降も再開のめどは立っていない。それどころか、このまま廃業する可能性もあるという。 70年以上にわたって多くの人に愛されてきた秋葉原の名物スポットに一体、何があったのか。 売り上げが落ちたわけではない。むしろここ数年は、日本を訪れる外国人旅行者にまで「秋葉原名物」として存在が広がり、販売は右肩上がりの状況だった。 休業を決めた最大の理由は…",
     "hatenaDate": "2026-12-30T05:46:46Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:00:24.063571+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -145,14 +159,14 @@
     "title": "CROSS FM問題で、取締役の溝口勇児氏が番組のスポンサーをしていたアカウントに、「だれ笑」と返答してしまう……会長の堀江貴文氏は問題に言及し始める",
     "url": "https://togetter.com/li/2791971",
     "domain": "togetter.com",
-    "count": 81,
+    "count": 82,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2791971",
     "screenshot": "https://s.tgstc.com/ogp3/e98fd9e0d71261c64b451e3bf6d22d38-1200x630.jpeg",
     "description": "経営責任を負わない人が、美辞麗句を並べて経営判断を批判するのは簡単。 自分の言動によって会社が傾こうが、誰かが職を失おうが、その責任を負う立場にないからこそ、無責任なことも平気で言える。 では、自分が経営者だったら、会社をなんとか存続させ、働く人たちの生活を守り、お客様にとっても必要な事業を未来につなげるために、どんな決断をするのか。 外野からの批判はいくらでも耐えられるけど、再建が必要な組織の内部に、綺麗事ばかり並べ、文句だけ言って経営改善のために汗をかこうとしないばかりか、粗探しばかりする人がいると、組織は本当におかしくなる。 自分の立場や生活や報酬を守りたいという気持ちは、誰にだってあ…",
     "hatenaDate": "2026-12-30T03:54:17Z",
     "users": [],
     "firstSeenAt": "2026-12-30T15:00:32.593415+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -166,7 +180,7 @@
     "hatenaDate": "2026-12-30T02:47:05Z",
     "users": [],
     "firstSeenAt": "2026-12-30T14:45:17.826289+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -187,98 +201,98 @@
     "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
     "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "domain": "www.itmedia.co.jp",
-    "count": 138,
+    "count": 142,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004475/10016204/2048",
     "description": "（1/2 ページ） AIアニメの進化が止まらない。12月中旬、中国の動画サービス大手・快手（Kuaishou）が動画生成AI「Kling 4.5 Preview」を公開すると、Xには日本風のアニメ映像が次々に投稿された。米国のAIサービス「Higgsfield」が投稿したデモ映像には1万2000件の「いいね」が付き、「カメラワークがやばい」「AIアニメもここまで来たか」といった声が上がっている。 そのデモ映像で筆者が注目しているのは、動きのリズムだ。日本のアニメは、動き出す前に力をためる「タメ」や、絵の間隔を詰めて緩急をつける「ツメ」によって、限られた枚数の絵に独特のテンポを与えてきた。今回…",
     "hatenaDate": "2026-12-30T04:01:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T14:00:21.310901+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
     "url": "https://hakaiya.hateblo.jp/entry/2026/12/30/105154",
     "domain": "hakaiya.hateblo.jp",
-    "count": 252,
+    "count": 260,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hakaiya.hateblo.jp/entry/2026/12/30/105154",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/d9db81d3a5e6a9ffd6f437a39a7ae00b74eab339/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhakaiya%2F20261229%2F20261229073556.png",
     "description": "今世界中で「クリント・イーストウッドは人種差別主義者だったのか？」という議論が起きています。そんな風潮に便乗して私のこのポストがバズりました。 映画『グラントリノ』ではクリント・イーストウッドは人種差別のおじいちゃんを演じているので、その字幕セリフを集めてみました。実際はもっと差別用語多いですが、字幕では表現不可能だったりします。 pic.twitter.com/5dpHim46NQ せっかくなので映画『グラン・トリノ』に出てくる全差別用語を解説します（私も今回AI使って改めて勉強した）。すごい量ですよ。ネタバレ含みますが、ネタバレの影響皆無の映画です。 『グラン・トリノ』はクリント・イース…",
     "hatenaDate": "2026-12-30T02:41:00Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:30:27.968461+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "アイドルが流行っているのに、ライブアイドルが衰退していく理由｜鈴木Mob.(もぶぴ)",
     "url": "https://note.com/wachacha_mob/n/n70bfaf5d0e3b",
     "domain": "note.com",
-    "count": 53,
+    "count": 57,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/wachacha_mob/n/n70bfaf5d0e3b",
     "screenshot": "https://assets.st-note.com/production/uploads/images/358149786/rectangle_large_type_2_8113833a946955e1dfc0aa470fa8c5d9.jpeg?fit=bounds&quality=85&width=1280",
     "description": "もちろん盛り上がっているところもあるが、アイドル戦国時代と呼ばれたあの大盛り上がりの時期から一変、いまいち伸びきらないグループが増えてきた。 同事務所のグループや似たコンセプトを持つグループ、SNS戦略をうまく使いこなしたグループがその恩恵を受け、流行りのコンテンツとして今日も大人と少女たちが汗水を垂らす。 大前提として、すでに売れているアイドルは今回の文脈に含まれないし、この文化がなくなることはないと思っている。 すぐそばでチェキを撮っているおっちゃんが社長だったりする。仲良くなれば自分の意見さえ取り入れてくれる。 閉塞感のある日本社会において、これほど手軽に自分の存在意義を感じられる娯楽…",
     "hatenaDate": "2026-12-30T02:42:42Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:15:30.824926+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "高市首相、冬休みは公邸で「ＶＩＶＡＮＴ」三昧？…キューバ情勢や日韓シャトル外交準備で短い休息か",
     "url": "https://www.yomiuri.co.jp/politics/20261229-GYT1T00256/",
     "domain": "www.yomiuri.co.jp",
-    "count": 51,
+    "count": 54,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.yomiuri.co.jp/politics/20261229-GYT1T00256/",
     "screenshot": "https://www.yomiuri.co.jp/media/2026/12/20261229-GYT1I00301-1.jpg?type=ogp",
     "description": "高市首相は２９日から年末年始の休暇に入った。首相周辺によると、来年１月３日までの予定で、主に首相公邸で過ごすという。 首相は過去の国会答弁で、休暇中には録画したＴＢＳ系の人気ドラマ「ＶＩＶＡＮＴ」を楽しみたいと語っていた。ただ、休暇初日となったこの日も午前中から自身のＸ（旧ツイッター）を活用し、米軍によるキューバ攻撃や来年度当初予算案に関する投稿を断続的に繰り返した。来年１月上旬には韓国の 李在明（イジェミョン） 大統領と福井県で首脳会談を行う予定になっており、関係書類に目を通すなど短い休息となりそうだ。 首相には休暇中も公務があり、１２月３０日に行われる東京証券取引所での大納会の式典に出席…",
     "hatenaDate": "2026-12-29T20:01:43Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:15:30.824926+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "春菊のポテンシャルに気付いて色々試してきた結果、一番メジャーな「鍋の具材にする」は最も美味しくない食べ方なのでは…「春菊には油」「火を通し過ぎると良さが死ぬ」",
     "url": "https://togetter.com/li/2790874",
     "domain": "togetter.com",
-    "count": 119,
+    "count": 120,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790874",
     "screenshot": "https://s.tgstc.com/ogp3/9c518cf5206cc2b8f1d89d3dd5c1b937-1200x630.jpeg",
     "description": "去年くらいから春菊のポテンシャルに気付いて、冬の葉物野菜として栄養価的にもかなり強いので色々試してきたけど、1番メジャーな使い方であろう「鍋の具材として放り込む」って、もしかして春菊の食べ方として「最も美味しくない」のでは、との思いが確信に変わりつつある。 何故春菊がこんなに……？？と思ったら、なんかM-1のネタで出てたのね知らんかった……富山に続いて偶然乗っかってしまった…… x.com/_neko_ra_men/s… M-1グランプリ2026 アナザーストーリー 12月27日(日)放送分 新王者豪快キャプテン完全密着×敗者復活ちゃんぴおんずの逆襲！2組が起こしたM-1史上最大の冬の嵐！｜…",
     "hatenaDate": "2026-12-30T02:20:43Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:00:20.415010+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "キューバを支持するロシア、ゼレンスキー氏が「愚か」と批判　ウクライナへの攻撃準備理由に",
     "url": "https://www.cnn.co.jp/world/35257145.html",
     "domain": "www.cnn.co.jp",
-    "count": 37,
+    "count": 40,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.cnn.co.jp/world/35257145.html",
     "screenshot": "https://www.cnn.co.jp/media/cnn/images/common/ogp/ogp.png",
     "description": "（CNN） ウクライナのゼレンスキー大統領は29日、ロシアが米国によるキューバへの攻撃を非難していることについて「皮肉な話であり、単純に愚かだ」と述べた。米国を糾弾する一方でウクライナに対しては「さらなる大規模な攻撃」を準備していることを理由に挙げた。 その上でゼレンスキー氏は、「世界にとって間違いなく必要なのは、二重基準や皮肉が少なくなり、爆弾やミサイル、戦争が減り、その代わりに外交と正義が増えることだ。そうすればすべての人々が平和な普通の生活を送れるようになる」と述べた。 これに先立ち、ロシアのワシリー・ネベンジャ国連大使は国連の安全保障理事会で、米国による攻撃について「このような計画的…",
     "hatenaDate": "2026-12-30T02:23:14Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:00:20.415010+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "日本人私『ここは店員さんの態度が悪かったのでもう行きたくない😞』台湾人彼氏『ここは店員さんの態度が悪いから絶対おいしい。行く😋』",
     "url": "https://togetter.com/li/2791936",
     "domain": "togetter.com",
-    "count": 111,
+    "count": 113,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2791936",
     "screenshot": "https://s.tgstc.com/ogp3/c38d435fdbc3cf2dd23c9df1e509b78f-1200x630.jpeg",
     "description": "日本人の私「ここは店員さんの態度が悪かったから(気持ち的に美味しく食べれないので)もう行きたくない😞」 台湾人の彼氏「ここは店員さんの態度が悪い(のに営業を続けられている)から絶対おいしい。行く😋」 【残り2日】【1冊100円】一気読みしたい漫画5作品 ジョジョのみ40巻まで100円 全巻100円でお得に！ @nami_kosaji__ どっちの気持ちもわかりますね！ 僕は日本だと店員の態度が悪いと行く気無くなるんですが、なぜか台湾だと店員の態度が気にならないので美味しかったらまた行きます。 @kojika_523 台湾だと本当に「食事のおいしさ」のみを追求し、日本だと「食事体験」を追求して…",
     "hatenaDate": "2026-12-30T02:22:58Z",
     "users": [],
     "firstSeenAt": "2026-12-30T12:45:17.684216+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -314,14 +328,14 @@
     "title": "「悪夢の民主党政権」という批判を自民党関係者らが好んで使用していたが、どちらかといえば「現実の民主党政権」だったのではないか、ということを最近よく思う - 法華狼の日記",
     "url": "https://hokke-ookami.hatenablog.com/entry/20261229/1798554482",
     "domain": "hokke-ookami.hatenablog.com",
-    "count": 203,
+    "count": 207,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/hokke-ookami.hatenablog.com/entry/20261229/1798554482",
     "screenshot": "https://ogimage.blog.st-hatena.com/98012380841112655/14729835035359045780/1798554928",
     "description": "いや、仮に悪いところしかなかったとしても、自己の評価を国民だけでなく市民や歴史の審判にあずけようととする態度を政権全体で示していた。 端的な例として、前後の自民党政権よりも報道の自由度は高かったし、政権交代の原理的な成果として沖縄返還密約を調査し、自身の政策においても記録と公開に積極的だった。 「『シン・ゴジラ』の公文書重視が今見るとファンタジーという話題」「それはモデルの民主党政権が今見るとファンタジーってだけでしょ」 - 法華狼の日記 緊急災害対策本部について、既存のガイドラインに違反したとはいいづらいこと、議事録とは別個に情報公開そのものは積極的だったことがうかがえる。 もちろん民主党…",
     "hatenaDate": "2026-12-29T14:38:20Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:45:16.896422+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -342,14 +356,14 @@
     "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
     "url": "https://togetter.com/li/2791883",
     "domain": "togetter.com",
-    "count": 97,
+    "count": 98,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2791883",
     "screenshot": "https://s.tgstc.com/ogp3/26840cada59af2bb85d0a301a4552625-1200x630.jpeg",
     "description": "Adobe Illustrator Photoshop イラストレーター AI 印刷会社 入稿 イラレ 印刷業界 まあそんなことより、印刷会社としては Adobe Illustrator（アドビ イラストレーター）で制作されたデータを扱うことがほとんどなため、 「入稿データはAIで作ってますけど大丈夫ですか？」 という質問に、 「AIってイラレのことですよね？」 という確認が必要になったのが非常に面倒くさい(笑) Illustratorとは？アイコンから大判ポスターまで自由にデザイン ポスターやチラシ、販促POP、ロゴのデザイン、地図やグラフ、インフォグラフィックの作成ができるデザイン・レイ…",
     "hatenaDate": "2026-12-30T01:21:16Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:45:16.896422+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -405,21 +419,21 @@
     "hatenaDate": "2026-12-29T21:47:01Z",
     "users": [],
     "firstSeenAt": "2026-12-30T11:15:19.778312+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ジェネリックアプリの時代｜qanta",
     "url": "https://note.com/qantasmz/n/n49dba30f0d92",
     "domain": "note.com",
-    "count": 243,
+    "count": 247,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/qantasmz/n/n49dba30f0d92",
     "screenshot": "https://assets.st-note.com/production/uploads/images/357794771/rectangle_large_type_2_b1a889b97c62b78fb5d8aeca288c55c3.jpeg?fit=bounds&quality=85&width=1280",
     "description": "来年初に、例によってラスベガス出張があるので、サイコロ代もといギャンブル代を稼ぐ必要があるのだが、今年は去年のようにバイトをせず、「壮行会」をやらせて頂くことにした。 COME OUT ROLL ― 清水幹太ラスベガス出張壮行会 2027.01.04（月）19:00 渋谷 404 Not Found。クラップスの軍資金を集める壮行会。参加費4,000 vegas.shiroari.com と言いつつ、年末は普段にはない時間もあるし、壮行会の宣伝もしないといけないから例年通りではあるのだが文章を書くことにした。とはいえ壮行会とは特に関係のなさそうなことを書く気がする。 ここのところ重い書き仕事…",
     "hatenaDate": "2026-12-29T12:00:10Z",
     "users": [],
     "firstSeenAt": "2026-12-30T10:45:22.811413+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -433,7 +447,7 @@
     "hatenaDate": "2026-12-30T01:12:56Z",
     "users": [],
     "firstSeenAt": "2026-12-30T10:45:22.811413+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -447,7 +461,7 @@
     "hatenaDate": "2026-12-29T03:07:05Z",
     "users": [],
     "firstSeenAt": "2026-12-30T10:45:22.811413+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -461,7 +475,7 @@
     "hatenaDate": "2026-12-29T19:59:16Z",
     "users": [],
     "firstSeenAt": "2026-12-30T10:45:22.811413+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -475,7 +489,7 @@
     "hatenaDate": "2026-12-11T19:27:00Z",
     "users": [],
     "firstSeenAt": "2026-12-30T10:15:18.522431+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -503,7 +517,7 @@
     "hatenaDate": "2026-12-28T16:09:19Z",
     "users": [],
     "firstSeenAt": "2026-12-30T10:00:19.666005+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -524,14 +538,14 @@
     "title": "美味しかったものまとめ 2026｜カノコ",
     "url": "https://note.com/kanokosuki/n/n70d979e43e3a",
     "domain": "note.com",
-    "count": 251,
+    "count": 255,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/kanokosuki/n/n70d979e43e3a",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/3f99e078775093eaa448d79e071dab4efd9f73f0.png",
     "description": "今年も引き続き食べ物のことを多く考えた一年であった。病を得て夏頃から酒を断ったので、行く店の種類は若干変わったが、幸いにも食欲は衰えなかった。割と何でも美味しくいただけるたちではあるが、その中でも印象に残っている食べ物をまとめる。 正確な定義はよくわからないが、グランメゾンに区分される店におそらく初めて行った。一度はこういう店にも行っておいたほうが良かろうと思い、選んだのはアピシウス（有楽町）だ。デザートワゴンを楽しみたかったので軽めのコースで。明らかに普段行く店とは違う雰囲気に柄になく少々緊張したが、料理がクローシュ付きで提供されたのは本当に嬉しかった。デザートワゴンで、全種類すこしずつく…",
     "hatenaDate": "2026-12-29T22:54:57Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:45:30.379733+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -610,14 +624,14 @@
     "title": "2026年 AIハーネスの学びをまとめてみた",
     "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
     "domain": "zenn.dev",
-    "count": 213,
+    "count": 214,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--lIV9GzWv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%2520AI%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AE%25E5%25AD%25A6%25E3%2581%25B3%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kamo%2520Tomoki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0Y0RMNG9mZXNjSXc0TVFoelYyVEN4a3phNkhpbHc5cVg0UkpYSXV3RUJRV0pvPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 https://code.claude.com/docs/ja/best-practices ただし公式ドキュメントによると、ガードレールとしては役立つものの、完全な防御とは考えないほうがよいそうです。 すると AI は、変数を消さずに、警告を隠すコメントを足して済ませることがあります。 // biome-ignore lint/correctness/noUnusedVariables: あとで使う const total = 0 lint を黙らせるコメントは追加できません。使っていない変数は削除してくださ…",
     "hatenaDate": "2026-12-29T21:06:24Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:15:17.983558+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -633,21 +647,21 @@
     "hatenaDate": "2026-12-29T11:59:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:15:17.983558+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "インターネット激動の30年・300の出来事【全リスト】　創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る",
     "url": "https://internet.watch.impress.co.jp/docs/special/2165645.html",
     "domain": "internet.watch.impress.co.jp",
-    "count": 259,
+    "count": 261,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/internet.watch.impress.co.jp/docs/special/2165645.html",
     "screenshot": "https://internet.watch.impress.co.jp/img/iw/list/2165/645/rss.jpg",
     "description": "創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る 1996年2月に有料メールマガジンとして創刊した「INTERNET Watch」は、2026年2月に30周年を迎えた。これを受けて30周年企画として、1996～2025年の30年について、各年のトピックをそれぞれ10本取り上げ、バックナンバー記事とともに当時を振り返る特集記事を30回にわたって掲載した。 ここではその総集編として、同特集で取り上げた30年間のトピック全300本をリストアップした（各項目をクリック／タップすることで解説記事を閲覧できます）。 「iTunes Music Store」サ…",
     "hatenaDate": "2026-12-29T21:20:30Z",
     "users": [],
     "firstSeenAt": "2026-12-30T09:00:15.492746+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -668,14 +682,14 @@
     "title": "2026年リリースの聴いてよかった音楽を紹介します - nomolkのブログ",
     "url": "https://nomolk.hatenablog.com/entry/2026/12/29/032152",
     "domain": "nomolk.hatenablog.com",
-    "count": 81,
+    "count": 82,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/nomolk.hatenablog.com/entry/2026/12/29/032152",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/1f7c7d9c37d971a8ced243f205e3cd9eb59fa728/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fslideglide%2F20261229%2F20261229031840.jpg",
     "description": "わたくしわりと音楽が好きで、「好きだ！」と思っていながらも近年もう、ずっとSpotifyのレコメンドでお出しされたものを言われるがままに聴くという怠惰なリスナー生活を送っていたのですが、最近になって新たにChatGPTにおすすめの新譜情報を送ってもらうという新技を編み出し、結果ますますAIに言われるがままのリスナー生活に磨きがかかっています。 なお今年はめちゃくちゃに忙しかったためアルバム単位でじっくり聞いている音源が少ないので、曲単位での紹介となりますがご了承ください。 Kokoroko - Da Du Dah (feat. Nyron Higor) [Onome Remix] ※YouT…",
     "hatenaDate": "2026-12-28T21:29:22Z",
     "users": [],
     "firstSeenAt": "2026-12-30T08:30:25.886264+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -703,7 +717,7 @@
     "hatenaDate": "2026-12-29T20:58:49Z",
     "users": [],
     "firstSeenAt": "2026-12-30T08:15:17.842051+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -725,14 +739,14 @@
     "title": "スペック表だけではわからない、オーディオインターフェイス選びの新常識",
     "url": "https://www.dtmstation.com/archives/82957.html",
     "domain": "www.dtmstation.com",
-    "count": 135,
+    "count": 136,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.dtmstation.com/archives/82957.html",
     "screenshot": "https://www.dtmstation.com/wp-content/uploads/2026/12/DSC_9104.jpg",
     "description": "DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。ただ、いざ選ぼうとすると、1万円台のエントリー機から10万円を超えるプロ向け機まで、さまざまな製品が並んでいて、何を基準に選べばいいのか迷ってしまう人も多いと思います。スペック表には「32bit/192kHz」「ダイナミックレンジ119dB...",
     "hatenaDate": "2026-12-29T06:00:43Z",
     "users": [],
     "firstSeenAt": "2026-12-30T07:45:18.279362+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -783,14 +797,14 @@
     "title": "24時間止まらないハーネスの始まりは2行の手順書｜おーたに",
     "url": "https://note.com/lirispp/n/n3459cb7298d4",
     "domain": "note.com",
-    "count": 140,
+    "count": 143,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/lirispp/n/n3459cb7298d4",
     "screenshot": "https://assets.st-note.com/production/uploads/images/357668456/rectangle_large_type_2_d2cd40dcf6cc0ca796ffbb84dbbce4d5.png?fit=bounds&quality=85&width=1280",
     "description": "Jotteoの開発を始めて３ヶ月ぐらいになります。開発環境はこの３ヶ月で、何もないところから24時間動き続けるハーネスに成長しました。成果物だけを見ると全てが揃っていたように見えますが、０から少しずつ、ただし急速に変化してきました。ハーネスは常に反省と改善のフィードバックループに依存します。つい先日の変更もすぐに陳腐化します。モデルの進化で構築した仕組みはそもそも必要としないどころか、モデルの性能の足枷にさえなりえることもあります。常に変化にさらされ、その変化を楽しむことがハーネスを構築する上での最も重要なことだと思います。 さて、Jotteoを開発するきっかけは、かなり前に入手したSurf…",
     "hatenaDate": "2026-12-29T07:37:02Z",
     "users": [],
     "firstSeenAt": "2026-12-30T07:15:28.882755+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -811,14 +825,14 @@
     "title": "美味しかった菓子まとめ 2026｜カノコ",
     "url": "https://note.com/kanokosuki/n/necf5551f118a",
     "domain": "note.com",
-    "count": 666,
+    "count": 675,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/kanokosuki/n/necf5551f118a",
     "screenshot": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/efceb423c6480f4172f440a1e2338e010146c54f.png",
     "description": "今年はますます菓子に金と時間を費やした一年になった。年初には、今年は和菓子の年にするぞと決めていたが、果たして。 今年食べた和菓子としてまず思い出すのはいったつみとら堂の椰子の白わらび餅。やわやわふわふわなお餅に、ココナッツパウダー。食感はギモーブっぽさがあり、洋菓子の美味さに近い気がするので、和菓子を普段食べない人にも試してみてほしい。公式オンラインショップではなかなか買えないが、帝国ホテルのガルガンチュアでの受け取りならば予約しやすいと思う。 【公式】いったつみとらどう / TOPページ 神楽坂 石かわ、虎白のお持ち帰り料理はいったつみとらどうでお求めいただけます。神楽坂 石かわの石川と…",
     "hatenaDate": "2026-12-29T09:48:00Z",
     "users": [],
     "firstSeenAt": "2026-12-30T06:45:18.000747+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -827,14 +841,14 @@
     "title": "「日本に説教せず見習うべき」植松死刑囚らの死刑執行に抗議した英国大使館、Xの翻訳機能で“本国のイギリス人”から袋叩きに",
     "url": "https://www.iza.ne.jp/article/20261229-TECB5Q7RUBCA3KBOCM5PC4VOHE/",
     "domain": "www.iza.ne.jp",
-    "count": 145,
+    "count": 147,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.iza.ne.jp/article/20261229-TECB5Q7RUBCA3KBOCM5PC4VOHE/",
     "screenshot": "https://www.iza.ne.jp/resizer/v2/UTB2EWLIFROCFMUSMXIIFZFSAM.jpg?auth=bcd4ed17238654eb6c3726656451ac600ce4e11fff89cc4a70661a5a11469dc8&quality=50&smart=true&width=1200&height=675",
     "description": "日本で凶悪犯の死刑が執行され、欧州の大使館や国際人権団体が「遺憾」「反対」のいわゆる“お気持ちを表明”をし、それに日本のネットユーザーが「内政干渉だ」とブチギレる――。これまで幾度となく繰り返されてきたこの“お決まりの様式美”に、思わぬ異変が起きている。 2026年12月28日、法務省は確定死刑囚2人の刑を執行した。8月以来約4カ月ぶり、9月に就任した山下貴司法相のもとでは初となる執行である。対象となったのは、2016年（平成28年）に神奈川県相模原市の知的障害者施設「津久井やまゆり園」で入所者ら45人を殺傷した元職員・植松聖死刑囚（36）と、1992年（平成4年）に広島県で強盗殺人罪による…",
     "hatenaDate": "2026-12-29T12:12:44Z",
     "users": [],
     "firstSeenAt": "2026-12-30T06:45:18.000747+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -885,14 +899,14 @@
     "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞",
     "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
     "domain": "www.nikkei.com",
-    "count": 184,
+    "count": 185,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
     "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101651029122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.94&fp-y=0.67&h=630&w=1200&s=ad4eae70e9ed6a8c10182b80ffe0dbd4",
     "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。従業員の認証情報に関わる脆弱性を悪用されたという。 英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。 グーグルの発表によると、攻撃者は24〜25日、ジェミニの試験用に設けたクラウド環境に侵入し… 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 手口…",
     "hatenaDate": "2026-12-29T16:55:56Z",
     "users": [],
     "firstSeenAt": "2026-12-30T06:30:14.357704+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -1124,14 +1138,14 @@
     "title": "日本人はなぜ「デモ嫌い」？　参加者への「冷たさ」研究者が説く背景：朝日新聞",
     "url": "https://www.asahi.com/articles/ASVDP0QJDVDPULLI00DM.html",
     "domain": "www.asahi.com",
-    "count": 398,
+    "count": 399,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDP0QJDVDPULLI00DM.html",
     "screenshot": "https://imgopt.asahi.com/ogp/AS20261221001732_comm.jpg",
     "description": "政治的なデモに通っていると知った友達から、冷たくされるようになった――。SNSなどで、そんな体験談に触れることがあります。デモ参加者への忌避感は、どうして起こるのか。早稲田大学政治経済学術院教授、小林哲郎さん（社会心理学）に聞きました。（朝日新聞記者・神戸郁人） ――デモ参加者、あるいはデモそのものをめぐって、「怖い」「迷惑だ」と考える人は少なくないようです。これまでの研究成果を踏まえて、どう説明できそうですか。 政治への忌避感を分析するための尺度に、「私生活志向」があります。「政治非関与」「私生活強調」という二つの下位概念に分けられ、特に前者に注目した研究をしてきました。政治と自分の生活と…",
     "hatenaDate": "2026-12-29T09:40:52Z",
     "users": [],
     "firstSeenAt": "2026-12-30T01:15:18.351379+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4229,31 +4243,59 @@
     "descriptionSource": "body"
   },
   {
-    "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog",
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
-    "domain": "piyolog.hatenadiary.jp",
-    "count": 33,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/piyolog.hatenadiary.jp/entry/2026/12/27/011149",
-    "screenshot": "https://cdn.image.st-hatena.com/image/scale/b91f3b0e1974f4255c87ab6941c5243fd9927615/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227011224.png",
-    "description": "2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている*1 (出典: 1)。 停止の開始時刻や再開の見込みはサービスごとに異なる。学校向けにC4thなどを提供するEDUCOMも一部のサービスを停止した。主な状況は次のとおり(出典: 1, 2, 3, 4, 5, 6, 7, 13, 14,…",
-    "hatenaDate": "2026-12-26T23:33:58Z",
+    "title": "「死因が遺族にさえ明かされない恐れ」3尉死亡事件の裏で自衛隊員の検死・解剖を“内部完結”へ…安保3文書明記に弁護士が鳴らす警鐘 | 女性自身",
+    "url": "https://jisin.jp/domestic/2618051/",
+    "domain": "jisin.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/jisin.jp/domestic/2618051/",
+    "screenshot": "https://img.jisin.jp/uploads/2026/12/jieitai_fb_kyodo-1.jpg",
+    "description": "女性自身TOP > 国内 > 社会 > 自衛隊 > 「死因が遺族にさえ明かされない恐れ」3尉死亡事件の裏で自衛隊員の検死・解剖を“内部完結”へ…安保3文書明記に弁護士が鳴らす警鐘 「死因が遺族にさえ明かされない恐れ」3尉死亡事件の裏で自衛隊員の検死・解剖を“内部完結”へ…安保3文書明記に弁護士が鳴らす警鐘 記事投稿日：2026/12/28 16:00 最終更新日：2026/12/28 17:32 1ページ目 「死因が遺族にさえ明かされない恐れ」3尉死亡事件の裏で自衛隊員の検死・解剖を“内部完結”へ…安保3文書明記に弁護士が鳴らす警鐘 画像ページ 【写真あり】10月14日の衆議院予算委員会で質…",
+    "hatenaDate": "2026-12-28T09:12:29Z",
     "users": [],
-    "firstSeenAt": "2026-12-28T05:45:20.804141+09:00",
-    "lastSeenAt": "2026-12-28T10:45:13.634566+09:00",
+    "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "なぜ世界的デザイナーは高級ブランドを去り、ユニクロを選んだのか | シンプルな服づくりに秘められた哲学",
+    "url": "https://courrier.jp/news/archives/467712/",
+    "domain": "courrier.jp",
+    "count": 7,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/courrier.jp/news/archives/467712/",
+    "screenshot": "https://courrier.jp/media/2026/12/05025513/GettyImages-2248010356-e1796374617460-1600x900.jpg",
+    "description": "グッチやジバンシィといった高級ブランドでキャリアを積んできたクレア・ワイト・ケラーは、ユニクロという大衆ブランドへと移った Photo: Taylor Hill / Getty Images 英国王室のウエディングドレスを手がけ、パリの高級ブランドを率いてきたクレア・ワイト・ケラー。なぜ華々しいキャリアを築いた彼女は、大衆ブランドのユニクロに転身したのか。 ──カルバン・クラインやグッチといった高級ブランドで長年働いてきたあなたは、2024年9月、日本の大衆ファッションブランドであるユニクロのクリエイティブ・ディレクターに就任しました。それ以来、ファッション業界に対する見方は変わりましたか。…",
+    "hatenaDate": "2026-12-09T00:42:03Z",
+    "users": [],
+    "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "冬の「夜桜」咲き誇る／五所川原・芦野公園駅｜青森ニュース｜Web東奥",
+    "url": "https://www.toonippo.co.jp/articles/-/2434218",
+    "domain": "www.toonippo.co.jp",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.toonippo.co.jp/articles/-/2434218",
+    "screenshot": "https://toonippo.ismcdn.jp/mwimgs/b/0/1200wm/img_b0ff283402f507cdf7991bbf40000005475123.jpg",
+    "description": "芦野公園駅構内の桜の木がライトに照らされた「雪さくらレール・トンネル」＝28日午後6時ごろ、五所川原市 春定番の撮影スポット「桜のトンネル」で知られる青森県五所川原市の津軽鉄道芦野公園駅で28日、雪が積もった桜の木をピンク色でライトアップする「雪さくらレール・トンネル」が始まった。厳しい寒さの中、駅周辺には春を思わせる光景が広がった。 東奥日報モバイルサイト、Web東奥、東奥日報アプリで「銀の鍵」が掛かった記事の全文表示 Google News Showcaseからアクセスされた方へ会員情報変更のお願い 【第5部 ホタテ・持続可能か④＝終わり】陸上養殖技術 開…2026年12月30日 ナガイ…",
+    "hatenaDate": "2026-12-30T06:52:40Z",
+    "users": [],
+    "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "レトロゲームを残すはずが正規復刻を潰す？　2026年に相次いだ「勝手移植」の問題点（多根清史） - エキスパート - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/expert/articles/659a634a17517a64eb0e7be661645a36bad35493",
     "domain": "news.yahoo.co.jp",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/expert/articles/659a634a17517a64eb0e7be661645a36bad35493",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/tanekiyoshi/02797406/title-1798429563270.jpeg?exp=10800",
     "description": "2026年は、ゲームの「勝手移植」をめぐり、日本のゲーム開発者と海外の有志開発者やその支持者との対立が目立った年でした。象徴的なのが、Xbox 360版『鉄拳6』をWindows上で直接動作させる非公式移植プロジェクトです。オリジナル版にはないロールバックネットコードを実装するなど、快適なオンライン対戦を実現するものでした。 プロ格闘ゲーマーのどぐら氏は10月、これを厳しく批判するとともに、海外勢から否定的な声がほとんど上がらないことに驚きを表明しました。 その後、12月にはバンダイナムコ側から削除要請があり、開発者は「リスクを冒したくない」として撤退しています。 さらに12月には、初代プレ…",
     "hatenaDate": "2026-12-30T04:26:53Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4281,7 +4323,7 @@
     "hatenaDate": "2026-12-30T07:20:53Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:30:16.767155+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4310,7 +4352,7 @@
     "hatenaDate": "2026-12-30T07:17:42Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:15:18.346058+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4339,7 +4381,7 @@
     "hatenaDate": "2026-12-29T09:55:55Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:00:20.910738+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4423,7 +4465,7 @@
     "hatenaDate": "2026-12-29T15:48:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:45:19.979456+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -5820,47 +5862,17 @@
     "descriptionSource": "body"
   },
   {
-    "title": "LUUPがひき逃げ・当て逃げ事案に「アカウント無期限停止」と声明を出すも批判が殺到→「対応が甘い」「窓口に繋がらない」「外国人観光客は逃げ得では」といった声も",
-    "url": "https://togetter.com/li/2790670",
-    "domain": "togetter.com",
-    "count": 140,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790670",
-    "screenshot": "https://s.tgstc.com/ogp3/2ad3b0bedb07cdfe9704abebdce27d8d-1200x630.jpeg",
-    "description": "【事故後に利用者が立ち去った事案への対応について】 当社は、事故後に利用者が現場を立ち去る事案について、内容に応じて速やかに利用者を特定した上で警察に連携し、捜査に全面的に協力するとともに、当て逃げ・ひき逃げが確認された利用者に対しては、アカウントを無期限で停止しております。 あわせて、被害に遭われた方への保険の適用が円滑に進むよう、対応の仕組みを見直しております。 被害に遭われた方に心よりお見舞い申し上げます。 また、多くの皆さまにご不安とご心配をおかけしていることを、お詫び申し上げます。 luup.sc/news/2026-12-2… LUUP？電動キックボードが歩行者ひき逃げ、目撃動画…",
-    "hatenaDate": "2026-12-27T13:28:56Z",
+    "title": "植松死刑囚は棺の中で穏やかな顔だった…執行の日に起きたこと、そして事件解明の道が閉ざされたこと（篠田博之） - エキスパート - Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/expert/articles/6ff3129e06d33eb5e62951dca6d15c7def23ed78",
+    "domain": "news.yahoo.co.jp",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/expert/articles/6ff3129e06d33eb5e62951dca6d15c7def23ed78",
+    "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/shinodahiroyuki/02798450/title-1798542585834.jpeg?exp=10800",
+    "description": "2026年12月28日、約10年間深くかかわってきた植松聖死刑囚に刑が執行された。私にとっても大変な１日だった。執行直後の植松死刑囚がどんな状態だったか、遺品はどうなったかなど生々しい情報はストレートに書いてよいか迷うところだが、この記事の後半で少し紹介しよう。またよりによってその日に、植松死刑囚が起こしていた第３次再審請求に対する検察官の意見書が出され、弁護人が横浜地裁に足を運んでいたという話も紹介しよう。これは再審請求と死刑執行の関わりという、大事な問題に関わるエピソードだ。 2020年に死刑が確定して接見禁止がついてからも、私は植松死刑囚へのアプローチをあきらめなかった。彼が再審請求を…",
+    "hatenaDate": "2026-12-29T13:14:13Z",
     "users": [],
-    "firstSeenAt": "2026-12-27T23:30:33.684899+09:00",
-    "lastSeenAt": "2026-12-28T12:15:17.063809+09:00",
-    "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
-  },
-  {
-    "title": "「外国人労働者がいなければコンビニも介護も回らない」という意見に対して「給料を上げればいい」という反論が多いが、では日本人はいくら出せば働くのかという議論",
-    "url": "https://togetter.com/li/2790579",
-    "domain": "togetter.com",
-    "count": 94,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790579",
-    "screenshot": "https://s.tgstc.com/ogp3/1ae7323a42d63d67754ad43880533056-1200x630.jpeg",
-    "description": "移民がいなければ コンビニが24時間営業できなくなると言われる方がいます。 私は別に構いません。 7時から夜11時で結構です。 pic.x.com/p49sOuNo85 だいたい昭和時代はお店は朝９時から夜は9時までがせいぜいであって夜中やっている店は無かった。だから当時24時間営業は画期的な事であった。しかし、もうそうゆう時代では無かろう。昭和に戻してコンビニも減らせばいいのだ。現実問題そんなに不自由はしない大丈夫だよ。 x.com/Samurai55fu/st… コンビニが無くなれば地元の商店、スーパー、定食屋さん、ケーキ屋さんが復活し、シャッター街も活気が出る。 置き配が嫌なら通販やめ…",
-    "hatenaDate": "2026-12-27T10:35:07Z",
-    "users": [],
-    "firstSeenAt": "2026-12-27T23:15:17.207982+09:00",
-    "lastSeenAt": "2026-12-28T11:45:17.181428+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "自衛隊「私的訓練」の裏側　小泉防衛相すら知らされない「情報保全隊」の秘密と問題点",
-    "url": "https://makino-asahi.theletter.jp/posts/f4952912-2c46-4bc3-92c3-73c8bc094430",
-    "domain": "makino-asahi.theletter.jp",
-    "count": 18,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/makino-asahi.theletter.jp/posts/f4952912-2c46-4bc3-92c3-73c8bc094430",
-    "screenshot": "https://d2fuek8fvjoyvv.cloudfront.net/makino-asahi.theletter.jp/uploadfiles/cb5b8e80-fb57-4a95-8b1f-dcc8ac71d062.jpg",
-    "description": "陸上自衛隊の「私的訓練」での死亡事件。小泉進次郎防衛相が詳細を知らされていなかったことで批判が集まっています。しかし、元自衛隊幹部は「裏にはもっと大きな問題がある」と語ります。事件の背後で動いていた「情報保全隊」のタブーと、機能不全に陥っている日本のシビリアンコントロールの問題に迫ります。 陸上自衛隊の「私的訓練」を巡り、世の中で批判の声が広がっています。事件の残虐性とともに、「シビリアン・コントロール（文民統制）は十分なのか」「なぜ、もっと早く対処できなかったのか」という点が問題になっています。世間では小泉進次郎防衛相の政治家としての資質や陸自の「隠蔽体質」を理由にする論調が目立ちますが、…",
-    "hatenaDate": "2026-12-27T03:25:52Z",
-    "users": [],
-    "firstSeenAt": "2026-12-27T23:00:18.925320+09:00",
-    "lastSeenAt": "2026-12-28T11:00:19.784876+09:00",
+    "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -5874,21 +5886,21 @@
     "hatenaDate": "2026-12-30T06:11:45Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:30:16.767155+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "一家無理心中か　夫婦と2児死亡　千葉の住宅 | 毎日新聞",
     "url": "https://mainichi.jp/articles/20261230/ddn/041/040/008000c",
     "domain": "mainichi.jp",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/mainichi.jp/articles/20261230/ddn/041/040/008000c",
     "screenshot": null,
     "description": "28日午後11時5分ごろ、千葉市中央区の住宅で、医師の伊藤聡之さん（36）と妻で主婦の郷さん（30）、長女の和来（あこ）ちゃん（4）、長男の綱晟（こうせい）ちゃん（1）の一家4人が死亡しているのが見つかった。千葉県警千葉中央署は、練炭で無理心中を図った可能性もあるとみて調べている。",
     "hatenaDate": "2026-12-30T05:17:45Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:15:18.346058+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -6578,6 +6590,22 @@
     "descriptionSource": "body"
   },
   {
+    "title": "LUUPがひき逃げ・当て逃げ事案に「アカウント無期限停止」と声明を出すも批判が殺到→「対応が甘い」「窓口に繋がらない」「外国人観光客は逃げ得では」といった声も",
+    "url": "https://togetter.com/li/2790670",
+    "domain": "togetter.com",
+    "count": 147,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790670",
+    "screenshot": "https://s.tgstc.com/ogp3/2ad3b0bedb07cdfe9704abebdce27d8d-1200x630.jpeg",
+    "description": "【事故後に利用者が立ち去った事案への対応について】 当社は、事故後に利用者が現場を立ち去る事案について、内容に応じて速やかに利用者を特定した上で警察に連携し、捜査に全面的に協力するとともに、当て逃げ・ひき逃げが確認された利用者に対しては、アカウントを無期限で停止しております。 あわせて、被害に遭われた方への保険の適用が円滑に進むよう、対応の仕組みを見直しております。 被害に遭われた方に心よりお見舞い申し上げます。 また、多くの皆さまにご不安とご心配をおかけしていることを、お詫び申し上げます。 luup.sc/news/2026-12-2… LUUP？電動キックボードが歩行者ひき逃げ、目撃動画…",
+    "hatenaDate": "2026-12-27T13:28:56Z",
+    "users": [],
+    "firstSeenAt": "2026-12-27T23:15:17.207982+09:00",
+    "lastSeenAt": "2026-12-28T16:00:33.276701+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
+  },
+  {
     "title": "22歳の息子が交通事故死 「詳細は分からない」 いったいなぜ | NHKニュース",
     "url": "https://news.web.nhk/newsweb/na/nd-20261221de94845",
     "domain": "news.web.nhk",
@@ -6590,6 +6618,22 @@
     "firstSeenAt": "2026-12-27T23:15:17.207982+09:00",
     "lastSeenAt": "2026-12-28T13:00:12.922476+09:00",
     "descriptionSource": "body"
+  },
+  {
+    "title": "「外国人労働者がいなければコンビニも介護も回らない」という意見に対して「給料を上げればいい」という反論が多いが、では日本人はいくら出せば働くのかという議論",
+    "url": "https://togetter.com/li/2790579",
+    "domain": "togetter.com",
+    "count": 106,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2790579",
+    "screenshot": "https://s.tgstc.com/ogp3/1ae7323a42d63d67754ad43880533056-1200x630.jpeg",
+    "description": "移民がいなければ コンビニが24時間営業できなくなると言われる方がいます。 私は別に構いません。 7時から夜11時で結構です。 pic.x.com/p49sOuNo85 だいたい昭和時代はお店は朝９時から夜は9時までがせいぜいであって夜中やっている店は無かった。だから当時24時間営業は画期的な事であった。しかし、もうそうゆう時代では無かろう。昭和に戻してコンビニも減らせばいいのだ。現実問題そんなに不自由はしない大丈夫だよ。 x.com/Samurai55fu/st… コンビニが無くなれば地元の商店、スーパー、定食屋さん、ケーキ屋さんが復活し、シャッター街も活気が出る。 置き配が嫌なら通販やめ…",
+    "hatenaDate": "2026-12-27T10:35:07Z",
+    "users": [],
+    "firstSeenAt": "2026-12-27T23:00:18.925320+09:00",
+    "lastSeenAt": "2026-12-28T16:00:33.276701+09:00",
+    "descriptionSource": "body",
+    "bodyStatus": "skip",
+    "bodyReason": "not-longer"
   },
   {
     "title": "「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」サイバー攻撃で漏洩した情報は…“闇市場”の実態　複数の情報から個人が”丸裸”に「自分より詐欺師の方が自分のことを知っている」",
@@ -8456,35 +8500,6 @@
     "descriptionSource": "body"
   },
   {
-    "title": "リニア工事現場の川で水噴出、シールドマシン掘削が原因　JR東海：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVDT1W3JVDTUTIL00YM.html",
-    "domain": "www.asahi.com",
-    "count": 10,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.asahi.com/articles/ASVDT1W3JVDTUTIL00YM.html",
-    "screenshot": "https://imgopt.asahi.com/ogp/AS20261225002693_comm.jpg",
-    "description": "川崎市麻生区内のリニア中央新幹線工事現場近くを流れる片平川で11月、川底から空気が漏れて水が噴き上がった問題で、JR東海は25日、シールドマシンによる掘削工事が原因と発表した。掘り進める力の調整不足など複数の要因が重なったという。 現場は品川につながる第一首都圏トンネルのうち、川崎市内を通る「東百合丘工区」。地下約50メートルの掘削現場から約50メートル離れた片平川で11月20日、コンクリート製の川底の接ぎ目が最大約7センチずれ、空気が漏れて水が噴き上がるのが確認された。その後、水の噴出はおさまったが、掘削は中断されていた。 JR東海によると、今回掘っていたのは地下水位に高低差がある特殊な場…",
-    "hatenaDate": "2026-12-25T06:22:33Z",
-    "users": [],
-    "firstSeenAt": "2026-12-25T23:15:18.678421+09:00",
-    "lastSeenAt": "2026-12-26T06:45:26.022761+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
-    "url": "https://gigazine.net/news/20261225-pangram-4-2/",
-    "domain": "gigazine.net",
-    "count": 5,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261225-pangram-4-2/",
-    "screenshot": "https://i.gzn.jp/img/2026/12/25/pangram-4-2/00.jpg",
-    "description": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。 Pangram 4.2 model card | Pangram https://www.pangram.com/research/model-card/pangram-4-2 Pangram 4.2は50語以上の文章で機能するAIテキスト検出モデル...",
-    "hatenaDate": "2026-12-25T03:40:35Z",
-    "users": [],
-    "firstSeenAt": "2026-12-25T22:45:19.307261+09:00",
-    "lastSeenAt": "2026-12-26T03:00:18.282401+09:00",
-    "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 3
-  },
-  {
     "title": "読む政治：後任の文科相も旧安倍派　党内基盤、透ける高市首相の「配慮」 | 毎日新聞",
     "url": "https://mainichi.jp/articles/20261228/k00/00m/010/281000c",
     "domain": "mainichi.jp",
@@ -8495,7 +8510,7 @@
     "hatenaDate": "2026-12-28T11:46:42Z",
     "users": [],
     "firstSeenAt": "2026-12-29T19:15:17.220555+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -8538,6 +8553,20 @@
     "users": [],
     "firstSeenAt": "2026-12-27T23:15:17.207982+09:00",
     "lastSeenAt": "2026-12-28T22:15:19.328583+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "自衛隊「私的訓練」の裏側　小泉防衛相すら知らされない「情報保全隊」の秘密と問題点",
+    "url": "https://makino-asahi.theletter.jp/posts/f4952912-2c46-4bc3-92c3-73c8bc094430",
+    "domain": "makino-asahi.theletter.jp",
+    "count": 21,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/makino-asahi.theletter.jp/posts/f4952912-2c46-4bc3-92c3-73c8bc094430",
+    "screenshot": "https://d2fuek8fvjoyvv.cloudfront.net/makino-asahi.theletter.jp/uploadfiles/cb5b8e80-fb57-4a95-8b1f-dcc8ac71d062.jpg",
+    "description": "陸上自衛隊の「私的訓練」での死亡事件。小泉進次郎防衛相が詳細を知らされていなかったことで批判が集まっています。しかし、元自衛隊幹部は「裏にはもっと大きな問題がある」と語ります。事件の背後で動いていた「情報保全隊」のタブーと、機能不全に陥っている日本のシビリアンコントロールの問題に迫ります。 陸上自衛隊の「私的訓練」を巡り、世の中で批判の声が広がっています。事件の残虐性とともに、「シビリアン・コントロール（文民統制）は十分なのか」「なぜ、もっと早く対処できなかったのか」という点が問題になっています。世間では小泉進次郎防衛相の政治家としての資質や陸自の「隠蔽体質」を理由にする論調が目立ちますが、…",
+    "hatenaDate": "2026-12-27T03:25:52Z",
+    "users": [],
+    "firstSeenAt": "2026-12-27T23:00:18.925320+09:00",
+    "lastSeenAt": "2026-12-28T20:15:19.135541+09:00",
     "descriptionSource": "body"
   },
   {
@@ -11837,20 +11866,6 @@
     "screenshot": "https://afpbb.ismcdn.jp/mwimgs/8/a/1620wm/img_8a909e964614a5a3a91f03ea9948651392759.jpg",
     "description": "【12月19日 AFP】英国のアンディ・バーナム首相は18日、数世紀の歴史を持つ貴族院について、「間接選挙」の導入と議員数の大幅削減を柱とする改革案の詳細を明らかにし、英国は「博物館国家」であってはならないと警告した。 バーナム氏は17日、英国を「立て直す」ための10年計画を発表し、現行の貴族院を廃止して、「各構成国・地域の上院」に置き換える意向を表明していた。 バーナム氏は18日に放送された英BBCテレビのインタビューで、この改革により、約800人の貴族院議員の数を半分未満に削減すると述べた。 「私が提案しているのは、現行制度と完全公選制の貴族院との中間的な制度だ。総選挙で投じられた票に基…",
     "hatenaDate": "2026-12-19T04:53:48Z",
-    "users": [],
-    "firstSeenAt": "2026-12-19T19:15:17.531129+09:00",
-    "lastSeenAt": "2026-12-20T17:05:12.323524+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "イスラエル軍のガザ駐留「近い将来に終わるとは思わない」 アイゼンコット首相",
-    "url": "https://www.afpbb.com/articles/-/3668181",
-    "domain": "www.afpbb.com",
-    "count": 7,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.afpbb.com/articles/-/3668181",
-    "screenshot": "https://afpbb.ismcdn.jp/mwimgs/8/9/1620wm/img_89161f2f1d61a7ae1b0a08e22aa9927385777.jpg",
-    "description": "【12月19日 AFP】イスラエルのガディ・アイゼンコット首相は18日、大勢が死亡した3年以上に及ぶ戦争を経てもイスラム組織ハマスを打倒できていないとして、イスラエル軍はパレスチナ自治区ガザ地区から「非常に長期間」撤退しないとの見通しを示した。 軍参謀総長を務めたアイゼンコット氏は、米国主導の和平計画への関与を深めようとする中で、ハマスに対する強硬姿勢を公に示しているが、ベンヤミン・ネタニヤフ前首相から弱腰だと批判されている。 ガザとの境界地帯を視察したアイゼンコット氏は、かつて自身が率いた軍の「目覚ましい成果」をたたえた一方、戦略目標は達成されていないと指摘した。 「近い将来に終わるとは思…",
-    "hatenaDate": "2026-12-19T02:23:34Z",
     "users": [],
     "firstSeenAt": "2026-12-19T19:15:17.531129+09:00",
     "lastSeenAt": "2026-12-20T17:05:12.323524+09:00",
@@ -15558,20 +15573,6 @@
     "bodyReason": "not-longer"
   },
   {
-    "title": "ファミレスで隣の席の制服の男女が5～6皿食べ終わり、女子が「この中で一番好きなのどれ？せーので指さそう」と男子に提案、「せーの」で男子は皿を、女子は男子を指さした",
-    "url": "https://togetter.com/li/2783613",
-    "domain": "togetter.com",
-    "count": 45,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2783613",
-    "screenshot": "https://s.tgstc.com/ogp3/3c27be984595fb4f9ee07988ddc86adf-1200x630.jpeg",
-    "description": "ファミレスにて隣の席の学生服姿の男女が、5〜6皿ほど食べ終わり「美味しかったね」などと話していた。 女の子が「この中で一番好きなのどれ？せーので指さそう」と男の子に提案し、「せーの」のそのあと、男の子は一番近くの皿を指さし、女の子は男の子のことを指さした。 致死量の青春を浴びた。 男の子は慌てて、お皿を刺してしまった自分のその指先を女の子に向けながら「そ、そういうこと？」と照れまくっていた。女の子は笑いながら「だって食べ物とは言ってないよ？」と余裕そう。 女の子が低音ボイスの宝塚系のカッコいい系女子だったところがよけい癖(ヘキ)に刺さる。 ファミレスのツイ、地味に伸びてしまったので補足をかく…",
-    "hatenaDate": "2026-12-14T13:04:01Z",
-    "users": [],
-    "firstSeenAt": "2026-12-15T00:15:14.265538+09:00",
-    "lastSeenAt": "2026-12-16T22:45:20.262719+09:00",
-    "descriptionSource": "body"
-  },
-  {
     "title": "【緊急コラム】日販「卸価格78％→85％」とドイツの現実――取次は他業界より劣っているのか？ 「Amazonがやればいい」の誤解と、価格決定権の重み｜紙谷 透",
     "url": "https://note.com/syotaw18/n/n48eb06507f4c",
     "domain": "note.com",
@@ -15582,7 +15583,7 @@
     "hatenaDate": "2026-12-26T23:36:54Z",
     "users": [],
     "firstSeenAt": "2026-12-27T20:30:33.368733+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15596,7 +15597,7 @@
     "hatenaDate": "2026-12-27T08:20:16Z",
     "users": [],
     "firstSeenAt": "2026-12-27T20:30:33.368733+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15612,7 +15613,7 @@
     "hatenaDate": "2026-12-27T09:08:52Z",
     "users": [],
     "firstSeenAt": "2026-12-27T20:30:33.368733+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15626,7 +15627,7 @@
     "hatenaDate": "2026-12-27T05:14:19Z",
     "users": [],
     "firstSeenAt": "2026-12-27T15:30:16.983635+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15642,7 +15643,7 @@
     "hatenaDate": "2026-12-26T15:15:36Z",
     "users": [],
     "firstSeenAt": "2026-12-27T05:00:20.630380+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15656,7 +15657,7 @@
     "hatenaDate": "2026-12-25T08:23:58Z",
     "users": [],
     "firstSeenAt": "2026-12-26T03:45:16.482422+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -15671,7 +15672,7 @@
     "hatenaDate": "2026-12-25T12:55:41Z",
     "users": [],
     "firstSeenAt": "2026-12-26T00:15:25.782408+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -15680,14 +15681,14 @@
     "title": "短編集『彼は人間の代表だった』刊行のお知らせ - やしお",
     "url": "https://yashio.hatenablog.com/entry/20261225/1798151358",
     "domain": "yashio.hatenablog.com",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/yashio.hatenablog.com/entry/20261225/1798151358",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/23cf584e95de1387917f82532d62f2b2202c1fee/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FY%2FYashio%2F20261219%2F20261219114114.jpg",
     "description": "八潮久道の短編集『彼は人間の代表だった』がKADOKAWAから2027年1月5日に発売されます。読んどくれ～。 現実とは少しズレていたり、視点が変だったりする世界でみんなそれぞれ真剣に生きてて、その可笑しさと温かみを感じてほしいなと思って書きました。主人公は幼稚園児から老人まで老若男女、舞台も少し未来から現在だけどちょっと違う世界まで、執筆時期も書き下ろしから13年前までと様々な9編がつまった、バラエティパックです。 映画盗撮防止の啓発映像でおなじみ頭部が電子機器の男と、地方の中小IT企業に勤める若者が、ショッピングモールで出会って一緒に暮らし始める。物言わぬ者と心が通い合っていくような、そ…",
     "hatenaDate": "2026-12-24T23:46:05Z",
     "users": [],
     "firstSeenAt": "2026-12-25T21:30:19.241152+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15701,7 +15702,7 @@
     "hatenaDate": "2026-12-23T01:08:23Z",
     "users": [],
     "firstSeenAt": "2026-12-25T19:00:22.594936+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -15715,7 +15716,7 @@
     "hatenaDate": "2026-12-25T05:13:20Z",
     "users": [],
     "firstSeenAt": "2026-12-25T18:30:17.824172+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -17387,17 +17388,45 @@
     "bodyReason": "not-longer"
   },
   {
+    "title": "アンソロピック、隠しコードで端末情報収集　スパイウエアと批判も - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/",
+    "domain": "www.nikkei.com",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/",
+    "screenshot": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101725030122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=68ab4d6d20e73e4afacefa47c2b11829",
+    "description": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。 【シリコンバレー=山田遼太郎】米アンソロピックは28日、人工知能（AI）「クロード」のアプリで利用者に明示せず端末情報を集めていたとして、不正防止のテストを終了したと発表した。ネット上では個人情報を抜き取る「スパイウエア」同然だと批判が出た。 アンソロピックは不正検知を目的に、15〜27日にパソコン用アプリの無料と有料の個人利用者を対象に試験を実施した。パソコンにダウンロードして使うアプリに、端… 企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください。",
+    "hatenaDate": "2026-12-30T00:20:19Z",
+    "users": [],
+    "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "振る舞いを保証するテストツールの比較",
+    "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+    "domain": "zenn.dev",
+    "count": 5,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/muit_techblog/articles/82dab5bd68875c",
+    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--yvm6ZaTk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%258C%25AF%25E3%2582%258B%25E8%2588%259E%25E3%2581%2584%25E3%2582%2592%25E4%25BF%259D%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258B%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25AE%25E6%25AF%2594%25E8%25BC%2583%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:shoudai%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIxZGYyYTRkNjIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E4%25B8%2589%25E8%258F%25B1UFJ%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25A1%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25AF%25E3%2583%258E%25E3%2583%25AD%25E3%2582%25B8%25E3%2583%25BC%25E3%2583%2586...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk1Y2EzMDlhY2IuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "description": "三菱UFJインフォメーションテクノロジーテックブログPublicationへの投稿 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 テストの前提や期待する結果、テストパターンをコードから把握しやすい点が、Spockの魅力だと感じています。 ただ、Spock以外に同じ目的で使えるツールは、ほとんど触ったことがありませんでした。調べたところ、CucumberとConcordionが、仕様や条件、パターンを明確にするという点でSpockと同じ用途のツールだと分かりました。 テストを書いたプロジェクトで使用したJavaとGradleの…",
+    "hatenaDate": "2026-12-30T03:00:23Z",
+    "users": [],
+    "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..",
     "url": "https://anond.hatelabo.jp/20261230144428",
     "domain": "anond.hatelabo.jp",
-    "count": 7,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261230144428",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "アルファベット（カップ容量）と数字（アンダーバスト）による、精密な二次元マトリクスだ。 わずか5cm刻みのアンダーと数センチ刻みのトップの差で人類の胸囲を極限まで細分化して受け止めようとするアパレル界の狂気じみたエンジニアリングがそこにある。 人類の半分を占める男という生き物の体型を、たった3段階の雑な一次元で処理している。 たとえば、Mを着ると肩幅がキツくてつっぱり、腕を上げた瞬間に背中の縫い目が悲鳴を上げる。 仕方がないのでLを手に取ると、今度は急に着丈が長くなりすぎて、まるで親戚のおじさんからのお下がりを着ているようなシルエットになる。袖も余る。 肩幅はL、着丈はM、袖丈はSみたいな人…",
     "hatenaDate": "2026-12-30T05:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17411,21 +17440,21 @@
     "hatenaDate": "2026-12-30T05:21:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:45:17.602719+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "アドベントカレンダー全部読んでいくら稼げるかやってみた｜rinrin",
     "url": "https://note.com/kudasai/n/n106c7c829ed3",
     "domain": "note.com",
-    "count": 5,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/kudasai/n/n106c7c829ed3",
     "screenshot": "https://assets.st-note.com/production/uploads/images/357934059/rectangle_large_type_2_3f4263b8d3824266422298b27b807199.png?fit=bounds&quality=85&width=1280",
     "description": "botter／AI投資 - Qiita Advent Calendar 2026 - Qiita Calendar page for Qiita Advent Calendar 2026 regarding botter qiita.com 実は、最初に書いていた記事は改めてAIと見直したらまだエッジがあったので没に。ほかの戦略も、AI時代にはすぐ真似されそうで出し惜しみしてしまい、これも没に。予約を入れたはいいものの、詳しい開発環境でも書こうかなぁ～でももうすでに書いてる人多いしなぁ…と何を書くか迷っているうちに公開が遅くなってしまいました💦すいません！ botter／AI投資 Adven…",
     "hatenaDate": "2026-12-29T22:53:44Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17439,7 +17468,7 @@
     "hatenaDate": "2026-12-26T06:44:52Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:39:30.723252+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17453,21 +17482,7 @@
     "hatenaDate": "2026-12-29T09:16:21Z",
     "users": [],
     "firstSeenAt": "2026-12-30T17:30:16.767155+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "FFT のアルゴリズムを数学的に改善した話",
-    "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-    "domain": "zenn.dev",
-    "count": 13,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/genf740/articles/ef51af57052140",
-    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--WEH9N0ys--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:FFT%2520%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25B4%25E3%2583%25AA%25E3%2582%25BA%25E3%2583%25A0%25E3%2582%2592%25E6%2595%25B0%25E5%25AD%25A6%25E7%259A%2584%25E3%2581%25AB%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gen740%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pNOGJfSGVlRHJhclh6YllqWnBrQjBWUVZtcExib3ZzRE42WEFoYjdVPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "description": "2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer & Feig (1993) の 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジトリ → https://g…",
-    "hatenaDate": "2026-12-29T18:02:41Z",
-    "users": [],
-    "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17481,7 +17496,7 @@
     "hatenaDate": "2026-12-29T21:16:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17495,21 +17510,21 @@
     "hatenaDate": "2026-06-02T05:45:03Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:30:17.550890+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
     "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
     "domain": "gigazine.net",
-    "count": 6,
+    "count": 7,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261230-anthropic-crypto-dump/",
     "screenshot": "https://i.gzn.jp/img/2026/12/30/anthropic-crypto-dump/00.png",
     "description": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかし...",
     "hatenaDate": "2026-12-29T22:29:24Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:15:25.816434+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -17517,28 +17532,28 @@
     "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出　不正侵入で（ロイター） - Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
     "domain": "news.yahoo.co.jp",
-    "count": 5,
+    "count": 6,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8",
     "screenshot": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00000001-reut-000-3-view.jpg?exp=10800",
     "description": "[２９日 ロイター] - 米アルファベット傘下のグーグルは２９日、生成ＡＩ（人工知能）モデル「ジェミニ」のうち最近リリースした「ジェミニ４ハイドロジェン」と「ジェミニ４カーボン」のコードのコピーが、ハッカーによる不正侵‌入で盗まれたと発表した。専門家によると、シリコンバレーの大手企業からＡＩ技術が盗まれたことが公表⁠された初の事例となる。 グーグルはブログへの投稿で、悪意のある攻撃者が２４─２５日に、「従業員の認証情報に関連する」脆弱性を悪用し、ジェミニのモデルをホストしているクラウドのテスト環境に侵入してコードを入手したと説明。​ただ、流出したコードの範囲など詳細は明らかにしておらず、不正…",
     "hatenaDate": "2026-12-30T02:37:32Z",
     "users": [],
     "firstSeenAt": "2026-12-30T15:45:29.948578+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "GitHub - poteto/noodle: Orchestrate agents using skills",
     "url": "https://github.com/poteto/noodle",
     "domain": "github.com",
-    "count": 10,
+    "count": 11,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/github.com/poteto/noodle",
     "screenshot": "https://opengraph.githubassets.com/8a0f4c1966160c9f9fb9367f29f8a611bb9e121e3840a20b741d78948e507076/poteto/noodle",
     "description": "Skill-based agent orchestration. Built in Go. Install Noodle and set up this project. Follow the instructions at https://raw.githubusercontent.com/poteto/noodle/main/INSTALL.md Or follow the getting started guide to set up manually. Full documentation lives at noodle-run.github.io/noodle. pnpm buil…",
     "hatenaDate": "2026-04-01T19:04:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T15:15:26.678999+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17552,7 +17567,7 @@
     "hatenaDate": "2026-06-25T21:10:42Z",
     "users": [],
     "firstSeenAt": "2026-12-30T14:00:21.310901+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17573,14 +17588,14 @@
     "title": "「Ryzenベース」が当たり前だった1年　苦戦のIntelは次世代LGA1954で空気を変えられるか",
     "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news016.html",
     "domain": "www.itmedia.co.jp",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/30/news016.html",
     "screenshot": "https://image.itmedia.co.jp/pcuser/articles/2612/30/cover_news016.jpg",
     "description": "2026年のアキバ（後編）（1/4 ページ） 2026年最後のアキバ速報で触れた通り、コンシューマー向けで人気のあったCPUは圧倒的にRyzenだった。 各ショップの声を総合すると、秋葉原では1年を通してAMD Ryzenが7割、残り3割がIntel Coreといった比率になっていたという。BTOや中古パーツを含めるとまた話が変わってくるが、Ryzenが自作PC市場をけん引したのは間違いない。 高騰するDDR5メモリの代替として、年初からDDR4メモリを使える構成が支持を集めた。そこで再び注目を集めたのが、2022年4月に登場した「Ryzen 7 5700X」だ。当時、あるショップは「（DD…",
     "hatenaDate": "2026-12-29T21:18:34Z",
     "users": [],
     "firstSeenAt": "2026-12-30T12:30:32.230326+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -17594,7 +17609,7 @@
     "hatenaDate": "2026-07-13T22:25:33Z",
     "users": [],
     "firstSeenAt": "2026-12-30T12:15:21.724075+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -19070,6 +19085,20 @@
     "users": [],
     "firstSeenAt": "2026-12-28T10:00:18.258441+09:00",
     "lastSeenAt": "2026-12-28T12:45:15.512210+09:00",
+    "descriptionSource": "body"
+  },
+  {
+    "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog",
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+    "domain": "piyolog.hatenadiary.jp",
+    "count": 35,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+    "screenshot": "https://cdn.image.st-hatena.com/image/scale/b91f3b0e1974f4255c87ab6941c5243fd9927615/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261227%2F20261227011224.png",
+    "description": "2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている*1 (出典: 1)。 停止の開始時刻や再開の見込みはサービスごとに異なる。学校向けにC4thなどを提供するEDUCOMも一部のサービスを停止した。主な状況は次のとおり(出典: 1, 2, 3, 4, 5, 6, 7, 13, 14,…",
+    "hatenaDate": "2026-12-26T23:33:58Z",
+    "users": [],
+    "firstSeenAt": "2026-12-28T05:45:20.804141+09:00",
+    "lastSeenAt": "2026-12-28T13:30:19.550296+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20799,36 +20828,6 @@
     "descriptionSource": "body"
   },
   {
-    "title": "最近流行ってるランダムチャットって電気通信事業の届出は必要なの？総務省に聞いてみた",
-    "url": "https://zenn.dev/segfault/articles/1b2a7b938b59f1",
-    "domain": "zenn.dev",
-    "count": 75,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/segfault/articles/1b2a7b938b59f1",
-    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--2IEn0fmu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%2580%25E8%25BF%2591%25E6%25B5%2581%25E8%25A1%258C%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%258B%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25A0%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E3%2581%25A3%25E3%2581%25A6%25E9%259B%25BB%25E6%25B0%2597%25E9%2580%259A%25E4%25BF%25A1%25E4%25BA%258B%25E6%25A5%25AD%25E3%2581%25AE%25E5%25B1%258A%25E5%2587%25BA%25E3%2581%25AF%25E5%25BF%2585%25E8%25A6%2581%25E3%2581%25AA%25E3%2581%25AE%25EF%25BC%259F%25E7%25B7%258F%25E5%258B%2599%25E7%259C%2581%25E3%2581%25AB%25E8%2581%259E%25E3%2581%2584%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Segfault%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "description": "その中で、電気通信事業法に基づく届出が必要なのではないか、という議論を見かけました。 私自身も趣味でWebサービスの開発・運営を行っているため、無料・非営利で提供するサービスの場合、どのような扱いになるのか気になりました。 インターネット上で調べても判断が難しい部分があったため、今回、総務省関東総合通信局に直接問い合わせてみました。 同じように個人開発を行っている方の参考になればと思い、いただいた回答を共有します。 無償・原価ベースで提供するチャットサービスについては、電気通信事業の届出は不要との回答でした。 https://www.soumu.go.jp/form/soutsu/kanto…",
-    "hatenaDate": "2026-12-25T09:45:25Z",
-    "users": [],
-    "firstSeenAt": "2026-12-25T20:45:16.136982+09:00",
-    "lastSeenAt": "2026-12-26T16:15:15.657428+09:00",
-    "descriptionSource": "body",
-    "bodyStatus": "skip",
-    "bodyReason": "not-longer"
-  },
-  {
-    "title": "「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁",
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
-    "domain": "www.itmedia.co.jp",
-    "count": 24,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
-    "screenshot": "https://image.itmedia.co.jp/pcuser/articles/2612/25/cover_news084.jpg",
-    "description": "（1/2 ページ） OpenAIが「Skydive」という機能の提供を始めた。「音声認識によってAIにPCを操作させるもの」……と言ってしまうと簡単なのだが、従来の「Computer Use」と呼ばれる同様の機能とは一線を画したものになっており、リリース当初から話題になっていた。一体どこがすごいのか。実際に使いながら解説しよう。 Skydiveは、OpenAIの「ChatGPT」の中で提供される一機能だ。使うにはPC上で動作するChatGPTアプリが必要で、WindowsとMacに対応している。両OSで機能自体に大きな違いはない。 ChatGPTアプリの中からSkydiveという機能を呼び出…",
-    "hatenaDate": "2026-12-25T06:28:54Z",
-    "users": [],
-    "firstSeenAt": "2026-12-25T20:15:17.988064+09:00",
-    "lastSeenAt": "2026-12-26T00:30:17.852562+09:00",
-    "descriptionSource": "body"
-  },
-  {
     "title": "冬の小樽港名物「融雪場で働く重機たち」これって何をしてるんですか？野生のユンボが水を飲んでるだけ？→勉強になる解説と大喜利が入り混じる",
     "url": "https://togetter.com/li/2790953",
     "domain": "togetter.com",
@@ -20839,7 +20838,7 @@
     "hatenaDate": "2026-12-28T04:42:39Z",
     "users": [],
     "firstSeenAt": "2026-12-28T20:15:19.135541+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20853,7 +20852,7 @@
     "hatenaDate": "2026-12-26T10:45:30Z",
     "users": [],
     "firstSeenAt": "2026-12-28T11:45:17.181428+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20867,7 +20866,7 @@
     "hatenaDate": "2026-12-27T10:39:00Z",
     "users": [],
     "firstSeenAt": "2026-12-27T21:00:18.441389+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20883,7 +20882,7 @@
     "hatenaDate": "2026-12-27T02:51:06Z",
     "users": [],
     "firstSeenAt": "2026-12-27T15:45:23.506904+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20899,7 +20898,7 @@
     "hatenaDate": "2026-12-27T04:28:47Z",
     "users": [],
     "firstSeenAt": "2026-12-27T14:15:18.307242+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20913,7 +20912,7 @@
     "hatenaDate": "2026-12-26T07:19:59Z",
     "users": [],
     "firstSeenAt": "2026-12-26T17:45:14.744677+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20929,7 +20928,7 @@
     "hatenaDate": "2026-12-26T02:58:08Z",
     "users": [],
     "firstSeenAt": "2026-12-26T16:15:15.657428+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20943,7 +20942,7 @@
     "hatenaDate": "2010-07-30T15:50:44Z",
     "users": [],
     "firstSeenAt": "2026-12-26T14:15:15.263670+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -20959,7 +20958,7 @@
     "hatenaDate": "2026-12-25T03:48:44Z",
     "users": [],
     "firstSeenAt": "2026-12-26T00:00:24.082406+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20973,7 +20972,7 @@
     "hatenaDate": "2026-12-25T10:38:57Z",
     "users": [],
     "firstSeenAt": "2026-12-25T23:00:21.532454+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -20987,7 +20986,7 @@
     "hatenaDate": "2026-12-25T06:02:36Z",
     "users": [],
     "firstSeenAt": "2026-12-25T17:58:13.287506+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -21002,7 +21001,7 @@
     "hatenaDate": "2026-12-23T14:06:53Z",
     "users": [],
     "firstSeenAt": "2026-12-25T17:15:16.811190+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21016,7 +21015,7 @@
     "hatenaDate": "2026-12-25T03:58:57Z",
     "users": [],
     "firstSeenAt": "2026-12-25T14:30:18.461563+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21030,7 +21029,7 @@
     "hatenaDate": "2026-12-25T00:22:56Z",
     "users": [],
     "firstSeenAt": "2026-12-25T13:30:26.783273+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21044,7 +21043,7 @@
     "hatenaDate": "2026-12-24T23:21:58Z",
     "users": [],
     "firstSeenAt": "2026-12-25T13:30:26.783273+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21058,7 +21057,7 @@
     "hatenaDate": "2026-12-24T19:41:49Z",
     "users": [],
     "firstSeenAt": "2026-12-25T10:15:17.545833+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21072,7 +21071,7 @@
     "hatenaDate": "2026-12-24T09:50:46Z",
     "users": [],
     "firstSeenAt": "2026-12-24T20:00:10.545599+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21086,7 +21085,7 @@
     "hatenaDate": "2026-12-24T07:40:13Z",
     "users": [],
     "firstSeenAt": "2026-12-24T17:30:12.693825+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -21102,7 +21101,7 @@
     "hatenaDate": "2026-12-24T06:33:42Z",
     "users": [],
     "firstSeenAt": "2026-12-24T16:45:14.598589+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -21118,7 +21117,7 @@
     "hatenaDate": "2026-12-24T02:11:07Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:45:14.741850+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21132,7 +21131,7 @@
     "hatenaDate": "2026-12-24T02:18:13Z",
     "users": [],
     "firstSeenAt": "2026-12-24T13:30:19.353747+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -21146,7 +21145,7 @@
     "hatenaDate": "2026-12-23T16:58:53Z",
     "users": [],
     "firstSeenAt": "2026-12-24T12:30:19.326650+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -24702,7 +24701,7 @@
     "hatenaDate": "2026-12-17T05:52:59Z",
     "users": [],
     "firstSeenAt": "2026-12-30T14:45:17.826289+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24716,7 +24715,7 @@
     "hatenaDate": "2026-12-29T11:11:14Z",
     "users": [],
     "firstSeenAt": "2026-12-29T23:45:19.161487+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24730,7 +24729,7 @@
     "hatenaDate": "2026-12-28T20:07:40Z",
     "users": [],
     "firstSeenAt": "2026-12-29T21:00:24.029840+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -24745,7 +24744,7 @@
     "hatenaDate": "2026-12-29T03:39:02Z",
     "users": [],
     "firstSeenAt": "2026-12-29T20:30:32.034648+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24759,7 +24758,7 @@
     "hatenaDate": "2026-12-28T22:27:36Z",
     "users": [],
     "firstSeenAt": "2026-12-29T20:00:20.991990+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24773,7 +24772,7 @@
     "hatenaDate": "2026-10-05T03:39:04Z",
     "users": [],
     "firstSeenAt": "2026-12-29T19:45:18.191739+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24787,7 +24786,7 @@
     "hatenaDate": "2026-12-28T14:07:19Z",
     "users": [],
     "firstSeenAt": "2026-12-29T13:00:18.740597+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24801,7 +24800,7 @@
     "hatenaDate": "2026-12-28T15:13:12Z",
     "users": [],
     "firstSeenAt": "2026-12-29T12:00:18.258048+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24815,7 +24814,7 @@
     "hatenaDate": "2026-12-28T03:40:49Z",
     "users": [],
     "firstSeenAt": "2026-12-29T11:00:21.160526+09:00",
-    "lastSeenAt": "2026-12-30T18:00:38.904041+09:00",
+    "lastSeenAt": "2026-12-30T18:15:17.548947+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
