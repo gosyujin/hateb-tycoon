@@ -10,7 +10,7 @@
     "hatenaDate": "2026-12-30T23:27:25Z",
     "users": [],
     "firstSeenAt": "2026-12-31T10:00:21.293059+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -18,29 +18,29 @@
     "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
     "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
     "domain": "gigazine.net",
-    "count": 7,
+    "count": 8,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261230-google-gemini-attack/",
     "screenshot": "https://i.gzn.jp/img/2026/12/30/google-gemini-attack/00.jpg",
     "description": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 Unauthorized exfiltration from a testing environment https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Google...",
     "hatenaDate": "2026-12-30T08:00:15Z",
     "users": [],
     "firstSeenAt": "2026-12-31T10:00:21.293059+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
-    "bodyTries": 1,
-    "bodyReason": "crawl-delay-too-long"
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
+    "bodyReason": "crawl-delay-too-long",
+    "bodyTries": 2
   },
   {
     "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
     "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
     "domain": "joho-todai.com",
-    "count": 14,
+    "count": 24,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
     "screenshot": "https://joho-todai.com/content/images/size/w1200/format/jpeg/2026/12/a73a5922c6e7a7c45495599ab-20261230-133332-5j1s.avif",
     "description": "システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。このアプリでの計測はなく、macrdpなどの数字を根拠にしている。画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。 ただし、このMac Studioで外観が「自動」になっていたかは確認されてい...",
     "hatenaDate": "2026-12-30T23:50:31Z",
     "users": [],
     "firstSeenAt": "2026-12-31T09:30:14.058571+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "bodyStatus": "skip",
     "bodyReason": "http-403"
   },
@@ -48,16 +48,16 @@
     "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
     "url": "https://gigazine.net/news/20261230-open-notebook/",
     "domain": "gigazine.net",
-    "count": 15,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261230-open-notebook/",
     "screenshot": "https://i.gzn.jp/img/2026/12/30/open-notebook/00.png",
     "description": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど2...",
     "hatenaDate": "2026-12-30T14:08:33Z",
     "users": [],
     "firstSeenAt": "2026-12-31T09:15:20.301213+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 4
+    "bodyTries": 5
   },
   {
     "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ",
@@ -70,7 +70,7 @@
     "hatenaDate": "2026-12-29T12:47:47Z",
     "users": [],
     "firstSeenAt": "2026-12-31T08:45:17.238096+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -86,7 +86,7 @@
     "hatenaDate": "2026-12-30T09:00:34Z",
     "users": [],
     "firstSeenAt": "2026-12-31T08:45:17.238096+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -100,35 +100,35 @@
     "hatenaDate": "2026-12-29T21:51:33Z",
     "users": [],
     "firstSeenAt": "2026-12-31T08:30:31.413744+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "学習済み XGBoost の決定木構造を直接編集：Spaceship Titanic での実験 - u++の備忘録",
     "url": "https://upura.hatenablog.com/entry/2026/12/30/114242",
     "domain": "upura.hatenablog.com",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/upura.hatenablog.com/entry/2026/12/30/114242",
     "screenshot": "https://ogimage.blog.st-hatena.com/10328749687186005561/14729835035352079575/1798609662",
     "description": "2026 年 11 月、MIT CSAIL の研究チームが公開した記事「LLMs can natively read & write neural network weights」が話題になりました。 勾配降下法による追加学習ではなく、LLM が別のニューラルネットワークの重みパラメータをプログラムのように直接読み解いて修正するという取り組みで、著者らはこれを Weight-Space Programming と呼んでいます。 実験結果の一つとして、推論モデルで問題になる推論ループ（Pipis et al., ICML 2026）が Qwen3.5-0.8B で発生する原因を重みから特定し、…",
     "hatenaDate": "2026-12-30T07:45:45Z",
     "users": [],
     "firstSeenAt": "2026-12-31T07:45:17.835522+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした",
     "url": "https://kindou.info/28030.html",
     "domain": "kindou.info",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kindou.info/28030.html",
     "screenshot": "https://kindou.info/wp-content/uploads/2024/10/side-profile-bk-1024x640.jpg",
     "description": "先日、出版社WebメディアのPVが自社サイトでも配信先でも減っている、という分析を読みました。2021年度と比べて中央値で61%*まで落ちているようですね。検索で答えが完結する「ゼロクリック化」や、AIによる要約の影響が話題になっております。 それを受けて、じゃあきんどうはAI時代に対応するぜ！とリニューアル計画を進めていますが、年末のまとめとしてお得意様であります読者殿にメディアとしての現状を共有しておきます。 まずドヤ顔いたしますがWebメディアとしては昨年から大幅成長をしてまして「きんどうはいま伸びております」。これも普段から贔屓にしていただいております皆様のおかげでございます。12/…",
     "hatenaDate": "2026-12-30T19:59:39Z",
     "users": [],
     "firstSeenAt": "2026-12-31T07:15:18.256634+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -142,7 +142,7 @@
     "hatenaDate": "2026-12-08T06:10:40Z",
     "users": [],
     "firstSeenAt": "2026-12-31T05:45:17.730688+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -157,21 +157,21 @@
     "hatenaDate": "2026-12-30T14:08:28Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog",
     "url": "https://developers.cyberagent.co.jp/blog/archives/68357/",
     "domain": "developers.cyberagent.co.jp",
-    "count": 68,
+    "count": 70,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.cyberagent.co.jp/blog/archives/68357/",
     "screenshot": "https://developers.cyberagent.co.jp/blog/wp-content/uploads/2026/12/46c1be93188ab298b342d1ae4ccd960f-1.png",
     "description": "この記事は CyberAgent Developers Advent Calendar 2026 15日目の記事です。 サイバーエージェントでは全社として2028年の「開発プロセス完全自動化」を掲げ、各開発組織のAI活用レベルを可視化する「エンジニア版AI番付」の枠組みを通じて、個人の生産性向上から開発プロセスの再設計へと取り組みを進めています。私が所属する事業部の開発組織でもこの枠組みの中で運用を見直し、直近のエンジニア版AI番付では「大関」の評価を得ました。 その取り組みの中心となったのが、AIが実装を担う前提でプルリクエスト（PR）を人間が読む工程を段階的に外していく、コードレビューの…",
     "hatenaDate": "2026-12-15T09:45:03Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -180,14 +180,14 @@
     "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
     "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "domain": "zenn.dev",
-    "count": 47,
+    "count": 48,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--sxJThjku--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABE2E%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E4%25B8%258D%25E5%2585%25B7%25E5%2590%2588%25E3%2582%2592%25E8%25A6%258B%25E9%2580%2583%25E3%2581%2599%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%252020%25E4%25BD%2593%25E5%2588%2586%25E3%2581%25AE%25E4%25BE%259D%25E9%25A0%25BC%25E3%2581%25A7Playwright%25E3%2581%25A8e2e%25E3%2582%2592%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2581%2590%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNV9sLTN2WWxhaGRBMlJ6X2luM0oyOEYtWngyLXkxcS1rMVVyRU9DUT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所を選…",
     "hatenaDate": "2026-12-30T12:35:21Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:30:19.595238+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -203,7 +203,7 @@
     "hatenaDate": "2026-12-30T03:31:48Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:00:21.551477+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -211,14 +211,14 @@
     "title": "グーグル、不正アクセスでGeminiのコードが流出　「Gemini 4 Carbon」など",
     "url": "https://www.watch.impress.co.jp/docs/news/2168741.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2168741.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2168/741/g01.jpg",
     "description": "Googleは29日(米国時間)、不正アクセスによりテスト環境へ侵入され、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーが流出したと発表した。 12月24日と25日に、Geminiモデルをホストする独立したクラウドテスト環境へのサイバー侵入が発生。攻撃者は、従業員の認証情報に関連する脆弱性を悪用し、Gemini 4 HydrogenとCarbon」の各バージョンからコードのコピーを入手した。 Gemini 4 Carbonは、Gemini 4シリーズの最上位モデルで11月に公開されたばかり。Hydrogenも11月に公開された軽量/高速モ…",
     "hatenaDate": "2026-12-30T06:09:35Z",
     "users": [],
     "firstSeenAt": "2026-12-31T00:00:21.360976+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -232,7 +232,7 @@
     "hatenaDate": "2026-12-29T13:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T22:30:17.152757+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -246,7 +246,7 @@
     "hatenaDate": "2026-12-30T10:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -276,7 +276,7 @@
     "hatenaDate": "2026-12-30T03:27:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -290,7 +290,7 @@
     "hatenaDate": "2026-12-30T05:49:10Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -304,7 +304,7 @@
     "hatenaDate": "2026-12-30T07:48:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -318,7 +318,7 @@
     "hatenaDate": "2026-12-30T07:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -334,7 +334,7 @@
     "hatenaDate": "2026-12-30T10:47:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -349,7 +349,7 @@
     "hatenaDate": "2026-12-29T22:52:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:45:29.143580+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -358,14 +358,14 @@
     "title": "NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU",
     "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
     "domain": "wccftech.com",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
     "screenshot": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPUCC-Feature.jpg",
     "description": "NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU The open-source gpucc project harnesses NVIDIA's CUDA cores to accelerate C code compilation, achieving up to 61x faster compilation than a conventional CPU-based compile...",
     "hatenaDate": "2026-12-30T07:44:54Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:15:19.155766+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -408,7 +408,7 @@
     "hatenaDate": "2026-12-30T08:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:30:17.615748+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -451,7 +451,7 @@
     "hatenaDate": "2026-12-29T13:46:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:30:19.423878+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -479,7 +479,7 @@
     "hatenaDate": "2026-12-30T03:00:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -493,7 +493,7 @@
     "hatenaDate": "2026-12-30T05:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body"
   },
   {
@@ -563,7 +563,7 @@
     "hatenaDate": "2026-12-29T18:02:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -664,7 +664,7 @@
     "hatenaDate": "2026-12-30T04:01:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:30:27.968461+09:00",
-    "lastSeenAt": "2026-12-31T10:00:21.293059+09:00",
+    "lastSeenAt": "2026-12-31T10:15:16.307597+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
