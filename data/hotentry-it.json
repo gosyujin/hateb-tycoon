@@ -3,14 +3,14 @@
     "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
     "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
     "domain": "joho-todai.com",
-    "count": 4,
+    "count": 5,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
     "screenshot": "https://joho-todai.com/content/images/size/w1200/format/jpeg/2026/12/a73a5922c6e7a7c45495599ab-20261230-133332-5j1s.avif",
     "description": "システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。このアプリでの計測はなく、macrdpなどの数字を根拠にしている。画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。 ただし、このMac Studioで外観が「自動」になっていたかは確認されてい...",
     "hatenaDate": "2026-12-30T23:50:31Z",
     "users": [],
     "firstSeenAt": "2026-12-31T09:30:14.058571+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "bodyStatus": "skip",
     "bodyReason": "http-403"
   },
@@ -25,22 +25,22 @@
     "hatenaDate": "2026-12-30T14:08:33Z",
     "users": [],
     "firstSeenAt": "2026-12-31T09:15:20.301213+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "bodyReason": "crawl-delay-too-long",
-    "bodyTries": 2
+    "bodyTries": 3
   },
   {
     "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ",
     "url": "https://blog.serverworks.co.jp/ops-agent-insident-investigation",
     "domain": "blog.serverworks.co.jp",
-    "count": 10,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.serverworks.co.jp/ops-agent-insident-investigation",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/5af85ee66bfaf954e0da3a3ed4d8c54b2ea5dd52/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fswx-hiroya-endo%2F20261229%2F20261229161219.png",
     "description": "注記(2026年12月追記): 本記事で検証した「AWS DevOps Agent」は、2026年12月2日に「AWS Ops Agent」へ名称変更されました。API・AWS CLIコマンド・IAMアクション・機能自体に変更はなく、名称のみの変更です。本記事では現行名称である「AWS Ops Agent」に統一して表記しています。 こんにちは、サーバーワークスの遠藤です。AWSが提供するエージェント型のインシデント調査サービス「AWS Ops Agent」を検証する機会がありました。Amazon CloudWatch Logsなどの情報をもとに、本番で発生したインシデントの根本原因をエージ…",
     "hatenaDate": "2026-12-29T12:47:47Z",
     "users": [],
     "firstSeenAt": "2026-12-31T08:45:17.238096+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -56,7 +56,7 @@
     "hatenaDate": "2026-12-30T09:00:34Z",
     "users": [],
     "firstSeenAt": "2026-12-31T08:45:17.238096+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -70,7 +70,7 @@
     "hatenaDate": "2026-12-29T21:51:33Z",
     "users": [],
     "firstSeenAt": "2026-12-31T08:30:31.413744+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -84,21 +84,21 @@
     "hatenaDate": "2026-12-30T07:45:45Z",
     "users": [],
     "firstSeenAt": "2026-12-31T07:45:17.835522+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした",
     "url": "https://kindou.info/28030.html",
     "domain": "kindou.info",
-    "count": 12,
+    "count": 13,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/kindou.info/28030.html",
     "screenshot": "https://kindou.info/wp-content/uploads/2024/10/side-profile-bk-1024x640.jpg",
     "description": "先日、出版社WebメディアのPVが自社サイトでも配信先でも減っている、という分析を読みました。2021年度と比べて中央値で61%*まで落ちているようですね。検索で答えが完結する「ゼロクリック化」や、AIによる要約の影響が話題になっております。 それを受けて、じゃあきんどうはAI時代に対応するぜ！とリニューアル計画を進めていますが、年末のまとめとしてお得意様であります読者殿にメディアとしての現状を共有しておきます。 まずドヤ顔いたしますがWebメディアとしては昨年から大幅成長をしてまして「きんどうはいま伸びております」。これも普段から贔屓にしていただいております皆様のおかげでございます。12/…",
     "hatenaDate": "2026-12-30T19:59:39Z",
     "users": [],
     "firstSeenAt": "2026-12-31T07:15:18.256634+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -112,7 +112,7 @@
     "hatenaDate": "2026-12-08T06:10:40Z",
     "users": [],
     "firstSeenAt": "2026-12-31T05:45:17.730688+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -127,21 +127,21 @@
     "hatenaDate": "2026-12-30T14:08:28Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog",
     "url": "https://developers.cyberagent.co.jp/blog/archives/68357/",
     "domain": "developers.cyberagent.co.jp",
-    "count": 63,
+    "count": 64,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/developers.cyberagent.co.jp/blog/archives/68357/",
     "screenshot": "https://developers.cyberagent.co.jp/blog/wp-content/uploads/2026/12/46c1be93188ab298b342d1ae4ccd960f-1.png",
     "description": "この記事は CyberAgent Developers Advent Calendar 2026 15日目の記事です。 サイバーエージェントでは全社として2028年の「開発プロセス完全自動化」を掲げ、各開発組織のAI活用レベルを可視化する「エンジニア版AI番付」の枠組みを通じて、個人の生産性向上から開発プロセスの再設計へと取り組みを進めています。私が所属する事業部の開発組織でもこの枠組みの中で運用を見直し、直近のエンジニア版AI番付では「大関」の評価を得ました。 その取り組みの中心となったのが、AIが実装を担う前提でプルリクエスト（PR）を人間が読む工程を段階的に外していく、コードレビューの…",
     "hatenaDate": "2026-12-15T09:45:03Z",
     "users": [],
     "firstSeenAt": "2026-12-31T02:00:14.771191+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -150,14 +150,14 @@
     "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
     "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "domain": "zenn.dev",
-    "count": 44,
+    "count": 46,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--sxJThjku--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABE2E%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E4%25B8%258D%25E5%2585%25B7%25E5%2590%2588%25E3%2582%2592%25E8%25A6%258B%25E9%2580%2583%25E3%2581%2599%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%252020%25E4%25BD%2593%25E5%2588%2586%25E3%2581%25AE%25E4%25BE%259D%25E9%25A0%25BC%25E3%2581%25A7Playwright%25E3%2581%25A8e2e%25E3%2582%2592%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2581%2590%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNV9sLTN2WWxhaGRBMlJ6X2luM0oyOEYtWngyLXkxcS1rMVVyRU9DUT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所を選…",
     "hatenaDate": "2026-12-30T12:35:21Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:30:19.595238+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -173,7 +173,7 @@
     "hatenaDate": "2026-12-30T03:31:48Z",
     "users": [],
     "firstSeenAt": "2026-12-31T01:00:21.551477+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -188,7 +188,7 @@
     "hatenaDate": "2026-12-30T06:09:35Z",
     "users": [],
     "firstSeenAt": "2026-12-31T00:00:21.360976+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -202,21 +202,21 @@
     "hatenaDate": "2026-12-29T13:52:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T22:30:17.152757+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "2026 年の Web を振り返る | blog.jxck.io",
     "url": "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
     "domain": "blog.jxck.io",
-    "count": 113,
+    "count": 114,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html",
     "screenshot": "https://blog.jxck.io/assets/img/jxck.600x600.png",
     "description": "mozaic.fm という Podcast では毎月、Platform と Ecosystem という 2 つのくくりで、一ヶ月の振り返りを収録している。 12 月はその 1 年を振り返り、Yearly Platform と Yearly Ecosystem という、5 時間近いまとめエピソードを 2 本、有給を取って収録した。 現場にいるそれぞれが「感じたこと」を残すのが目的なので、ファクトチェックなどは各自で勝手にやって欲しい。 Yearly Ecosystem -> Yearly Platform の順に見ていく。 今年の Web Ecosystem を振り返る回を、4 人で膝をつき合…",
     "hatenaDate": "2026-12-30T10:40:03Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -232,7 +232,7 @@
     "hatenaDate": "2013-04-02T01:56:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:30:18.515760+09:00",
-    "lastSeenAt": "2026-12-31T09:15:20.301213+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -246,21 +246,21 @@
     "hatenaDate": "2026-12-30T03:27:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "2026年末のご挨拶とCrawlHack(SEOゲーム)公開／辻正浩 - Web > SEO",
     "url": "https://webweb.hatenablog.com/blog/other/2026-end",
     "domain": "webweb.hatenablog.com",
-    "count": 11,
+    "count": 12,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/webweb.hatenablog.com/blog/other/2026-end",
     "screenshot": "https://cdn.image.st-hatena.com/image/scale/f74afd79875141d78eaf0215915998bd3811ea08/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ft-w-o%2F20261230%2F20261230134829.png",
     "description": "今年も色々な形で関わってくださった皆さまのおかげで、充実した一年を過ごすことができました。 お仕事を任せてくださっているお客さまやご一緒した方々、また勉強会やソーシャルメディアなどで交流してくださった皆さま、本当にありがとうございました。 会社は12月26日から1月5日まで休業ですが、私は例年通りの年末年始を送っています。 少し前のことになりますが、15年前に作ってからほぼ手を入れていなかった個人プロフィールサイト「webweb.jp」をGeminiに手伝ってもらって作り直しました。 スマートフォン対応すらしていなかった古い作りを改めて、写真や経歴も現在のものに更新しています。 ただ、普通に…",
     "hatenaDate": "2026-12-30T05:49:10Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -274,21 +274,21 @@
     "hatenaDate": "2026-12-30T07:48:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:15:21.039524+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "私の AGENTS.md を紹介します - Qiita",
     "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "domain": "qiita.com",
-    "count": 219,
+    "count": 221,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/magicant/items/bff8b34fe1d9093b020e",
     "screenshot": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMzgyNDQlMkZwcm9maWxlLWltYWdlcyUyRjE1MDYwOTE4MTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWI0M2NmNzY0NGU0ZWFjZGU3MzljYzY5NjNlOWM4OTNl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D35a0b24d324c4d772d218dd7b8774152?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUE3JTgxJUUzJTgxJUFFJTIwQUdFTlRTLm1kJTIwJUUzJTgyJTkyJUU3JUI0JUI5JUU0JUJCJThCJUUzJTgxJTk3JUUzJTgxJUJFJUUzJTgxJTk5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZGVhZWU2NjM3MjEyZTg5OWVkNzk0NGU5Y2M1Yzc3YjY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYWdpY2FudCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWUyYWZiYTQwZDcwY2ZjN2FlN2E5NTFlYmEyZDRlNjJl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ff25845e7d6aa9fe6061bbaf14379ea4",
     "description": "レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介します。1 (記載の内容は 2026 年 12 月 30 日時点のものです。最新の AGENTS.md とは異なる可能性があります。私の AGENTS.md は英語で書いてある部分がありますが、この記事内での引用は日本語に直してあります。) エージェントは、プロンプトに書いてあることが全てだとみなして作業を始めがちです。しか…",
     "hatenaDate": "2026-12-30T07:12:07Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -304,7 +304,7 @@
     "hatenaDate": "2026-12-30T10:47:09Z",
     "users": [],
     "firstSeenAt": "2026-12-30T21:00:31.850042+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -312,14 +312,14 @@
     "title": "Mac を買い替えたときのメモ 2026 - 大西ブログ",
     "url": "https://onishi.hatenablog.com/entry/2026/12/30/075137",
     "domain": "onishi.hatenablog.com",
-    "count": 100,
+    "count": 103,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/onishi.hatenablog.com/entry/2026/12/30/075137",
     "screenshot": "https://ogimage.blog.st-hatena.com/22028375421881573/14729835035353819369/1798584697",
     "description": "M1 Max → M4 Pro 。今年買ったのに M5 Pro じゃないの？と思われる向きもあるかもしれないが、半導体高騰の折、M5 Pro が相当高くなるのでは？と警戒し発表直前に敢えて M4 Pro を買ったのだった。結果としては待てば良かったわけだが。 環境移行時に不要なアプリを断捨離したり、設定も見直すタイミングにするため、移行アシスタントを使わず、毎回まっさらな状態から手動で設定している。本記事はそれの記録のための自分用メモである。 Spotlight の起動キーを Shift + Control + Space にする（デフォルトだと誤爆しがちなので） https://suppo…",
     "hatenaDate": "2026-12-29T22:52:29Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:45:29.143580+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -328,14 +328,14 @@
     "title": "NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU",
     "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
     "domain": "wccftech.com",
-    "count": 14,
+    "count": 15,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
     "screenshot": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GPUCC-Feature.jpg",
     "description": "NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU The open-source gpucc project harnesses NVIDIA's CUDA cores to accelerate C code compilation, achieving up to 61x faster compilation than a conventional CPU-based compile...",
     "hatenaDate": "2026-12-30T07:44:54Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:15:19.155766+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -350,7 +350,7 @@
     "hatenaDate": "2026-12-29T23:48:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T20:00:21.774635+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -378,7 +378,7 @@
     "hatenaDate": "2026-12-30T08:22:47Z",
     "users": [],
     "firstSeenAt": "2026-12-30T19:30:17.615748+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -414,14 +414,14 @@
     "title": "表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった",
     "url": "https://anond.hatelabo.jp/20261229224136",
     "domain": "anond.hatelabo.jp",
-    "count": 34,
+    "count": 35,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261229224136",
     "screenshot": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif",
     "description": "< anond:20261224194637 | anond:20261229215757 > ATOKに不満があって、LLMの力を借りて自分専用のIMEを作ってしまったという。 じゃ、日本語フリックは？携帯電話式で打ちたいんですけど。と言ったら「ちょっとまって」と言われた数分後、フリックと記号キーボードが付けたよと返事が来た。 が、開いたら説明文が画面いっぱいで、しかもスクロールができずボタンに届かずで、何もできなかった。 「え、説明文でスクロールもできないからIME有効化もキーボード切り替えもできねーよ」と言ったら、「あ。ごめんごめん」みたいな感じでまた改修がはいった。 その後も、携帯打…",
     "hatenaDate": "2026-12-29T13:46:13Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:30:19.423878+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -449,7 +449,7 @@
     "hatenaDate": "2026-12-30T03:00:23Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:15:17.548947+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -463,7 +463,7 @@
     "hatenaDate": "2026-12-30T05:48:04Z",
     "users": [],
     "firstSeenAt": "2026-12-30T18:00:38.904041+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body"
   },
   {
@@ -533,7 +533,7 @@
     "hatenaDate": "2026-12-29T18:02:41Z",
     "users": [],
     "firstSeenAt": "2026-12-30T16:45:20.109097+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -627,14 +627,14 @@
     "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
     "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "domain": "www.itmedia.co.jp",
-    "count": 273,
+    "count": 272,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/30/2000004475/",
     "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004475/10016204/2048",
     "description": "（1/2 ページ） AIアニメの進化が止まらない。12月中旬、中国の動画サービス大手・快手（Kuaishou）が動画生成AI「Kling 4.5 Preview」を公開すると、Xには日本風のアニメ映像が次々に投稿された。米国のAIサービス「Higgsfield」が投稿したデモ映像には1万2000件の「いいね」が付き、「カメラワークがやばい」「AIアニメもここまで来たか」といった声が上がっている。 そのデモ映像で筆者が注目しているのは、動きのリズムだ。日本のアニメは、動き出す前に力をためる「タメ」や、絵の間隔を詰めて緩急をつける「ツメ」によって、限られた枚数の絵に独特のテンポを与えてきた。今回…",
     "hatenaDate": "2026-12-30T04:01:48Z",
     "users": [],
     "firstSeenAt": "2026-12-30T13:30:27.968461+09:00",
-    "lastSeenAt": "2026-12-31T09:30:14.058571+09:00",
+    "lastSeenAt": "2026-12-31T09:45:17.792543+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
