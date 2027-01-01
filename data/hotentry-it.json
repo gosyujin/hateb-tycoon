@@ -1,5 +1,19 @@
 [
   {
+    "title": "目次 — AI駆動型セキュア設計・開発",
+    "url": "https://sorane.dev/books/security/ja/toc",
+    "domain": "sorane.dev",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/sorane.dev/books/security/ja/toc",
+    "screenshot": null,
+    "description": "← 概要へ戻る AI駆動型セキュア設計・開発 SORANE-SEC-BOOKv1.0",
+    "hatenaDate": "2027-01-01T12:39:48Z",
+    "users": [],
+    "firstSeenAt": "2027-01-01T22:30:12.928696+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "無限ジャズコンボ：二度と同じ演奏をしないチャージフリーのジャズバンド | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2027/01/01/6201.html",
     "domain": "www.techno-edge.net",
@@ -10,7 +24,7 @@
     "hatenaDate": "2027-01-01T07:35:39Z",
     "users": [],
     "firstSeenAt": "2027-01-01T22:15:13.048717+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,21 +38,21 @@
     "hatenaDate": "2026-12-18T13:21:09Z",
     "users": [],
     "firstSeenAt": "2027-01-01T22:15:13.048717+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜 | DevelopersIO",
     "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/",
     "domain": "dev.classmethod.jp",
-    "count": 13,
+    "count": 17,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/",
     "screenshot": "https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1797645722/eyecatch/qzx6nrrol0rtl66uc59u.png",
     "description": "クラウド事業統括本部/プロフェッショナルサービス事業本部/運用イノベーション部の三ツ口寛太です（╹◡╹） ALB（Application Load Balancer）やNLB（Network Load Balancer）を設計するとき、こんな場面はないでしょうか。 基本設計書に「ロードバランサー」の章を書くことになったが、何を決めればよいのか整理できていない ALBとNLBの違いは知っているが、負荷分散方式やクロスゾーン、暗号化の終端まで踏み込んで比較したことはない 詳細設計で、ヘルスチェックやタイムアウトの値を「既定値のまま」にしてしまっている この記事では、ALB・NLBを設計するときに…",
     "hatenaDate": "2026-12-30T03:37:13Z",
     "users": [],
     "firstSeenAt": "2027-01-01T21:30:34.062891+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -47,14 +61,14 @@
     "title": "2027年、新言語Bloodで変わるAI駆動開発",
     "url": "https://zenn.dev/karamage/articles/49662933e2b0ae",
     "domain": "zenn.dev",
-    "count": 23,
+    "count": 26,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/49662933e2b0ae",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--58GrwGz4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2027%25E5%25B9%25B4%25E3%2580%2581%25E6%2596%25B0%25E8%25A8%2580%25E8%25AA%259EBlood%25E3%2581%25A7%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258BAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 従来のAI駆動開発の問題点については、以下の記事で語っています。合わせてご覧ください https://zenn.dev/karamage/articles/b43b54961559ea BloodはOpenCodeを開発しているチームがゼロから作ったプログラミング言語 Bloodの話になると、型付きエフェクト、篩型（ふるいがた）、定義アドレス指定ストア、線形型。。。みたいな型理論やコンパイラ内部のいかつい言葉がドドっと並びます。名前だけ聞くとちょっと身構える。。。 すべての関数が何に作用するかを型付きエフェクト…",
     "hatenaDate": "2027-01-01T10:16:24Z",
     "users": [],
     "firstSeenAt": "2027-01-01T21:15:12.590763+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -63,14 +77,14 @@
     "title": "新しい曲を無限に無料で演奏し続ける、生成AI非使用のジャズ、フュージョン、ボサノヴァのバンドを公開。そして妻がピアノの前に座ってジャズを弾き始めた（CloseBox） | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2027/01/01/6204.html",
     "domain": "www.techno-edge.net",
-    "count": 18,
+    "count": 21,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2027/01/01/6204.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/37565.jpg",
     "description": "テクノエッジ編集部 シニアエディター / コミュニティストラテジスト @mazzo 9月の記事で、筆者が作ってきた「無限音楽機関」をまとめました。作曲家の癖や理論をアルゴリズムにして、ブラウザの中で終わらない音楽を演奏させる実験です。バッハ、モーツァルト、ヴィヴァルディ、サティ、そしてキース・エマーソン。 12月に入ってから、特定ジャンルのポピュラーミュージックを無限にバンド演奏する機関を3つ作りました。無限ジャズコンボ、無限フュージョン機関、無限ボサノヴァ機関です。それぞれテクノエッジの記事に埋め込んであり、ページを開いてボタンを押せば、その場で演奏が始まります。止めない限りずっとプレイし…",
     "hatenaDate": "2027-01-01T08:17:47Z",
     "users": [],
     "firstSeenAt": "2027-01-01T20:45:13.128672+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -86,7 +100,7 @@
     "hatenaDate": "2027-01-01T02:40:25Z",
     "users": [],
     "firstSeenAt": "2027-01-01T19:45:13.190931+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -100,7 +114,7 @@
     "hatenaDate": "2027-01-01T00:10:37Z",
     "users": [],
     "firstSeenAt": "2027-01-01T19:45:13.190931+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -114,7 +128,7 @@
     "hatenaDate": "2027-01-01T00:33:11Z",
     "users": [],
     "firstSeenAt": "2027-01-01T19:45:13.190931+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -142,7 +156,7 @@
     "hatenaDate": "2027-01-01T07:19:40Z",
     "users": [],
     "firstSeenAt": "2027-01-01T18:15:13.140016+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -156,7 +170,7 @@
     "hatenaDate": "2026-12-31T23:14:04Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:45:13.620221+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -170,7 +184,7 @@
     "hatenaDate": "2026-12-31T21:45:04Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:30:32.922784+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "bodyStatus": "skip",
     "bodyReason": "robots-disallow"
   },
@@ -185,7 +199,7 @@
     "hatenaDate": "2026-12-31T17:37:09Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:30:32.922784+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -200,21 +214,21 @@
     "hatenaDate": "2027-01-01T01:18:59Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:30:32.922784+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
     "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
     "domain": "www.docker.com",
-    "count": 198,
+    "count": 204,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.docker.com/ja-jp/blog/best-tools-claude-code/",
     "screenshot": "https://www.docker.com/ja-jp/app/uploads/brand/social/docker-og-default.png",
     "description": "Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude Code単体での動作にある特定の不足を補うもので、追加するにはそれぞれコマンドを1つか2つ実行するだけです。 私はDocker Captainなので、この中の1つはDocker製品です。リストの先頭にあるのには理由があります。す…",
     "hatenaDate": "2027-01-01T01:10:06Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:15:12.826943+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -223,14 +237,14 @@
     "title": "Plaudのサイバーセキュリティインシデントについてのお知らせ | Plaud",
     "url": "https://security.plaud.ai/notice/ja",
     "domain": "security.plaud.ai",
-    "count": 22,
+    "count": 23,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/security.plaud.ai/notice/ja",
     "screenshot": null,
     "description": "当社におけるお客様への透明性を重視する姿勢に基づき、Plaudのユーザーの皆様に対し、一部のカスタマーワークスペースに関連する特定のファイルに影響を及ぼした可能性のあるサイバーセキュリティインシデントを最近検知したことを、直接お知らせいたしました。 2026年12月15日、当社のAWSクラウドストレージの一部において、不正な活動があった可能性が確認されました。検知後、直ちに調査を開始し、不正アクセスを遮断するとともに、法執行機関に通報し、社外のサイバーセキュリティの専門家を招聘しました。また、システムとお客様のデータをさらに保護するため、追加のセキュリティ対策の導入に鋭意取り組んでまいりまし…",
     "hatenaDate": "2027-01-01T06:30:23Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:15:12.826943+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -244,7 +258,7 @@
     "hatenaDate": "2026-12-31T21:50:17Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:15:12.826943+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -252,28 +266,28 @@
     "title": "AWSで通知しておくべきセキュリティ設定",
     "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
     "domain": "zenn.dev",
-    "count": 18,
+    "count": 19,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/hiyanger/articles/1b07db2e85f6da",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--EL76vbNc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%25E3%2581%25A7%25E9%2580%259A%25E7%259F%25A5%25E3%2581%2597%25E3%2581%25A6%25E3%2581%258A%25E3%2581%258F%25E3%2581%25B9%25E3%2581%258D%25E3%2582%25BB%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%25E8%25A8%25AD%25E5%25AE%259A%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:hiyanger%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3ZTIxNWM1ZDguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "AWSの主要なセキュリティ対策である、Security Hub CSPM、GuardDuty、Inspectorあたりを主軸にSlack通知の設定をします🛡️ Config、GuardDuty、Inspectorの3つを起点に、Security Hubに集約させ、EventBridge、SNS、Amazon Q Developer（旧Chatbot）を経由してSlackに通知させます。 下記をapplyすることで、環境をつくることができます。（Slack連携など一部手動も必要です） https://github.com/hiyanger/aws-security-notify 基本的なセキュ…",
     "hatenaDate": "2026-12-31T07:30:03Z",
     "users": [],
     "firstSeenAt": "2027-01-01T17:15:12.826943+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "目次 — AI駆動型セキュア設計・開発",
     "url": "https://sorane.dev/books/security/toc",
     "domain": "sorane.dev",
-    "count": 48,
+    "count": 52,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/sorane.dev/books/security/toc",
     "screenshot": null,
     "description": "← Overview AI-Driven Secure-by-Design Architecture & Engineering SORANE-SEC-BOOKv1.0",
     "hatenaDate": "2027-01-01T01:44:13Z",
     "users": [],
     "firstSeenAt": "2027-01-01T16:45:22.789318+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -294,14 +308,14 @@
     "title": "普段使ってる開発環境 2027 年初 - tokuhirom's blog",
     "url": "https://blog.64p.org/entry/2027/01/01/101550",
     "domain": "blog.64p.org",
-    "count": 63,
+    "count": 65,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.64p.org/entry/2027/01/01/101550",
     "screenshot": "https://blog-attachments.64p.org/og-images/2027/01/01/022241.114.png",
     "description": "普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってない。JetBrains Toolbox も消した。 neovim も使わなくなった。neovim の設定を見直す 2026年1月の陣 とかやってたのに。。 今は、ちょっとした変更だけ vim でやっている。 vim のプラグインも10個ぐらいまで減らした。vim-plu…",
     "hatenaDate": "2027-01-01T03:00:45Z",
     "users": [],
     "firstSeenAt": "2027-01-01T16:15:13.251339+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -310,14 +324,14 @@
     "title": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei",
     "url": "https://note.com/goroman/n/n6716ea83390b",
     "domain": "note.com",
-    "count": 85,
+    "count": 88,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/goroman/n/n6716ea83390b",
     "screenshot": "https://assets.st-note.com/production/uploads/images/359676812/rectangle_large_type_2_7a725013e996a013e8c09b19646216ad.png?fit=bounds&quality=85&width=1280",
     "description": "— null-sensei (@GOROman) January 1, 2027 AIで昨日まで得意だったことが今日は誰でもできるようになる。オレも例外じゃない。得意だったはずのことがあっさりショートカットされる。そのときに何が起きるか 能力が急に消えたわけじゃない。周りの景色が変わって自分が立っていた場所の高さがわからなくなる。あれはかなり怖い。怖いから人はおかしくなる 技術民主化で参入障壁が消えると「自分の価値が薄まる」と感じ、自尊心と社会的アイデンティティが危険信号を出す。… 昔はできた。昔はすごかった。あのときは俺が作った。そういう話が大きくなる。本人を守るためだと思う。でも守りすぎ…",
     "hatenaDate": "2027-01-01T03:52:50Z",
     "users": [],
     "firstSeenAt": "2027-01-01T16:00:14.236904+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -333,7 +347,7 @@
     "hatenaDate": "2026-12-31T11:41:19Z",
     "users": [],
     "firstSeenAt": "2027-01-01T15:15:10.764274+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "bodyStatus": "skip",
     "bodyReason": "http-403"
   },
@@ -348,7 +362,7 @@
     "hatenaDate": "2026-12-31T21:01:20Z",
     "users": [],
     "firstSeenAt": "2027-01-01T15:15:10.764274+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -377,7 +391,7 @@
     "hatenaDate": "2027-01-01T00:18:17Z",
     "users": [],
     "firstSeenAt": "2027-01-01T14:45:15.883606+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -391,7 +405,7 @@
     "hatenaDate": "2026-12-31T18:39:20Z",
     "users": [],
     "firstSeenAt": "2027-01-01T13:30:13.309662+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -426,14 +440,14 @@
     "title": "「仕事思い出してやめてくれってなった」NHKの「ゆく年くる年」でまさかのサイバーセキュリティ企業（NTT）を中継、休み中のエンジニアにダメージを与えてしまう",
     "url": "https://togetter.com/li/2793261",
     "domain": "togetter.com",
-    "count": 113,
+    "count": 114,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/togetter.com/li/2793261",
     "screenshot": "https://s.tgstc.com/ogp3/2c608e2521ea256e13a3a1ff987b0016-1200x630.jpeg",
     "description": "サイバー攻撃 ネタ サイバーセキュリティ テクノロジー NTTデータ 社会 画像 話題 ゆく年くる年で絶対ないと思ってた「サイバーセキュリティー企業」(NTTは言えない)からの中継きた pic.x.com/TaMaayBe6d ゆく年くる年 | ゆく年くる年 | NHK 【NHK】全国の年越しの情景を伝える「ゆく年くる年」。最大震度7を観測した令和8年熊本地震、千葉や北陸を襲った記録的豪雨など災害が相次ぎ、自然の脅威があらわになった2026年。「新年こそは穏やかで安… 経営としてのサイバーセキュリティ すべてがつながる時代に向けて NTTサイバーセキュリティ研究会 @Shifttrr サイバ…",
     "hatenaDate": "2027-01-01T01:28:56Z",
     "users": [],
     "firstSeenAt": "2027-01-01T12:30:13.867689+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -513,14 +527,14 @@
     "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
     "domain": "www.techno-edge.net",
-    "count": 170,
+    "count": 173,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/12/31/6200.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/37554.png",
     "description": "AnthropicとOpenAIの未公開AIモデルが、現行の公開鍵暗号方式に弱点を発見した件に続報がありました。 米国家安全保障局(NSA)など米政府の5機関は12月30日(現地時間)、耐量子暗号(PQC)への移行にあたり、優先して置き換えるべき暗号方式、つまり現時点で弱体化が明らかになった暗号を名指しする共同声明を発表しました。 同日、米国立標準技術研究所(NIST)は、現行の公開鍵暗号を廃止しPQCへ移行するまでの猶予を3年～8年ほど前倒しする新たな日程を公開しています。 ウェブの電子証明書などに使う「P-256」をはじめとする楕円曲線暗号は、旧日程では2030年末まで通常どおり使えるは…",
     "hatenaDate": "2026-12-31T09:29:55Z",
     "users": [],
     "firstSeenAt": "2027-01-01T10:00:18.932060+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -529,28 +543,28 @@
     "title": "「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono",
     "url": "https://note.com/viz2k/n/naa78d24ee1a5",
     "domain": "note.com",
-    "count": 464,
+    "count": 470,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/note.com/viz2k/n/naa78d24ee1a5",
     "screenshot": "https://assets.st-note.com/production/uploads/images/359240938/rectangle_large_type_2_c0cb96e8f72579319105461c28ad7f36.jpeg?fit=bounds&quality=85&width=1280",
     "description": "お久しぶりです。米国西海岸時間でも今年はそろそろ終わりですが、2026年は技術史（あるいは人類史？）に残る年だと思ったので、主に自分のための記録として少し書いてみます。 ここでは在米邦人の生活関連の話題を中心に書いてきましたが、今回は私の本業のソフトウェア開発の話です。私は学生時代から四半世紀以上にわたって、研究者、特に生物学者が使うソフトウェアを作ってきました。その中でも、私が専門としてきたのは、研究者が遺伝子やタンパク質といった生体内の分子に関する各種データを統合して人間が理解できる形に描画し、それを使って分析して理解を深めるためのソフトウェア、つまりコンピュータベースのデータ可視化と呼…",
     "hatenaDate": "2026-12-31T23:48:25Z",
     "users": [],
     "firstSeenAt": "2027-01-01T09:45:19.112449+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AI 2027",
     "url": "https://ai-2027.com/ja",
     "domain": "ai-2027.com",
-    "count": 129,
+    "count": 130,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/ai-2027.com/ja",
     "screenshot": "https://ai-2027.com/opengraph.png",
     "description": "私たちは、今後10年間における超人的AIの影響は計り知れないものであり、産業革命をも超える影響をもたらすと予測しています。OpenAI、Google DeepMind、AnthropicのCEOたちはいずれも、AGIが今後5年以内に到来すると予測しています。サム・アルトマンは、OpenAIが「文字通りの意味での超知能」と「栄光ある未来」を目指していると述べています。これを単なる誇大宣伝だと片付けたくなるかもしれませんが、それは重大な誤りです。これは決して誇大宣伝ではありません。私たちは自らAIを過度に煽るつもりはありませんが、それでも10年以内に超知能が出現する可能性は非常に高いと考えていま…",
     "hatenaDate": "2026-12-28T07:06:28Z",
     "users": [],
     "firstSeenAt": "2027-01-01T09:45:19.112449+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -623,7 +637,7 @@
     "hatenaDate": "2026-12-31T10:52:06Z",
     "users": [],
     "firstSeenAt": "2027-01-01T06:30:14.604720+09:00",
-    "lastSeenAt": "2027-01-01T22:15:13.048717+09:00",
+    "lastSeenAt": "2027-01-01T22:30:12.928696+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4373,20 +4387,6 @@
     "users": [],
     "firstSeenAt": "2026-12-28T12:45:15.512210+09:00",
     "lastSeenAt": "2026-12-28T14:00:18.763449+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
-    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
-    "domain": "www.itmedia.co.jp",
-    "count": 14,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/www.itmedia.co.jp/news/article/2612/28/2000004374/",
-    "screenshot": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004374/10015874/2048",
-    "description": "（1/2 ページ） 画像も音楽も、素材サイトで探さなくてもAIに頼めば作れる時代になった。だが、フリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）が配布する音源は、動画での利用が今年も伸び続けている。その音源を使ったYouTubeとTikTokの動画を合わせると、視聴回数は月間約100億回に上るという。AI生成曲を扱うサイトも出てきている中で、OpenTracksが扱うのは、人が作った楽曲だけだ。 AI時代に、OpenTracksが好調なのはなぜか。運営会社TRACKS（東京都千代田区）の宮川雄一社長と、執行役員でOpenTracks担当の先崎正志氏に聞いた。 フリー…",
-    "hatenaDate": "2026-12-27T23:06:46Z",
-    "users": [],
-    "firstSeenAt": "2026-12-28T12:30:20.034454+09:00",
-    "lastSeenAt": "2026-12-28T16:00:33.276701+09:00",
     "descriptionSource": "body"
   }
 ]
