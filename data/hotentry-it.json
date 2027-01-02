@@ -1,5 +1,34 @@
 [
   {
+    "title": "無料でAmazon S3互換の分散ファイルシステムを構築できる「SeaweedFS」、Dockerでセルフホスト可能",
+    "url": "https://gigazine.net/news/20270102-seaweedfs/",
+    "domain": "gigazine.net",
+    "count": 4,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20270102-seaweedfs/",
+    "screenshot": "https://i.gzn.jp/img/2027/01/02/seaweedfs/00.png",
+    "description": "データ保存先として定番のクラウドストレージAmazon S3ですがコストやセキュリティ面から開発環境や自社サーバーに同等の仕組みを用意したい場面があります。そこで、Dockerを使ってAmazon S3互換の分散ファイルシステムを手軽にセルフホストでき、大量の小さなファイルも高速に扱える無料のオープンソースソフトが「Sea...",
+    "hatenaDate": "2027-01-02T09:06:07Z",
+    "users": [],
+    "firstSeenAt": "2027-01-02T20:00:16.799858+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
+    "bodyTries": 1,
+    "bodyReason": "crawl-delay-too-long"
+  },
+  {
+    "title": "2027年 kubellの技術戦略：ソフトウェアではなくSoftware Factoryを作る - kubell Creator's Note",
+    "url": "https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy",
+    "domain": "creators-note.chatwork.com",
+    "count": 6,
+    "entryUrl": "https://b.hatena.ne.jp/entry/s/creators-note.chatwork.com/entry/2027-kubell-tech-strategy",
+    "screenshot": "https://ogimage.blog.st-hatena.com/8599973812290600603/14729835035359734627/1798163327",
+    "description": "こんにちは！kubellで執行役員CTOを務めている田中です。この記事はkubell Advent Calendarの25日目の記事です。 Chatworkの開発チームでは2026年1月から11月にかけて、一人あたりの月間マージPR数が約4倍になりました。PRの数を増やすという目標は達成です。ところが、それと比例して機能追加やアウトカムにつながっているかというと、まだそうは言えません。 私が策定を担当した2027年の技術戦略では、増えたPRをどう成果につなげるかを考えました。今回はこの内容について少し紹介します。ひとことで言うと、人がソフトウェアを一つずつ作るのではなく、AIエージェントが実…",
+    "hatenaDate": "2027-01-01T06:00:49Z",
+    "users": [],
+    "firstSeenAt": "2027-01-02T20:00:16.799858+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
+    "descriptionSource": "body"
+  },
+  {
     "title": "iOS 27搭載iPhoneを狙う攻撃キット「d0wnp0ur」発見　サイト訪問者で実験",
     "url": "https://japan.cnet.com/article/35257202/",
     "domain": "japan.cnet.com",
@@ -10,7 +39,7 @@
     "hatenaDate": "2027-01-01T22:19:18Z",
     "users": [],
     "firstSeenAt": "2027-01-02T19:45:13.339169+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -24,35 +53,35 @@
     "hatenaDate": "2027-01-01T13:58:57Z",
     "users": [],
     "firstSeenAt": "2027-01-02T19:30:13.169018+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "Cloudflare Email RoutingとWorkers AIを使って問合せを自動triageしてissueに起票する - プププなテクブ",
     "url": "https://blog.inorinrinrin.com/entry/5abbf9d4-2717-a784-6c6e-2613f5ce6e10",
     "domain": "blog.inorinrinrin.com",
-    "count": 9,
+    "count": 10,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/blog.inorinrinrin.com/entry/5abbf9d4-2717-a784-6c6e-2613f5ce6e10",
     "screenshot": "https://ogimage.blog.st-hatena.com/6802418398318546029/14729835035364804676/1798812712",
     "description": "Cloudflare Email Routing は、Cloudflare で管理している独自ドメインでメールアドレスを作り、届いたメールを普段使いの受信箱へ転送できるサービスです。 さらに、転送するだけではなく、届いたメールを Cloudflare Workers に渡してプログラムで処理することもできます。ルーティングルールのドキュメントでは、アクションとして「Send to an email」「Send to a Worker」「Drop」が案内されています。 プライベートで使っているメールアドレスを公開することなく、アプリ専用への問い合わせ専用のメールアドレスを追加し、転送先は個人の…",
     "hatenaDate": "2027-01-02T09:01:05Z",
     "users": [],
     "firstSeenAt": "2027-01-02T19:15:12.483604+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "常時録音のAIレコーダーは高いので、DIYした",
     "url": "https://attynoda.com/posts/ai/%E5%B8%B8%E6%99%82%E9%8C%B2%E9%9F%B3%E3%81%AEai%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%A7diy%E3%81%97%E3%81%9F/",
     "domain": "attynoda.com",
-    "count": 13,
+    "count": 14,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/attynoda.com/posts/ai/%E5%B8%B8%E6%99%82%E9%8C%B2%E9%9F%B3%E3%81%AEai%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%A7diy%E3%81%97%E3%81%9F/",
     "screenshot": null,
     "description": "私はボイスレコーダーを、基本的に常時録音で使っています。録音の必要の生じるたびにスイッチを入れるのではなく、録音を避けるべき場面以外でほぼ回しっぱなしです。 これを既製品のAIレコーダーでやると、かなり高いです。だからDIYしています。使っているのは小さな録音機とMac(Windowsでも可です。)だけです。Macにさせば、音声ファイルのコピー、文字起こし、まとめまでが自動で終わります。 というか、正しくは因果が逆ですね。数千円のレコーダーでできると分かったので常時録音体制になりました。 既製品が高くつくのは、2〜3万円の本体に加えて、文字起こしの時間に応じたサブスクがかかるからです。常時録…",
     "hatenaDate": "2027-01-01T13:48:59Z",
     "users": [],
     "firstSeenAt": "2027-01-02T19:00:14.546608+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -66,7 +95,7 @@
     "hatenaDate": "2026-12-31T22:45:04Z",
     "users": [],
     "firstSeenAt": "2027-01-02T18:15:13.440247+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -80,7 +109,7 @@
     "hatenaDate": "2027-01-02T00:46:01Z",
     "users": [],
     "firstSeenAt": "2027-01-02T17:30:33.886101+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -94,7 +123,7 @@
     "hatenaDate": "2027-01-01T09:11:55Z",
     "users": [],
     "firstSeenAt": "2027-01-02T17:15:12.850695+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "bodyReason": "crawl-delay-too-long",
     "bodyTries": 3
   },
@@ -109,7 +138,7 @@
     "hatenaDate": "2027-01-02T02:24:35Z",
     "users": [],
     "firstSeenAt": "2027-01-02T16:45:12.911965+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -125,35 +154,35 @@
     "hatenaDate": "2027-01-02T03:12:37Z",
     "users": [],
     "firstSeenAt": "2027-01-02T16:30:12.334842+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "米政府、耐量子暗号(PQC)への移行加速を要請　優先すべき暗号を明示",
     "url": "https://www.watch.impress.co.jp/docs/news/2168840.html",
     "domain": "www.watch.impress.co.jp",
-    "count": 21,
+    "count": 22,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2168840.html",
     "screenshot": "https://www.watch.impress.co.jp/img/ipw/list/2168/840/us01.jpg",
     "description": "ODNI(国家情報長官室)、ONCD(国家サイバー局長室)、NSA(国家安全保障局)、CISA(サイバーセキュリティ・インフラストラクチャセキュリティ庁)、NIST(米国国立標準技術研究所)による共同声明で、12月2日の共同声明に続くもの。民間セクターに対して優先的にPQCへ移行すべき暗号アルゴリズムの具体的なガイダンスを示している。 今回の声明では、PQC移行の緊急性と優先度を高めて対応するよう要求。移行が推奨される対象アルゴリズムとして、DSA(デジタル署名アルゴリズム)、非推奨のDiffie-Hellmanグループ(IKEグループ22、23、24など)、楕円曲線ペアリングベースの暗号、…",
     "hatenaDate": "2027-01-02T01:42:46Z",
     "users": [],
     "firstSeenAt": "2027-01-02T16:00:32.201956+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "AIボイスレコーダーPlaudに不正アクセス、音声・文字起こし・要約が第三者に漏洩 | テクノエッジ TechnoEdge",
     "url": "https://www.techno-edge.net/article/2027/01/01/6205.html",
     "domain": "www.techno-edge.net",
-    "count": 15,
+    "count": 16,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2027/01/01/6205.html",
     "screenshot": "https://www.techno-edge.net/imgs/ogp_f/37569.png",
     "description": "AIボイスレコーダー「Plaud」シリーズのPlaudが、クラウドへの不正アクセスを公表しました。一部ユーザーの録音、文字起こし、AI要約に第三者がアクセスする被害が発生しています。 対象者には12月31日からメールで順次通知しています。規模等は明らかにしていません。 Plaudは、カード型や小さなウェアラブル型の端末で会議や通話を録音し、クラウド上のAIで文字起こしや要約をするAIボイスレコーダー製品。全世界の累計ユーザー数は2026年9月末時点で300万人を超えています。 不正アクセスがあったのは、Plaudがデータの保存に使うAWSのクラウドストレージの一部。12月15日に不正な活動の…",
     "hatenaDate": "2027-01-01T12:20:18Z",
     "users": [],
     "firstSeenAt": "2027-01-02T16:00:32.201956+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -167,7 +196,7 @@
     "hatenaDate": "2027-01-01T20:18:05Z",
     "users": [],
     "firstSeenAt": "2027-01-02T15:45:25.744522+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -181,7 +210,7 @@
     "hatenaDate": "2027-01-01T23:02:58Z",
     "users": [],
     "firstSeenAt": "2027-01-02T15:15:11.582618+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -202,14 +231,14 @@
     "title": "自分の個人データをウェブで検索して削除する方法",
     "url": "https://japan.zdnet.com/article/35257100/",
     "domain": "japan.zdnet.com",
-    "count": 57,
+    "count": 58,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/japan.zdnet.com/article/35257100/",
     "screenshot": "https://japan.zdnet.com/storage/2026/12/28/ed9f867084c7d11f6607d6d3143fdda5/GettyImages-872409924_l.jpg",
     "description": "自分の名前や会社名をGoogleで検索し、電話番号や住所、家族の情報など、あまりにも個人的な内容がページの上部に表示されて誰でも見つけられる状態になっていたことはないだろうか。そのような場合、削除をリクエストする公式の方法が存在することを知っておくべきだ。 筆者が「Chrome」のシークレットモードで自分のフルネームを検索したところ、公開したくない個人のメールアドレスが記載されたページがすぐに見つかった。幸いなことに、手動で削除をリクエストする方法と、Google上で個人データを追跡してさらなる削除リクエストを送信できる無料ツールが用意されている。その手順を紹介する。 次に「Google検索…",
     "hatenaDate": "2027-01-02T00:25:54Z",
     "users": [],
     "firstSeenAt": "2027-01-02T14:30:35.409985+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -225,21 +254,21 @@
     "hatenaDate": "2027-01-01T20:48:08Z",
     "users": [],
     "firstSeenAt": "2027-01-02T14:15:13.438579+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」",
     "url": "https://zenn.dev/naokimat/articles/a8226c5a1ddc9f",
     "domain": "zenn.dev",
-    "count": 232,
+    "count": 239,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/naokimat/articles/a8226c5a1ddc9f",
     "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--DKVwfop5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25A6%25BB%25E3%2580%258C%25E9%259B%25A2%25E4%25B9%25B3%25E9%25A3%259F%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2588%25E3%2580%258D%25E3%2583%25AF%25E3%2582%25A4%25E3%2580%258CHTML1%25E6%259E%259A%25EF%25BC%2581%25EF%25BC%259F%25E3%2580%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Naoki%2520Matsumoto%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYwY2YwYjExMzIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "description": "test('在庫から献立を自動作成できる', async ({ page }) => { await page.goto('/') await page.getByRole('button', { name: '在庫から自動作成' }).click() await expect( page.getByRole('button', { name: '食べた！' }).first(), ).toBeVisible() }) ワイ「AIは仕事が早いけど、ルールを伝えとかんと、自分の好きな場所に荷物を置いていく」 ## 移行のルール - 画面は、役割ごとにコンポーネントへ分割する - データの登録・…",
     "hatenaDate": "2027-01-02T01:07:40Z",
     "users": [],
     "firstSeenAt": "2027-01-02T14:15:13.438579+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -269,7 +298,7 @@
     "hatenaDate": "2027-01-02T01:19:46Z",
     "users": [],
     "firstSeenAt": "2027-01-02T13:00:15.522685+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
   },
@@ -298,7 +327,7 @@
     "hatenaDate": "2027-01-02T01:10:45Z",
     "users": [],
     "firstSeenAt": "2027-01-02T12:30:12.919786+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -307,14 +336,14 @@
     "title": "DOS・Windows 95/98エミュレーター「Rust-DOS」公開｜Android・Linux携帯ゲーム機にも対応",
     "url": "https://tonchikiroku.com/rust-dos/",
     "domain": "tonchikiroku.com",
-    "count": 64,
+    "count": 65,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/tonchikiroku.com/rust-dos/",
     "screenshot": "https://tonchikiroku.com/wp-content/uploads/2027/01/rust_dos_00-768x432.jpg",
     "description": "DOS や Windows 95/98向けのゲームを動かせるエミュレーター「Rust-DOS」が公開されています。プログラミング言語の Rust で開発された、無料のオープンソースソフトです。 Windows、macOS、Linux に対応するほか、Webブラウザー上でも動作します。RetroArch向けのコアも配布されており、Androidゲーム機や Linux携帯ゲーム機でも利用できます。 Rust-DOS は、Intel 386・486・Pentium などの x86プロセッサーをエミュレートし、DOS環境を内蔵しているため、別途 MS-DOS や BIOS を用意する必要はありません…",
     "hatenaDate": "2027-01-01T13:33:14Z",
     "users": [],
     "firstSeenAt": "2027-01-02T12:30:12.919786+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -344,7 +373,7 @@
     "hatenaDate": "2027-01-01T22:19:07Z",
     "users": [],
     "firstSeenAt": "2027-01-02T12:15:13.877014+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -381,14 +410,14 @@
     "title": "NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説 - Qiita",
     "url": "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d",
     "domain": "qiita.com",
-    "count": 47,
+    "count": 48,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/qiita.com/satokan3/items/ad51db0e73351d2ef92d",
     "screenshot": null,
     "description": "flag2026→2027振り返りと初アウトプット【干支Qiitanバッジプレゼント🎁】 NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説 2026年12月30日、NISTが暗号アルゴリズムの移行スケジュールを改定しました。1 P-256とEd25519を含む384ビット未満の楕円曲線が、その日からDeprecatedです。 Its statuses and dates supersede the transition guidelines in SP 800-131A and NIST IR 8547.1 supersede（優先する）と名指しされた…",
     "hatenaDate": "2026-12-31T16:55:45Z",
     "users": [],
     "firstSeenAt": "2027-01-02T11:30:13.983527+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -404,7 +433,7 @@
     "hatenaDate": "2027-01-01T15:47:20Z",
     "users": [],
     "firstSeenAt": "2027-01-02T10:30:13.484867+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -418,7 +447,7 @@
     "hatenaDate": "2027-01-01T23:21:35Z",
     "users": [],
     "firstSeenAt": "2027-01-02T10:00:14.824503+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -448,7 +477,7 @@
     "hatenaDate": "2027-01-01T07:17:21Z",
     "users": [],
     "firstSeenAt": "2027-01-02T10:00:14.824503+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -464,7 +493,7 @@
     "hatenaDate": "2027-01-01T23:29:27Z",
     "users": [],
     "firstSeenAt": "2027-01-02T10:00:14.824503+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body",
     "bodyStatus": "skip",
     "bodyReason": "not-longer"
@@ -480,21 +509,21 @@
     "hatenaDate": "2027-01-01T22:31:33Z",
     "users": [],
     "firstSeenAt": "2027-01-02T09:30:14.789118+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
     "title": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた | DevelopersIO",
     "url": "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
     "domain": "dev.classmethod.jp",
-    "count": 122,
+    "count": 123,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/dev.classmethod.jp/articles/fastapi-official-mcp-server/",
     "screenshot": "https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790873659/eyecatch/fxhfgdtgmoc2xykzvn2j.png",
     "description": "2026年12月27日にリリースされた FastAPI 0.169.0 で、公式に MCP サーバーがサポートされました！ 今回は、既にあるAPIをMCP サーバーとしても使えるようにしつつ、Amazon Bedrock AgentCoreからMCPを呼び出してみます。 今回のアップデートで FastAPI 自体に MCP サーバーの機能が加わり、既存のソースコードに数行足すだけで MCP サーバーを追加できるようになりました。 例えば FastAPI で作られた社内向けアプリ等では、FastAPI 側にビジネスロジックや DB・外部サービスへの接続を持っていることも多いんじゃないかと思いま…",
     "hatenaDate": "2027-01-01T08:06:12Z",
     "users": [],
     "firstSeenAt": "2027-01-02T08:45:13.045450+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -516,14 +545,14 @@
     "title": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
     "url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
     "domain": "silasol.la",
-    "count": 112,
+    "count": 113,
     "entryUrl": "https://b.hatena.ne.jp/entry/s/silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
     "screenshot": "https://image.silasol.la/posts/2027-01-01-01_are-engineers-obsolete/ogp.webp",
     "description": "うかうかしていたら年が明けてしまいました．みなさま今年もよろしくお願いいたします． 年末年始の休暇なのでお仕事から離れてのんびりしていましたが，年が明けて早々こんな記事が流れてきました． 2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先 結論 多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由 性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエン…",
     "hatenaDate": "2027-01-01T13:56:18Z",
     "users": [],
     "firstSeenAt": "2027-01-02T07:30:13.466040+09:00",
-    "lastSeenAt": "2027-01-02T19:45:13.339169+09:00",
+    "lastSeenAt": "2027-01-02T20:00:16.799858+09:00",
     "descriptionSource": "body"
   },
   {
@@ -4374,34 +4403,6 @@
     "users": [],
     "firstSeenAt": "2026-12-28T22:15:19.328583+09:00",
     "lastSeenAt": "2026-12-29T11:45:18.905627+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
-    "url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
-    "domain": "forest.watch.impress.co.jp",
-    "count": 19,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2168356.html",
-    "screenshot": "https://forest.watch.impress.co.jp/img/wf/list/2168/356/ruby.jpg",
-    "description": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に 「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も スクリプト言語「Ruby」の最新版「Ruby 4.1.0」が、12月25日に正式公開された。「Ruby」は毎年クリスマスに新しいバージョンをリリースするのが恒例で、昨年の「Ruby 4.0」からちょうど1年ぶりのアップデートとなる。 「Ruby 4.1」の目玉は、次世代JITコンパイラー「ZJIT」の強化だ。「Ruby 4.0」で導入された当初は本番環境での利用が推奨されていなかったが、小さなメソッ…",
-    "hatenaDate": "2026-12-28T09:27:11Z",
-    "users": [],
-    "firstSeenAt": "2026-12-28T22:00:19.480980+09:00",
-    "lastSeenAt": "2026-12-29T11:30:33.446970+09:00",
-    "descriptionSource": "body"
-  },
-  {
-    "title": "パスキーだから安全だとは思うなよ",
-    "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-    "domain": "zenn.dev",
-    "count": 41,
-    "entryUrl": "https://b.hatena.ne.jp/entry/s/zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-    "screenshot": "https://res.cloudinary.com/zenn/image/upload/s--lq9v8P1e--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2591%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25BC%25E3%2581%25A0%25E3%2581%258B%25E3%2582%2589%25E5%25AE%2589%25E5%2585%25A8%25E3%2581%25A0%25E3%2581%25A8%25E3%2581%25AF%25E6%2580%259D%25E3%2581%2586%25E3%2581%25AA%25E3%2582%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2584%25E3%2581%25B0%25E3%2582%2589%25E3%2581%258D%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNhODZhNDA5ZDMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:NCDC%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2lXRjZXeUJCMTBrRDZNaV9Fa0tLQi13WFJSUC04eFlJbDV5eWljPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "description": "パスキーもだいぶ浸透してきたので、パスキーでの認証を経験したことがある方は多いと思いますが、どういったものか明確には分かっていない人もまだ多いと思います。 そこで、私がゼロから実装したパスキーの登録と認証ができるサイトを置いておくので、まずは試してみてください。 https://k-ibaraki.github.io/fake-passkey/ 「知らないサイトでパスキーを登録するのは怖い」と思われる方もいるかもしれません。 でも、安心してください。 このサイトはサーバーサイドの処理が一切存在しない ただの静的な67行のHTMLで構成されています。 https://github.com/k-…",
-    "hatenaDate": "2026-12-28T03:38:36Z",
-    "users": [],
-    "firstSeenAt": "2026-12-28T22:00:19.480980+09:00",
-    "lastSeenAt": "2026-12-29T15:00:21.543170+09:00",
     "descriptionSource": "body"
   }
 ]
